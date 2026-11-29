@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>QCM de révision</title>
-<link rel="stylesheet" href="style.css?v=25">
+<link rel="stylesheet" href="style.css?v=27">
 </head>
 <body>
 <main>
@@ -27,7 +27,7 @@
 <strong>Ton QCM</strong>
 <div class="hint" id="selinfo"></div>
 <div id="chips" class="chips"></div>
-<div class="stepper" id="srcrow"><label for="srcsel">Origine des questions</label><select id="srcsel"></select></div>
+<div id="moderow" class="modes hidden" role="group" aria-label="Type d’entraînement"></div>
 <details id="annset" class="hidden" open>
 <summary>Annales : filtres et tirage</summary>
 <div class="rowhead"><strong>Années d’annales</strong><span><button class="link" id="yrall">Toutes</button><button class="link" id="yrnone">Aucune</button></span></div>
@@ -39,7 +39,6 @@
 <details id="settings" open>
 <summary>Réglages</summary>
 <div class="stepper"><label for="nq">Nombre de questions</label><span><button class="step" data-for="nq" data-d="-1" aria-label="Moins de questions">−</button><input type="number" id="nq" value="5" min="1"><button class="step" data-for="nq" data-d="1" aria-label="Plus de questions">+</button></span></div>
-<div class="stepper"><label for="kmax">Bonnes réponses au maximum</label><span><button class="step" data-for="kmax" data-d="-1" aria-label="Moins de bonnes réponses">−</button><input type="number" id="kmax" value="5" min="0"><button class="step" data-for="kmax" data-d="1" aria-label="Plus de bonnes réponses">+</button></span></div>
 </details>
 <button id="start" class="big">Lancer le QCM</button>
 <div id="err" class="res" style="color:var(--ko)"></div>
@@ -99,6 +98,6 @@
 <div id="progbody"></div>
 </aside>
 
-<script src="script.js?v=25"></script>
+<script src="script.js?v=27"></script>
 </body>
 </html>

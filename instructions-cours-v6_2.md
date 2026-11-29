@@ -1,4 +1,4 @@
-# Prompt de génération de cours — Version v6.1 (26/11/2026)
+# Prompt de génération de cours — Version v6.2 (28/11/2026)
 # Rappel : incrémenter la version à chaque modification de ce prompt (voir "Journal des versions").
 
 Tu vas m'aider à retravailler des notes de cours en générant 2 fichiers PDF.
@@ -129,6 +129,21 @@ par numéro de page et par passage surligné.
     d'imagerie, vérifie le côté (à l'écran, la droite du patient est à gauche), le
     lobe ou la région, et ce qui est décrit (par ex. quelle limite est nette ou
     floue).
+  - Images d'imagerie : procède en trois temps, dans cet ordre.
+    1. Décris d'abord l'image seule, sans relire les notes : côté, région, forme,
+       quelle limite est nette et laquelle est floue, contre quelle scissure ou
+       quel organe elle bute, quels bords sont effacés (signe de la silhouette).
+    2. Déduis-en la localisation par un raisonnement anatomique explicite (ex.
+       limite nette inférieure horizontale = petite scissure sous l'opacité =>
+       lobe supérieur droit ; limite nette supérieure horizontale = petite scissure
+       au-dessus de l'opacité => lobe moyen ; bord droit du cœur effacé => lobe
+       moyen).
+    3. Seulement ensuite, compare avec les notes et les diapositives.
+  - Si les notes ou le titre de la diapositive contredisent ce que montre l'image,
+    l'image fait foi pour ce qu'elle montre : décris l'image, signale l'écart avec
+    [Correction] dans la description et dans le texte qui l'entoure, et cite-le dans
+    ta réponse. Si ta lecture de l'image n'est pas sûre, utilise [Incertain] au lieu
+    de trancher.
   - Si la prise de notes commente une image (annotations, flèches, « sur cette
     radio ») différente de celle de la diapositive, insère l'image des notes : c'est
     elle qui a été commentée en cours. Si l'image de la diapositive apporte quelque
@@ -184,6 +199,8 @@ par numéro de page et par passage surligné.
 ## Gestion des conflits et des incertitudes
 - Notes et diapositives contradictoires : recherche web, version retenue indiquée,
   correction signalée ([Correction]).
+- Image d'imagerie contredite par les notes ou par le titre de la diapositive :
+  l'image fait foi pour ce qu'elle montre (voir « Fichier 2 › Schémas »).
 - Affirmation du professeur inexacte selon les sources : garder la version du
   professeur, puis donner celle des sources en signalant l'écart (la version du
   professeur compte à l'examen).
@@ -196,6 +213,20 @@ par numéro de page et par passage surligné.
   du fichier 2.
 - Pour chaque figure, compare l'image avec sa description et avec le texte qui
   l'entoure (côté, localisation, éléments décrits).
+- Relecture indépendante des images d'imagerie, obligatoire : lance toi-même un
+  sous-agent séparé (je te le demande explicitement ici). Donne-lui uniquement,
+  pour chaque image d'imagerie, l'image découpée en bonne résolution et sa
+  description, sans les notes, sans les diapositives et sans le reste du cours.
+  Demande-lui de décrire d'abord l'image lui-même, puis de dire pour chaque
+  description si le côté, la localisation, les limites nettes ou floues et les
+  bords effacés sont exacts, en restant critique (ne pas supposer que la
+  description est juste). Corrige chaque discordance confirmée dans la
+  description, dans le texte qui entoure la figure et dans le résumé ; si tu
+  n'es pas d'accord avec le sous-agent, marque le point [Incertain] et
+  signale-le dans ta réponse. Si tu ne peux pas lancer de sous-agent, dis-le
+  clairement dans ta réponse, fais la relecture toi-même en suivant les trois
+  temps de « Fichier 2 › Schémas », et indique « relecture indépendante des
+  images non faite » dans la ligne "Remarques" des métadonnées.
 - Pour chaque tableau ou liste qui reprend un classement des diapositives (dans le
   fichier 2 comme dans le résumé et ses tableaux comparatifs), rouvre la diapositive
   et vérifie, élément par élément, qu'il est dans la même ligne et la même colonne
@@ -203,9 +234,12 @@ par numéro de page et par passage surligné.
 - Cherche « diapositive » dans l'extraction pdftotext : en dehors des légendes et
   descriptions de figures et des exceptions prévues, reformule.
 - Dans ta réponse, résume : désaccords tranchés, points [Incertain], schémas
-  illisibles, figures où l'image et le texte ne concordaient pas, points à vérifier
-  avec l'enseignant, version du prompt utilisée, et si le résumé contient des
-  tableaux comparatifs (sinon, pourquoi).
+  illisibles, figures où l'image et le texte ne concordaient pas, résultat de la
+  relecture des images par le sous-agent (ou le fait qu'elle n'a pas pu être
+  faite), liste de toutes les figures d'imagerie avec leur numéro de diapositive et
+  la localisation retenue (pour que je les vérifie), points à vérifier avec
+  l'enseignant, version du prompt utilisée, et si le résumé contient des tableaux
+  comparatifs (sinon, pourquoi).
 - Rappelle que le fichier 2 ne doit plus être régénéré une fois les QCM créés.
 
 ## Journal des versions
@@ -217,6 +251,13 @@ Règle :
 - MINEUR (passage à X.Y, ex. 4.3 → 4.4) : la modification ne change pas radicalement
   la structure (ajustement de forme ou de contenu, reformulation, ajout ou
   modification d'une partie du résumé).
+- v6.2 (28/11/2026) : images d'imagerie décrites d'abord sans les notes, puis
+  localisation par raisonnement anatomique explicite, puis comparaison avec les
+  notes ; l'image fait foi en cas de désaccord avec les notes ; relecture
+  obligatoire des images d'imagerie par un sous-agent séparé qui ne voit que
+  l'image et sa description (sinon, le signaler) ; liste des figures d'imagerie
+  dans la réponse (suite à l'erreur de la diapositive 23 dans resp-radio-syndromes :
+  opacité du lobe moyen décrite comme une opacité du lobe supérieur droit).
 - v6.1 (26/11/2026) : classements des diapositives repris à l'identique (jamais
   déduits des propriétés d'un élément), y compris dans les tableaux comparatifs ;
   vérification élément par élément à la livraison ; procédure de correction sur

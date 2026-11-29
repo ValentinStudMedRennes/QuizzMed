@@ -16,7 +16,7 @@ let themes=[],quiz=[],i=0;
 let prog=[];                     // programme des UE (programme/*.json) : [{nom, cours:[{titre, type, fichiers, ok, manque}]}]
 let minRefs=0,favor=false;              // tombée au moins N fois · tirage favorisant les plus tombées
 const yearsOff=new Set();       // années d’annales décochées (par défaut toutes sont cochées)
-let srcFilter="all";            // filtre d’origine des questions : "all", "annale", "genere"…
+let modeFilter="all";           // type d’entraînement : "all", "revision" (réviser le cours) ou "annale" (vraies annales et questions générées dans leur style)
 const years=new Set();          // années d’annales rencontrées dans les données (ex. « 2023-2024 »)
 const yr=a=>{const m=/\d{4}/.exec(a||"");return m?+m[0]:0};
 const srcLabels=new Map();      // clé d’origine → libellé affiché
@@ -81,8 +81,16 @@ function parseSource(s){
   return{key,label,refs};
 }
 const yearList=()=>[...years].sort((a,b)=>yr(b)-yr(a)||b.localeCompare(a));   // du plus récent au plus ancien
-const srcName=k=>k==="annale"?"Annales":k==="genere"?"Générées":(srcLabels.get(k)||k);
 const SRC_ORDER=["annale","genere"];
+// À quoi sert la question : "mode": "revision" (une notion d’un chapitre) ou "annale" (style des annales, plusieurs chapitres mêlés). Absent : "annale" pour une annale, "revision" sinon. Une annale est toujours en mode annale.
+const MODES=[["all","Tout"],["revision","Réviser le cours"],["annale","Entraînement annales"]];
+function parseMode(v,src,where,warns){
+  const n=typeof v==="string"?v.normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim().toLowerCase():"";
+  const k=/^annales?$/.test(n)?"annale":n==="revision"?"revision":"";
+  if(v!==undefined&&!k)warns.push(where+" : « mode » inconnu (« "+v+" », attendu revision ou annale), mode par défaut appliqué");
+  if(src.key==="annale"){if(k==="revision")warns.push(where+" : une annale ne peut pas être en mode revision, mode annale appliqué");return"annale"}
+  return k||"revision";
+}
 const srcSort=(a,b)=>{const x=SRC_ORDER.indexOf(a),y=SRC_ORDER.indexOf(b);return(x<0?99:x)-(y<0?99:y)||(a==="inconnue")-(b==="inconnue")||a.localeCompare(b)};
 function clean(list,where,warns,def){
   if(!Array.isArray(list)){warns.push(where+" : « questions » doit être une liste [ … ]");return[]}
@@ -96,7 +104,8 @@ function clean(list,where,warns,def){
     if(type==="qcu"&&!b.length){warns.push(where+" : question n°"+(n+1)+" ignorée (choix unique sans bonne réponse)");return}
     const nb=x.nb_bonnes;   // QRP : nombre de bonnes réponses affichées, de 2 à 4, au plus le nombre de bonnes du fichier
     if(type==="qrp"&&!(Number.isInteger(nb)&&nb>=2&&nb<PROPS&&nb<=uniq(b).length)){warns.push(where+" : question n°"+(n+1)+" ignorée (QRP : « nb_bonnes » doit être un entier de 2 à "+(PROPS-1)+", sans dépasser le nombre de bonnes réponses)");return}
-    out.push({id:x.id!==undefined?String(x.id):null,type,...(type==="qrp"?{n:nb}:{}),question:x.question,bonnes:uniq(b),mauvaises:uniq(m),cours:coursOf(x.cours,def),source:parseSource(x.source)});
+    const source=parseSource(x.source);
+    out.push({id:x.id!==undefined?String(x.id):null,type,...(type==="qrp"?{n:nb}:{}),question:x.question,bonnes:uniq(b),mauvaises:uniq(m),cours:coursOf(x.cours,def),source,mode:parseMode(x.mode,source,where+" : question n°"+(n+1),warns)});
   });
   return out;
 }
@@ -245,13 +254,13 @@ function showProgBtn(on){   // le bouton n’apparaît que sur l’accueil, et s
 
 // ----- Accueil : arbre thèmes › sections › chapitres + panneau « Ton QCM » -----
 function passBy(q,skip){   // une question passe si elle respecte tous les filtres (sauf celui qu’on ignore, pour compter les choix d’un menu)
-  if(skip!=="src"&&srcFilter!=="all"&&q.source.key!==srcFilter)return false;
+  if(skip!=="mode"&&modeFilter!=="all"&&q.mode!==modeFilter)return false;
   if(skip!=="refs"&&minRefs>0&&q.source.refs.length<minRefs)return false;
   if(skip!=="year"&&yearsOff.size>0&&q.source.refs.length&&!q.source.refs.some(r=>r.annee&&!yearsOff.has(r.annee)))return false;   // les années ne concernent que les annales (questions avec références) : il leur faut au moins une référence dans une année cochée ; les autres questions (générées…) ne sont pas touchées
   return true;
 }
 const pass=q=>passBy(q,"");
-const filtersOn=()=>srcFilter!=="all"||minRefs>0||yearsOff.size>0;
+const filtersOn=()=>modeFilter!=="all"||minRefs>0||yearsOff.size>0;
 const qlist=c=>c.questions.filter(pass);          // questions d’un chapitre qui respectent le filtre d’origine
 const qcount=cs=>cs.reduce((n,c)=>n+qlist(c).length,0);
 const allChaps=()=>themes.flatMap(t=>t.chapitres);
@@ -348,15 +357,18 @@ function renderPanel(){
   });
   updateStart();
 }
-function renderSrc(cs){   // menus de filtre : chaque choix affiche le nombre de QCM obtenu sur la sélection (ou sur tout si rien n’est coché), en tenant compte des autres filtres
-  const all=allChaps().flatMap(c=>c.questions),allKeys=new Set(all.map(q=>q.source.key)),hasRefs=all.some(q=>q.source.refs.length);
-  $("srcrow").classList.toggle("hidden",allKeys.size<2&&srcFilter==="all");   // inutile si toutes les questions ont la même origine
+function renderSrc(cs){   // filtres : chaque choix affiche le nombre de QCM obtenu sur la sélection (ou sur tout si rien n’est coché), en tenant compte des autres filtres
+  const all=allChaps().flatMap(c=>c.questions),hasRefs=all.some(q=>q.source.refs.length);
   $("annset").classList.toggle("hidden",!hasRefs&&!minRefs&&!yearsOff.size);      // filtres d’annales : seulement si les données ont des références
   const base=(cs.length?cs:allChaps()).flatMap(c=>c.questions);
-  const fill=(el,items,cur)=>{el.innerHTML="";items.forEach(([v,t])=>{const o=document.createElement("option");o.value=v;o.textContent=t;el.append(o)});el.value=cur};
-  const ps=base.filter(q=>passBy(q,"src")),cnt=new Map();
-  ps.forEach(q=>cnt.set(q.source.key,(cnt.get(q.source.key)||0)+1));
-  fill($("srcsel"),[["all","Toutes les origines · "+ps.length],...[...allKeys].sort(srcSort).map(k=>[k,srcName(k)+" uniquement · "+(cnt.get(k)||0)])],srcFilter);
+  const pm=base.filter(q=>passBy(q,"mode")),mb=$("moderow"),fm=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.mode:undefined;
+  mb.classList.toggle("hidden",new Set(all.map(q=>q.mode)).size<2&&modeFilter==="all");   // inutile si toutes les questions ont le même mode
+  mb.innerHTML="";   // un bouton par type d’entraînement, avec le nombre de QCM obtenu
+  MODES.forEach(([v,t])=>{
+    const b=document.createElement("button");b.dataset.mode=v;b.setAttribute("aria-pressed",String(modeFilter===v));
+    const s=document.createElement("small");s.textContent=(v==="all"?pm.length:pm.filter(q=>q.mode===v).length)+" QCM";b.append(document.createTextNode(t),s);
+    b.onclick=()=>{modeFilter=v;renderTree()};mb.append(b);if(fm===v)b.focus();
+  });
   const py=base.filter(q=>passBy(q,"year")),box=$("yrlist"),fo=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.yr:undefined;
   box.innerHTML="";   // une case par année, avec le nombre de QCM concernés
   yearList().forEach(y=>{
@@ -403,12 +415,12 @@ function launch(cs){
   current=cs;start();
 }
 
-function build(q,o){
+function build(q){
   const G=q.bonnes.length,M=q.mauvaises.length,qrp=q.type==="qrp";
   const multi=q.type==="qcm";               // qcu et qrp : nombre de bonnes réponses fixé, jamais « Toutes les réponses précédentes sont fausses »
   const total=Math.min(PROPS,(qrp?q.n:multi?G:1)+M);   // nombre de propositions affichées
   const lo=Math.max(0,total-M);             // il faut assez de mauvaises pour compléter
-  const hi=Math.min(o.kmax,G,total);
+  const hi=Math.min(G,total);
   const k=qrp?q.n:!multi?1:lo<=hi?rnd(lo,hi):hi;   // nombre de bonnes réponses : nb_bonnes tirées au hasard (qrp), une (qcu), nombre tiré au hasard (qcm)
   const m=Math.min(M,total-k);              // le reste : mauvaises réponses
   const mk=v=>a=>({t:a.reponse,why:a.explication,ok:v,annale:a.annale});
@@ -439,7 +451,7 @@ function wshuffle(a){   // tirage au hasard favorisant les questions les plus so
 }
 function filterLabel(){
   const p=[];
-  if(srcFilter!=="all")p.push(srcName(srcFilter)+" uniquement");
+  if(modeFilter!=="all")p.push(MODES.find(m=>m[0]===modeFilter)[1]);
   if(yearsOff.size){const on=yearList().filter(y=>!yearsOff.has(y));p.push("annales "+(on.length===0?"(aucune année cochée)":on.length>3?on.length+" années":on.join(", ")))}
   if(minRefs)p.push("tombées au moins "+minRefs+" fois");
   if(favor)p.push("favorise les plus tombées");
@@ -447,9 +459,8 @@ function filterLabel(){
 }
 function start(){
   const qs=current.flatMap(qlist);
-  const o={kmax:Math.max(0,$("kmax").value===""?5:+$("kmax").value)};
   const nq=Math.max(1,Math.min(+$("nq").value||5,qs.length));
-  quiz=(favor?wshuffle(qs):shuffle(qs)).slice(0,nq).map(q=>build(q,o));
+  quiz=(favor?wshuffle(qs):shuffle(qs)).slice(0,nq).map(build);
   i=0;$("err").textContent="";closeCourse();closeProg();showProgBtn(false);
   $("curtheme").textContent=quizLabel(current)+filterLabel();$("curdesc").textContent="";$("sub").classList.add("hidden");
   $("setup").classList.add("hidden");$("end").classList.add("hidden");$("quiz").classList.remove("hidden");
@@ -661,8 +672,7 @@ $("colall").onclick=()=>{openT.clear();openS.clear();openF.clear();renderTree()}
 document.querySelectorAll(".step").forEach(b=>b.onclick=()=>{
   const inp=$(b.dataset.for);inp.value=Math.max(+inp.min||0,(+inp.value||0)+(+b.dataset.d));inp.dispatchEvent(new Event("input"));
 });
-["nq","kmax"].forEach(id=>$(id).oninput=updateStart);
-$("srcsel").onchange=e=>{srcFilter=e.target.value;renderTree()};
+$("nq").oninput=updateStart;
 $("yrall").onclick=()=>{yearsOff.clear();renderTree()};
 $("yrnone").onclick=()=>{years.forEach(y=>yearsOff.add(y));renderTree()};
 $("minref").oninput=e=>{minRefs=Math.max(0,Math.floor(+e.target.value||0));renderTree()};

@@ -36,12 +36,17 @@ Reprends le nom du PDF fourni s'il suit déjà cette forme.
 - Ids des questions : "<nom de base>-001", "-002", etc.
 - Si je te demande de mettre à jour un JSON existant :
   - conserve les ids des questions qui existent toujours ; numérote les nouvelles
-    questions à la suite ;
+    questions à la suite, sans réutiliser l'id d'une question supprimée ;
   - remplace "meta.version" par la version du cours retravaillé fourni ;
   - si la version MAJEURE du cours a changé depuis celle inscrite dans le JSON,
     revérifie un par un tous les renvois "cours" (page et extrait), car la pagination
     a pu changer ; si seule la version MINEURE a changé, la vérification par script
-    habituelle suffit.
+    habituelle suffit ;
+  - si le JSON a été produit avant la version 1.10 de ces instructions : ajoute le
+    champ "mode" à chaque question, supprime les questions de révision redondantes
+    (même notion testée deux fois) et celles qui n'avaient été ajoutées que pour
+    atteindre l'ancien minimum de 5 questions par chapitre, et revois les mauvaises
+    réponses selon « Mauvaises réponses ». Liste-moi les questions supprimées.
 
 ## Étiquettes du cours retravaillé
 Le cours contient des étiquettes écrites. Respecte-les pour les questions générées :
@@ -55,6 +60,42 @@ Le cours contient des étiquettes écrites. Respecte-les pour les questions gén
   exacte, seulement sur l'ordre de grandeur.
 Exception : un item d'annale qui porte sur une notion étiquetée [Hors cours] est
 conservé (voir « Livret d'annales »), avec le tag "hors_cours".
+
+## Deux modes de questions : révision et annale
+Chaque question porte un champ "mode", qui dit à quoi elle sert :
+- "revision" : question générée centrée sur UNE notion clé d'un chapitre du cours.
+  Elle sert à apprendre le cours, chapitre par chapitre.
+- "annale" : question dans l'esprit des annales, transversale. Deux origines :
+  - les QCM et questions ouvertes du livret d'annales (source "annale"), toujours en
+    mode "annale" ;
+  - des questions générées dans le même style (source "generee"), à partir du seul
+    cours traité. Chacune croise au moins deux chapitres du cours. Ex : à partir de
+    l'insuffisance aortique, des propositions sur le souffle, le foyer
+    d'auscultation, les signes périphériques et le retentissement cardiaque.
+
+Rattachement d'une question :
+- Toute question, même transversale, est rangée dans UN chapitre : celui de son sujet
+  principal, que désigne l'énoncé (« Concernant le rétrécissement aortique… » →
+  chapitre « Valvulopathies »). Elle va donc dans le JSON du cours qui traite ce sujet.
+- Ses propositions peuvent porter sur d'autres chapitres du cours, à condition de
+  rester liées au sujet de l'énoncé.
+- Si le sujet principal d'une question d'annale relève d'un autre cours que celui que
+  je t'ai donné, ne la reprends pas : signale-la-moi à la fin, elle ira dans le JSON
+  de ce cours.
+
+Volume :
+- Pas de nombre minimum de questions, ni par chapitre ni par cours. N'ajoute jamais
+  une question pour remplir un chapitre.
+- Révision : une question par notion clé (définition, seuil, classification,
+  mécanisme, signes cliniques, conduite à tenir). Deux questions de révision ne
+  testent jamais la même notion sous deux angles. Un détail secondaire devient une
+  proposition d'une question existante, pas une nouvelle question.
+- Annale générée : peu nombreuses, centrées sur ce que testent les annales (QCM qui
+  reviennent, pièges classiques), en général 2 à 4 par grand chapitre au plus.
+  Elles complètent les vraies annales et ne refont pas une question d'annale déjà
+  reprise.
+- Chaque notion importante du cours est testée au moins une fois, par une question
+  de révision ou une question annale.
 
 ## Format de sortie
 Un fichier .json contenant UN objet avec des métadonnées et des chapitres, exactement
@@ -76,6 +117,7 @@ sous cette forme :
         {
           "id": "respi-histoembryo-histo-013",
           "type": "qcm",
+          "mode": "annale",
           "source": {
             "type": "annale",
             "references": [
@@ -97,7 +139,8 @@ sous cette forme :
               "annale": true, "a_verifier": true,
               "explication": "Les cordes vocales se rapprochent et vibrent. (à vérifier : réponse non trouvée dans le cours ni confirmée par une source fiable)" },
             { "reponse": "Les cordes vocales sont formées de fibres élastiques et de muscle strié.",
-              "explication": "Description du cours." }
+              "annale": true,
+              "explication": "Description du cours. (réponse déduite du cours)" }
           ],
           "mauvaises": [
             { "reponse": "Ses muscles sont de type lisse.", "annale": true,
@@ -107,6 +150,7 @@ sous cette forme :
         {
           "id": "respi-histoembryo-histo-012",
           "type": "qcm",
+          "mode": "revision",
           "source": { "type": "generee" },
           "question": "Concernant le rhinopharynx, quelles propositions sont exactes ?",
           "cours": { "page": 3, "surligner": "qui forme l'amygdale pharyngée" },
@@ -116,6 +160,7 @@ sous cette forme :
         {
           "id": "respi-histoembryo-histo-014",
           "type": "qcu",
+          "mode": "revision",
           "source": { "type": "generee" },
           "question": "Quelle est la fonction principale du larynx ? (une seule réponse attendue)",
           "cours": { "page": 3, "surligner": "Le larynx est l'organe de la phonation" },
@@ -126,8 +171,9 @@ sous cette forme :
           "id": "respi-histoembryo-histo-015",
           "type": "qrp",
           "nb_bonnes": 3,
+          "mode": "annale",
           "source": { "type": "generee" },
-          "question": "Quels sont les constituants des cordes vocales ? (3 réponses attendues)",
+          "question": "Concernant le larynx et la phonation, quelles propositions sont exactes ? (3 réponses attendues)",
           "cours": { "page": 3, "surligner": "fibres élastiques et de muscle strié" },
           "bonnes": [ { "reponse": "…", "explication": "…" } ],
           "mauvaises": [ { "reponse": "…", "explication": "…" } ]
@@ -148,8 +194,10 @@ Règles de structure :
 - Un chapitre par grande partie du cours, dans l'ordre du cours. Le titre du chapitre
   reprend celui du cours (court, sans numérotation inutile).
 - Ordre des champs d'une question : id, type, nb_bonnes (seulement pour
-  "qrp"), source, question, cours, bonnes, mauvaises.
+  "qrp"), mode, source, question, cours, bonnes, mauvaises.
 - "type" : "qcm", "qcu" ou "qrp" (voir « Types de questions »).
+- "mode" : "revision" ou "annale" (voir « Deux modes de questions »). Une question de
+  source "annale" est toujours en mode "annale".
 - "source" : obligatoire (voir « Origine des questions »).
 - Le nombre de bonnes réponses dépend du type (voir « Types de questions »). Chaque
   question a au moins 5 mauvaises réponses (5 à 7 en général pour une question
@@ -209,8 +257,8 @@ Questions générées :
 - "qrp" : quand le cours donne une liste d'éléments (« les 3 fonctions des
   capillaires », « les structures du médiastin postérieur ») : mets dans "bonnes"
   tous les éléments valables de la liste, et choisis N (2 à 4, au plus le nombre
-  d'éléments valables). Les mauvaises sont des éléments d'autres listes du cours ou
-  des pièges plausibles.
+  d'éléments valables). Les mauvaises sont des éléments d'autres listes du cours
+  (d'autres chapitres de préférence) ou des pièges plausibles.
 
 ## Origine des questions
 Chaque question porte un champ "source" :
@@ -258,8 +306,9 @@ est expliquée. Le site affiche ce PDF avec pdf.js et surligne le passage.
   qui résume la notion testée.
   - Extrait unique sur la page, jamais à cheval sur deux pages.
   - Évite les extraits qui commencent ou finissent par un chiffre ou un symbole seul.
-- Pour une question de synthèse ou une question d'annale qui couvre plusieurs pages,
-  choisis le passage le plus important.
+- Pour une question transversale, de synthèse ou une question d'annale qui couvre
+  plusieurs pages, choisis le passage le plus important du chapitre de rattachement,
+  toujours dans le fichier 2 du cours traité.
 - Méthode : extrais le texte du PDF page par page (pdftotext -f N -l N), choisis
   l'extrait dans ce texte, ne le reformule jamais.
 
@@ -291,43 +340,60 @@ Donc :
   les propositions fausses, ce sont elles qu'on met dans "bonnes".
 
 ## Contenu des questions générées
-- Couvre tout le cours, partie par partie (définitions, seuils chiffrés,
-  classifications, mécanismes, signes cliniques, conduites à tenir). Chaque notion
-  importante doit être testée au moins une fois, par une question générée ou par une
-  question d'annale. Ne crée pas de questions redondantes pour gonfler le nombre.
-- Chaque chapitre compte au moins 5 questions (générées et annales confondues) ;
-  sinon, complète-le avec des questions de synthèse (chiffres clés, comparaisons,
-  « à ne pas confondre »).
-- Les mauvaises réponses doivent être des pièges plausibles tirés du cours lui-même :
-  seuils inversés ou décalés, termes confondus (ex : métrorragies/ménorragies,
-  Lasègue/Léri), signes attribués à la mauvaise pathologie, mots absolus (« toujours »,
-  « jamais »), mauvaises unités (Sv au lieu de mSv).
+- Couvre les notions importantes du cours (définitions, seuils chiffrés,
+  classifications, mécanismes, signes cliniques, conduites à tenir), selon les règles
+  de volume de « Deux modes de questions ». Ne crée pas de questions redondantes pour
+  gonfler le nombre.
 - Formule les questions comme des QCM d'examen (« Quelles propositions sont
   exactes ? »). Évite « Associez correctement… », qui ne marche pas avec le tirage
   aléatoire.
+- Questions annales générées : reprends le style, la tournure et le niveau de
+  difficulté des annales (voir « Livret d'annales », étape 4). L'énoncé désigne
+  clairement le sujet principal (« Concernant le rétrécissement aortique… »).
 - Si le cours contient lui-même des QCM corrigés, intègre-les en les adaptant au format
   (une proposition = une réponse indépendante). Ces questions restent "generee" : seul
   le livret d'annales donne le type "annale".
 
+Mauvaises réponses :
+- Source principale : la TRANSPOSITION, à l'intérieur du cours traité. Prends un fait
+  vrai d'un autre élément du cours (autre pathologie, autre structure, autre
+  mécanisme, du même chapitre ou d'un autre) et attribue-le au sujet de la question.
+  L'étudiant reconnaît une information juste, mais rattachée au mauvais objet. Ex,
+  pour le souffle de l'insuffisance aortique : « Il est systolique éjectionnel. »
+  (vrai pour le rétrécissement aortique), « Il irradie vers l'aisselle. » (vrai pour
+  l'insuffisance mitrale). C'est le piège typique des annales. N'utilise pas d'autres
+  cours pour construire les mauvaises réponses.
+- La proposition transposée doit être indiscutablement fausse telle qu'elle est
+  écrite, sans l'énoncé. Vérifie que le fait n'est pas AUSSI vrai pour le sujet de la
+  question (signe commun à deux pathologies, mécanisme partagé) : dans ce cas, ne
+  l'utilise pas. N'écris jamais une phrase vraie en comptant sur l'énoncé pour la
+  rendre « hors sujet ».
+- L'explication dit à quoi le fait s'applique vraiment, et où : « Faux : c'est le
+  souffle du rétrécissement aortique. »
+- En complément : seuils inversés ou décalés, termes confondus (ex :
+  métrorragies/ménorragies, Lasègue/Léri), mots absolus (« toujours », « jamais »),
+  mauvaises unités (Sv au lieu de mSv).
+
 ## Livret d'annales
 Si je joins des annales :
 
-1. Identifier la matière et la discipline.
-   - Repère l'UE du cours (ex : respi-histoembryo → « Appareil respiratoire ») et sa
-     discipline (ex : histologie-embryologie).
+1. Identifier la matière et le rattachement.
+   - Repère l'UE du cours (ex : respi-histoembryo → « Appareil respiratoire »).
    - Ne retiens que les questions (QCM et questions ouvertes, voir étape 5) de
-     cette UE et de cette discipline. Quand le livret
-     n'indique pas la discipline, déduis-la du thème de la question.
-   - Parmi eux, retiens les QCM liés aux chapitres du cours. Un QCM d'une autre
-     discipline (biochimie, anatomie, sémiologie…) ou sans lien avec les chapitres
-     n'est pas repris : signale-le-moi à la fin, il ira dans le JSON du cours
-     concerné.
+     cette UE dont le sujet principal, désigné par l'énoncé, est traité dans un
+     chapitre de ce cours, quelle que soit la discipline indiquée par le livret et
+     même si certains items portent sur d'autres cours du thème. Quand le livret
+     n'indique pas la discipline, déduis-la du thème de la question (pour le champ
+     "discipline" de la référence).
+   - Un QCM dont le sujet principal relève d'un autre cours, ou sans lien avec les
+     chapitres, n'est pas repris : signale-le-moi à la fin, il ira dans le JSON du
+     cours concerné.
 
 2. Une question par QCM d'annale, repris tel quel.
-   - Chaque QCM retenu devient UNE question du JSON, rangée dans le chapitre du cours
-     correspondant. Tu le prends tel quel : son énoncé (reformulé) et ses items, ni
-     plus ni moins. Ton travail est d'identifier son type et de répartir ses items
-     entre "bonnes" et "mauvaises".
+   - Chaque QCM retenu devient UNE question du JSON, en mode "annale", rangée dans le
+     chapitre que désigne son énoncé (voir « Deux modes de questions »). Tu le prends
+     tel quel : son énoncé (reformulé) et ses items, ni plus ni moins. Ton travail est
+     d'identifier son type et de répartir ses items entre "bonnes" et "mauvaises".
    - Détermine son type d'après l'énoncé :
      - "qcu" : mention explicite (« une seule réponse possible », « 1 réponse
        possible », « une seule proposition vraie », « une seule réponse ») ; ou
@@ -360,7 +426,8 @@ Si je joins des annales :
    a. correction officielle du livret, si elle existe ;
    b. sinon, le cours : réponse déduite, tag "annale" seul ;
    c. sinon, une source fiable (cours d'un autre de mes fichiers, recommandations,
-      référence médicale reconnue, recherche web) : tags "annale" + "hors_cours" ;
+      référence médicale reconnue, recherche web) : tags
+      "annale" + "hors_cours" ;
    d. sinon : tags "annale" + "a_verifier", placé selon ta meilleure estimation.
    - Pour un "qcu" (ou un "qrp"), une fois la bonne réponse (ou les N
      bonnes réponses) établie, tous les autres items sont faux.
@@ -379,19 +446,22 @@ Si je joins des annales :
      réponse : tous ses items vont dans "mauvaises", et le site ajoute lui-même
      « Toutes les réponses précédentes sont fausses ». Signale-le-moi.
 
-4. Ne rien ajouter.
+4. Ne rien ajouter, et s'en inspirer.
    - N'ajoute AUCUNE proposition à un QCM d'annale, ni bonne ni mauvaise, même s'il
      a moins de 5 mauvaises réponses ou aucune bonne réponse. Les notions du cours
      qu'il ne couvre pas sont testées par des questions générées.
-   - Repère les QCM qui reviennent le plus souvent et les pièges classiques des annales,
-     et reprends le style et le niveau de difficulté dans les questions générées.
+   - Repère les QCM qui reviennent le plus souvent, les associations de chapitres
+     qu'ils font et les pièges classiques (en particulier les transpositions d'un
+     chapitre à l'autre). Reprends-les pour les questions annales générées : mêmes
+     croisements, même style, même niveau de difficulté.
 
 5. Questions ouvertes (sans propositions).
    Certains sujets contiennent des questions sans propositions (« Citez 3
    structures du médiastin postérieur », « Citez les 2 modes de terminaison des
    artères », « Donnez la définition d'une syncope »). Convertis CHACUNE en question
-   à choix : l'énoncé de l'annale donne la question, et c'est à toi de trouver les
-   bonnes et les mauvaises réponses. Elle est sélectionnée comme un QCM (étape 1).
+   à choix, en mode "annale" : l'énoncé de l'annale donne la question, et c'est à toi
+   de trouver les bonnes et les mauvaises réponses. Elle est sélectionnée et
+   rattachée comme un QCM (étapes 1 et 2).
    - Découpage : une question qui demande plusieurs choses (« Citez les 2 modes de
      terminaison et indiquez pour chacun les conséquences d'une occlusion ») ou qui a
      des sous-parties (a, b) devient une question par partie, chacune typée
@@ -418,10 +488,10 @@ Si je joins des annales :
      "a_verifier"), tous avec "annale": true. S'il y en a plus que N, liste-les tous,
      même ceux sur lesquels le professeur insiste moins : le site en tire N au
      hasard.
-   - Mauvaises réponses : au moins 5, tirées du cours, sans tag, indiscutablement
-     fausses ; de préférence des éléments voisins qu'on confond (structures du
-     médiastin antérieur ou moyen, autre type de capillaire, signe d'une autre
-     pathologie).
+   - Mauvaises réponses : au moins 5, sans tag, indiscutablement fausses, construites
+     selon « Mauvaises réponses » ; de préférence des éléments voisins qu'on confond
+     (structures du médiastin antérieur ou moyen, autre type de capillaire, signe
+     d'une autre pathologie).
    - Fusion : une même question ouverte posée sur plusieurs années donne une seule
      question, avec toutes les références. Elle ne se fusionne pas avec un QCM à
      items : garde deux questions distinctes.
@@ -479,17 +549,22 @@ if os.path.basename(jf) != base + ".json":
 qs = [q for c in d.get("chapitres", []) for q in c.get("questions", [])]
 ids = [q.get("id") for q in qs]
 if len(ids) != len(set(ids)): err.append("ids de questions en double")
-types = {}
+types, modes = {}, {}
 for q in qs:
-    i, t = q.get("id"), q.get("type")
+    i, t, mo = q.get("id"), q.get("type"), q.get("mode")
     types[t] = types.get(t, 0) + 1
+    modes[mo] = modes.get(mo, 0) + 1
     nb, enon = len(q.get("bonnes") or []), str(q.get("question") or "").strip()
     if t not in ("qcm", "qcu", "qrp"):
         err.append(str(i) + " : type inconnu (" + repr(t) + ")"); continue
-    ordre = ["id", "type"] + (["nb_bonnes"] if t == "qrp" else []) + ["source", "question", "cours", "bonnes", "mauvaises"]
+    ordre = ["id", "type"] + (["nb_bonnes"] if t == "qrp" else []) + ["mode", "source", "question", "cours", "bonnes", "mauvaises"]
     if list(q) != ordre: err.append(str(i) + " : champs absents ou dans le désordre : " + ", ".join(q))
     B, M = q.get("bonnes") or [], q.get("mauvaises") or []
     ann = (q.get("source") or {}).get("type") == "annale"
+    if mo not in ("revision", "annale"): err.append(str(i) + " : mode absent ou inconnu (" + repr(mo) + ")")
+    elif ann and mo != "annale": err.append(str(i) + " : question de source annale en mode " + repr(mo) + " (\"annale\" attendu)")
+    if not ann and any(p.get("annale") or p.get("hors_cours") or p.get("a_verifier") for p in B + M):
+        err.append(str(i) + " : proposition taguée dans une question générée")
     if ann and any(not p.get("annale") for p in B): err.append(str(i) + " : bonne réponse sans \"annale\": true dans une question d'annale (rien ne doit être ajouté)")
     tel_quel = ann and all(p.get("annale") for p in B + M)
     if not tel_quel and len(M) < 5: err.append(str(i) + " : moins de 5 mauvaises réponses")
@@ -509,7 +584,7 @@ for q in qs:
             if not tel_quel and nb < n: err.append(str(i) + " : " + str(nb) + " bonnes réponses, moins que nb_bonnes = " + str(n))
             if not enon.endswith("(" + str(n) + " réponses attendues)"): err.append(str(i) + " : énoncé sans « (" + str(n) + " réponses attendues) » à la fin")
 if any(not str(i).startswith(base + "-") for i in ids): err.append("ids ne commençant pas par " + base + "-")
-print("Questions :", len(ids), "dans", len(d.get("chapitres", [])), "chapitres | par type :", ", ".join(str(k) + " " + str(v) for k, v in sorted(types.items(), key=str)))
+print("Questions :", len(ids), "dans", len(d.get("chapitres", [])), "chapitres | par type :", ", ".join(str(k) + " " + str(v) for k, v in sorted(types.items(), key=str)), "| par mode :", ", ".join(str(k) + " " + str(v) for k, v in sorted(modes.items(), key=str)))
 print("\n".join("ERREUR : " + e for e in err) if err else "CONTRÔLE OK")
 sys.exit(1 if err else 0)
 ```
@@ -519,6 +594,13 @@ sys.exit(1 if err else 0)
   version, cours.fichier, des ids uniques et l'ordre des champs indiqué.
 - "meta.version" est une chaîne "MAJEUR.MINEUR" égale à la version du cours
   retravaillé fourni.
+- Chaque question a un "mode" cohérent : "annale" pour toute question de source
+  "annale" ; une question annale générée croise bien au moins deux chapitres du
+  cours ; une question de révision reste centrée sur une notion d'un chapitre.
+- Chaque question est rangée dans le chapitre que désigne son énoncé.
+- Aucune notion n'est testée par deux questions de révision ; aucune question n'a été
+  ajoutée seulement pour remplir un chapitre ; aucune question annale générée ne
+  refait une question d'annale reprise.
 - Chaque question a le nombre de bonnes réponses prévu par son type (au moins 1 pour
   "qcm", sauf QCM d'annale dont tous les items sont faux ; exactement 1 pour "qcu" ;
   pour "qrp", exactement "nb_bonnes" pour un QCM d'annale repris tel quel,
@@ -531,6 +613,9 @@ sys.exit(1 if err else 0)
   porte une telle mention.
 - Dans un type contraint, aucune mauvaise réponse n'est en réalité vraie : relis-les
   une par une en te demandant si elle ferait une bonne réponse de trop.
+- Chaque mauvaise réponse transposée est fausse pour le sujet de la question (le fait
+  n'est pas aussi vrai pour lui), et son explication dit à quoi elle s'applique
+  vraiment.
 - "source" est cohérent : une question "generee" n'a aucune proposition taguée ; une
   question "annale" a au moins une référence complète (sujet, discipline, annee, qcm)
   et au moins une proposition "annale": true ; toute proposition "hors_cours" ou
@@ -540,7 +625,6 @@ sys.exit(1 if err else 0)
 - Chaque mauvaise réponse est réellement fausse et chaque bonne réponse réellement
   vraie : relis-les une par une.
 - Une même donnée (valeur, seuil, définition) est cohérente d'une question à l'autre.
-- Chaque chapitre compte au moins 5 questions.
 - Chaque question a un champ "cours" avec une page existante et un extrait de 3 à
   10 mots. Vérifie par script que chaque extrait est présent sur la page indiquée, en
   appliquant la même normalisation que le site : accents retirés (NFKD), minuscules,
@@ -554,19 +638,22 @@ sys.exit(1 if err else 0)
 - La version du cours retravaillé inscrite dans "meta.version" et l'endroit où tu l'as
   trouvée. Pour une mise à jour, indique aussi l'ancienne version et si les renvois
   ont dû être revérifiés un par un (changement de version majeure).
-- Nombre de questions par chapitre, avec la répartition "generee" / "annale" et la
-  répartition par type ("qcm" / "qcu" / "qrp").
-- Les QCM d'annales intégrés (année, numéro), le nombre d'items repris, dont
-  "hors_cours" et "a_verifier".
+- Nombre de questions par chapitre, avec la répartition par mode ("revision" /
+  "annale"), par origine ("generee" / "annale") et par type ("qcm" / "qcu" / "qrp").
+- Les QCM d'annales intégrés (année, numéro), le chapitre de rattachement, le nombre
+  d'items repris, dont "hors_cours" et "a_verifier".
 - La liste des items "a_verifier", avec la réponse que tu as choisie.
 - Les QCM d'annales typés d'après la seule tournure de l'énoncé (singulier sans
   mention explicite), les conflits de contrainte (nombre d'items vrais différent du
   nombre annoncé) et les "qcu" devenus "qcm" (réponse « Toutes fausses »).
-- Les QCM d'annales non repris (autre discipline, autre cours, sans lien avec les
-  chapitres), pour que je les garde pour le bon cours.
+- Les QCM d'annales non repris parce que leur sujet
+  principal relève d'un autre cours (ou sans lien avec les chapitres), pour que je les
+  garde pour le bon cours.
 - Les questions ouvertes converties (année, discipline, numéro, type obtenu, N et
   nombre de bonnes réponses listées pour chaque "qrp"), et les schémas à
   légender non repris.
+- Pour une mise à jour d'un JSON antérieur à la version 1.10 : les questions
+  supprimées (redondantes ou de remplissage).
 - Les points du cours que tu as volontairement évités (étiquettes, écarts signalés).
 - Le nombre d'extraits "surligner" corrigés lors de la vérification.
 - Rappelle-moi de déposer le JSON dans le dossier data/ et le fichier 2 (avec son
@@ -613,3 +700,20 @@ Chaque modification de ces instructions ajoute une entrée datée ci-dessous.
   (5 propositions fixes, proposition ajoutée en dernier dans un "qcm" sans bonne
   réponse, jamais de piège dans un QCM d'annale repris tel quel). Ne touche pas la
   structure du fichier 2.
+- 1.10 (28/11/2026) : deux modes de questions, champ "mode" ("revision" : une
+  question par notion clé d'un chapitre ; "annale" : vraies annales et questions
+  générées transversales dans leur esprit, croisant chapitres et cours du thème).
+  Toute question est rattachée au chapitre que désigne son énoncé ; les annales sont
+  retenues d'après leur sujet principal et non plus d'après leur discipline.
+  Suppression du minimum de 5 questions par chapitre et des questions de remplissage.
+  Mauvaises réponses construites d'abord par transposition (fait vrai d'un autre
+  chapitre ou cours attribué au sujet de la question). Fichiers 2 des autres cours du
+  thème acceptés en entrée. Script : contrôle du champ "mode" et des tags des
+  questions générées. Ne touche pas la structure du fichier 2 ; les JSON existants
+  doivent recevoir le champ "mode" lors de leur prochaine mise à jour.
+- 1.11 (28/11/2026) : tout reste dans le cours traité. Les mauvaises réponses par
+  transposition et les questions annales générées n'utilisent que ce cours (autres
+  pathologies, structures ou chapitres) ; les fichiers 2 des autres cours ne sont
+  plus demandés en entrée. Les vraies annales gardent tous leurs items, y compris
+  ceux qui relèvent d'un autre cours (tag "hors_cours"). Ne touche pas la structure
+  du fichier 2.
