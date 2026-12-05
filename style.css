@@ -65,13 +65,19 @@ input[type=number]{width:56px;height:44px;text-align:center;font-size:1.1rem;fon
 .qhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:4px 0 8px}
 .qtags{font-size:.85rem;color:var(--muted)}
 .cbtn{min-height:44px;font-weight:700;background:var(--tint)}
-label.opt{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid var(--line);border-radius:12px;margin:10px 0;cursor:pointer;min-height:52px}
+label.opt,div.opt{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid var(--line);border-radius:12px;margin:10px 0;cursor:pointer;min-height:52px}
 label.opt input{width:22px;height:22px;flex:none;accent-color:var(--accent)}
-label.opt.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,transparent)}
-label.opt.bad{border-color:var(--ko);background:color-mix(in srgb,var(--ko) 15%,transparent)}
-label.opt.missed{border-color:var(--ok);border-style:dashed}
-label.opt.locked{cursor:default}
+.opt.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,transparent)}
+.opt.bad{border-color:var(--ko);background:color-mix(in srgb,var(--ko) 15%,transparent)}
+.opt.missed{border-color:var(--ok);border-style:dashed}
+.opt.locked{cursor:default}
 .why{font-size:.88rem;color:var(--muted);margin-top:2px}
+/* réponse écrite (qroc, liste) */
+input.win{display:block;width:100%;min-height:52px;margin:10px 0;padding:10px 14px;font:inherit;font-size:1.1rem;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text)}
+input.win:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+input.win:disabled{opacity:1;-webkit-text-fill-color:var(--text);border-width:2px}
+input.win.good{border-color:var(--ok)}input.win.bad{border-color:var(--ko)}
+.wwarn{font-size:.88rem;font-weight:600;margin-top:2px}
 /* ----- volet cours (PDF) ----- */
 #course{flex:1.4 1 520px;min-width:0;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden;position:sticky;top:12px;max-height:calc(100vh - 24px)}
 .chead{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:8px 12px;background:#14202b;color:#fff}

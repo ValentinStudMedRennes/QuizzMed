@@ -182,6 +182,29 @@ sous cette forme :
           "cours": { "page": 3, "surligner": "fibres élastiques et de muscle strié" },
           "bonnes": [ { "id": "a", "reponse": "…", "explication": "…" } ],
           "mauvaises": [ { "id": "b", "reponse": "…", "explication": "…" } ]
+        },
+        {
+          "id": "q-m2c8v4tj",
+          "type": "qroc",
+          "mode": "revision",
+          "source": { "type": "generee" },
+          "question": "Quel organe sécrète l'insuline ?",
+          "cours": { "page": 7, "surligner": "sécrétée par les cellules bêta du pancréas" },
+          "bonnes": [ { "id": "a", "reponse": "Pancréas", "explication": "Cellules bêta des îlots de Langerhans." } ]
+        },
+        {
+          "id": "q-x5k1d9wq",
+          "type": "liste",
+          "mode": "revision",
+          "source": { "type": "generee" },
+          "question": "Quels sont les muscles de la coiffe des rotateurs de l'épaule ?",
+          "cours": { "page": 12, "surligner": "les quatre muscles de la coiffe des rotateurs" },
+          "bonnes": [
+            { "id": "a", "reponse": "Supra-épineux", "synonymes": ["Sus-épineux"], "explication": "Abducteur." },
+            { "id": "b", "reponse": "Infra-épineux", "synonymes": ["Sous-épineux"], "explication": "Rotateur latéral." },
+            { "id": "c", "reponse": "Petit rond", "explication": "Rotateur latéral." },
+            { "id": "d", "reponse": "Subscapulaire", "synonymes": ["Sous-scapulaire"], "explication": "Rotateur médial." }
+          ]
         }
       ]
     }
@@ -199,20 +222,23 @@ Règles de structure :
 - Un chapitre par grande partie du cours, dans l'ordre du cours. Le titre du chapitre
   reprend celui du cours (court, sans numérotation inutile).
 - Ordre des champs d'une question : id, type, nb_bonnes (seulement pour
-  "qrp"), mode, source, question, cours, bonnes, mauvaises.
-- "type" : "qcm", "qcu" ou "qrp" (voir « Types de questions »).
+  "qrp"), mode, definition (seulement pour une "qroc" ou une "liste" de définition),
+  source, question, cours, bonnes, mauvaises ("mauvaises" absent pour "qroc" et
+  "liste").
+- "type" : "qcm", "qcu", "qrp", "qroc" ou "liste" (voir « Types de questions »).
 - "mode" : "revision" ou "annale" (voir « Deux modes de questions »). Une question de
   source "annale" est toujours en mode "annale".
 - "source" : obligatoire (voir « Origine des questions »).
 - Le nombre de bonnes réponses dépend du type (voir « Types de questions »). Chaque
-  question a au moins 5 mauvaises réponses (5 à 7 en général pour une question
-  générée), sauf un QCM d'annale repris tel quel, qui garde exactement ses items
+  question à choix a au moins 5 mauvaises réponses (5 à 7 en général pour une question
+  générée ; aucune pour "qroc" et "liste"), sauf un QCM d'annale repris tel quel, qui garde exactement ses items
   (voir « Livret d'annales »). Chaque proposition a une explication courte qui dit
   pourquoi c'est vrai ou faux.
 - Toutes les réponses sont des objets { "id": "a", "reponse": "...", "explication": "..." }
   avec "id" en premier (voir « Identifiants des questions et des propositions »), "reponse" en texte
-  (jamais un nombre brut ni un objet imbriqué), et éventuellement les tags "annale",
-  "hors_cours", "a_verifier" (placés entre "reponse" et "explication").
+  (jamais un nombre brut ni un objet imbriqué), éventuellement "synonymes" (seulement
+  pour "qroc" et "liste", juste après "reponse") et les tags "annale",
+  "hors_cours", "a_verifier" (placés avant "explication").
 
 ## Identifiants des questions et des propositions
 Le site garde, en local, le suivi de mes réponses : pour chaque question, son niveau
@@ -248,7 +274,8 @@ par l'"id" de la question suivi du sien. Ces identifiants ne sont jamais affich�
     "id": "" à toutes ses propositions, comme pour une nouvelle question.
 
 ## Types de questions
-Le champ "type" indique combien de bonnes réponses la question attend :
+Le champ "type" indique combien de bonnes réponses la question attend, ou si la
+réponse est écrite :
 - "qcm" : une ou plusieurs bonnes réponses, sans que le nombre soit annoncé. Énoncé
   du type « Quelles propositions sont exactes ? ». C'est le type par défaut.
 - "qcu" (question à choix unique) : exactement UNE bonne réponse. "bonnes" contient
@@ -265,8 +292,50 @@ Le champ "type" indique combien de bonnes réponses la question attend :
     postérieur ? (3 réponses attendues) » liste dans "bonnes" toutes les structures
     du médiastin postérieur du cours, même celles sur lesquelles le professeur
     insiste moins.
+- "qroc" (question à réponse ouverte courte) : pas de propositions, j'écris la
+  réponse au clavier. "bonnes" contient exactement UNE réponse attendue, "mauvaises"
+  est absent. Pas de mention à la fin de l'énoncé.
+- "liste" : pas de propositions, j'écris plusieurs réponses séparées par des
+  virgules, dans n'importe quel ordre. "bonnes" contient TOUTES les réponses
+  attendues (au moins 2) ; je dois toutes les donner, sans réponse en trop.
+  "mauvaises" est absent. Le site affiche lui-même le nombre de réponses attendues :
+  pas de mention à la fin de l'énoncé.
 Le mot « attendue(s) » est volontaire : il reste juste quand l'énoncé demande la
 proposition fausse.
+
+Règles propres aux réponses écrites ("qroc" et "liste") :
+- "reponse" est la forme correcte, bien orthographiée et accentuée, la plus courte
+  possible (un mot ou un groupe nominal, sans article ni phrase) : « Pancréas »,
+  « Petit rond ». C'est elle que le site affiche en correction.
+- Le site compare sans tenir compte des majuscules, des espaces, des tirets, des
+  apostrophes ni de la ponctuation finale (« supra epineux » = « Supra-épineux »), et
+  accepte une réponse juste aux accents près en affichant un avertissement. Ne mets
+  donc jamais en synonyme une simple variante de majuscules, de tirets ou d'accents.
+- "synonymes" (liste de textes, facultatif) : les autres formes justes d'une même
+  réponse : ancienne et nouvelle nomenclature (« Sus-épineux » / « Supra-épineux »),
+  abréviation usuelle du cours (« VEMS »), singulier et pluriel si les deux se disent.
+  Pense à toutes les formes qu'un étudiant écrirait, sinon une réponse juste sera
+  refusée.
+- La question n'admet qu'une réponse (ou qu'une liste) possible : pas de question
+  dont plusieurs réponses justes seraient formulées autrement (« Citez un signe de… »
+  ne convient pas ; « Quel organe sécrète l'insuline ? » convient).
+- "liste" : une liste fermée que le cours donne en entier (2 à 8 éléments) ; deux
+  réponses attendues d'une même question n'ont jamais une forme commune.
+
+Questions de définition ("definition": true) :
+- Le site propose un filtre « Définitions seulement ». Il ne garde que les "qroc" et
+  les "liste" qui portent "definition": true (placé juste après "mode"). Ce champ
+  n'existe que pour ces deux types, et seulement quand il vaut true : ne l'écris
+  jamais à false.
+- Une question de définition donne la définition et demande le terme : « Comment
+  appelle-t-on la présence de sang dans les urines ? » → « Hématurie ». L'énoncé
+  reprend fidèlement la définition du cours, assez précise pour qu'un seul terme
+  convienne. Le sens inverse (donner le terme, demander la définition) ne marche pas
+  en réponse écrite : une définition ne s'écrit pas mot pour mot.
+- Une "liste" de définition : la définition s'applique à plusieurs termes du cours
+  qu'il faut tous donner (rare).
+- Ne marque pas "definition" une question qui demande un nom sans le définir
+  (« Quel organe sécrète l'insuline ? » n'est pas une définition).
 
 Règles propres aux types contraints ("qcu" et "qrp") :
 - Le nombre de bonnes réponses affichées est fixé par la contrainte.
@@ -288,8 +357,8 @@ Règles propres aux types contraints ("qcu" et "qrp") :
   et place la proposition fausse dans "bonnes".
 
 Questions générées :
-- Tu peux générer des "qcu" et des "qrp", mais "qcm" reste le type
-  majoritaire.
+- Tu peux générer des "qcu", des "qrp", des "qroc" et des "liste", mais "qcm" reste
+  le type majoritaire.
 - "qcu" : quand la notion n'admet qu'une réponse (une valeur, un seuil, une
   définition, la cause principale, le diagnostic le plus probable).
 - "qrp" : quand le cours donne une liste d'éléments (« les 3 fonctions des
@@ -297,6 +366,14 @@ Questions générées :
   tous les éléments valables de la liste, et choisis N (2 à 4, au plus le nombre
   d'éléments valables). Les mauvaises sont des éléments d'autres listes du cours
   (d'autres chapitres de préférence) ou des pièges plausibles.
+- "qroc" : un terme à savoir écrire (nom d'organe, de structure, de cellule,
+  d'hormone, de signe, de syndrome), en mode "revision" de préférence.
+- Définitions : chaque terme que le cours définit explicitement (« On appelle… »,
+  « X : … », encadré ou glossaire) donne une "qroc" avec "definition": true, en mode
+  "revision". Cette question remplace une "qcu" qui testerait la même définition (pas
+  de doublon).
+- "liste" : une liste fermée à connaître par cœur (« les muscles de la coiffe des
+  rotateurs », « les 4 cavités cardiaques »).
 
 ## Origine des questions
 Chaque question porte un champ "source" :
@@ -365,6 +442,9 @@ Le site affiche 5 propositions mélangées (toutes s'il y en a moins de 5) :
   par des mauvaises tirées au hasard.
 Pour "qcu" et "qrp", le site n'ajoute pas « Toutes les réponses précédentes sont
 fausses », qui serait toujours faux.
+Pour "qroc" et "liste", le site n'affiche aucune proposition mais un champ de saisie ;
+après validation, il montre chaque réponse attendue (trouvée ou oubliée) avec son
+explication, et les réponses écrites en trop.
 Donc :
 - Chaque proposition doit être vraie ou fausse toute seule, sans dépendre des autres
   ni de l'énoncé. Complète-la si besoin (« Diastolique » devient « Le souffle de
@@ -548,7 +628,7 @@ propositions) et réécrit le JSON : c'est ce fichier réécrit que tu livres.
     python3 controle.py cours.json fichier2.pdf [--version X.Y]
 
 ```python
-import json, re, sys, os, secrets
+import json, re, sys, os, secrets, unicodedata
 from pypdf import PdfReader
 a = [x for x in sys.argv[1:] if not x.startswith("--")]
 jf, pf = a[0], a[1]
@@ -614,9 +694,12 @@ for q in qs:
     types[t] = types.get(t, 0) + 1
     modes[mo] = modes.get(mo, 0) + 1
     nb, enon = len(q.get("bonnes") or []), str(q.get("question") or "").strip()
-    if t not in ("qcm", "qcu", "qrp"):
+    if t not in ("qcm", "qcu", "qrp", "qroc", "liste"):
         err.append(str(i) + " : type inconnu (" + repr(t) + ")"); continue
-    ordre = ["id", "type"] + (["nb_bonnes"] if t == "qrp" else []) + ["mode", "source", "question", "cours", "bonnes", "mauvaises"]
+    ecrit = t in ("qroc", "liste")
+    ordre = ["id", "type"] + (["nb_bonnes"] if t == "qrp" else []) + ["mode"] + (["definition"] if "definition" in q else []) + ["source", "question", "cours", "bonnes"] + ([] if ecrit else ["mauvaises"])
+    if "definition" in q and not (ecrit and q["definition"] is True): err.append(str(i) + " : \"definition\" permis seulement pour une qroc ou une liste, et seulement à true")
+    if q.get("definition") is True: types["dont définitions"] = types.get("dont définitions", 0) + 1
     if list(q) != ordre: err.append(str(i) + " : champs absents ou dans le désordre : " + ", ".join(q))
     B, M = q.get("bonnes") or [], q.get("mauvaises") or []
     pid = [p.get("id") for p in B + M]
@@ -630,9 +713,25 @@ for q in qs:
         err.append(str(i) + " : proposition taguée dans une question générée")
     if ann and any(not p.get("annale") for p in B): err.append(str(i) + " : bonne réponse sans \"annale\": true dans une question d'annale (rien ne doit être ajouté)")
     tel_quel = ann and all(p.get("annale") for p in B + M)
-    if not tel_quel and len(M) < 5: err.append(str(i) + " : moins de 5 mauvaises réponses")
+    if not ecrit and not tel_quel and len(M) < 5: err.append(str(i) + " : moins de 5 mauvaises réponses")
     if not B + M: err.append(str(i) + " : aucune proposition")
-    if t == "qcm":
+    if any("synonymes" in p for p in M) or not ecrit and any("synonymes" in p for p in B): err.append(str(i) + " : \"synonymes\" permis seulement dans les bonnes réponses d'une qroc ou d'une liste")
+    if ecrit:
+        S = [p.get("synonymes", []) for p in B]
+        if any(not isinstance(x, list) or not all(isinstance(y, str) and y.strip() for y in x) for x in S): err.append(str(i) + " : \"synonymes\" doit être une liste de textes non vides")
+        elif any(list(p)[2:3] not in (["synonymes"], ["explication"], ["annale"]) for p in B): err.append(str(i) + " : \"synonymes\" doit suivre \"reponse\"")
+        else:
+            ws = lambda x: re.sub(r"[\s'’‘ʼ´`\-‐‑–—_]+", "", re.sub(r"[.!?;:…]+\s*$", "", x.lower().replace("œ", "oe").replace("æ", "ae")))   # comparaison du site, accents retirés
+            wl = lambda x: "".join(ch for ch in unicodedata.normalize("NFD", ws(unicodedata.normalize("NFC", x))) if not unicodedata.combining(ch))
+            F = [[wl(str(p.get("reponse", "")))] + [wl(y) for y in p.get("synonymes", [])] for p in B]
+            for k, f in enumerate(F):
+                if len(set(f)) < len(f): err.append(str(i) + " : réponse " + str(B[k].get("id")) + " : synonyme identique à une autre forme (majuscules, tirets et accents sont déjà tolérés)")
+                if any(set(f) & set(g) for g in F[k + 1:]): err.append(str(i) + " : réponse " + str(B[k].get("id")) + " : forme commune avec une autre réponse attendue")
+        if M: err.append(str(i) + " : " + t + " avec des mauvaises réponses (\"mauvaises\" doit être absent)")
+        if t == "qroc" and nb != 1: err.append(str(i) + " : qroc avec " + str(nb) + " réponses attendues (1 seule ; les autres formes vont dans \"synonymes\")")
+        if t == "liste" and nb < 2: err.append(str(i) + " : liste avec moins de 2 réponses attendues")
+        if "attendue" in enon: err.append(str(i) + " : " + t + " dont l'énoncé annonce un nombre de réponses (le site l'affiche lui-même)")
+    elif t == "qcm":
         if nb < 1 and not tel_quel: err.append(str(i) + " : qcm sans bonne réponse (permis seulement pour un QCM d'annale repris tel quel)")
         if "attendue" in enon: err.append(str(i) + " : qcm dont l'énoncé annonce un nombre de réponses")
     elif t == "qcu":
@@ -669,9 +768,16 @@ sys.exit(1 if err else 0)
 - Chaque question a le nombre de bonnes réponses prévu par son type (au moins 1 pour
   "qcm", sauf QCM d'annale dont tous les items sont faux ; exactement 1 pour "qcu" ;
   pour "qrp", exactement "nb_bonnes" pour un QCM d'annale repris tel quel,
-  au moins "nb_bonnes" sinon) et au moins 5 mauvaises réponses (sauf QCM d'annale
-  repris tel quel), toutes avec une explication, sans doublon ni proposition
+  au moins "nb_bonnes" sinon ; exactement 1 pour "qroc" ; au moins 2 pour "liste") et
+  au moins 5 mauvaises réponses (sauf QCM d'annale repris tel quel ; aucune pour
+  "qroc" et "liste"), toutes avec une explication, sans doublon ni proposition
   « Toutes / Aucune ».
+- Pour chaque "qroc" et "liste" : la réponse attendue est bien orthographiée et
+  accentuée, et "synonymes" contient toutes les autres formes justes qu'un étudiant
+  écrirait.
+- Chaque terme défini explicitement par le cours a sa "qroc" "definition": true, dont
+  l'énoncé ne laisse qu'un terme possible ; aucune question qui ne donne pas de
+  définition ne porte "definition".
 - Aucun QCM d'annale n'a de proposition ajoutée (toutes portent "annale": true).
 - L'énoncé de chaque "qcu" et "qrp" se termine par sa mention
   (« (une seule réponse attendue) », « (N réponses attendues) »), et aucun "qcm" ne
@@ -704,7 +810,8 @@ sys.exit(1 if err else 0)
   trouvée. Pour une mise à jour, indique aussi l'ancienne version et si les renvois
   ont dû être revérifiés un par un (changement de version majeure).
 - Nombre de questions par chapitre, avec la répartition par mode ("revision" /
-  "annale"), par origine ("generee" / "annale") et par type ("qcm" / "qcu" / "qrp").
+  "annale"), par origine ("generee" / "annale") et par type ("qcm" / "qcu" / "qrp" /
+  "qroc" / "liste"), dont le nombre de questions de définition.
 - Les QCM d'annales intégrés (année, numéro), le chapitre de rattachement, le nombre
   d'items repris, dont "hors_cours" et "a_verifier".
 - La liste des items "a_verifier", avec la réponse que tu as choisie.
@@ -796,3 +903,14 @@ Chaque modification de ces instructions ajoute une entrée datée ci-dessous.
   nouvelle question ou proposition, et le script de contrôle les remplit puis réécrit
   le JSON. Le script ne vérifie plus le préfixe des "id". Ne touche pas la structure
   du fichier 2.
+- 1.14 (05/12/2026) : deux types à réponse écrite, sans propositions : "qroc" (une
+  réponse attendue) et "liste" (toutes les réponses attendues, séparées par des
+  virgules). Pas de "mauvaises" ; champ "synonymes" facultatif pour les autres formes
+  justes. Le site ignore majuscules, espaces, tirets, apostrophes et ponctuation
+  finale, et accepte une réponse juste aux accents près avec un avertissement.
+  Script : contrôle de ces types et des synonymes. Ne touche pas la structure du
+  fichier 2.
+- 1.15 (05/12/2026) : champ "definition": true (après "mode") pour les "qroc" et
+  "liste" qui donnent une définition et demandent le terme ; le site les filtre avec
+  « Définitions seulement ». Chaque terme défini par le cours donne une telle "qroc".
+  Script : contrôle de ce champ. Ne touche pas la structure du fichier 2.

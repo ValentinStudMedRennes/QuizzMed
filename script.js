@@ -16,6 +16,7 @@ let themes=[],quiz=[],i=0;
 let prog=[];                     // programme des UE (programme/*.json) : [{nom, cours:[{titre, type, fichiers, ok, manque}]}]
 let minRefs=0,favor=false;              // tombée au moins N fois · tirage favorisant les plus tombées
 const yearsOff=new Set();       // années d’annales décochées (par défaut toutes sont cochées)
+let defOnly=false;             // « Définitions seulement » : seulement les réponses écrites marquées "definition": true
 let modeFilter="all";           // type d’entraînement : "all", "revision" (réviser le cours) ou "annale" (vraies annales et questions générées dans leur style)
 const years=new Set();          // années d’annales rencontrées dans les données (ex. « 2023-2024 »)
 const yr=a=>{const m=/\d{4}/.exec(a||"");return m?+m[0]:0};
@@ -37,7 +38,7 @@ async function getJSON(name,optional){   // optional : renvoie null si le fichie
 function ans(a){
   if(!a||typeof a!=="object"||Array.isArray(a))return null;
   if(typeof a.reponse!=="string"&&typeof a.reponse!=="number")return null;
-  return{id:typeof a.id==="string"&&a.id.trim()?a.id.trim():"",reponse:String(a.reponse),explication:typeof a.explication==="string"?a.explication:"",annale:a.annale===true};   // id : lettre de la proposition, pour le suivi (jamais affichée)
+  return{id:typeof a.id==="string"&&a.id.trim()?a.id.trim():"",reponse:String(a.reponse),explication:typeof a.explication==="string"?a.explication:"",annale:a.annale===true,syn:(Array.isArray(a.synonymes)?a.synonymes:[]).filter(x=>typeof x==="string"&&x.trim()).map(x=>x.trim())};   // syn : autres formes acceptées d’une réponse écrite (qroc, liste)   // id : lettre de la proposition, pour le suivi (jamais affichée)
 }
 function uniq(list){const seen=new Set();return list.filter(a=>!seen.has(a.reponse)&&seen.add(a.reponse))}
 // Lien vers le cours : "cours": { "fichier": "cours/x.pdf", "page": 12, "surligner": "texte à retrouver sur la page" }
@@ -61,6 +62,21 @@ function coursOf(c,def){
   const page=Math.round(+x.page||0);
   if(!fichier||page<1)return null;
   return{fichier,page,surligner:typeof x.surligner==="string"?x.surligner.trim():""};
+}
+// ----- Réponses écrites : "qroc" (un mot ou une expression) et "liste" (plusieurs réponses séparées par des virgules, dans n’importe quel ordre) -----
+// Comparaison : majuscules, espaces, tirets, apostrophes et ponctuation finale ignorés ; juste aux accents près = acceptée avec un avertissement.
+const WRITTEN=["qroc","liste"],written=t=>WRITTEN.includes(t);
+const wStrict=s=>String(s).normalize("NFC").toLowerCase().replace(/œ/g,"oe").replace(/æ/g,"ae").replace(/[.!?;:…]+\s*$/,"").replace(/[\s'’‘ʼ´`\-‐‑–—_]+/g,"");
+const wLoose=s=>wStrict(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const wSplit=(t,liste)=>(liste?String(t).split(/[,;\n]/):[String(t)]).map(x=>x.trim()).filter(x=>wLoose(x));   // liste : virgules (ou points-virgules) entre les réponses
+function wMatch(items,opts){   // chaque réponse attendue prend au plus une saisie : d’abord à l’identique, puis aux accents près ; une saisie répétée ne compte qu’une fois
+  items=items.filter((t,k)=>items.findIndex(u=>wLoose(u)===wLoose(t))===k);
+  const hit=opts.map(()=>-1),acc=opts.map(()=>false),used=new Set();
+  [[wStrict,false],[wLoose,true]].forEach(([f,a])=>items.forEach((t,k)=>{
+    if(used.has(k))return;const x=f(t),j=opts.findIndex((o,n)=>hit[n]<0&&o.forms.some(v=>f(v)===x));
+    if(j>=0){hit[j]=k;acc[j]=a;used.add(k)}
+  }));
+  return{items,hit,acc,extra:items.filter((t,k)=>!used.has(k))};   // hit : saisie trouvée pour chaque réponse attendue (-1 : oubliée) · acc : trouvée aux accents près · extra : saisies en trop
 }
 // Origine de la question : "source": { "type": "annale" | "généré" | …, "references": [ { "sujet", "annee", "qcm" } ] }
 function parseSource(s){
@@ -97,15 +113,19 @@ function clean(list,where,warns,def){
   const out=[];
   list.forEach((x,n)=>{
     const type=x&&x.type!==undefined?String(x.type).toLowerCase():"qcm";
-    if(!["qcm","qcu","qrp"].includes(type)){warns.push(where+" : question n°"+(n+1)+" ignorée (type « "+type+" » pas encore pris en charge)");return}   // qcm : choix multiple · qcu : choix unique · qrp : nombre de réponses précisé (champ nb_bonnes)
-    const ok=x&&typeof x.question==="string"&&Array.isArray(x.bonnes)&&Array.isArray(x.mauvaises);
-    const b=ok?x.bonnes.map(ans):[],m=ok?x.mauvaises.map(ans):[];
+    if(!["qcm","qcu","qrp",...WRITTEN].includes(type)){warns.push(where+" : question n°"+(n+1)+" ignorée (type « "+type+" » pas encore pris en charge)");return}   // qcm : choix multiple · qcu : choix unique · qrp : nombre de réponses précisé (champ nb_bonnes) · qroc, liste : réponse écrite
+    const W=written(type);   // réponse écrite : seulement "bonnes" (les réponses attendues), pas de "mauvaises"
+    const ok=x&&typeof x.question==="string"&&Array.isArray(x.bonnes)&&(Array.isArray(x.mauvaises)||W&&x.mauvaises===undefined);
+    const b=ok?x.bonnes.map(ans):[],m=ok&&!W?x.mauvaises.map(ans):[];   // réponse écrite : "mauvaises" ignoré
     if(!ok||b.includes(null)||m.includes(null)||b.length+m.length===0){warns.push(where+" : question n°"+(n+1)+" ignorée (attendu : question, bonnes et mauvaises, avec « reponse » dans chaque réponse)");return}
     if(type==="qcu"&&!b.length){warns.push(where+" : question n°"+(n+1)+" ignorée (choix unique sans bonne réponse)");return}
+    if(type==="qroc"&&uniq(b).length!==1){warns.push(where+" : question n°"+(n+1)+" ignorée (QROC : une seule réponse attendue dans « bonnes », les autres formes acceptées vont dans « synonymes »)");return}
+    if(type==="liste"&&uniq(b).length<2){warns.push(where+" : question n°"+(n+1)+" ignorée (liste : au moins 2 réponses attendues dans « bonnes »)");return}
     const nb=x.nb_bonnes;   // QRP : nombre de bonnes réponses affichées, de 2 à 4, au plus le nombre de bonnes du fichier
     if(type==="qrp"&&!(Number.isInteger(nb)&&nb>=2&&nb<PROPS&&nb<=uniq(b).length)){warns.push(where+" : question n°"+(n+1)+" ignorée (QRP : « nb_bonnes » doit être un entier de 2 à "+(PROPS-1)+", sans dépasser le nombre de bonnes réponses)");return}
+    if(x.definition!==undefined&&!(W&&typeof x.definition==="boolean"))warns.push(where+" : question n°"+(n+1)+" : « definition » ignoré (true ou false, seulement pour qroc et liste)");
     const source=parseSource(x.source);
-    out.push({id:x.id!==undefined?String(x.id):null,type,...(type==="qrp"?{n:nb}:{}),question:x.question,bonnes:uniq(b),mauvaises:uniq(m),cours:coursOf(x.cours,def),source,mode:parseMode(x.mode,source,where+" : question n°"+(n+1),warns)});
+    out.push({id:x.id!==undefined?String(x.id):null,type,...(type==="qrp"?{n:nb}:{}),question:x.question,bonnes:uniq(b),mauvaises:uniq(m),cours:coursOf(x.cours,def),def:W&&x.definition===true,source,mode:parseMode(x.mode,source,where+" : question n°"+(n+1),warns)});
   });
   return out;
 }
@@ -358,12 +378,13 @@ function showStatBtn(on){   // bouton sur l’accueil seulement, et seulement si
 // ----- Accueil : arbre thèmes › sections › chapitres + panneau « Ton QCM » -----
 function passBy(q,skip){   // une question passe si elle respecte tous les filtres (sauf celui qu’on ignore, pour compter les choix d’un menu)
   if(skip!=="mode"&&modeFilter!=="all"&&q.mode!==modeFilter)return false;
+  if(skip!=="def"&&defOnly&&!q.def)return false;
   if(skip!=="refs"&&minRefs>0&&q.source.refs.length<minRefs)return false;
   if(skip!=="year"&&yearsOff.size>0&&q.source.refs.length&&!q.source.refs.some(r=>r.annee&&!yearsOff.has(r.annee)))return false;   // les années ne concernent que les annales (questions avec références) : il leur faut au moins une référence dans une année cochée ; les autres questions (générées…) ne sont pas touchées
   return true;
 }
 const pass=q=>passBy(q,"");
-const filtersOn=()=>modeFilter!=="all"||minRefs>0||yearsOff.size>0;
+const filtersOn=()=>defOnly||modeFilter!=="all"||minRefs>0||yearsOff.size>0;
 const qlist=c=>c.questions.filter(pass);          // questions d’un chapitre qui respectent le filtre d’origine
 const qcount=cs=>cs.reduce((n,c)=>n+qlist(c).length,0);
 const allChaps=()=>themes.flatMap(t=>t.chapitres);
@@ -472,6 +493,8 @@ function renderSrc(cs){   // filtres : chaque choix affiche le nombre de QCM obt
     const s=document.createElement("small");s.textContent=(v==="all"?pm.length:pm.filter(q=>q.mode===v).length)+" QCM";b.append(document.createTextNode(t),s);
     b.onclick=()=>{modeFilter=v;renderTree()};mb.append(b);if(fm===v)b.focus();
   });
+  $("defrow").classList.toggle("hidden",!all.some(q=>q.def)&&!defOnly);   // seulement si des questions sont marquées "definition"
+  $("defonly").checked=defOnly;$("defcnt").textContent=" · "+base.filter(q=>q.def&&passBy(q,"def")).length+" QCM";
   const py=base.filter(q=>passBy(q,"year")),box=$("yrlist"),fo=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.yr:undefined;
   box.innerHTML="";   // une case par année, avec le nombre de QCM concernés
   yearList().forEach(y=>{
@@ -526,7 +549,8 @@ function build(q){
   const hi=Math.min(G,total);
   const k=qrp?q.n:!multi?1:lo<=hi?rnd(lo,hi):hi;   // nombre de bonnes réponses : nb_bonnes tirées au hasard (qrp), une (qcu), nombre tiré au hasard (qcm)
   const m=Math.min(M,total-k);              // le reste : mauvaises réponses
-  const mk=v=>a=>({t:a.reponse,why:a.explication,ok:v,annale:a.annale,key:a.id||"t:"+a.reponse});   // key : clé de suivi (lettre, sinon le texte)
+  const mk=v=>a=>({t:a.reponse,why:a.explication,ok:v,annale:a.annale,key:a.id||"t:"+a.reponse,forms:[a.reponse,...(a.syn||[])]});   // key : clé de suivi (lettre, sinon le texte) · forms : formes acceptées d’une réponse écrite
+  if(written(q.type))return{src:q,type:q.type,n:G,question:q.question,path:q.path,cours:q.cours,source:q.source,opts:q.bonnes.map(mk(true)),typed:"",answered:false,skipped:false,sel:[],perfect:false};   // réponse écrite : toutes les réponses attendues
   const good=shuffle(q.bonnes).slice(0,k).map(mk(true));
   const telQuel=q.source.key==="annale"&&[...q.bonnes,...q.mauvaises].every(a=>a.annale);   // QCM d’annale repris tel quel : tous ses items restent affichés
   let opts;
@@ -554,6 +578,7 @@ function wshuffle(a){   // tirage au hasard favorisant les questions les plus so
 }
 function filterLabel(){
   const p=[];
+  if(defOnly)p.push("définitions");
   if(modeFilter!=="all")p.push(MODES.find(m=>m[0]===modeFilter)[1]);
   if(yearsOff.size){const on=yearList().filter(y=>!yearsOff.has(y));p.push("annales "+(on.length===0?"(aucune année cochée)":on.length>3?on.length+" années":on.join(", ")))}
   if(minRefs)p.push("tombées au moins "+minRefs+" fois");
@@ -585,9 +610,11 @@ function show(){
   $("q").textContent=q.question;$("qtags").textContent=q.path;renderSource(q.source);$("fb").textContent="";$("opts").innerHTML="";
   if(q.type==="qrp"){const t=document.createElement("span");t.className="badge qrp";t.textContent="QRP";t.title=q.n+" réponses attendues";$("qsrc").prepend(t);$("qsrc").classList.remove("hidden")}
   if(stats&&q.src.id){const t=document.createElement("span"),l=q.lv?q.lv[0]:lvl(q.src);t.className="badge lvb l"+l;t.textContent=LEVELS[l];t.title="Niveau de suivi : "+LV_NAMES[l];$("qsrc").append(t);$("qsrc").classList.remove("hidden")}
+  $("qhint").textContent=q.type==="qroc"?"Écris ta réponse.":q.type==="liste"?"Écris les "+q.n+" réponses, séparées par des virgules, dans n’importe quel ordre.":"Coche toutes les bonnes réponses.";
   const cb=$("seecourse");cb.classList.toggle("hidden",!q.cours);if(q.cours)cb.textContent="Voir dans le cours · p. "+q.cours.page;
   if(q.cours&&!$("course").classList.contains("hidden"))openCourse(q.cours);   // volet déjà ouvert : il suit la question
-  q.opts.forEach((o,n)=>{
+  if(written(q.type))showWritten(q);
+  else q.opts.forEach((o,n)=>{
     const l=document.createElement("label");l.className="opt";
     const c=document.createElement("input");c.type="checkbox";
     const d=document.createElement("div");
@@ -604,15 +631,33 @@ function show(){
   });
   if(q.type==="qrp"&&!q.answered)qrpLimit(q.n);
   if(q.answered){
-    const nb=q.opts.filter(o=>o.ok).length;
+    const nb=q.opts.filter(o=>o.ok).length,f=q.sel.filter(Boolean).length;
     $("fb").style.color=q.perfect?"var(--ok)":"var(--ko)";
-    $("fb").textContent=(q.perfect?"✓ Correct !":"✗ Incorrect.")+" "+(nb===0?"Il n’y avait aucune bonne réponse.":nb+" bonne(s) réponse(s) attendue(s).");
+    $("fb").textContent=(q.perfect?"✓ Correct !":"✗ Incorrect.")+(written(q.type)?(q.type==="liste"?" "+f+" / "+nb+" trouvée"+(f>1?"s":"")+(q.extra.length?", "+q.extra.length+" en trop":"")+".":"")+(q.acc.some(Boolean)?" ⚠ Attention aux accents.":""):" "+(nb===0?"Il n’y avait aucune bonne réponse.":nb+" bonne(s) réponse(s) attendue(s)."));
     if(q.lv){const d=document.createElement("div");d.className="lvnote";const[a,b,keep]=q.lv;d.textContent=keep?"Révisée en avance : niveau "+LEVELS[a]+" inchangé, retour prévu le "+frDate(keep)+".":"Niveau "+LEVELS[a]+" → "+LEVELS[b]+" : la question revient dans "+DAYS[b]+" jour"+(DAYS[b]>1?"s":"")+".";$("fb").append(d)}
   }
   $("valid").classList.toggle("hidden",q.answered);
   $("next").textContent=q.answered?"Suivante →":"Passer →";
   $("prev").disabled=i===0;
   renderNav();
+}
+function showWritten(q){   // qroc / liste : champ de saisie ; après validation, chaque réponse attendue (trouvée ou oubliée) puis les saisies en trop
+  const inp=document.createElement("input");inp.type="text";inp.id="win";inp.className="win";inp.value=q.typed;
+  inp.autocomplete="off";inp.spellcheck=false;inp.setAttribute("autocapitalize","off");inp.setAttribute("autocorrect","off");inp.setAttribute("enterkeyhint","done");
+  inp.setAttribute("aria-label",$("qhint").textContent);inp.placeholder=q.type==="liste"?"réponse 1, réponse 2, …":"Ta réponse";
+  $("opts").append(inp);
+  if(!q.answered){inp.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();validate()}};if(!isNarrow())inp.focus();return}   // Entrée valide
+  inp.disabled=true;inp.classList.add(q.perfect?"good":"bad");
+  const line=(cls,txt,why,warn)=>{
+    const l=document.createElement("div");l.className="opt locked "+cls;const d=document.createElement("div");
+    const s=document.createElement("span");s.textContent=txt;d.append(s);
+    if(why){const w=document.createElement("div");w.className="why";w.textContent=why;d.append(w)}
+    if(warn){const w=document.createElement("div");w.className="wwarn";w.textContent=warn;d.append(w)}
+    l.append(d);$("opts").append(l);
+  };
+  q.opts.forEach((o,n)=>{const h=q.hit[n];
+    line(h>=0?"good":"missed",o.t,(h>=0?"✓ Trouvée":q.type==="qroc"?"✗ Réponse attendue":"✗ Oubliée")+(o.why?" : "+o.why:""),q.acc[n]?"⚠ Acceptée, mais attention aux accents : tu as écrit « "+q.items[h]+" », on écrit « "+o.t+" ».":"")});
+  q.extra.forEach(t=>line("bad","« "+t+" »","✗ "+(q.type==="qroc"?"Ta réponse ne correspond pas à la réponse attendue.":"Ne fait pas partie des réponses attendues.")));
 }
 function qrpLimit(n){   // QRP : une fois n cases cochées, les autres sont grisées (décocher les libère)
   const cs=[...$("opts").querySelectorAll("input")],full=cs.filter(c=>c.checked).length>=n;
@@ -630,8 +675,13 @@ function renderSource(s){   // pastille d’origine + références d’annales
 }
 function validate(){
   const q=quiz[i];if(q.answered)return;
-  q.sel=[...$("opts").querySelectorAll("input")].map(c=>c.checked);
-  q.perfect=q.opts.every((o,n)=>o.ok===q.sel[n]);
+  if(written(q.type)){   // réponse écrite : juste si toutes les réponses attendues sont trouvées, sans saisie en trop
+    q.typed=$("win").value;Object.assign(q,wMatch(wSplit(q.typed,q.type==="liste"),q.opts));
+    q.sel=q.hit.map(h=>h>=0);q.perfect=q.sel.every(Boolean)&&!q.extra.length;   // sel : sert au suivi (réponse oubliée = « oubliée »)
+  }else{
+    q.sel=[...$("opts").querySelectorAll("input")].map(c=>c.checked);
+    q.perfect=q.opts.every((o,n)=>o.ok===q.sel[n]);
+  }
   q.answered=true;record(q);show();
 }
 function nextTarget(){
@@ -785,6 +835,7 @@ $("yrall").onclick=()=>{yearsOff.clear();renderTree()};
 $("yrnone").onclick=()=>{years.forEach(y=>yearsOff.add(y));renderTree()};
 $("minref").oninput=e=>{minRefs=Math.max(0,Math.floor(+e.target.value||0));renderTree()};
 $("favor").onchange=e=>{favor=e.target.checked};
+$("defonly").onchange=e=>{defOnly=e.target.checked;renderTree()};
 $("seecourse").onclick=()=>{const q=quiz[i];if(q&&q.cours)openCourse(q.cours)};
 $("cclose").onclick=closeCourse;
 $("cbig").onclick=()=>setBig(!big);

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>QCM de révision</title>
-<link rel="stylesheet" href="style.css?v=30">
+<link rel="stylesheet" href="style.css?v=31">
 </head>
 <body>
 <main>
@@ -29,6 +29,7 @@
 <div class="hint" id="selinfo"></div>
 <div id="chips" class="chips"></div>
 <div id="moderow" class="modes hidden" role="group" aria-label="Type d’entraînement"></div>
+<label class="chk hidden" id="defrow"><input type="checkbox" id="defonly"> Définitions seulement<span id="defcnt" class="hint"></span></label>
 <details id="annset" class="hidden" open>
 <summary>Annales : filtres et tirage</summary>
 <div class="rowhead"><strong>Années d’annales</strong><span><button class="link" id="yrall">Toutes</button><button class="link" id="yrnone">Aucune</button></span></div>
@@ -56,7 +57,7 @@
 <div class="qhead"><div class="qtags" id="qtags"></div><button class="alt cbtn hidden" id="seecourse">Voir dans le cours</button></div>
 <div id="qsrc" class="qsrc hidden"></div>
 <h2 id="q" style="font-size:1.2rem"></h2>
-<div class="hint">Coche toutes les bonnes réponses.</div>
+<div class="hint" id="qhint">Coche toutes les bonnes réponses.</div>
 <div id="opts"></div>
 <div id="fb" class="res"></div>
 <div id="statwarn" class="hint hidden" style="color:var(--ko)"></div>
@@ -107,6 +108,6 @@
 <div id="statbody"></div>
 </aside>
 
-<script src="script.js?v=30"></script>
+<script src="script.js?v=31"></script>
 </body>
 </html>

@@ -17,7 +17,7 @@ flowchart TB
   end
   subgraph C2["Conversation 2 · le QCM"]
     F2b["cardio-physio-vo2.pdf<br/>le fichier 2, pas le résumé"] --> CL2(["Claude"])
-    I2["instructions-qcm-v1_13.md"] --> CL2
+    I2["instructions-qcm-v1_15.md"] --> CL2
     A["Livret d’annales (facultatif)"] --> CL2
     CL2 --> J["cardio-physio-vo2.json"]
   end
@@ -35,13 +35,13 @@ Trois fichiers d'instructions se trouvent à la racine du [dépôt QuizzMed](htt
 | Fichier | Où le trouver | Sert à |
 | --- | --- | --- |
 | `instructions-cours-v6_3.md` | Racine du dépôt | Consignes de la conversation 1 (fabriquer le cours) |
-| `instructions-qcm-v1_13.md` | Racine du dépôt | Consignes de la conversation 2 (fabriquer le QCM) |
+| `instructions-qcm-v1_15.md` | Racine du dépôt | Consignes de la conversation 2 (fabriquer le QCM) |
 | `instructions-programme-v1.2.md` | Racine du dépôt | Consignes pour le programme de l'UE (étape 4, seulement si vous passez par Claude) |
 | Diapositives du professeur (PDF) | Chez vous | Source du cours |
 | Prise de notes d'un élève (PDF) | Chez vous | Source du cours |
 | Livret d'annales (PDF, facultatif) | Chez vous | Questions d'annales reprises dans le QCM |
 
-Pour récupérer un fichier d'instructions : l'ouvrir sur GitHub, puis cliquer sur l'icône « Download raw file » en haut à droite du fichier. Prenez toujours la version actuelle du dépôt : son numéro (v6.3, v1.13) finit inscrit dans le cours et le QCM.
+Pour récupérer un fichier d'instructions : l'ouvrir sur GitHub, puis cliquer sur l'icône « Download raw file » en haut à droite du fichier. Prenez toujours la version actuelle du dépôt : son numéro (v6.3, v1.15) finit inscrit dans le cours et le QCM.
 
 Côté Claude, l'option de création de fichiers doit être activée dans les paramètres : Claude doit rendre des PDF et un JSON téléchargeables.
 
@@ -70,13 +70,13 @@ Téléchargez les deux PDF : le fichier 2 est la seule chose à emporter dans la
 Cette conversation tire du fichier 2 un fichier JSON de questions, que le site sait lire.
 
 1. Ouvrez une **autre nouvelle conversation** : ne continuez pas celle du cours.
-2. Joignez `instructions-qcm-v1_13.md`, le **fichier 2** (`cardio-physio-vo2.pdf`, jamais le résumé) et, si vous l'avez, le livret d'annales.
+2. Joignez `instructions-qcm-v1_15.md`, le **fichier 2** (`cardio-physio-vo2.pdf`, jamais le résumé) et, si vous l'avez, le livret d'annales.
    Pour **mettre à jour** un QCM existant, joignez aussi l'ancien JSON : Claude y reprend les identifiants des questions et des propositions, pour que votre suivi des réponses ne reparte pas de zéro.
 3. Envoyez un message de ce type, avec **exactement** la même ligne Thème qu'à l'étape 1 :
 
 ```
 Thème : Appareil cardio-vasculaire — Section : Physiologie — Cours : VO2
-Suis les instructions du fichier instructions-qcm-v1_13.md avec le cours retravaillé joint (et le livret d'annales).
+Suis les instructions du fichier instructions-qcm-v1_15.md avec le cours retravaillé joint (et le livret d'annales).
 ```
 
 4. Claude rend `cardio-physio-vo2.json` et un bilan : sortie du script de contrôle, nombre de questions par chapitre, annales intégrées, items « à vérifier », annales non reprises.
