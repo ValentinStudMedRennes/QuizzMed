@@ -37,7 +37,7 @@ async function getJSON(name,optional){   // optional : renvoie null si le fichie
 function ans(a){
   if(!a||typeof a!=="object"||Array.isArray(a))return null;
   if(typeof a.reponse!=="string"&&typeof a.reponse!=="number")return null;
-  return{reponse:String(a.reponse),explication:typeof a.explication==="string"?a.explication:"",annale:a.annale===true};
+  return{id:typeof a.id==="string"&&a.id.trim()?a.id.trim():"",reponse:String(a.reponse),explication:typeof a.explication==="string"?a.explication:"",annale:a.annale===true};   // id : lettre de la proposition, pour le suivi (jamais affichée)
 }
 function uniq(list){const seen=new Set();return list.filter(a=>!seen.has(a.reponse)&&seen.add(a.reponse))}
 // Lien vers le cours : "cours": { "fichier": "cours/x.pdf", "page": 12, "surligner": "texte à retrouver sur la page" }
@@ -169,9 +169,14 @@ async function init(){
       try{const p=parseProg(await getJSON(f),baseName(f),warns);if(p&&p.cours.length)prog.push(p)}catch(err){warns.push(err.message)}
     }
     for(const f of idx.data.filter(f=>typeof f==="string").sort((a,b)=>a.localeCompare(b))){
-      try{files.push(parseFile(await getJSON(f),baseName(f),warns))}catch(err){warns.push(err.message)}
+      try{files.push(Object.assign(parseFile(await getJSON(f),baseName(f),warns),{file:baseName(f)}))}catch(err){warns.push(err.message)}
     }
+    const ids=new Map();   // id de question → fichiers : un id en double mélangerait le suivi de deux questions
+    files.forEach(f=>f.chapitres.forEach(c=>c.questions.forEach(q=>{if(q.id)ids.set(q.id,[...(ids.get(q.id)||[]),f.file])})));
+    const dup=new Map();ids.forEach((l,id)=>{if(l.length<2)return;const k=[...new Set(l)].join(", ");dup.set(k,[...(dup.get(k)||[]),id])});   // regroupés par fichiers concernés
+    dup.forEach((l,k)=>warns.push((l.length>1?l.length+" id de questions en double":"id « "+l[0]+" » en double")+" ("+k+(l.length>1?" ; ex. « "+l[0]+" »":"")+") : leur suivi se mélange, demande un nouvel id pour l’une des questions"));
     warns.push(...pathWarns);
+    await loadStats(warns);
   }catch(e){
     $("load").style.color="var(--ko)";
     $("load").textContent="Impossible de charger les données : "+e.message+". En local, lance python3 serve.py (pas python3 -m http.server, ni le fichier ouvert directement), puis ouvre http://localhost:8000.";
@@ -250,6 +255,104 @@ function showProgBtn(on){   // le bouton n’apparaît que sur l’accueil, et s
   const all=prog.flatMap(u=>u.cours);
   $("progbtn").classList.toggle("hidden",!on||!all.length);
   $("progbtn").textContent="📋 Programme des cours · "+all.filter(c=>c.ok).length+" / "+all.length+" à jour";
+}
+
+// ----- Suivi des réponses façon Anki (en local : serve.py lit et complète mes-stats.json ; en ligne, rien n’est enregistré) -----
+// mes-stats.json : { "questions": { "id de question": { niveau, prochaine, vue, ratee, derniere, props: { "a": { vue, oubliee, piege } } } } }
+// niveau : indice dans LEVELS. J0 = jamais vue. Bonne réponse : niveau suivant (J0 → J3, comme J1) ; erreur : niveau précédent, J1 au plus bas. La question revient après DAYS[niveau] jours.
+// Question révisée en avance (date de retour pas encore atteinte) : une erreur compte, une réussite ne change ni le niveau ni la date.
+const STATS_URL="mes-stats";
+const LEVELS=["J0","J1","J3","J7","J15","J30"],DAYS=[0,1,3,7,15,30],TOP=LEVELS.length-1;
+const LV_NAMES=["jamais vue","à revoir après 1 jour","après 3 jours","après 7 jours","après 15 jours","après 30 jours"];
+const RANK=[1,0,2,3,4,5];   // priorité du tirage par niveau : J1 (ratées) d’abord, puis J0 (jamais vues), puis J3, J7…
+const REEVAL=0.2;           // part du QCM (à partir de 4 questions) prise dans des niveaux plus hauts, pour les réévaluer
+let stats=null;             // null : pas de suivi (site en ligne ou fichier illisible)
+const openSt=new Set();     // thèmes dépliés dans le volet de suivi
+const dayStr=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const today=()=>dayStr(new Date());
+const frDate=s=>{const[y,m,d]=String(s).split("-").map(Number);return d&&m?d+" "+["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"][m-1]:s};   // "2026-12-08" → « 8 décembre »
+const inDays=n=>{const d=new Date();d.setDate(d.getDate()+n);return dayStr(d)};
+const stOf=q=>stats&&q.id?stats.questions[q.id]||null:null;
+const lvl=q=>{const s=stOf(q);return s?Math.min(TOP,Math.max(0,Math.round(+s.niveau)||0)):0};
+const isDue=q=>{const s=stOf(q);return!s||!s.prochaine||String(s.prochaine)<=today()};   // à faire aujourd’hui (jamais vue, ou date de retour atteinte)
+const isReview=q=>lvl(q)>0&&isDue(q);                                                   // déjà vue et à revoir aujourd’hui
+async function loadStats(warns){
+  let r;try{r=await fetch(STATS_URL,{cache:"no-store"})}catch(e){return}
+  if(!r.ok){if(r.status!==404)try{warns.push("Suivi des réponses désactivé : "+((await r.json()).erreur||"erreur "+r.status))}catch(e){};return}   // 404 : site en ligne, pas de suivi
+  try{const d=await r.json();stats={questions:d&&typeof d.questions==="object"&&d.questions?d.questions:{}}}catch(e){}
+}
+function saveStats(id,entry){   // envoie le suivi d’une question à serve.py, qui l’écrit dans mes-stats.json
+  const w=$("statwarn");
+  fetch(STATS_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({[id]:entry})})
+    .then(async r=>{if(!r.ok)throw new Error((await r.json().catch(()=>({}))).erreur||"erreur "+r.status);w.classList.add("hidden")})
+    .catch(e=>{w.textContent="⚠ Réponse non enregistrée dans mes-stats.json ("+e.message+"). serve.py est-il toujours lancé ?";w.classList.remove("hidden")});
+}
+function record(q){   // question du quiz qui vient d’être validée : niveau, date de retour, oublis et pièges de chaque proposition
+  const id=q.src.id;if(!stats||!id)return;
+  const s=stats.questions[id]||{niveau:0,vue:0,ratee:0,props:{}},n=lvl(q.src),early=!isDue(q.src);
+  if(!(early&&q.perfect)){s.niveau=q.perfect?Math.min(TOP,Math.max(2,n+1)):Math.max(1,n-1);s.prochaine=inDays(DAYS[s.niveau])}   // réussite en avance : rien ne bouge
+  s.vue=(+s.vue||0)+1;s.ratee=(+s.ratee||0)+(q.perfect?0:1);s.derniere=today();
+  if(!s.props||typeof s.props!=="object")s.props={};
+  q.opts.forEach((o,k)=>{
+    const p=s.props[o.key]||{vue:0,oubliee:0,piege:0};p.vue++;
+    if(o.ok&&!q.sel[k])p.oubliee++;   // bonne réponse non cochée
+    if(!o.ok&&q.sel[k])p.piege++;     // mauvaise réponse cochée
+    s.props[o.key]=p;
+  });
+  stats.questions[id]=s;q.lv=[n,s.niveau,early&&q.perfect?s.prochaine:""];saveStats(id,s);
+}
+function srsPick(qs,nq){   // tirage : d’abord les questions à faire aujourd’hui par niveau (J1, J0, J3…), puis les plus proches de leur date ; ~20 % réservés à des niveaux plus hauts
+  const mix=favor?wshuffle:shuffle,rank=q=>RANK[lvl(q)];
+  const due=mix(qs.filter(isDue)).sort((a,b)=>rank(a)-rank(b));
+  const later=mix(qs.filter(q=>!isDue(q))).sort((a,b)=>String(stOf(a).prochaine).localeCompare(String(stOf(b).prochaine)));
+  const order=[...due,...later],r=nq>=4?Math.round(nq*REEVAL):0;
+  const main=order.slice(0,nq-r),rest=order.slice(nq-r),hi=Math.max(0,...main.map(lvl));
+  const extra=mix(rest.filter(q=>lvl(q)>hi)).slice(0,r);   // réévaluation : questions d’un niveau au-dessus de tout le reste du QCM
+  extra.push(...rest.filter(q=>!extra.includes(q)).slice(0,r-extra.length));   // pas assez de niveaux plus hauts : on complète dans l’ordre
+  return shuffle([...main,...extra]);
+}
+function lvCounts(chs){   // nombre de questions par niveau (filtres actifs compris), à revoir aujourd’hui, total
+  const qs=chs.flatMap(qlist),n=LEVELS.map(()=>0);
+  qs.forEach(q=>n[lvl(q)]++);
+  return{n,total:qs.length,review:qs.filter(isReview).length,avg:qs.length?Math.floor(n.reduce((s,x,k)=>s+x*k,0)/qs.length):-1};   // avg : niveau moyen (arrondi en dessous), couleur de la ligne
+}
+function lvBar(c){   // barre empilée : une couleur par niveau
+  const b=document.createElement("div");b.className="lvbar";b.setAttribute("aria-hidden","true");
+  c.n.forEach((x,k)=>{if(!x)return;const s=document.createElement("span");s.className="l"+k;s.style.width=(x/c.total*100)+"%";s.title=LEVELS[k]+" : "+x;b.append(s)});
+  return b;
+}
+function renderStats(){   // volet : thème › section › cours › chapitre, avec le nombre de questions par niveau
+  const t=document.createElement("table");t.className="progtab stattab";
+  t.innerHTML='<thead><tr><th scope="col">Thème, section, chapitre</th><th scope="col" title="Questions (filtres actifs compris)">Total</th><th scope="col" title="Déjà vues, à revoir aujourd’hui">À revoir</th>'+LEVELS.map((l,k)=>'<th scope="col" class="lv" title="'+LV_NAMES[k]+'"><i class="dot l'+k+'"></i>'+l+'</th>').join("")+'</tr></thead>';
+  const tb=document.createElement("tbody");
+  const line=(title,chs,depth,toggle)=>{
+    const c=lvCounts(chs),tr=document.createElement("tr");tr.className="d"+depth;
+    const th=document.createElement("th");th.scope="row";if(c.avg>=0){th.className="lvrow l"+c.avg;th.title="Niveau moyen : "+LEVELS[c.avg]}
+    if(toggle){const b=document.createElement("button");b.className="stog";b.setAttribute("aria-expanded",String(toggle.open));b.textContent=(toggle.open?"▾ ":"▸ ")+title;b.onclick=toggle.fn;th.append(b)}
+    else th.append(document.createTextNode(title));
+    if(c.total)th.append(lvBar(c));tr.append(th);
+    const td=(x,cls)=>{const d=document.createElement("td");d.className="v"+(cls?" "+cls:"");d.textContent=x;tr.append(d)};
+    td(c.total);td(c.review||"·",c.review?"due":"");c.n.forEach((x,k)=>td(x||"·","lv"+(x?"":" zero")));
+    tb.append(tr);
+  };
+  line("Tout",allChaps(),0);
+  themes.forEach(th=>{
+    const open=openSt.has(th);
+    line(th.nom,th.chapitres,0,{open,fn:()=>{open?openSt.delete(th):openSt.add(th);renderStats()}});
+    if(!open)return;
+    th.sections.forEach(sec=>{
+      const d=sec.show?2:1;if(sec.show)line(sec.nom,sec.chapitres,1);
+      sec.files.forEach(f=>{const e=sec.showFiles?d+1:d;if(sec.showFiles)line(f.titre,f.chapitres,d);f.chapitres.forEach(c=>line(c.titre,[c],e))});
+    });
+  });
+  t.append(tb);$("statbody").innerHTML="";$("statbody").append(t);
+  $("stattip").textContent="Couleur d’une ligne : niveau moyen de ses questions. Une bonne réponse fait monter la question d’un niveau, une erreur la fait redescendre (révisée en avance, seule une erreur compte). Le QCM prend d’abord les questions à revoir aujourd’hui (J1, puis les jamais vues J0, puis J3, J7…), plus quelques questions de niveau plus haut pour les réévaluer."+(filtersOn()?" Les filtres actifs sont pris en compte.":"");
+}
+function openStats(){renderStats();$("stat").classList.remove("hidden");$("statbg").classList.remove("hidden");$("statclose").focus()}
+function closeStats(){if($("stat").classList.contains("hidden"))return;$("stat").classList.add("hidden");$("statbg").classList.add("hidden");if(!$("statbtn").classList.contains("hidden"))$("statbtn").focus()}
+function showStatBtn(on){   // bouton sur l’accueil seulement, et seulement si le suivi est actif (serve.py)
+  $("statbtn").classList.toggle("hidden",!on||!stats);
+  if(stats){const c=lvCounts(allChaps());$("statbtn").textContent="📊 Suivi des révisions · "+c.review+" à revoir · "+c.n[0]+" nouvelle"+(c.n[0]>1?"s":"")}
 }
 
 // ----- Accueil : arbre thèmes › sections › chapitres + panneau « Ton QCM » -----
@@ -387,7 +490,7 @@ function updateStart(){
 }
 function showSetup(){
   $("setup").classList.remove("hidden");$("quiz").classList.add("hidden");$("end").classList.add("hidden");$("sub").classList.remove("hidden");
-  $("curtheme").textContent="";$("curdesc").textContent="";$("err").textContent="";showProgBtn(true);renderTree();
+  $("curtheme").textContent="";$("curdesc").textContent="";$("err").textContent="";showProgBtn(true);showStatBtn(true);renderTree();
 }
 function quizLabel(cs){   // ex. « Thème : Appareil respiratoire (Histologie) » ou « Thèmes : A · B »
   const parts=[];
@@ -423,17 +526,17 @@ function build(q){
   const hi=Math.min(G,total);
   const k=qrp?q.n:!multi?1:lo<=hi?rnd(lo,hi):hi;   // nombre de bonnes réponses : nb_bonnes tirées au hasard (qrp), une (qcu), nombre tiré au hasard (qcm)
   const m=Math.min(M,total-k);              // le reste : mauvaises réponses
-  const mk=v=>a=>({t:a.reponse,why:a.explication,ok:v,annale:a.annale});
+  const mk=v=>a=>({t:a.reponse,why:a.explication,ok:v,annale:a.annale,key:a.id||"t:"+a.reponse});   // key : clé de suivi (lettre, sinon le texte)
   const good=shuffle(q.bonnes).slice(0,k).map(mk(true));
   const telQuel=q.source.key==="annale"&&[...q.bonnes,...q.mauvaises].every(a=>a.annale);   // QCM d’annale repris tel quel : tous ses items restent affichés
   let opts;
   if(multi&&G===0){
     // Aucune bonne réponse dans le fichier (QCM d’annale dont tous les items sont faux) : « Toutes les réponses précédentes sont fausses » s’ajoute en dernier (4 items + elle ; au-delà de 4 items, l’un d’eux, tiré au hasard, n’est pas affiché)
-    opts=[...shuffle(q.mauvaises).slice(0,PROPS-1).map(mk(false)),{t:NONE_TEXT,why:NONE_WHY,ok:true}];
+    opts=[...shuffle(q.mauvaises).slice(0,PROPS-1).map(mk(false)),{t:NONE_TEXT,why:NONE_WHY,ok:true,key:"toutes-fausses"}];
   }else if(multi&&k===0&&m>=2){
     // Aucune bonne réponse tirée : la dernière proposition devient « Toutes les réponses précédentes sont fausses » (qui est alors la bonne réponse)
     const bad=shuffle(q.mauvaises).slice(0,m-1).map(mk(false));
-    opts=[...bad,{t:NONE_TEXT,why:NONE_WHY,ok:true}];
+    opts=[...bad,{t:NONE_TEXT,why:NONE_WHY,ok:true,key:"toutes-fausses"}];
   }else{
     const bad=shuffle(q.mauvaises).slice(0,m).map(mk(false));
     opts=shuffle([...good,...bad]);
@@ -441,10 +544,10 @@ function build(q){
       // Au moins une bonne réponse : « Toutes les réponses précédentes sont fausses » est un piège, placé en dernier à la place d’une mauvaise réponse
       const drop=bad[rnd(0,bad.length-1)];
       opts=opts.filter(x=>x!==drop);
-      opts.push({t:NONE_TEXT,why:NONE_WHY_FALSE,ok:false});
+      opts.push({t:NONE_TEXT,why:NONE_WHY_FALSE,ok:false,key:"toutes-fausses"});
     }
   }
-  return{type:q.type,n:k,question:q.question,path:q.path,cours:q.cours,source:q.source,opts,answered:false,skipped:false,sel:[],perfect:false};
+  return{src:q,type:q.type,n:k,question:q.question,path:q.path,cours:q.cours,source:q.source,opts,answered:false,skipped:false,sel:[],perfect:false};
 }
 function wshuffle(a){   // tirage au hasard favorisant les questions les plus souvent tombées (poids = 1 + 2 × nombre de références)
   return a.map(q=>({q,k:Math.pow(Math.random(),1/(1+2*q.source.refs.length))})).sort((x,y)=>y.k-x.k).map(x=>x.q);
@@ -455,13 +558,14 @@ function filterLabel(){
   if(yearsOff.size){const on=yearList().filter(y=>!yearsOff.has(y));p.push("annales "+(on.length===0?"(aucune année cochée)":on.length>3?on.length+" années":on.join(", ")))}
   if(minRefs)p.push("tombées au moins "+minRefs+" fois");
   if(favor)p.push("favorise les plus tombées");
+  if(stats)p.push("répétition espacée");
   return p.length?" · "+p.join(" · "):"";
 }
 function start(){
   const qs=current.flatMap(qlist);
   const nq=Math.max(1,Math.min(+$("nq").value||5,qs.length));
-  quiz=(favor?wshuffle(qs):shuffle(qs)).slice(0,nq).map(build);
-  i=0;$("err").textContent="";closeCourse();closeProg();showProgBtn(false);
+  quiz=(stats?srsPick(qs,nq):(favor?wshuffle(qs):shuffle(qs)).slice(0,nq)).map(build);   // suivi actif : répétition espacée
+  i=0;$("err").textContent="";closeCourse();closeProg();closeStats();showProgBtn(false);showStatBtn(false);$("statwarn").classList.add("hidden");
   $("curtheme").textContent=quizLabel(current)+filterLabel();$("curdesc").textContent="";$("sub").classList.add("hidden");
   $("setup").classList.add("hidden");$("end").classList.add("hidden");$("quiz").classList.remove("hidden");
   show();
@@ -480,6 +584,7 @@ function show(){
   $("count").textContent="Question "+(i+1)+" / "+quiz.length;
   $("q").textContent=q.question;$("qtags").textContent=q.path;renderSource(q.source);$("fb").textContent="";$("opts").innerHTML="";
   if(q.type==="qrp"){const t=document.createElement("span");t.className="badge qrp";t.textContent="QRP";t.title=q.n+" réponses attendues";$("qsrc").prepend(t);$("qsrc").classList.remove("hidden")}
+  if(stats&&q.src.id){const t=document.createElement("span"),l=q.lv?q.lv[0]:lvl(q.src);t.className="badge lvb l"+l;t.textContent=LEVELS[l];t.title="Niveau de suivi : "+LV_NAMES[l];$("qsrc").append(t);$("qsrc").classList.remove("hidden")}
   const cb=$("seecourse");cb.classList.toggle("hidden",!q.cours);if(q.cours)cb.textContent="Voir dans le cours · p. "+q.cours.page;
   if(q.cours&&!$("course").classList.contains("hidden"))openCourse(q.cours);   // volet déjà ouvert : il suit la question
   q.opts.forEach((o,n)=>{
@@ -502,6 +607,7 @@ function show(){
     const nb=q.opts.filter(o=>o.ok).length;
     $("fb").style.color=q.perfect?"var(--ok)":"var(--ko)";
     $("fb").textContent=(q.perfect?"✓ Correct !":"✗ Incorrect.")+" "+(nb===0?"Il n’y avait aucune bonne réponse.":nb+" bonne(s) réponse(s) attendue(s).");
+    if(q.lv){const d=document.createElement("div");d.className="lvnote";const[a,b,keep]=q.lv;d.textContent=keep?"Révisée en avance : niveau "+LEVELS[a]+" inchangé, retour prévu le "+frDate(keep)+".":"Niveau "+LEVELS[a]+" → "+LEVELS[b]+" : la question revient dans "+DAYS[b]+" jour"+(DAYS[b]>1?"s":"")+".";$("fb").append(d)}
   }
   $("valid").classList.toggle("hidden",q.answered);
   $("next").textContent=q.answered?"Suivante →":"Passer →";
@@ -526,7 +632,7 @@ function validate(){
   const q=quiz[i];if(q.answered)return;
   q.sel=[...$("opts").querySelectorAll("input")].map(c=>c.checked);
   q.perfect=q.opts.every((o,n)=>o.ok===q.sel[n]);
-  q.answered=true;show();
+  q.answered=true;record(q);show();
 }
 function nextTarget(){
   for(let d=1;d<quiz.length;d++){const j=(i+d)%quiz.length;if(!quiz[j].answered)return j}
@@ -553,6 +659,8 @@ function finish(){
     [...g.keys()].sort(srcSort).forEach(k=>{const x=g.get(k),d=document.createElement("div");
       d.textContent=(srcLabels.get(k)||k)+" : "+x.ok+" / "+x.n+" juste(s)"+(x.n-x.un?" ("+Math.round(x.ok/(x.n-x.un)*100)+" % des questions répondues)":"")+(x.un?" · "+x.un+" sans réponse":"");bs.append(d)});
   }
+  const lv=quiz.filter(q=>q.lv),up=lv.filter(q=>q.lv[1]>q.lv[0]).length,down=lv.filter(q=>q.lv[1]<q.lv[0]).length;
+  if(lv.length){const d=document.createElement("div");d.textContent="Suivi : "+up+" question(s) montée(s) d’un niveau, "+down+" redescendue(s)"+(lv.length-up-down?", "+(lv.length-up-down)+" inchangée(s)":"")+".";bs.append(d)}
   const ko=quiz.map((q,n)=>q.answered&&!q.perfect?"n°"+(n+1)+" "+q.question:null).filter(Boolean);
   $("miss").textContent=ko.length?"À revoir : "+ko.join(" · "):(un?"":"Sans faute, bravo !");
 }
@@ -694,7 +802,8 @@ document.addEventListener("keydown",e=>{   // clavier : ← → pages, + − zoo
   else if(e.key==="-"){zoomBy(-0.25)}
 });
 $("progbtn").onclick=openProg;$("progclose").onclick=closeProg;$("progbg").onclick=closeProg;
-document.addEventListener("keydown",e=>{if(e.key==="Escape")closeProg()});
+$("statbtn").onclick=openStats;$("statclose").onclick=closeStats;$("statbg").onclick=closeStats;
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeProg();closeStats()}});
 $("cprev").onclick=()=>showPage(cv.page-1);
 $("cnext").onclick=()=>showPage(cv.page+1);
 init();

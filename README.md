@@ -9,7 +9,7 @@ Un cours complet se fabrique en deux conversations séparées avec Claude, puis 
 ```mermaid
 flowchart TB
   subgraph C1["Conversation 1 · le cours"]
-    I1["instructions-cours-v6_0.md"] --> CL1(["Claude"])
+    I1["instructions-cours-v6_3.md"] --> CL1(["Claude"])
     D["Diapositives du professeur"] --> CL1
     N["Prise de notes d’un élève"] --> CL1
     CL1 --> R["cardio-physio-vo2-resume.pdf<br/>résumé"]
@@ -17,7 +17,7 @@ flowchart TB
   end
   subgraph C2["Conversation 2 · le QCM"]
     F2b["cardio-physio-vo2.pdf<br/>le fichier 2, pas le résumé"] --> CL2(["Claude"])
-    I2["instructions-qcm-v1_11.md"] --> CL2
+    I2["instructions-qcm-v1_13.md"] --> CL2
     A["Livret d’annales (facultatif)"] --> CL2
     CL2 --> J["cardio-physio-vo2.json"]
   end
@@ -34,14 +34,14 @@ Trois fichiers d'instructions se trouvent à la racine du [dépôt QuizzMed](htt
 
 | Fichier | Où le trouver | Sert à |
 | --- | --- | --- |
-| `instructions-cours-v6_0.md` | Racine du dépôt | Consignes de la conversation 1 (fabriquer le cours) |
-| `instructions-qcm-v1_11.md` | Racine du dépôt | Consignes de la conversation 2 (fabriquer le QCM) |
+| `instructions-cours-v6_3.md` | Racine du dépôt | Consignes de la conversation 1 (fabriquer le cours) |
+| `instructions-qcm-v1_13.md` | Racine du dépôt | Consignes de la conversation 2 (fabriquer le QCM) |
 | `instructions-programme-v1.2.md` | Racine du dépôt | Consignes pour le programme de l'UE (étape 4, seulement si vous passez par Claude) |
 | Diapositives du professeur (PDF) | Chez vous | Source du cours |
 | Prise de notes d'un élève (PDF) | Chez vous | Source du cours |
 | Livret d'annales (PDF, facultatif) | Chez vous | Questions d'annales reprises dans le QCM |
 
-Pour récupérer un fichier d'instructions : l'ouvrir sur GitHub, puis cliquer sur l'icône « Download raw file » en haut à droite du fichier. Prenez toujours la version actuelle du dépôt : son numéro (v6.1, v1.11) finit inscrit dans le cours et le QCM.
+Pour récupérer un fichier d'instructions : l'ouvrir sur GitHub, puis cliquer sur l'icône « Download raw file » en haut à droite du fichier. Prenez toujours la version actuelle du dépôt : son numéro (v6.3, v1.13) finit inscrit dans le cours et le QCM.
 
 Côté Claude, l'option de création de fichiers doit être activée dans les paramètres : Claude doit rendre des PDF et un JSON téléchargeables.
 
@@ -50,12 +50,12 @@ Côté Claude, l'option de création de fichiers doit être activée dans les pa
 Cette conversation transforme les diapositives et les notes en deux PDF propres, dont un sert de référence au site.
 
 1. Ouvrez une **nouvelle conversation** avec Claude, une par cours.
-2. Joignez trois fichiers : `instructions-cours-v6_0.md`, les diapositives et la prise de notes.
+2. Joignez trois fichiers : `instructions-cours-v6_3.md`, les diapositives et la prise de notes.
 3. Envoyez un message de ce type (la première ligne est importante, elle fixe le nom et le classement du cours) :
 
 ```
 Thème : Appareil cardio-vasculaire — Section : Physiologie — Cours : VO2
-Suis les instructions du fichier instructions-cours-v6_0.md avec les diapositives et la prise de notes jointes.
+Suis les instructions du fichier instructions-cours-v6_3.md avec les diapositives et la prise de notes jointes.
 ```
 
 4. Claude rend deux PDF qui partagent le même nom de base :
@@ -70,12 +70,13 @@ Téléchargez les deux PDF : le fichier 2 est la seule chose à emporter dans la
 Cette conversation tire du fichier 2 un fichier JSON de questions, que le site sait lire.
 
 1. Ouvrez une **autre nouvelle conversation** : ne continuez pas celle du cours.
-2. Joignez `instructions-qcm-v1_11.md`, le **fichier 2** (`cardio-physio-vo2.pdf`, jamais le résumé) et, si vous l'avez, le livret d'annales.
+2. Joignez `instructions-qcm-v1_13.md`, le **fichier 2** (`cardio-physio-vo2.pdf`, jamais le résumé) et, si vous l'avez, le livret d'annales.
+   Pour **mettre à jour** un QCM existant, joignez aussi l'ancien JSON : Claude y reprend les identifiants des questions et des propositions, pour que votre suivi des réponses ne reparte pas de zéro.
 3. Envoyez un message de ce type, avec **exactement** la même ligne Thème qu'à l'étape 1 :
 
 ```
 Thème : Appareil cardio-vasculaire — Section : Physiologie — Cours : VO2
-Suis les instructions du fichier instructions-qcm-v1_11.md avec le cours retravaillé joint (et le livret d'annales).
+Suis les instructions du fichier instructions-qcm-v1_13.md avec le cours retravaillé joint (et le livret d'annales).
 ```
 
 4. Claude rend `cardio-physio-vo2.json` et un bilan : sortie du script de contrôle, nombre de questions par chapitre, annales intégrées, items « à vérifier », annales non reprises.
@@ -149,5 +150,7 @@ Si l'UE n'a pas encore de fichier dans `programme/`, il se crée une fois pour t
 | Pas de « CONTRÔLE OK » dans la réponse de la conversation QCM | « v? » dans le volet Programme, ou bouton Cours en erreur | Demander à Claude de lancer le contrôle et de corriger |
 | Oublier l'étape 4 | Le cours reste ✗ dans le volet Programme | Mettre le nom du PDF dans `fichiers` du programme de l'UE |
 | Fichiers modifiés sur l'ordinateur mais pas envoyés | Le site en ligne ne voit pas le cours | Vérifier sur GitHub que les fichiers sont dans `cours/` et `data/` sur `main` |
+
+Suivi des réponses (en local seulement) : avec `python3 serve.py`, chaque réponse validée est enregistrée dans `mes-stats.json`, à la racine du dépôt (jamais envoyé sur GitHub). Le site s'en sert pour le bouton « 📊 Suivi des révisions » et pour choisir les questions du QCM (répétition espacée). Sur le site en ligne, rien n'est enregistré.
 
 Pour contrôler l'ensemble, `python3 diag.py` (en local, après `pip install pypdf`) liste chaque cours avec ses versions et signale QCM manquant, PDF en double ou versions qui ne concordent plus.

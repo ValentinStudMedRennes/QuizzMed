@@ -3,6 +3,7 @@
 # Usage : python3 diag.py   (depuis la racine du dépôt ; nécessite pypdf : pip install pypdf)
 # Version d'un PDF : métadonnée « Keywords » (ex. « prompt v4.1 »), sinon en-tête de la 1re page (« Version du prompt v4.1 »).
 # Version d'un JSON : "meta.version" = version du cours dont le QCM est tiré. Résumé de X.pdf : X-resume.pdf.
+# À la fin : les "id" de questions en double (dans un même JSON ou entre deux JSON), qui mélangeraient leur suivi dans mes-stats.json.
 import json, os, re, sys
 from genindex import construire, num, version_pdf, PdfReader
 if PdfReader is None:
@@ -39,7 +40,7 @@ for p in index["cours"]:
 est_resume = lambda n: n.lower().endswith("-resume.pdf")
 
 # QCM rattachés à chaque cours : nom du PDF (minuscules) → [(nom du JSON, version)]
-qcm, lignes = {}, []
+qcm, lignes, ids = {}, [], {}   # ids : id de question → JSON où il apparaît
 for chemin in index["data"]:
     nom = os.path.basename(chemin)
     try:
@@ -49,6 +50,10 @@ for chemin in index["data"]:
         lignes.append([nom, "", "", "", "⚠ JSON illisible"])
         continue
     meta = raw.get("meta") if isinstance(raw.get("meta"), dict) else {}
+    for ch in raw.get("chapitres") or []:
+        for q in (ch.get("questions") or []) if isinstance(ch, dict) else []:
+            if isinstance(q, dict) and q.get("id") not in (None, ""):
+                ids.setdefault(str(q["id"]), []).append(nom)
     cites = fichiers_cites(raw)
     if not cites:
         lignes.append([nom, "", "", "", "⚠ aucun PDF indiqué dans le JSON"])
@@ -100,3 +105,7 @@ for l in [entete] + lignes:
     print("   ".join(l[c].ljust(larg[c]) for c in range(4)) + "   " + l[4])
 ok = sum(1 for l in lignes if l[4] == "✔")
 print(f"\n{ok} cours sur {len(lignes)} lignes sans avertissement")
+doubles = {i: l for i, l in ids.items() if len(l) > 1}
+for i, l in sorted(doubles.items()):
+    print(f"⚠ id « {i} » en double : {', '.join(l)} (le suivi de ces questions se mélange : demande un nouvel id pour l'une d'elles)")
+print(f"{len(ids)} id de questions, {len(doubles)} en double" if doubles else f"{len(ids)} id de questions, aucun en double")

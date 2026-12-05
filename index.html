@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>QCM de révision</title>
-<link rel="stylesheet" href="style.css?v=27">
+<link rel="stylesheet" href="style.css?v=30">
 </head>
 <body>
 <main>
@@ -13,6 +13,7 @@
 <div id="curdesc" class="hint"></div>
 <p class="sub" id="sub">Choisis ce que tu veux réviser, puis lance un QCM aléatoire.</p>
 <button class="alt progbtn hidden" id="progbtn" aria-haspopup="dialog">📋 Programme des cours</button>
+<button class="alt progbtn hidden" id="statbtn" aria-haspopup="dialog">📊 Suivi des révisions</button>
 <div id="load" class="hint">Chargement des questions…</div>
 
 <section id="setup" class="split">
@@ -58,6 +59,7 @@
 <div class="hint">Coche toutes les bonnes réponses.</div>
 <div id="opts"></div>
 <div id="fb" class="res"></div>
+<div id="statwarn" class="hint hidden" style="color:var(--ko)"></div>
 <div class="row">
 <button class="alt" id="prev">← Précédente</button>
 <button id="valid">Valider</button>
@@ -98,6 +100,13 @@
 <div id="progbody"></div>
 </aside>
 
-<script src="script.js?v=27"></script>
+<div id="statbg" class="hidden"></div>
+<aside id="stat" class="hidden" role="dialog" aria-modal="true" aria-labelledby="stattitle">
+<div class="phead"><strong id="stattitle">Suivi des révisions</strong><button id="statclose" aria-label="Fermer le suivi">×</button></div>
+<div class="hint ptip" id="stattip"></div>
+<div id="statbody"></div>
+</aside>
+
+<script src="script.js?v=30"></script>
 </body>
 </html>

@@ -6,6 +6,8 @@ au format JSON à partir des fichiers que je t'envoie.
   principale, et c'est ce PDF que le site affiche : les questions y renvoient par page.
   Il porte un numéro de version au format "MAJEUR.MINEUR" (voir « Journal des
   versions »).
+- Pour une mise à jour, l'ancien JSON du cours : il sert à garder les "id" des
+  questions et des propositions (voir « Identifiants des propositions »).
 - Éventuellement, le livret d'annales (ou un extrait). Il est rangé par UE (« Sujet
   Appareil respiratoire 2024-2025 », « Sujet de Cardiologie »…) et, à l'intérieur de
   chaque sujet, par discipline (physiologie, histologie, sémiologie, biochimie,
@@ -33,10 +35,13 @@ Reprends le nom du PDF fourni s'il suit déjà cette forme.
   (jamais "cours/…", "cours/cardio/…" ni "./…"). Le site retrouve lui-même le dossier
   où le PDF est rangé ; un nom qui contient "/" est pris pour un chemin complet et le
   lien vers le cours ne marche plus.
-- Ids des questions : "<nom de base>-001", "-002", etc.
+- Le nom de base n'entre pas dans les "id" des questions : ils sont tirés au hasard
+  (voir « Identifiants des questions et des propositions »).
 - Si je te demande de mettre à jour un JSON existant :
-  - conserve les ids des questions qui existent toujours ; numérote les nouvelles
-    questions à la suite, sans réutiliser l'id d'une question supprimée ;
+  - conserve les "id" des questions qui existent toujours, quelle que soit leur forme
+    (les anciens JSON ont des "id" comme "cardio-physio-vo2-012" : garde-les tels
+    quels, même si le cours a été renommé) ; une nouvelle question reçoit "id": ""
+    et le script de contrôle lui en attribue un ;
   - remplace "meta.version" par la version du cours retravaillé fourni ;
   - si la version MAJEURE du cours a changé depuis celle inscrite dans le JSON,
     revérifie un par un tous les renvois "cours" (page et extrait), car la pagination
@@ -115,7 +120,7 @@ sous cette forme :
       "meta": { "titre": "Le rhinopharynx et le larynx" },
       "questions": [
         {
-          "id": "respi-histoembryo-histo-013",
+          "id": "q-4k9x2m7a",
           "type": "qcm",
           "mode": "annale",
           "source": {
@@ -130,53 +135,53 @@ sous cette forme :
           "question": "Concernant le larynx, quelles propositions sont exactes ?",
           "cours": { "page": 3, "surligner": "Le larynx est l'organe de la phonation" },
           "bonnes": [
-            { "reponse": "C'est l'organe de la phonation.", "annale": true,
+            { "id": "a", "reponse": "C'est l'organe de la phonation.", "annale": true,
               "explication": "Description du cours. (réponse déduite du cours)" },
-            { "reponse": "L'épiglotte ferme l'orifice du larynx lors de la déglutition.",
+            { "id": "b", "reponse": "L'épiglotte ferme l'orifice du larynx lors de la déglutition.",
               "annale": true, "hors_cours": true,
               "explication": "Notion du cours d'anatomie. (hors cours : notion non abordée dans ce cours, réponse issue des connaissances générales)" },
-            { "reponse": "Lors de la phonation, la glotte est fermée.",
+            { "id": "c", "reponse": "Lors de la phonation, la glotte est fermée.",
               "annale": true, "a_verifier": true,
               "explication": "Les cordes vocales se rapprochent et vibrent. (à vérifier : réponse non trouvée dans le cours ni confirmée par une source fiable)" },
-            { "reponse": "Les cordes vocales sont formées de fibres élastiques et de muscle strié.",
+            { "id": "d", "reponse": "Les cordes vocales sont formées de fibres élastiques et de muscle strié.",
               "annale": true,
               "explication": "Description du cours. (réponse déduite du cours)" }
           ],
           "mauvaises": [
-            { "reponse": "Ses muscles sont de type lisse.", "annale": true,
+            { "id": "e", "reponse": "Ses muscles sont de type lisse.", "annale": true,
               "explication": "Ils sont striés. (réponse déduite du cours)" }
           ]
         },
         {
-          "id": "respi-histoembryo-histo-012",
+          "id": "q-h3w8p1zc",
           "type": "qcm",
           "mode": "revision",
           "source": { "type": "generee" },
           "question": "Concernant le rhinopharynx, quelles propositions sont exactes ?",
           "cours": { "page": 3, "surligner": "qui forme l'amygdale pharyngée" },
-          "bonnes": [ { "reponse": "…", "explication": "…" } ],
-          "mauvaises": [ { "reponse": "…", "explication": "…" } ]
+          "bonnes": [ { "id": "a", "reponse": "…", "explication": "…" } ],
+          "mauvaises": [ { "id": "b", "reponse": "…", "explication": "…" } ]
         },
         {
-          "id": "respi-histoembryo-histo-014",
+          "id": "q-t6b0n5qe",
           "type": "qcu",
           "mode": "revision",
           "source": { "type": "generee" },
           "question": "Quelle est la fonction principale du larynx ? (une seule réponse attendue)",
           "cours": { "page": 3, "surligner": "Le larynx est l'organe de la phonation" },
-          "bonnes": [ { "reponse": "…", "explication": "…" } ],
-          "mauvaises": [ { "reponse": "…", "explication": "…" } ]
+          "bonnes": [ { "id": "a", "reponse": "…", "explication": "…" } ],
+          "mauvaises": [ { "id": "b", "reponse": "…", "explication": "…" } ]
         },
         {
-          "id": "respi-histoembryo-histo-015",
+          "id": "q-9fy2r7ld",
           "type": "qrp",
           "nb_bonnes": 3,
           "mode": "annale",
           "source": { "type": "generee" },
           "question": "Concernant le larynx et la phonation, quelles propositions sont exactes ? (3 réponses attendues)",
           "cours": { "page": 3, "surligner": "fibres élastiques et de muscle strié" },
-          "bonnes": [ { "reponse": "…", "explication": "…" } ],
-          "mauvaises": [ { "reponse": "…", "explication": "…" } ]
+          "bonnes": [ { "id": "a", "reponse": "…", "explication": "…" } ],
+          "mauvaises": [ { "id": "b", "reponse": "…", "explication": "…" } ]
         }
       ]
     }
@@ -204,10 +209,43 @@ Règles de structure :
   générée), sauf un QCM d'annale repris tel quel, qui garde exactement ses items
   (voir « Livret d'annales »). Chaque proposition a une explication courte qui dit
   pourquoi c'est vrai ou faux.
-- Toutes les réponses sont des objets { "reponse": "...", "explication": "..." } avec
-  "reponse" en texte (jamais un nombre brut ni un objet imbriqué), et éventuellement
-  les tags "annale", "hors_cours", "a_verifier" (placés entre "reponse" et
-  "explication").
+- Toutes les réponses sont des objets { "id": "a", "reponse": "...", "explication": "..." }
+  avec "id" en premier (voir « Identifiants des questions et des propositions »), "reponse" en texte
+  (jamais un nombre brut ni un objet imbriqué), et éventuellement les tags "annale",
+  "hors_cours", "a_verifier" (placés entre "reponse" et "explication").
+
+## Identifiants des questions et des propositions
+Le site garde, en local, le suivi de mes réponses : pour chaque question, son niveau
+de révision ; pour chaque proposition, combien de fois je l'ai oubliée (bonne non
+cochée) ou cochée à tort. Il reconnaît une question par son "id" et une proposition
+par l'"id" de la question suivi du sien. Ces identifiants ne sont jamais affichés.
+- L'"id" d'une question est propre à elle, comme dans Anki : il ne dépend ni du nom
+  du cours, ni du thème, de la section ou du chapitre, qui peuvent changer sans que
+  le suivi soit perdu. Il est tiré au hasard ("q-" suivi de 8 lettres ou chiffres,
+  ex : "q-4k9x2m7a") et ne change plus jamais.
+- N'invente jamais un "id" : écris "id": "" pour chaque nouvelle question et chaque
+  nouvelle proposition. Le script de contrôle (voir « Avant de livrer ») les remplit :
+  un "id" aléatoire unique dans le fichier pour une question, la lettre suivant la
+  plus haute lettre de la question pour une proposition. Livre le JSON tel que le
+  script l'a réécrit.
+- Chaque proposition de "bonnes" et de "mauvaises" porte un "id" : une lettre
+  minuscule ("a", "b", "c"…, puis "aa", "ab"… après "z"), unique dans la question,
+  bonnes et mauvaises confondues. Il n'a rien à voir avec la place de la proposition
+  à l'écran (le site les mélange).
+- Nouvelle question : toutes ses propositions ont "id": "" ; le script leur donne
+  les lettres dans l'ordre d'écriture, les bonnes d'abord ("a", "b"…), puis les
+  mauvaises.
+- Mise à jour d'un JSON (je joins alors l'ancien JSON) :
+  - une question ou une proposition dont le sens ne change pas garde son "id", même
+    reformulée (faute corrigée, tournure plus claire, précision ajoutée sans changer
+    ce qui est testé) ;
+  - une proposition dont le sens change (vraie devenue fausse ou l'inverse, autre
+    notion testée) et une proposition ajoutée reçoivent "id": "" : le script leur donne
+    la lettre qui suit la plus haute lettre déjà présente dans la question ; ne
+    réutilise jamais la lettre d'une proposition supprimée. Même chose pour une
+    question dont le sens change : "id": "", jamais l'"id" d'une question supprimée ;
+  - un ancien JSON sans "id" de proposition (antérieur à la version 1.12) : mets
+    "id": "" à toutes ses propositions, comme pour une nouvelle question.
 
 ## Types de questions
 Le champ "type" indique combien de bonnes réponses la question attend :
@@ -504,12 +542,13 @@ Enregistre ce script tel quel sous controle.py, lance-le avec le JSON et le fich
 (pip install pypdf --break-system-packages s'il manque), corrige tant qu'il n'affiche
 pas « CONTRÔLE OK », et recopie sa sortie complète dans ta réponse. Ne livre jamais un
 JSON qui ne passe pas ce contrôle. Si la version du PDF est introuvable, demande-la-moi
-et relance avec --version X.Y.
+et relance avec --version X.Y. Le script remplit d'abord les "id" vides (questions et
+propositions) et réécrit le JSON : c'est ce fichier réécrit que tu livres.
 
     python3 controle.py cours.json fichier2.pdf [--version X.Y]
 
 ```python
-import json, re, sys, os
+import json, re, sys, os, secrets
 from pypdf import PdfReader
 a = [x for x in sys.argv[1:] if not x.startswith("--")]
 jf, pf = a[0], a[1]
@@ -525,6 +564,25 @@ if not vf:
     vf = m.group(1) if m else None
 print("Version du fichier 2 :", vf or "INTROUVABLE (demande-la et relance avec --version)")
 d = json.load(open(jf, encoding="utf8"))
+# "id" vides : question → "q-" + 8 caractères aléatoires (unique dans le fichier) ; proposition → lettre suivant la plus haute de la question
+lettre = lambda n: (lettre(n // 26 - 1) if n >= 26 else "") + "abcdefghijklmnopqrstuvwxyz"[n % 26]   # 0 → a, 25 → z, 26 → aa
+def rang(t):
+    r = 0
+    for ch in t: r = r * 26 + ord(ch) - 96
+    return r - 1
+pris, nq, nl = {q.get("id") for c in d.get("chapitres", []) for q in c.get("questions", [])}, 0, 0
+for c in d.get("chapitres", []):
+    for q in c.get("questions", []):
+        if q.get("id") == "":
+            while q["id"] in pris: q["id"] = "q-" + "".join(secrets.choice("abcdefghijklmnopqrstuvwxyz0123456789") for _ in range(8))
+            pris.add(q["id"]); nq += 1
+        P = (q.get("bonnes") or []) + (q.get("mauvaises") or [])
+        k = max([rang(p["id"]) for p in P if isinstance(p.get("id"), str) and re.fullmatch(r"[a-z]+", p["id"])], default=-1) + 1
+        for p in P:
+            if p.get("id") == "": p["id"] = lettre(k); k += 1; nl += 1
+if nq or nl:
+    json.dump(d, open(jf, "w", encoding="utf8"), ensure_ascii=False, indent=2)
+    print("Id attribués :", nq, "questions,", nl, "propositions (JSON réécrit :", jf + ")")
 m = d.get("meta", {})
 print("meta.version :", repr(m.get("version")), "| meta.cours.fichier :", repr((m.get("cours") or {}).get("fichier")))
 if list(m) != ["theme", "section", "titre", "description", "version", "cours"]:
@@ -548,6 +606,7 @@ if os.path.basename(jf) != base + ".json":
     err.append("nom du JSON (" + os.path.basename(jf) + ") ≠ " + base + ".json")
 qs = [q for c in d.get("chapitres", []) for q in c.get("questions", [])]
 ids = [q.get("id") for q in qs]
+if any(not isinstance(x, str) or not x.strip() for x in ids): err.append("id de question absent ou vide")
 if len(ids) != len(set(ids)): err.append("ids de questions en double")
 types, modes = {}, {}
 for q in qs:
@@ -560,6 +619,10 @@ for q in qs:
     ordre = ["id", "type"] + (["nb_bonnes"] if t == "qrp" else []) + ["mode", "source", "question", "cours", "bonnes", "mauvaises"]
     if list(q) != ordre: err.append(str(i) + " : champs absents ou dans le désordre : " + ", ".join(q))
     B, M = q.get("bonnes") or [], q.get("mauvaises") or []
+    pid = [p.get("id") for p in B + M]
+    if any(list(p)[:2] != ["id", "reponse"] for p in B + M): err.append(str(i) + " : proposition sans \"id\" en premier champ (avant \"reponse\")")
+    elif any(not isinstance(x, str) or not re.fullmatch(r"[a-z]+", x) for x in pid): err.append(str(i) + " : id de proposition invalide (lettres minuscules attendues) : " + ", ".join(map(repr, pid)))
+    elif len(pid) != len(set(pid)): err.append(str(i) + " : id de proposition en double dans la question")
     ann = (q.get("source") or {}).get("type") == "annale"
     if mo not in ("revision", "annale"): err.append(str(i) + " : mode absent ou inconnu (" + repr(mo) + ")")
     elif ann and mo != "annale": err.append(str(i) + " : question de source annale en mode " + repr(mo) + " (\"annale\" attendu)")
@@ -583,7 +646,6 @@ for q in qs:
             if tel_quel and nb != n: err.append(str(i) + " : QCM d'annale avec " + str(nb) + " bonnes réponses pour nb_bonnes = " + str(n))
             if not tel_quel and nb < n: err.append(str(i) + " : " + str(nb) + " bonnes réponses, moins que nb_bonnes = " + str(n))
             if not enon.endswith("(" + str(n) + " réponses attendues)"): err.append(str(i) + " : énoncé sans « (" + str(n) + " réponses attendues) » à la fin")
-if any(not str(i).startswith(base + "-") for i in ids): err.append("ids ne commençant pas par " + base + "-")
 print("Questions :", len(ids), "dans", len(d.get("chapitres", [])), "chapitres | par type :", ", ".join(str(k) + " " + str(v) for k, v in sorted(types.items(), key=str)), "| par mode :", ", ".join(str(k) + " " + str(v) for k, v in sorted(modes.items(), key=str)))
 print("\n".join("ERREUR : " + e for e in err) if err else "CONTRÔLE OK")
 sys.exit(1 if err else 0)
@@ -592,6 +654,9 @@ sys.exit(1 if err else 0)
 ## Avant de livrer, vérifie aussi (par script quand c'est possible)
 - La structure est bien { meta, chapitres }, avec theme, section, titre, description,
   version, cours.fichier, des ids uniques et l'ordre des champs indiqué.
+- Pour une mise à jour : compare avec l'ancien JSON, par script, chaque question et
+  chaque proposition dont l'"id" est gardé : leur sens n'a pas changé. Aucun "id"
+  supprimé n'est réutilisé.
 - "meta.version" est une chaîne "MAJEUR.MINEUR" égale à la version du cours
   retravaillé fourni.
 - Chaque question a un "mode" cohérent : "annale" pour toute question de source
@@ -652,6 +717,8 @@ sys.exit(1 if err else 0)
 - Les questions ouvertes converties (année, discipline, numéro, type obtenu, N et
   nombre de bonnes réponses listées pour chaque "qrp"), et les schémas à
   légender non repris.
+- Pour une mise à jour : les propositions et les questions qui ont reçu un nouvel
+  "id" parce que leur sens a changé (ancien et nouvel "id").
 - Pour une mise à jour d'un JSON antérieur à la version 1.10 : les questions
   supprimées (redondantes ou de remplissage).
 - Les points du cours que tu as volontairement évités (étiquettes, écarts signalés).
@@ -716,4 +783,16 @@ Chaque modification de ces instructions ajoute une entrée datée ci-dessous.
   pathologies, structures ou chapitres) ; les fichiers 2 des autres cours ne sont
   plus demandés en entrée. Les vraies annales gardent tous leurs items, y compris
   ceux qui relèvent d'un autre cours (tag "hors_cours"). Ne touche pas la structure
+  du fichier 2.
+- 1.12 (05/12/2026) : chaque proposition porte un "id" (lettre minuscule unique dans
+  la question, premier champ) pour le suivi des réponses par le site. Un "id" de
+  question ou de proposition est gardé si le sens ne change pas, nouveau sinon, jamais
+  réutilisé ; l'ancien JSON est joint pour une mise à jour. Script : contrôle des "id"
+  de propositions. Ne touche pas la structure du fichier 2 ; les JSON existants
+  reçoivent ces "id" lors de leur prochaine mise à jour.
+- 1.13 (05/12/2026) : l'"id" d'une question ne dépend plus du nom de base : tiré au
+  hasard ("q-" + 8 caractères) et jamais modifié, comme dans Anki ; les anciens "id"
+  ("<nom de base>-NNN") sont gardés tels quels. Claude écrit "id": "" pour toute
+  nouvelle question ou proposition, et le script de contrôle les remplit puis réécrit
+  le JSON. Le script ne vérifie plus le préfixe des "id". Ne touche pas la structure
   du fichier 2.
