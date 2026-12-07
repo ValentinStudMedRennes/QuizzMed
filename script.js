@@ -321,6 +321,12 @@ function record(q){   // question du quiz qui vient d’être validée : niveau,
   });
   stats.questions[id]=s;q.lv=[n,s.niveau,early&&q.perfect?s.prochaine:""];saveStats(id,s);
 }
+function know(){   // « Je la connais » : sans y répondre, la question monte d’un niveau (J0 → J3, comme une réussite), même révisée en avance ; puis question suivante
+  const q=quiz[i],id=q.src.id;if(!stats||!id||q.answered||q.known)return;
+  const s=stats.questions[id]||{niveau:0,vue:0,ratee:0,props:{}},n=lvl(q.src);if(n>=TOP)return;
+  s.niveau=Math.max(2,n+1);s.prochaine=inDays(DAYS[s.niveau]);s.derniere=today();   // vue, ratee et props ne bougent pas : pas de réponse donnée
+  stats.questions[id]=s;q.known=[n,s.niveau];saveStats(id,s);next();
+}
 function srsPick(qs,nq){   // tirage : d’abord les questions à faire aujourd’hui par niveau (J1, J0, J3…), puis les plus proches de leur date ; ~20 % réservés à des niveaux plus hauts
   const mix=favor?wshuffle:shuffle,rank=q=>RANK[lvl(q)];
   const due=mix(qs.filter(isDue)).sort((a,b)=>rank(a)-rank(b));
@@ -599,8 +605,8 @@ function renderNav(){
   $("nav").innerHTML="";
   quiz.forEach((q,n)=>{
     const b=document.createElement("button");
-    b.className="sq"+(q.answered?(q.perfect?" ok":" ko"):"")+(q.skipped&&!q.answered?" skip":"")+(n===i?" cur":"");
-    b.textContent=n+1;b.title="Question "+(n+1)+(q.answered?(q.perfect?" : juste":" : fausse"):q.skipped?" : passée":"");b.onclick=()=>go(n);$("nav").append(b);
+    b.className="sq"+(q.answered?(q.perfect?" ok":" ko"):q.known?" known":"")+(q.skipped&&!q.answered&&!q.known?" skip":"")+(n===i?" cur":"");
+    b.textContent=n+1;b.title="Question "+(n+1)+(q.answered?(q.perfect?" : juste":" : fausse"):q.known?" : marquée connue":q.skipped?" : passée":"");b.onclick=()=>go(n);$("nav").append(b);
   });
 }
 function go(n){i=n;show()}
@@ -609,7 +615,7 @@ function show(){
   $("count").textContent="Question "+(i+1)+" / "+quiz.length;
   $("q").textContent=q.question;$("qtags").textContent=q.path;renderSource(q.source);$("fb").textContent="";$("opts").innerHTML="";
   if(q.type==="qrp"){const t=document.createElement("span");t.className="badge qrp";t.textContent="QRP";t.title=q.n+" réponses attendues";$("qsrc").prepend(t);$("qsrc").classList.remove("hidden")}
-  if(stats&&q.src.id){const t=document.createElement("span"),l=q.lv?q.lv[0]:lvl(q.src);t.className="badge lvb l"+l;t.textContent=LEVELS[l];t.title="Niveau de suivi : "+LV_NAMES[l];$("qsrc").append(t);$("qsrc").classList.remove("hidden")}
+  if(stats&&q.src.id){const t=document.createElement("span"),l=q.lv?q.lv[0]:q.known?q.known[0]:lvl(q.src);t.className="badge lvb l"+l;t.textContent=LEVELS[l];t.title="Niveau de suivi : "+LV_NAMES[l];$("qsrc").append(t);$("qsrc").classList.remove("hidden")}
   $("qhint").textContent=q.type==="qroc"?"Écris ta réponse.":q.type==="liste"?"Écris les "+q.n+" réponses, séparées par des virgules, dans n’importe quel ordre.":"Coche toutes les bonnes réponses.";
   const cb=$("seecourse");cb.classList.toggle("hidden",!q.cours);if(q.cours)cb.textContent="Voir dans le cours · p. "+q.cours.page;
   if(q.cours&&!$("course").classList.contains("hidden"))openCourse(q.cours);   // volet déjà ouvert : il suit la question
@@ -626,18 +632,22 @@ function show(){
       else if(!c.checked&&o.ok)l.classList.add("missed");
       if(o.why){const w=document.createElement("div");w.className="why";w.textContent=(o.ok?"✓ Bonne réponse : ":"✗ Mauvaise réponse : ")+o.why;d.append(w)}
     }
-    if(q.type==="qrp"&&!q.answered)c.onchange=()=>qrpLimit(q.n);
+    else if(q.known){c.disabled=true;l.classList.add("locked")}   // marquée connue : plus de réponse possible
+    if(q.type==="qrp"&&!q.answered&&!q.known)c.onchange=()=>qrpLimit(q.n);
     l.append(c,d);$("opts").append(l);
   });
-  if(q.type==="qrp"&&!q.answered)qrpLimit(q.n);
+  if(q.type==="qrp"&&!q.answered&&!q.known)qrpLimit(q.n);
   if(q.answered){
     const nb=q.opts.filter(o=>o.ok).length,f=q.sel.filter(Boolean).length;
     $("fb").style.color=q.perfect?"var(--ok)":"var(--ko)";
     $("fb").textContent=(q.perfect?"✓ Correct !":"✗ Incorrect.")+(written(q.type)?(q.type==="liste"?" "+f+" / "+nb+" trouvée"+(f>1?"s":"")+(q.extra.length?", "+q.extra.length+" en trop":"")+".":"")+(q.acc.some(Boolean)?" ⚠ Attention aux accents.":""):" "+(nb===0?"Il n’y avait aucune bonne réponse.":nb+" bonne(s) réponse(s) attendue(s)."));
     if(q.lv){const d=document.createElement("div");d.className="lvnote";const[a,b,keep]=q.lv;d.textContent=keep?"Révisée en avance : niveau "+LEVELS[a]+" inchangé, retour prévu le "+frDate(keep)+".":"Niveau "+LEVELS[a]+" → "+LEVELS[b]+" : la question revient dans "+DAYS[b]+" jour"+(DAYS[b]>1?"s":"")+".";$("fb").append(d)}
   }
-  $("valid").classList.toggle("hidden",q.answered);
-  $("next").textContent=q.answered?"Suivante →":"Passer →";
+  if(q.known){const[a,b]=q.known;$("fb").style.color="var(--muted)";$("fb").textContent="⏫ Marquée connue : niveau "+LEVELS[a]+" → "+LEVELS[b]+", la question revient dans "+DAYS[b]+" jours."}
+  $("valid").classList.toggle("hidden",q.answered||!!q.known);
+  const kb=$("known"),top=lvl(q.src)>=TOP;kb.classList.toggle("hidden",!stats||!q.src.id||q.answered||!!q.known);kb.disabled=top;
+  kb.title=top?"Déjà au niveau maximal (J30)":"Je la connais bien : monter d’un niveau sans répondre ("+LEVELS[lvl(q.src)]+" → "+LEVELS[Math.max(2,lvl(q.src)+1)]+"), puis question suivante";
+  $("next").textContent=q.answered||q.known?"Suivante →":"Passer →";
   $("prev").disabled=i===0;
   renderNav();
 }
@@ -646,6 +656,7 @@ function showWritten(q){   // qroc / liste : champ de saisie ; après validation
   inp.autocomplete="off";inp.spellcheck=false;inp.setAttribute("autocapitalize","off");inp.setAttribute("autocorrect","off");inp.setAttribute("enterkeyhint","done");
   inp.setAttribute("aria-label",$("qhint").textContent);inp.placeholder=q.type==="liste"?"réponse 1, réponse 2, …":"Ta réponse";
   $("opts").append(inp);
+  if(q.known&&!q.answered){inp.disabled=true;return}
   if(!q.answered){inp.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();validate()}};if(!isNarrow())inp.focus();return}   // Entrée valide
   inp.disabled=true;inp.classList.add(q.perfect?"good":"bad");
   const line=(cls,txt,why,warn)=>{
@@ -674,7 +685,7 @@ function renderSource(s){   // pastille d’origine + références d’annales
   }
 }
 function validate(){
-  const q=quiz[i];if(q.answered)return;
+  const q=quiz[i];if(q.answered||q.known)return;
   if(written(q.type)){   // réponse écrite : juste si toutes les réponses attendues sont trouvées, sans saisie en trop
     q.typed=$("win").value;Object.assign(q,wMatch(wSplit(q.typed,q.type==="liste"),q.opts));
     q.sel=q.hit.map(h=>h>=0);q.perfect=q.sel.every(Boolean)&&!q.extra.length;   // sel : sert au suivi (réponse oubliée = « oubliée »)
@@ -685,7 +696,7 @@ function validate(){
   q.answered=true;record(q);show();
 }
 function nextTarget(){
-  for(let d=1;d<quiz.length;d++){const j=(i+d)%quiz.length;if(!quiz[j].answered)return j}
+  for(let d=1;d<quiz.length;d++){const j=(i+d)%quiz.length;if(!quiz[j].answered&&!quiz[j].known)return j}
   return -1;
 }
 function next(){
@@ -693,23 +704,23 @@ function next(){
   if(!q.answered)q.skipped=true;
   const t=nextTarget();
   if(t>=0)go(t);
-  else if(q.answered)finish();
+  else if(q.answered||q.known)finish();
   else{renderNav();$("fb").style.color="var(--muted)";$("fb").textContent="C’est la dernière question sans réponse : réponds-y, ou clique sur « Terminer »."}
 }
 function finish(){
-  const ok=quiz.filter(q=>q.perfect).length,un=quiz.filter(q=>!q.answered).length;
+  const ok=quiz.filter(q=>q.perfect).length,kn=quiz.filter(q=>q.known).length,un=quiz.filter(q=>!q.answered&&!q.known).length,tot=quiz.length-kn;   // marquées connues : hors score
   closeCourse();$("quiz").classList.add("hidden");$("end").classList.remove("hidden");
-  $("score").textContent="Score : "+ok+" / "+quiz.length+" ("+Math.round(ok/quiz.length*100)+" %)";
-  $("unans").textContent=un?un+" question(s) sans réponse.":"";
+  $("score").textContent=tot?"Score : "+ok+" / "+tot+" ("+Math.round(ok/tot*100)+" %)":"Toutes les questions ont été marquées connues.";
+  $("unans").textContent=[un?un+" question(s) sans réponse.":"",kn?kn+" question(s) marquée(s) connue(s), hors score.":""].filter(Boolean).join(" ");
   const g=new Map();   // résultats par origine (annale / généré…)
-  quiz.forEach(q=>{const x=g.get(q.source.key)||{n:0,ok:0,un:0};x.n++;if(q.perfect)x.ok++;if(!q.answered)x.un++;g.set(q.source.key,x)});
+  quiz.filter(q=>!q.known).forEach(q=>{const x=g.get(q.source.key)||{n:0,ok:0,un:0};x.n++;if(q.perfect)x.ok++;if(!q.answered)x.un++;g.set(q.source.key,x)});
   const bs=$("bysrc");bs.innerHTML="";
   if(g.size>1){
     const h=document.createElement("strong");h.textContent="Par origine";bs.append(h);
     [...g.keys()].sort(srcSort).forEach(k=>{const x=g.get(k),d=document.createElement("div");
       d.textContent=(srcLabels.get(k)||k)+" : "+x.ok+" / "+x.n+" juste(s)"+(x.n-x.un?" ("+Math.round(x.ok/(x.n-x.un)*100)+" % des questions répondues)":"")+(x.un?" · "+x.un+" sans réponse":"");bs.append(d)});
   }
-  const lv=quiz.filter(q=>q.lv),up=lv.filter(q=>q.lv[1]>q.lv[0]).length,down=lv.filter(q=>q.lv[1]<q.lv[0]).length;
+  const lv=quiz.map(q=>q.lv||q.known).filter(Boolean),up=lv.filter(x=>x[1]>x[0]).length,down=lv.filter(x=>x[1]<x[0]).length;   // marquées connues comprises
   if(lv.length){const d=document.createElement("div");d.textContent="Suivi : "+up+" question(s) montée(s) d’un niveau, "+down+" redescendue(s)"+(lv.length-up-down?", "+(lv.length-up-down)+" inchangée(s)":"")+".";bs.append(d)}
   const ko=quiz.map((q,n)=>q.answered&&!q.perfect?"n°"+(n+1)+" "+q.question:null).filter(Boolean);
   $("miss").textContent=ko.length?"À revoir : "+ko.join(" · "):(un?"":"Sans faute, bravo !");
@@ -818,7 +829,7 @@ async function showPage(n,keep){
   }
 }
 
-$("start").onclick=()=>launch(selected());$("valid").onclick=validate;$("next").onclick=next;
+$("start").onclick=()=>launch(selected());$("valid").onclick=validate;$("next").onclick=next;$("known").onclick=know;
 $("prev").onclick=()=>go(i-1);$("finish").onclick=finish;
 $("review").onclick=()=>{$("end").classList.add("hidden");$("quiz").classList.remove("hidden");show()};
 $("again").onclick=start;

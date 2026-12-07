@@ -60,6 +60,7 @@ input[type=number]{width:56px;height:44px;text-align:center;font-size:1.1rem;fon
 .sq.ok{background:var(--okbg);border-color:var(--okbg);color:#fff}
 .sq.ko{background:var(--kobg);border:2px solid var(--ko);color:var(--kofg)}
 .sq.skip{border:2px dashed var(--muted)}
+.sq.known{border:2px solid var(--accent);color:var(--accent)}   /* marquée connue (« Je la connais ») */
 .sq.cur{outline:3px solid var(--accent);outline-offset:1px}
 .legend{font-size:.8rem;color:var(--muted);margin-bottom:8px}
 .qhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:4px 0 8px}

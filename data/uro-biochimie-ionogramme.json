@@ -1,0 +1,3670 @@
+{
+  "meta": {
+    "theme": "Reins et voies urinaires",
+    "section": "Biochimie",
+    "titre": "Électrolytes et ionogramme",
+    "description": "Électrolytes, unités, compartiments hydriques et osmolarité, prescription et interprétation de l'ionogramme sanguin et urinaire.",
+    "version": "6.3",
+    "cours": {
+      "fichier": "uro-biochimie-ionogramme.pdf"
+    }
+  },
+  "chapitres": [
+    {
+      "meta": {
+        "titre": "Les électrolytes"
+      },
+      "questions": [
+        {
+          "id": "q-jykxwyld",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on les composés chimiques qui, dissous dans un solvant comme l'eau, se dissocient en ions de charges électriques opposées ?",
+          "cours": {
+            "page": 1,
+            "surligner": "ont la propriété de se dissocier en ions de charges"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Électrolytes",
+              "synonymes": [
+                "Électrolyte"
+              ],
+              "explication": "Définition du cours (ex : NaCl → Na⁺ + Cl⁻)."
+            }
+          ]
+        },
+        {
+          "id": "q-b1xi0j93",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on le mélange d'un soluté et d'un solvant ?",
+          "cours": {
+            "page": 2,
+            "surligner": "Une solution est un mélange d'un soluté et d'un solvant"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Solution",
+              "explication": "Solution = soluté + solvant ; le plasma est une solution complexe."
+            }
+          ]
+        },
+        {
+          "id": "q-tzx8l60k",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les électrolytes forts et faibles, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 2,
+            "surligner": "Les électrolytes forts se dissocient complètement"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les électrolytes forts se dissocient à 100 % dans l'eau.",
+              "explication": "Vrai : ils sont totalement ionisés."
+            },
+            {
+              "id": "b",
+              "reponse": "La dissolution de 1 mole de chlorure de sodium dans l'eau donne 2 moles d'ions.",
+              "explication": "Vrai : 1 mole de Na⁺ et 1 mole de Cl⁻."
+            },
+            {
+              "id": "c",
+              "reponse": "La dissociation d'un électrolyte fort est limitée par la saturation de la solution.",
+              "explication": "Vrai : exemple oral de la mer Morte, où le sel cristallise."
+            },
+            {
+              "id": "d",
+              "reponse": "La plupart des acides organiques sont des électrolytes faibles.",
+              "explication": "Vrai : acide acétique, acide aspartique…"
+            },
+            {
+              "id": "e",
+              "reponse": "Dans une solution d'électrolyte faible, la même molécule coexiste sous forme dissociée et sous forme non dissociée.",
+              "explication": "Vrai : la dissociation n'est que partielle."
+            },
+            {
+              "id": "f",
+              "reponse": "Plus le coefficient de dissociation α tend vers 1, plus l'électrolyte se comporte comme un électrolyte fort.",
+              "explication": "Vrai : α = 1 correspond à une dissociation complète."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "L'acide chlorhydrique est un électrolyte faible.",
+              "explication": "Faux : c'est un acide fort, totalement dissocié (HCl → H⁺ + Cl⁻)."
+            },
+            {
+              "id": "h",
+              "reponse": "La soude ne se dissocie que partiellement dans l'eau.",
+              "explication": "Faux : c'est une base forte, totalement dissociée."
+            },
+            {
+              "id": "i",
+              "reponse": "L'acide acétique se dissocie complètement dans l'eau.",
+              "explication": "Faux : c'est un acide organique, électrolyte faible."
+            },
+            {
+              "id": "j",
+              "reponse": "Le glucose est un électrolyte fort.",
+              "explication": "Faux : le glucose se dilue sans se dissocier."
+            },
+            {
+              "id": "k",
+              "reponse": "L'urée se dissocie en ions en solution.",
+              "explication": "Faux : comme le glucose, elle se dilue sans se dissocier."
+            },
+            {
+              "id": "l",
+              "reponse": "Le coefficient de dissociation α est couramment utilisé en clinique.",
+              "explication": "Faux : selon l'oral, il dépend du pH et n'est pas utilisé en clinique."
+            },
+            {
+              "id": "m",
+              "reponse": "La fraction de molécules non dissociées d'un électrolyte faible est égale à α.",
+              "explication": "Faux : elle vaut 1 − α ; α est la fraction dissociée."
+            }
+          ]
+        },
+        {
+          "id": "q-gha02x3q",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on le rapport du nombre de molécules dissociées sur le nombre total de molécules du soluté ?",
+          "cours": {
+            "page": 2,
+            "surligner": "est appelé coefficient de dissociation"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Coefficient de dissociation",
+              "synonymes": [
+                "α",
+                "Alpha",
+                "Coefficient alpha"
+              ],
+              "explication": "Noté α ; (1 − α) est la fraction non dissociée."
+            }
+          ]
+        },
+        {
+          "id": "q-6gq2gs72",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la migration des ions et la neutralité électrique, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 2,
+            "surligner": "Il peut y avoir un écart en nombre de particules"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Dans un champ électrique, les cations, chargés positivement, migrent vers la cathode.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Dans un champ électrique, les anions, chargés négativement, migrent vers l'anode.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Les protéines plasmatiques se comportent comme des anions.",
+              "explication": "Vrai : elles portent en majorité de 1 à plusieurs dizaines de charges négatives."
+            },
+            {
+              "id": "d",
+              "reponse": "Après une dissociation, il y a toujours un équilibre des charges.",
+              "explication": "Vrai : il garantit la neutralité électrique du milieu (insistance du cours)."
+            },
+            {
+              "id": "e",
+              "reponse": "Dans un liquide physiologique, le nombre de particules chargées positivement peut différer du nombre de particules chargées négativement.",
+              "explication": "Vrai : un écart en nombre de particules est possible, pas en nombre de charges."
+            },
+            {
+              "id": "f",
+              "reponse": "De part et d'autre d'une membrane, des pompes à ions créent une différence de potentiel.",
+              "explication": "Vrai : c'est la seule exception locale à la neutralité ; chaque compartiment reste globalement neutre."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Dans un champ électrique, les cations migrent vers l'anode.",
+              "explication": "Faux : ils migrent vers la cathode ; ce sont les anions qui vont vers l'anode."
+            },
+            {
+              "id": "h",
+              "reponse": "Les protéines plasmatiques portent en majorité des charges positives.",
+              "explication": "Faux : elles portent en majorité des charges négatives."
+            },
+            {
+              "id": "i",
+              "reponse": "Dans un liquide physiologique, le nombre total de charges positives peut différer du nombre total de charges négatives.",
+              "explication": "Faux : l'écart n'est possible qu'en nombre de particules, jamais en nombre de charges."
+            },
+            {
+              "id": "j",
+              "reponse": "La dissociation du phosphate disodique donne un ion phosphate et un seul ion sodium.",
+              "explication": "Faux : elle donne un ion PO₄H²⁻ et 2 ions Na⁺."
+            },
+            {
+              "id": "k",
+              "reponse": "Le bicarbonate est un cation.",
+              "explication": "Faux : c'est un anion (CO₃H⁻), qui migre vers l'anode."
+            },
+            {
+              "id": "l",
+              "reponse": "Globalement, un compartiment hydrique peut porter une charge nette positive.",
+              "explication": "Faux : chaque compartiment reste globalement neutre."
+            }
+          ]
+        },
+        {
+          "id": "q-il8f5byk",
+          "type": "qrp",
+          "nb_bonnes": 3,
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Parmi les ions suivants, lesquels sont des cations ? (3 réponses attendues)",
+          "cours": {
+            "page": 2,
+            "surligner": "Les cations, chargés positivement, migrent vers la cathode"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le sodium (Na⁺) est un cation.",
+              "explication": "Vrai : cation monochargé."
+            },
+            {
+              "id": "b",
+              "reponse": "Le potassium (K⁺) est un cation.",
+              "explication": "Vrai : cation monochargé."
+            },
+            {
+              "id": "c",
+              "reponse": "Le calcium (Ca²⁺) est un cation.",
+              "explication": "Vrai : cation dichargé."
+            },
+            {
+              "id": "d",
+              "reponse": "Le magnésium (Mg²⁺) est un cation.",
+              "explication": "Vrai : cation dichargé."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "Le chlorure (Cl⁻) est un cation.",
+              "explication": "Faux : c'est un anion, principal anion extracellulaire."
+            },
+            {
+              "id": "f",
+              "reponse": "Le bicarbonate (CO₃H⁻) est un cation.",
+              "explication": "Faux : c'est un anion."
+            },
+            {
+              "id": "g",
+              "reponse": "Le phosphate (PO₄H²⁻) est un cation.",
+              "explication": "Faux : c'est un anion, abondant dans le liquide intracellulaire."
+            },
+            {
+              "id": "h",
+              "reponse": "Le sulfate (SO₄²⁻) est un cation.",
+              "explication": "Faux : c'est un anion."
+            },
+            {
+              "id": "i",
+              "reponse": "Les protéines plasmatiques sont des cations.",
+              "explication": "Faux : elles se comportent comme des anions (charges négatives)."
+            }
+          ]
+        },
+        {
+          "id": "q-k6b25ijr",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Reins et voies urinaires",
+                "discipline": "Biochimie",
+                "annee": "2025-2026",
+                "qcm": 1
+              }
+            ]
+          },
+          "question": "Concernant les électrolytes et l'eau de l'organisme, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 2,
+            "surligner": "Les cations, chargés positivement, migrent vers la cathode"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les tissus mous sont plus riches en eau que les tissus durs.",
+              "annale": true,
+              "explication": "Correction officielle : vrai (70 % dans les tissus mous, moins dans l'os et le cartilage)."
+            },
+            {
+              "id": "b",
+              "reponse": "L'osmole est la pression osmotique exercée par une molécule-gramme de soluté dissoute dans 1 litre d'eau.",
+              "annale": true,
+              "explication": "Correction officielle : vrai, c'est la définition du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "c",
+              "reponse": "Les cations, chargés positivement, migrent vers l'anode.",
+              "annale": true,
+              "explication": "Correction officielle : faux, ils sont attirés par la cathode."
+            },
+            {
+              "id": "d",
+              "reponse": "Le liquide extracellulaire est plus riche en sodium et en potassium que le liquide intracellulaire.",
+              "annale": true,
+              "explication": "Correction officielle : faux, le liquide extracellulaire est riche en sodium et en chlore, le liquide intracellulaire en potassium et en phosphates."
+            },
+            {
+              "id": "e",
+              "reponse": "L'ionogramme permet de mesurer la quantité d'ions des liquides intracellulaire et extracellulaire de l'organisme.",
+              "annale": true,
+              "explication": "Correction officielle : faux, seulement en extracellulaire (accessible), le liquide intracellulaire étant peu accessible."
+            }
+          ]
+        },
+        {
+          "id": "q-5dvntbby",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le chlorure de sodium, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 2,
+            "surligner": "Les électrolytes forts se dissocient complètement"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le chlorure de sodium est un électrolyte fort.",
+              "explication": "Vrai : sel d'acide fort et de base forte, dissocié à 100 %."
+            },
+            {
+              "id": "b",
+              "reponse": "Une mole de chlorure de sodium pèse 58,5 g.",
+              "explication": "Vrai : sodium 23 + chlore 35,5."
+            },
+            {
+              "id": "c",
+              "reponse": "Une solution contenant 58,5 g/l de chlorure de sodium développe une pression osmotique de 2 Osm.",
+              "explication": "Vrai : 1 Osm pour Na⁺ et 1 pour Cl⁻."
+            },
+            {
+              "id": "d",
+              "reponse": "Le chlorure de sodium à 9 pour 1000 est un soluté isotonique au plasma.",
+              "explication": "Vrai : 9 g/l, même pouvoir osmotique que le plasma."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "Une solution contenant 58,5 g/l de chlorure de sodium développe une pression osmotique de 1 Osm.",
+              "explication": "Faux : 2 Osm car il se dissocie ; 1 Osm correspond à 180 g/l de glucose."
+            },
+            {
+              "id": "f",
+              "reponse": "Une solution molaire de chlorure de sodium contient 9 g/l.",
+              "explication": "Faux : elle contient 58,5 g/l ; 9 g/l est la concentration du soluté isotonique."
+            },
+            {
+              "id": "g",
+              "reponse": "La dissociation du chlorure de sodium dans l'eau est partielle.",
+              "explication": "Faux : c'est le cas des électrolytes faibles (acides organiques)."
+            },
+            {
+              "id": "h",
+              "reponse": "Le chlorure de sodium isotonique au plasma est à 5 %.",
+              "explication": "Faux : il est à 9 pour 1000 ; 5 % est la concentration du sérum glucosé isotonique."
+            },
+            {
+              "id": "i",
+              "reponse": "La dissociation du chlorure de sodium rompt la neutralité électrique de la solution.",
+              "explication": "Faux : après dissociation, il y a toujours un équilibre des charges."
+            },
+            {
+              "id": "j",
+              "reponse": "Le sodium et le chlore sont pauvres dans le liquide extracellulaire.",
+              "explication": "Faux : ils sont pauvres dans le liquide intracellulaire ; le liquide extracellulaire en est riche."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Expression des résultats"
+      },
+      "questions": [
+        {
+          "id": "q-rgzklpit",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le système international d'unités en biologie, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 3,
+            "surligner": "Le système international d'unités est le système légal"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le système international d'unités est le système légal en France depuis 1961.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Le système international d'unités est appliqué à la biologie française depuis 1978.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Une mole contient 6,022 × 10²³ unités.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Une solution « 3 M » contient 3 mol/l de soluté.",
+              "explication": "Vrai : M = mol/l."
+            },
+            {
+              "id": "e",
+              "reponse": "Le choix de la mole se justifie car les réactions biochimiques se déroulent entre entités moléculaires de masses différentes.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Le système international d'unités est appliqué à la biologie française depuis 1961.",
+              "explication": "Faux : 1961 est la date du système légal en France ; la biologie l'applique depuis 1978."
+            },
+            {
+              "id": "g",
+              "reponse": "Le système international d'unités est le système légal en France depuis 1978.",
+              "explication": "Faux : depuis 1961 ; 1978 est la date d'application à la biologie."
+            },
+            {
+              "id": "h",
+              "reponse": "Une solution « 3 M » contient 3 g/l de soluté.",
+              "explication": "Faux : 3 mol/l."
+            },
+            {
+              "id": "i",
+              "reponse": "Une solution molaire de chlorure de sodium contient 23 g/l.",
+              "explication": "Faux : 58,5 g/l ; 23 g est la masse du seul sodium."
+            },
+            {
+              "id": "j",
+              "reponse": "Une mole de chlorure de sodium pèse 35,5 g.",
+              "explication": "Faux : 58,5 g ; 35,5 g est la masse du seul chlore."
+            },
+            {
+              "id": "k",
+              "reponse": "Le choix de la mole se justifie car toutes les entités moléculaires ont la même masse.",
+              "explication": "Faux : c'est justement parce qu'elles n'ont pas la même masse."
+            }
+          ]
+        },
+        {
+          "id": "q-hcq7vodw",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'expression des concentrations en g/l, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 3,
+            "surligner": "Les unités pondérales (grammes par litre) sont obsolètes"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les unités pondérales sont aujourd'hui obsolètes, sauf exception.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Les protéines totales s'expriment encore en g/l.",
+              "explication": "Vrai : tout ce qui est protéine s'exprime en g/l."
+            },
+            {
+              "id": "c",
+              "reponse": "Une concentration s'exprime encore en g/l quand la masse moléculaire de la substance n'est pas connue précisément.",
+              "explication": "Vrai : c'est l'exception des protéines."
+            },
+            {
+              "id": "d",
+              "reponse": "Une glycémie de 5,5 mmol/l correspond à environ 1 g/l.",
+              "explication": "Vrai (exemple oral)."
+            },
+            {
+              "id": "e",
+              "reponse": "L'unité en grammes reste utilisée dans l'éducation thérapeutique des patients diabétiques.",
+              "explication": "Vrai (oral) : elle leur est plus parlante."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Les ions s'expriment de préférence en g/l.",
+              "explication": "Faux : tout ce qui est ionique s'exprime en mol/l."
+            },
+            {
+              "id": "g",
+              "reponse": "Une protéine spécifique s'exprime en mmol/l car sa masse moléculaire est connue précisément.",
+              "explication": "Faux : elle s'exprime en g/l (mg/l, µg/l) car sa masse moléculaire n'est pas connue précisément."
+            },
+            {
+              "id": "h",
+              "reponse": "Une glycémie de 5,5 mmol/l correspond à environ 5,5 g/l.",
+              "explication": "Faux : environ 1 g/l."
+            },
+            {
+              "id": "i",
+              "reponse": "La natrémie s'exprime en g/l.",
+              "explication": "Faux : en mmol/l (ou mEq/l)."
+            },
+            {
+              "id": "j",
+              "reponse": "Les unités pondérales sont les unités légales en biologie française depuis 1978.",
+              "explication": "Faux : depuis 1978, la biologie applique le système international (mol/l)."
+            }
+          ]
+        },
+        {
+          "id": "q-h35y1mjm",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les unités de charges électriques, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 3,
+            "surligner": "il faut toujours vérifier l'unité avant d'interpréter"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les unités de charges électriques s'expriment en équivalents ou en milliéquivalents.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Les unités de charges électriques mesurent l'activité chimique d'un électrolyte, fonction de la valence de ses ions.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Pour un ion monovalent comme le sodium, le nombre de milliéquivalents est égal au nombre de millimoles.",
+              "explication": "Vrai : 142 mmol/l = 142 mEq/l."
+            },
+            {
+              "id": "d",
+              "reponse": "Une calcémie normale de 2,50 mmol/l correspond à 5 mEq/l.",
+              "explication": "Vrai : ion bivalent, mmol × 2."
+            },
+            {
+              "id": "e",
+              "reponse": "Selon les laboratoires, un même résultat peut être rendu en mmol/l ou en mEq/l.",
+              "explication": "Vrai (oral) : Rennes en mmol/l, Nantes en mEq/l ; toujours vérifier l'unité."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Une natrémie de 142 mmol/l correspond à 284 mEq/l.",
+              "explication": "Faux : le sodium est monovalent, 142 mmol/l = 142 mEq/l."
+            },
+            {
+              "id": "g",
+              "reponse": "Une calcémie normale de 2,50 mmol/l correspond à 1,25 mEq/l.",
+              "explication": "Faux : on multiplie par 2 pour un ion bivalent, soit 5 mEq/l."
+            },
+            {
+              "id": "h",
+              "reponse": "Pour un ion bivalent, le nombre de milliéquivalents est égal au nombre de millimoles.",
+              "explication": "Faux : il est égal au nombre de millimoles × 2."
+            },
+            {
+              "id": "i",
+              "reponse": "L'activité en milliéquivalents ne dépend pas de la valence de l'ion.",
+              "explication": "Faux : elle en est fonction."
+            },
+            {
+              "id": "j",
+              "reponse": "Une valeur qui paraît élevée peut être interprétée sans vérifier l'unité.",
+              "explication": "Faux : elle peut simplement être exprimée dans l'autre unité."
+            },
+            {
+              "id": "k",
+              "reponse": "Le calcium (Ca²⁺) est un ion monovalent.",
+              "explication": "Faux : il est bivalent ; le sodium est monovalent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Les compartiments hydriques de l'organisme"
+      },
+      "questions": [
+        {
+          "id": "q-gf5vi59k",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'eau totale de l'organisme, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 4,
+            "surligner": "L'eau totale représente 60 % du poids corporel"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'eau totale représente en moyenne 60 % du poids corporel.",
+              "explication": "Vrai (de 50 à 70 %)."
+            },
+            {
+              "id": "b",
+              "reponse": "L'eau totale est plus abondante chez l'homme (60 %) que chez la femme (50 %).",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "L'eau totale représente environ 75 % du poids corporel chez le nourrisson.",
+              "explication": "Vrai ; moins de 50 % chez le vieillard."
+            },
+            {
+              "id": "d",
+              "reponse": "Le muscle est plus riche en eau que le tissu adipeux.",
+              "explication": "Vrai : 75 % contre 10 %."
+            },
+            {
+              "id": "e",
+              "reponse": "En pathologie, une variation rapide du poids corporel doit faire suspecter une rétention ou une perte d'eau.",
+              "explication": "Vrai (insistance) : on ne stocke ni ne perd des kilogrammes de graisse en un jour ; il faut peser les patients."
+            },
+            {
+              "id": "f",
+              "reponse": "Les troubles de la soif exposent les personnes âgées à la déshydratation.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "L'eau totale représente en moyenne 40 % du poids corporel.",
+              "explication": "Faux : 60 % ; 40 à 50 % correspond au seul liquide intracellulaire."
+            },
+            {
+              "id": "h",
+              "reponse": "Le tissu adipeux contient environ 75 % d'eau.",
+              "explication": "Faux : 10 % ; c'est le muscle qui en contient 75 %."
+            },
+            {
+              "id": "i",
+              "reponse": "L'eau totale d'un sujet obèse est plus élevée que celle d'un athlète.",
+              "explication": "Faux : obèse 40 %, athlète 72 %."
+            },
+            {
+              "id": "j",
+              "reponse": "L'eau totale augmente avec l'âge et dépasse 60 % chez le vieillard.",
+              "explication": "Faux : elle passe de 75 % chez le nourrisson à moins de 50 % chez le vieillard."
+            },
+            {
+              "id": "k",
+              "reponse": "Les tissus durs (os, cartilage) sont plus riches en eau que les tissus mous.",
+              "explication": "Faux : les tissus mous sont les plus riches (70 %)."
+            },
+            {
+              "id": "l",
+              "reponse": "Une variation de poids de plusieurs kilogrammes en une journée traduit en général une variation de la masse grasse.",
+              "explication": "Faux : elle traduit une variation d'eau (1 à 3 litres possibles en un jour)."
+            }
+          ]
+        },
+        {
+          "id": "q-tye7kmyf",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le secteur extracellulaire, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 4,
+            "surligner": "Le liquide extracellulaire représente 20 % du poids corporel"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le liquide extracellulaire représente 20 % du poids corporel.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Le liquide extracellulaire constitue le « milieu intérieur ».",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Le liquide extracellulaire est riche en sodium et en chlore.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "L'eau plasmatique représente environ 5 % du poids corporel.",
+              "explication": "Vrai : environ 3,5 l pour 70 kg."
+            },
+            {
+              "id": "e",
+              "reponse": "Les liquides interstitiels et la lymphe représentent environ 15 % du poids corporel.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "Le liquide interstitiel a la composition d'un ultrafiltrat de plasma, pauvre en protéines.",
+              "explication": "Vrai : les protéines plasmatiques ne traversent pas la paroi capillaire."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Le liquide extracellulaire est riche en potassium et en phosphates.",
+              "explication": "Faux : c'est le liquide intracellulaire qui en est riche."
+            },
+            {
+              "id": "h",
+              "reponse": "Le liquide extracellulaire représente 40 à 50 % du poids corporel.",
+              "explication": "Faux : 20 % ; 40 à 50 % correspond au liquide intracellulaire."
+            },
+            {
+              "id": "i",
+              "reponse": "L'eau plasmatique représente environ 15 % du poids corporel.",
+              "explication": "Faux : 5 % ; 15 % correspond aux liquides interstitiels et à la lymphe."
+            },
+            {
+              "id": "j",
+              "reponse": "L'eau plasmatique d'un adulte de 70 kg représente 5 à 6 litres.",
+              "explication": "Faux : environ 3,5 l ; 5 à 6 l est le volume sanguin total."
+            },
+            {
+              "id": "k",
+              "reponse": "Le liquide interstitiel est plus riche en protéines que le plasma.",
+              "explication": "Faux : c'est le plasma qui est riche en protéines."
+            },
+            {
+              "id": "l",
+              "reponse": "Les protéines plasmatiques traversent librement la paroi capillaire.",
+              "explication": "Faux : seuls les ions, l'eau et les petites molécules la traversent."
+            }
+          ]
+        },
+        {
+          "id": "q-c51osulj",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le secteur intracellulaire, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 4,
+            "surligner": "c'est l'image en miroir du secteur extracellulaire"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le liquide intracellulaire représente 40 à 50 % du poids corporel.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Le liquide intracellulaire est riche en potassium et en phosphates.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Le liquide intracellulaire est pauvre en sodium et en chlore.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La composition du liquide intracellulaire est l'image en miroir de celle du secteur extracellulaire.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Le gradient ionique de part et d'autre des membranes cellulaires est entretenu activement par des pompes.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "La rupture d'une cellule libère son potassium et fait augmenter la kaliémie.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Le liquide intracellulaire représente 20 % du poids corporel.",
+              "explication": "Faux : 40 à 50 % ; 20 % correspond au liquide extracellulaire."
+            },
+            {
+              "id": "h",
+              "reponse": "La composition du liquide intracellulaire est identique d'un tissu à l'autre.",
+              "explication": "Faux : elle est assez variable d'un tissu à l'autre."
+            },
+            {
+              "id": "i",
+              "reponse": "Le liquide intracellulaire est riche en sodium et en chlore.",
+              "explication": "Faux : c'est le liquide extracellulaire qui en est riche."
+            },
+            {
+              "id": "j",
+              "reponse": "Le gradient ionique transmembranaire s'entretient par simple diffusion passive.",
+              "explication": "Faux : il est entretenu activement par des pompes."
+            },
+            {
+              "id": "k",
+              "reponse": "La rupture d'une cellule fait baisser la kaliémie.",
+              "explication": "Faux : elle libère du potassium et fait augmenter la kaliémie."
+            },
+            {
+              "id": "l",
+              "reponse": "La somme des secteurs intracellulaire et extracellulaire atteint exactement 100 % du poids corporel.",
+              "explication": "Faux : certaines zones sont inertes (dépôts cristallins de l'os)."
+            }
+          ]
+        },
+        {
+          "id": "q-ctsvhe22",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les mouvements d'eau entre secteurs intracellulaire et extracellulaire, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 5,
+            "surligner": "elles sont plus perméables à l'eau qu'aux solutés"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les membranes plasmiques sont plus perméables à l'eau qu'aux solutés.",
+              "explication": "Vrai : elles se comportent en partie comme des membranes semi-perméables."
+            },
+            {
+              "id": "b",
+              "reponse": "L'eau libre va du milieu hypotonique vers le milieu hypertonique.",
+              "explication": "Vrai : du moins concentré vers le plus concentré."
+            },
+            {
+              "id": "c",
+              "reponse": "La pression osmotique est proportionnelle au nombre de particules en solution.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Lors d'une déshydratation extracellulaire, l'eau intracellulaire sort vers le secteur extracellulaire.",
+              "explication": "Vrai : la cellule se concentre."
+            },
+            {
+              "id": "e",
+              "reponse": "La concentration des neurones lors d'une déshydratation cellulaire peut entraîner des troubles de conscience.",
+              "explication": "Vrai : elle est très toxique pour eux."
+            },
+            {
+              "id": "f",
+              "reponse": "Dans l'expérience de l'osmose, la différence de hauteur à l'équilibre correspond à la pression hydrostatique de la colonne de liquide.",
+              "explication": "Vrai : elle équilibre la pression osmotique."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Dans l'expérience de l'osmose, la différence de hauteur à l'équilibre correspond à la pression atmosphérique.",
+              "explication": "Faux : erreur corrigée des notes ; c'est la pression hydrostatique, la pression atmosphérique s'exerçant également sur les deux compartiments."
+            },
+            {
+              "id": "h",
+              "reponse": "L'eau libre va du milieu le plus concentré vers le milieu le moins concentré.",
+              "explication": "Faux : c'est l'inverse."
+            },
+            {
+              "id": "i",
+              "reponse": "Les membranes plasmiques sont plus perméables aux solutés qu'à l'eau.",
+              "explication": "Faux : elles sont plus perméables à l'eau."
+            },
+            {
+              "id": "j",
+              "reponse": "La pression osmotique dépend de la masse des particules en solution plutôt que de leur nombre.",
+              "explication": "Faux : elle est proportionnelle au nombre de particules."
+            },
+            {
+              "id": "k",
+              "reponse": "Lors d'une déshydratation extracellulaire, l'eau entre dans les cellules.",
+              "explication": "Faux : l'eau sort des cellules vers le secteur extracellulaire."
+            },
+            {
+              "id": "l",
+              "reponse": "Les mouvements d'eau entre compartiments sont indépendants des mouvements des électrolytes.",
+              "explication": "Faux : ils y sont principalement liés."
+            }
+          ]
+        },
+        {
+          "id": "q-oqed0rjt",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on la pression qu'il faut appliquer pour arrêter les mouvements d'eau dus à la différence de concentration entre 2 compartiments ?",
+          "cours": {
+            "page": 5,
+            "surligner": "Le pouvoir osmotique est défini comme la pression"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Pouvoir osmotique",
+              "synonymes": [
+                "Pression osmotique"
+              ],
+              "explication": "Définition du cours ; il traduit la capacité des solutés à attirer l'eau libre."
+            }
+          ]
+        },
+        {
+          "id": "q-y6ojlcqx",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on la pression osmotique exercée par une molécule-gramme de soluté dissoute dans 1 litre d'eau ?",
+          "cours": {
+            "page": 5,
+            "surligner": "Une osmole est la pression osmotique exercée par"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Osmole",
+              "synonymes": [
+                "Osm",
+                "Osmoles"
+              ],
+              "explication": "Unité notée Osm (sous-multiple : mOsm)."
+            }
+          ]
+        },
+        {
+          "id": "q-nbb7jpyp",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le pouvoir osmotique d'une solution, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 6,
+            "surligner": "il faut tenir compte de la dissociation"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une solution contenant 180 g de glucose par litre d'eau développe une pression osmotique de 1 Osm.",
+              "explication": "Vrai : le glucose (180 g/mol) ne se dissocie pas."
+            },
+            {
+              "id": "b",
+              "reponse": "Une solution contenant 58,5 g de chlorure de sodium par litre d'eau développe une pression osmotique de 2 Osm.",
+              "explication": "Vrai : 1 Osm pour Na⁺ et 1 pour Cl⁻."
+            },
+            {
+              "id": "c",
+              "reponse": "Un sel, un acide ou une base forte développe une osmolarité supérieure au nombre de moles introduites.",
+              "explication": "Vrai : du fait de la dissociation."
+            },
+            {
+              "id": "d",
+              "reponse": "Ignorer la dissociation lors de la préparation d'un soluté expose à préparer une solution hypertonique.",
+              "explication": "Vrai (oral) : elle attirera l'eau des cellules."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "Une solution contenant 180 g de glucose par litre d'eau développe une pression osmotique de 2 Osm.",
+              "explication": "Faux : 1 Osm, le glucose ne se dissocie pas."
+            },
+            {
+              "id": "f",
+              "reponse": "Une solution contenant 58,5 g de chlorure de sodium par litre d'eau développe une pression osmotique de 1 Osm.",
+              "explication": "Faux : 2 Osm, car le chlorure de sodium se dissocie en 2 ions."
+            },
+            {
+              "id": "g",
+              "reponse": "Une solution hypertonique fait entrer l'eau dans les cellules.",
+              "explication": "Faux : elle attire l'eau des cellules."
+            },
+            {
+              "id": "h",
+              "reponse": "Le glucose se dissocie en 2 particules en solution.",
+              "explication": "Faux : il se dilue sans se dissocier."
+            },
+            {
+              "id": "i",
+              "reponse": "Une base forte développe une osmolarité égale au nombre de moles introduites.",
+              "explication": "Faux : elle se dissocie (NaOH → Na⁺ + OH⁻), son osmolarité est supérieure."
+            }
+          ]
+        },
+        {
+          "id": "q-0phl2d82",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Quel terme désigne le nombre d'osmoles contenues dans 1 litre de solution ?",
+          "cours": {
+            "page": 6,
+            "surligner": "L'osmolarité dépend du nombre d'osmoles contenues dans"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Osmolarité",
+              "explication": "Environ 300 mOsm dans le plasma ; à ne pas confondre avec l'osmolalité (par kg de solvant)."
+            }
+          ]
+        },
+        {
+          "id": "q-20zhnosg",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Quel terme désigne le nombre d'osmoles contenues dans 1 kg de solvant ?",
+          "cours": {
+            "page": 6,
+            "surligner": "L'osmolalité correspond au nombre d'osmoles contenues dans"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Osmolalité",
+              "explication": "On se réfère au litre d'eau pure ; à ne pas confondre avec l'osmolarité (par litre de solution)."
+            }
+          ]
+        },
+        {
+          "id": "q-cakbk302",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'osmolarité et l'osmolalité du plasma, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 6,
+            "surligner": "L'osmolalité du plasma est donc supérieure à son osmolarité"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'osmolarité plasmatique est d'environ 300 mOsm/l.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Le plasma contient environ 93 % d'eau.",
+              "explication": "Vrai : le reste est surtout occupé par les protéines et les lipides."
+            },
+            {
+              "id": "c",
+              "reponse": "L'osmolalité du plasma est supérieure à son osmolarité d'un facteur 100/93.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "En cas d'hyperlipidémie, l'écart entre osmolalité et osmolarité plasmatiques augmente.",
+              "explication": "Vrai : la part d'eau est plus faible."
+            },
+            {
+              "id": "e",
+              "reponse": "En cas de myélome avec hyperprotidémie, la part d'eau du plasma diminue.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'osmolarité plasmatique est d'environ 300 Osm/l.",
+              "explication": "Faux : 300 mOsm/l (erreur d'unité)."
+            },
+            {
+              "id": "g",
+              "reponse": "L'osmolalité se rapporte à 1 litre de solution.",
+              "explication": "Faux : elle se rapporte à 1 kg de solvant ; c'est l'osmolarité qui se rapporte au litre de solution."
+            },
+            {
+              "id": "h",
+              "reponse": "L'osmolalité du plasma est inférieure à son osmolarité.",
+              "explication": "Faux : elle est supérieure, d'un facteur 100/93."
+            },
+            {
+              "id": "i",
+              "reponse": "Le plasma est constitué d'eau à 100 %.",
+              "explication": "Faux : environ 93 %."
+            },
+            {
+              "id": "j",
+              "reponse": "En cas d'hyperlipidémie, l'écart entre osmolalité et osmolarité plasmatiques diminue.",
+              "explication": "Faux : il augmente."
+            },
+            {
+              "id": "k",
+              "reponse": "Le volume non aqueux du plasma est surtout occupé par le glucose et l'urée.",
+              "explication": "Faux : il est surtout occupé par les protéines et les lipides."
+            }
+          ]
+        },
+        {
+          "id": "q-n8lqp22k",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on l'abaissement du point de congélation d'une solution, mesuré pour déterminer son pouvoir osmotique ?",
+          "cours": {
+            "page": 6,
+            "surligner": "mesure de l'abaissement du point de congélation de la solution"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Delta cryoscopique",
+              "synonymes": [
+                "Abaissement cryoscopique"
+              ],
+              "explication": "Le point de congélation s'abaisse quand l'osmolarité croît."
+            }
+          ]
+        },
+        {
+          "id": "q-5kt85tm6",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la mesure du pouvoir osmotique, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 6,
+            "surligner": "Méthode directe par osmométrie (méthode de référence)"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'osmométrie est la méthode de référence de mesure du pouvoir osmotique.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Le point de congélation d'une solution s'abaisse quand son osmolarité augmente.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Le point de congélation d'une solution contenant 1 Osm/kg d'eau est de −1,86 °C.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Le point de congélation du plasma normal est d'environ −0,56 °C.",
+              "explication": "Vrai : 0,56 / 1,86 = 0,300 Osm, soit 300 mOsm."
+            },
+            {
+              "id": "e",
+              "reponse": "Le sérum glucosé à 5 % est isotonique au plasma.",
+              "explication": "Vrai (oral) : 50 g/l."
+            },
+            {
+              "id": "f",
+              "reponse": "L'osmolarité plasmatique peut être estimée par un calcul à partir des principaux solutés du plasma.",
+              "explication": "Vrai : c'est la méthode indirecte."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La mesure de la force à appliquer à l'aide d'un piston est utilisée en routine.",
+              "explication": "Faux : elle n'est pas applicable en routine."
+            },
+            {
+              "id": "h",
+              "reponse": "Le point de congélation d'une solution s'élève quand son osmolarité augmente.",
+              "explication": "Faux : il s'abaisse."
+            },
+            {
+              "id": "i",
+              "reponse": "Le point de congélation du plasma normal est d'environ −1,86 °C.",
+              "explication": "Faux : −0,56 °C ; −1,86 °C correspond à 1 Osm/kg d'eau."
+            },
+            {
+              "id": "j",
+              "reponse": "Le calcul approché est la méthode de référence de mesure du pouvoir osmotique.",
+              "explication": "Faux : c'est la méthode indirecte ; la référence est l'osmométrie."
+            },
+            {
+              "id": "k",
+              "reponse": "Le sérum glucosé isotonique contient 9 g/l de glucose.",
+              "explication": "Faux : 50 g/l ; 9 g/l est la concentration du chlorure de sodium isotonique."
+            },
+            {
+              "id": "l",
+              "reponse": "Le chlorure de sodium isotonique est à 5 %.",
+              "explication": "Faux : il est à 9 pour 1000 ; 5 % est le sérum glucosé."
+            }
+          ]
+        },
+        {
+          "id": "q-dc33z4i9",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le calcul approché de l'osmolarité plasmatique, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 6,
+            "surligner": "Méthode indirecte : calcul approché à partir des concentrations"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'osmolarité calculée vaut 2 × (Na⁺ + K⁺) + 10 si l'urée et le glucose plasmatiques sont normaux.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Le terme « + 10 » de l'osmolarité calculée correspond à l'urée et au glucose, à 5 mmol/l chacun.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Le facteur 2 de l'osmolarité calculée s'explique par la neutralité électrique du plasma.",
+              "explication": "Vrai (oral) : il y a autant de charges négatives que positives."
+            },
+            {
+              "id": "d",
+              "reponse": "En pathologie, on ajoute 1 mOsm par mmol/l supplémentaire de glucose ou d'urée.",
+              "explication": "Vrai : diabète, insuffisance rénale."
+            },
+            {
+              "id": "e",
+              "reponse": "Un écart entre osmolarité mesurée et calculée doit faire rechercher une molécule osmotiquement active non dosée.",
+              "explication": "Vrai : idée retenue du cours oral."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'osmolarité calculée vaut 2 × (Na⁺ + Cl⁻) + 10.",
+              "explication": "Faux : 2 × (Na⁺ + K⁺) + 10 ; le facteur 2 tient déjà compte des anions."
+            },
+            {
+              "id": "g",
+              "reponse": "Le facteur 2 de l'osmolarité calculée s'explique par le fait que le sodium est un ion bivalent.",
+              "explication": "Faux : le sodium est monovalent ; le facteur 2 vient de la neutralité électrique."
+            },
+            {
+              "id": "h",
+              "reponse": "Le terme « + 10 » de l'osmolarité calculée correspond aux protéines plasmatiques.",
+              "explication": "Faux : il correspond à l'urée et au glucose ; les protéines apportent à peine 1 mOsm."
+            },
+            {
+              "id": "i",
+              "reponse": "En pathologie, on ajoute 2 mOsm par mmol/l supplémentaire de glucose ou d'urée.",
+              "explication": "Faux : 1 mOsm, car ils ne se dissocient pas."
+            },
+            {
+              "id": "j",
+              "reponse": "L'osmolarité calculée du plasma normal est d'environ 150 mOsm/l.",
+              "explication": "Faux : environ 300 à 310 mOsm."
+            },
+            {
+              "id": "k",
+              "reponse": "L'urée et le glucose comptent double dans le calcul car ils se dissocient en solution.",
+              "explication": "Faux : ils ne se dissocient pas et comptent 1 mOsm par mmol/l."
+            }
+          ]
+        },
+        {
+          "id": "q-9izn2pdx",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on le pouvoir osmotique exercé par les protéines dans les capillaires, qui rend compte des flux d'eau entre liquide interstitiel et plasma ?",
+          "cours": {
+            "page": 7,
+            "surligner": "c'est la pression oncotique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Pression oncotique",
+              "synonymes": [
+                "Pouvoir oncotique"
+              ],
+              "explication": "Pouvoir osmotique faible mais qui règle les échanges plasma-interstitium."
+            }
+          ]
+        },
+        {
+          "id": "q-aybk6vbj",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la pression oncotique des protéines plasmatiques, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 7,
+            "surligner": "La pression oncotique totale développée par les protéines plasmatiques"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La membrane des capillaires est beaucoup moins perméable aux protéines qu'aux électrolytes.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "La contribution des protéines à la pression osmotique totale du plasma est d'à peine 1 mOsm.",
+              "explication": "Vrai : elle est quantitativement négligeable."
+            },
+            {
+              "id": "c",
+              "reponse": "Les protéines plasmatiques ont une forte concentration pondérale mais une faible concentration molaire.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La pression oncotique s'exprime par le rapport de la concentration en protéines sur leur masse moléculaire.",
+              "explication": "Vrai : Ponc = C / M."
+            },
+            {
+              "id": "e",
+              "reponse": "L'albumine assure environ 80 % de la pression oncotique des protéines plasmatiques.",
+              "explication": "Vrai : 0,60 sur 0,75 mOsm/l."
+            },
+            {
+              "id": "f",
+              "reponse": "Une insuffisance hépatique fait baisser la pression oncotique.",
+              "explication": "Vrai : l'albumine est produite par le foie ; œdèmes et ascite."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "L'albumine assure environ 60 % de la pression oncotique des protéines plasmatiques.",
+              "explication": "Faux : erreur corrigée des notes ; 80 % (0,60 mOsm/l sur 0,75)."
+            },
+            {
+              "id": "h",
+              "reponse": "Les globulines développent une pression oncotique d'environ 0,4 mOsm/l.",
+              "explication": "Faux : erreur corrigée des notes ; 0,15 mOsm/l."
+            },
+            {
+              "id": "i",
+              "reponse": "Les protéines contribuent pour moitié à la pression osmotique totale du plasma.",
+              "explication": "Faux : à peine 1 mOsm sur 300."
+            },
+            {
+              "id": "j",
+              "reponse": "Les protéines plasmatiques ont une forte concentration molaire mais une faible concentration pondérale.",
+              "explication": "Faux : c'est l'inverse."
+            },
+            {
+              "id": "k",
+              "reponse": "À concentration égale, la pression oncotique d'une protéine augmente avec sa masse moléculaire.",
+              "explication": "Faux : Ponc = C / M, elle diminue quand M augmente."
+            },
+            {
+              "id": "l",
+              "reponse": "L'albumine est produite par le rein.",
+              "explication": "Faux : elle est produite par le foie."
+            },
+            {
+              "id": "m",
+              "reponse": "Le sodium développe à peine 1 mOsm de la pression osmotique plasmatique.",
+              "explication": "Faux : il en développe 140 mOsm ; c'est la part des protéines qui est d'à peine 1 mOsm."
+            }
+          ]
+        },
+        {
+          "id": "q-fm2faqd5",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les échanges d'eau dans le capillaire sanguin (schéma de Starling), quelles propositions sont exactes ?",
+          "cours": {
+            "page": 8,
+            "surligner": "il y a extravasation d'eau, qui entraîne des gaz dissous"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les échanges entre plasma et secteur interstitiel dépendent du rapport entre pression hydrostatique et pression oncotique.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "La pression hydrostatique capillaire est transmise par le cœur.",
+              "explication": "Vrai : force de propulsion du sang."
+            },
+            {
+              "id": "c",
+              "reponse": "Au pôle artériel du capillaire, la pression hydrostatique est supérieure à la pression oncotique.",
+              "explication": "Vrai : 30 contre 18 mm Hg."
+            },
+            {
+              "id": "d",
+              "reponse": "Au pôle artériel du capillaire, l'eau sort vers le secteur interstitiel en entraînant l'O₂ et des sels minéraux.",
+              "explication": "Vrai : extravasation."
+            },
+            {
+              "id": "e",
+              "reponse": "Au pôle veineux du capillaire, l'eau est rappelée dans le capillaire avec le CO₂ et des déchets métaboliques.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "La pression hydrostatique capillaire diminue du pôle artériel au pôle veineux.",
+              "explication": "Vrai : 30 puis 10 mm Hg."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Au pôle veineux du capillaire, la pression hydrostatique est supérieure à la pression oncotique.",
+              "explication": "Faux : c'est le cas du pôle artériel ; au pôle veineux, PH < PO."
+            },
+            {
+              "id": "h",
+              "reponse": "La pression oncotique est nettement plus élevée au pôle artériel qu'au pôle veineux du capillaire.",
+              "explication": "Faux : elle est la même sur toute la longueur (18 mm Hg)."
+            },
+            {
+              "id": "i",
+              "reponse": "Au pôle artériel du capillaire, l'eau est rappelée dans le capillaire.",
+              "explication": "Faux : c'est au pôle veineux ; au pôle artériel l'eau sort."
+            },
+            {
+              "id": "j",
+              "reponse": "Au pôle veineux du capillaire, l'eau sort vers le secteur interstitiel en entraînant l'O₂.",
+              "explication": "Faux : c'est le pôle artériel."
+            },
+            {
+              "id": "k",
+              "reponse": "La pression hydrostatique capillaire est créée par les protéines plasmatiques.",
+              "explication": "Faux : les protéines créent la pression oncotique ; la pression hydrostatique vient du cœur."
+            },
+            {
+              "id": "l",
+              "reponse": "La pression hydrostatique capillaire est plus élevée au pôle veineux qu'au pôle artériel.",
+              "explication": "Faux : 10 mm Hg au pôle veineux contre 30 au pôle artériel."
+            }
+          ]
+        },
+        {
+          "id": "q-91096fat",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la formation des œdèmes périphériques, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 8,
+            "surligner": "des œdèmes périphériques (hyperhydratation du secteur interstitiel) se"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les œdèmes périphériques correspondent à une hyperhydratation du secteur interstitiel.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Une déplétion protéique du plasma peut provoquer des œdèmes périphériques.",
+              "explication": "Vrai : œdèmes de carence (insistance du cours)."
+            },
+            {
+              "id": "c",
+              "reponse": "Le syndrome néphrotique peut provoquer des œdèmes par perte de protéines.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Chez le grand brûlé, la perte de protéines favorise les œdèmes.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Dans l'insuffisance cardiaque, la stase augmente la pression côté veineux et empêche le rappel de l'eau dans le capillaire.",
+              "explication": "Vrai : la pression oncotique ne suffit plus."
+            },
+            {
+              "id": "f",
+              "reponse": "Un défaut de production d'albumine par le foie peut provoquer des œdèmes.",
+              "explication": "Vrai : baisse de la pression oncotique."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Les œdèmes périphériques correspondent à une hyperhydratation du secteur intracellulaire.",
+              "explication": "Faux : du secteur interstitiel."
+            },
+            {
+              "id": "h",
+              "reponse": "Une augmentation de la pression oncotique plasmatique favorise les œdèmes.",
+              "explication": "Faux : c'est sa baisse (déplétion protéique) qui les favorise."
+            },
+            {
+              "id": "i",
+              "reponse": "Dans l'insuffisance cardiaque, la pression baisse côté veineux du capillaire.",
+              "explication": "Faux : elle augmente par stase."
+            },
+            {
+              "id": "j",
+              "reponse": "Une hyperprotidémie favorise les œdèmes de carence.",
+              "explication": "Faux : ce sont les déplétions protéiques qui les provoquent."
+            },
+            {
+              "id": "k",
+              "reponse": "Dans la cirrhose, l'ascite résulte d'un excès de pression oncotique dans le péritoine.",
+              "explication": "Faux : le foie fibrosé crée une contre-pression sur le retour veineux digestif."
+            },
+            {
+              "id": "l",
+              "reponse": "Le syndrome néphrotique provoque des œdèmes par excès de production d'albumine.",
+              "explication": "Faux : par perte de protéines."
+            }
+          ]
+        },
+        {
+          "id": "q-jb14aw1j",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la composition en électrolytes des secteurs hydriques, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 9,
+            "surligner": "la seule grande différence est la concentration en protéines"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le plasma et le liquide interstitiel ont des compositions électrolytiques voisines.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "La principale différence entre plasma et liquide interstitiel est la concentration en protéines.",
+              "explication": "Vrai (insistance) : elle est à l'origine de la pression oncotique."
+            },
+            {
+              "id": "c",
+              "reponse": "La natrémie plasmatique est d'environ 142 mmol/l.",
+              "explication": "Vrai : valeur à connaître par cœur."
+            },
+            {
+              "id": "d",
+              "reponse": "La chlorémie plasmatique est d'environ 103 mmol/l.",
+              "explication": "Vrai : valeur à connaître par cœur."
+            },
+            {
+              "id": "e",
+              "reponse": "Les bicarbonates plasmatiques sont d'environ 27 mmol/l.",
+              "explication": "Vrai : valeur à connaître par cœur."
+            },
+            {
+              "id": "f",
+              "reponse": "La concentration totale en électrolytes est plus élevée dans le liquide intracellulaire que dans le plasma.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "g",
+              "reponse": "Dans chaque secteur hydrique, le total des cations est égal au total des anions, exprimés en mEq/l.",
+              "explication": "Vrai : neutralité électrique."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Le plasma et le liquide intracellulaire ont des compositions électrolytiques voisines.",
+              "explication": "Faux : c'est le plasma et le liquide interstitiel ; le liquide intracellulaire est en image miroir."
+            },
+            {
+              "id": "i",
+              "reponse": "La natrémie plasmatique est d'environ 10 mmol/l.",
+              "explication": "Faux : 142 mmol/l ; environ 10 est la concentration intracellulaire du sodium."
+            },
+            {
+              "id": "j",
+              "reponse": "La chlorémie plasmatique est d'environ 27 mmol/l.",
+              "explication": "Faux : 103 mmol/l ; environ 27 est la valeur des bicarbonates."
+            },
+            {
+              "id": "k",
+              "reponse": "Les phosphates sont le principal anion du plasma.",
+              "explication": "Faux : c'est le chlore ; les phosphates prédominent dans le liquide intracellulaire."
+            },
+            {
+              "id": "l",
+              "reponse": "Le magnésium est plus concentré dans le plasma que dans le liquide intracellulaire.",
+              "explication": "Faux : il est beaucoup plus concentré dans le liquide intracellulaire."
+            },
+            {
+              "id": "m",
+              "reponse": "Les protéines plasmatiques s'expriment en mmol/l.",
+              "explication": "Faux : elles s'expriment en g/l."
+            },
+            {
+              "id": "n",
+              "reponse": "La concentration totale en électrolytes est plus faible dans le liquide intracellulaire que dans le plasma.",
+              "explication": "Faux : elle est plus élevée."
+            }
+          ]
+        },
+        {
+          "id": "q-anna2rr9",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on la composition ionique d'un secteur hydrique ?",
+          "cours": {
+            "page": 10,
+            "surligner": "On appelle ionogramme la composition ionique d'un secteur hydrique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ionogramme",
+              "explication": "Il comprend au minimum Na⁺, K⁺ et Cl⁻."
+            }
+          ]
+        },
+        {
+          "id": "q-2hkizmfg",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'ionogramme et sa représentation graphique, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 10,
+            "surligner": "sa représentation graphique montre une balance entre cations et"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Un ionogramme comprend au minimum le sodium, le potassium et le chlore.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "La représentation graphique de l'ionogramme montre, dans chaque secteur, une balance entre cations et anions.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Dans le schéma de Gamble, les colonnes des cations et des anions d'un même compartiment ont la même hauteur.",
+              "explication": "Vrai : neutralité électrique."
+            },
+            {
+              "id": "d",
+              "reponse": "L'ionogramme sanguin est le plus fréquent.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Un ionogramme peut être mesuré dans le liquide pleural ou l'ascite quand c'est approprié.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "L'ionogramme des liquides de ponction se fait de moins en moins, faute de valeurs de référence.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Dans le schéma de Gamble, la colonne des cations du liquide intracellulaire est occupée surtout par le sodium.",
+              "explication": "Faux : surtout par le potassium ; le sodium prédomine dans le plasma et l'interstitium."
+            },
+            {
+              "id": "h",
+              "reponse": "Dans le schéma de Gamble, la part des protéines est plus importante dans le liquide interstitiel que dans le plasma.",
+              "explication": "Faux : visible dans le plasma, quasi absente du liquide interstitiel."
+            },
+            {
+              "id": "i",
+              "reponse": "L'ionogramme urinaire est plus fréquent que l'ionogramme sanguin.",
+              "explication": "Faux : l'ionogramme sanguin est le plus fréquent."
+            },
+            {
+              "id": "j",
+              "reponse": "Un ionogramme comprend au minimum le calcium et le magnésium.",
+              "explication": "Faux : au minimum Na⁺, K⁺ et Cl⁻."
+            },
+            {
+              "id": "k",
+              "reponse": "Dans le schéma de Gamble, la colonne des anions du plasma est occupée surtout par les phosphates.",
+              "explication": "Faux : surtout par le chlore puis les bicarbonates ; les phosphates prédominent en intracellulaire."
+            },
+            {
+              "id": "l",
+              "reponse": "Les valeurs de chaque colonne du schéma de Gamble sont à connaître par cœur.",
+              "explication": "Faux (oral) : elles ne sont pas à apprendre."
+            }
+          ]
+        },
+        {
+          "id": "q-o1x0ue1q",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Reins et voies urinaires",
+                "discipline": "Biochimie",
+                "annee": "2024-2025",
+                "qcm": 1
+              }
+            ]
+          },
+          "question": "Concernant les électrolytes et les compartiments hydriques, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 5,
+            "surligner": "elles sont plus perméables à l'eau qu'aux solutés"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les membranes plasmiques sont plus perméables à l'eau qu'aux solutés.",
+              "annale": true,
+              "explication": "Correction officielle : vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Les protéines s'expriment plutôt en g/l.",
+              "annale": true,
+              "explication": "Correction officielle : vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "c",
+              "reponse": "Il existe 3 types d'électrolytes.",
+              "annale": true,
+              "explication": "Correction officielle : faux, il en existe 2 types (forts et faibles)."
+            },
+            {
+              "id": "d",
+              "reponse": "L'osmolarité plasmatique est d'environ 300 Osm.",
+              "annale": true,
+              "explication": "Correction officielle : faux, environ 300 mOsm."
+            },
+            {
+              "id": "e",
+              "reponse": "La globuline est la principale protéine du plasma.",
+              "annale": true,
+              "explication": "Correction officielle : faux, c'est la sérumalbumine."
+            }
+          ]
+        },
+        {
+          "id": "q-xkwpwgad",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Reins et voies urinaires",
+                "discipline": "Biochimie",
+                "annee": "2024-2025",
+                "qcm": 3
+              }
+            ]
+          },
+          "question": "Concernant les compartiments hydriques et les échanges d'eau, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 4,
+            "surligner": "toute variation rapide du poids corporel doit faire suspecter une"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "En pathologie, toute variation rapide du poids corporel est une rétention ou une perte aiguë d'eau jusqu'à preuve du contraire.",
+              "annale": true,
+              "explication": "Correction officielle : vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "L'eau va du milieu le moins concentré vers le milieu le plus concentré.",
+              "annale": true,
+              "explication": "Correction officielle : vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Selon le schéma de Starling, au pôle artériel du capillaire, la pression hydrostatique est supérieure à la pression oncotique.",
+              "annale": true,
+              "explication": "Correction officielle : vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "d",
+              "reponse": "La concentration totale en électrolytes est assez semblable entre le plasma et le liquide intracellulaire.",
+              "annale": true,
+              "explication": "Correction officielle : faux, elle est semblable entre le plasma et le liquide interstitiel."
+            },
+            {
+              "id": "e",
+              "reponse": "La membrane des capillaires est très perméable aux protéines.",
+              "annale": true,
+              "explication": "Correction officielle : faux, elle est librement perméable à l'eau et aux petites substances électrolytiques, beaucoup moins aux protéines."
+            }
+          ]
+        },
+        {
+          "id": "q-6tvt5aix",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Reins et voies urinaires",
+                "discipline": "Biochimie",
+                "annee": "2025-2026",
+                "qcm": 2
+              }
+            ]
+          },
+          "question": "Concernant les compartiments hydriques de l'organisme, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 4,
+            "surligner": "Le liquide extracellulaire représente 20 % du poids corporel"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'eau totale de l'organisme représente 60 % du poids corporel.",
+              "annale": true,
+              "explication": "Correction officielle : vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "b",
+              "reponse": "La proportion d'eau est généralement plus élevée chez la femme que chez l'homme.",
+              "annale": true,
+              "explication": "Correction officielle : faux, homme 60 %, femme 50 %."
+            },
+            {
+              "id": "c",
+              "reponse": "Le liquide intracellulaire représente 20 % du poids corporel.",
+              "annale": true,
+              "explication": "Correction officielle : faux, c'est le liquide extracellulaire qui représente 20 %."
+            },
+            {
+              "id": "d",
+              "reponse": "Le plasma représente 15 % du poids corporel.",
+              "annale": true,
+              "explication": "Correction officielle : faux, le plasma représente 5 % du poids corporel."
+            },
+            {
+              "id": "e",
+              "reponse": "Le plasma est un ultrafiltrat de la lymphe.",
+              "annale": true,
+              "explication": "Correction officielle : faux, c'est la lymphe qui est un ultrafiltrat du plasma."
+            }
+          ]
+        },
+        {
+          "id": "q-7mg1dryb",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'osmolarité plasmatique d'un patient insuffisant rénal dont le bilan montre Na⁺ 140 mmol/l, K⁺ 5 mmol/l, glucose 5 mmol/l et urée 25 mmol/l, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 6,
+            "surligner": "Méthode indirecte : calcul approché à partir des concentrations"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'osmolarité calculée de ce patient est d'environ 320 mOsm/l.",
+              "explication": "Vrai : 2 × (140 + 5) + 10 = 300, plus 20 mOsm pour l'urée en excès."
+            },
+            {
+              "id": "b",
+              "reponse": "L'urée de ce patient augmente son osmolarité calculée de 20 mOsm/l par rapport à une urée normale.",
+              "explication": "Vrai : 1 mOsm par mmol/l au-delà de 5 mmol/l."
+            },
+            {
+              "id": "c",
+              "reponse": "La natrémie de ce patient, exprimée en mEq/l, est de 140 mEq/l.",
+              "explication": "Vrai : le sodium est monovalent."
+            },
+            {
+              "id": "d",
+              "reponse": "La natrémie de ce patient est dans les valeurs de référence.",
+              "explication": "Vrai : 135 à 145 mmol/l."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "L'osmolarité calculée de ce patient est d'environ 300 mOsm/l.",
+              "explication": "Faux : on oublierait l'excès d'urée (+ 20 mOsm)."
+            },
+            {
+              "id": "f",
+              "reponse": "L'osmolarité calculée de ce patient est d'environ 340 mOsm/l.",
+              "explication": "Faux : l'urée ne se dissocie pas et compte 1 mOsm par mmol/l, pas 2."
+            },
+            {
+              "id": "g",
+              "reponse": "La natrémie de ce patient, exprimée en mEq/l, est de 280 mEq/l.",
+              "explication": "Faux : on ne multiplie par 2 que pour un ion bivalent."
+            },
+            {
+              "id": "h",
+              "reponse": "La natrémie de ce patient définit une hyponatrémie.",
+              "explication": "Faux : l'hyponatrémie se définit par une natrémie inférieure à 135 mmol/l."
+            },
+            {
+              "id": "i",
+              "reponse": "L'urée n'intervient pas dans le calcul de l'osmolarité car c'est un électrolyte fort.",
+              "explication": "Faux : l'urée n'est pas un électrolyte (elle ne se dissocie pas) et elle entre dans le calcul."
+            },
+            {
+              "id": "j",
+              "reponse": "Les protéines plasmatiques apportent environ un tiers de l'osmolarité de ce patient.",
+              "explication": "Faux : elles n'apportent qu'à peine 1 mOsm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "La prescription de l'ionogramme"
+      },
+      "questions": [
+        {
+          "id": "q-sylv01xh",
+          "type": "liste",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Quels ions composent l'ionogramme sanguin simple ?",
+          "cours": {
+            "page": 11,
+            "surligner": "Ionogramme sanguin simple"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Sodium",
+              "synonymes": [
+                "Na",
+                "Na+",
+                "Natrémie"
+              ],
+              "explication": "Na⁺."
+            },
+            {
+              "id": "b",
+              "reponse": "Potassium",
+              "synonymes": [
+                "K",
+                "K+",
+                "Kaliémie"
+              ],
+              "explication": "K⁺."
+            },
+            {
+              "id": "c",
+              "reponse": "Chlore",
+              "synonymes": [
+                "Cl",
+                "Chlorure",
+                "Chlorémie"
+              ],
+              "explication": "Cl⁻."
+            }
+          ]
+        },
+        {
+          "id": "q-k3t9ywu7",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la cotation de l'ionogramme à la nomenclature des actes de biologie médicale, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 11,
+            "surligner": "les actes sont cotés en lettre-clé"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les actes de biologie sont cotés en lettre-clé B, dont le tarif est de 0,25 €.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "L'ionogramme sanguin simple est coté B12.",
+              "explication": "Vrai : Na⁺ + K⁺ + Cl⁻."
+            },
+            {
+              "id": "c",
+              "reponse": "L'ionogramme sanguin complet ajoute les bicarbonates et les protéines totales à l'ionogramme simple.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "L'ionogramme sanguin complet est coté B24.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "L'ionogramme sanguin étendu ajoute le calcium et le phosphore à l'ionogramme complet.",
+              "explication": "Vrai : B24 + B6 + B6."
+            },
+            {
+              "id": "f",
+              "reponse": "L'ionogramme urinaire comprend le sodium et le potassium.",
+              "explication": "Vrai : coté B12."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "L'ionogramme urinaire comprend le sodium, le potassium et le chlore.",
+              "explication": "Faux : seulement Na⁺ et K⁺ ; Na⁺ + K⁺ + Cl⁻ est l'ionogramme sanguin simple."
+            },
+            {
+              "id": "h",
+              "reponse": "L'ionogramme sanguin simple est coté B24.",
+              "explication": "Faux : B12 ; B24 est l'ionogramme complet."
+            },
+            {
+              "id": "i",
+              "reponse": "L'ionogramme sanguin complet ajoute le calcium et le phosphore à l'ionogramme simple.",
+              "explication": "Faux : il ajoute bicarbonates et protéines totales ; calcium et phosphore définissent l'ionogramme étendu."
+            },
+            {
+              "id": "j",
+              "reponse": "Le tarif de la lettre-clé B est de 2,50 €.",
+              "explication": "Faux : 0,25 €."
+            },
+            {
+              "id": "k",
+              "reponse": "L'ionogramme urinaire est coté B24.",
+              "explication": "Faux : B12."
+            },
+            {
+              "id": "l",
+              "reponse": "L'ionogramme sanguin étendu ajoute le magnésium à l'ionogramme complet.",
+              "explication": "Faux : il ajoute le calcium et le phosphore."
+            }
+          ]
+        },
+        {
+          "id": "q-bttw07zl",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la prescription de l'ionogramme, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 11,
+            "surligner": "Éviter la prescription systématique et répétée de l'examen"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Il faut éviter la prescription systématique et répétée de l'ionogramme si l'état du patient ne l'exige pas, hors réanimation et soins intensifs.",
+              "explication": "Vrai : recommandation de bonne pratique."
+            },
+            {
+              "id": "b",
+              "reponse": "Avant de prescrire un ionogramme, il faut vérifier que des résultats valides antérieurs ne sont pas déjà disponibles.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Un complément d'analyse peut être demandé au laboratoire par appel téléphonique.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "L'ionogramme urinaire est principalement indiqué en néphrologie et en réanimation.",
+              "explication": "Vrai : bilan des entrées et des sorties."
+            },
+            {
+              "id": "e",
+              "reponse": "L'ionogramme urinaire se prescrit avec la diurèse des 24 heures.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "L'ionogramme est l'une des analyses les plus prescrites de la biologie française.",
+              "explication": "Vrai : au 9e rang."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "L'ionogramme urinaire se prescrit sur un échantillon isolé, sans connaître la diurèse.",
+              "explication": "Faux : il se prescrit avec la diurèse des 24 heures."
+            },
+            {
+              "id": "h",
+              "reponse": "Il est recommandé de prescrire l'ionogramme de façon systématique et répétée chez tout patient hospitalisé.",
+              "explication": "Faux : c'est ce qu'il faut éviter."
+            },
+            {
+              "id": "i",
+              "reponse": "Une nouvelle demande d'ionogramme doit être faite à chaque changement de service, même si une demande est déjà en cours.",
+              "explication": "Faux : il faut vérifier qu'une demande n'est pas déjà en cours (urgences / hospitalisation)."
+            },
+            {
+              "id": "j",
+              "reponse": "Tous les ionogrammes prescrits sont interprétés.",
+              "explication": "Faux (oral) : beaucoup ne le sont pas."
+            },
+            {
+              "id": "k",
+              "reponse": "L'ionogramme est un examen rarement prescrit en France.",
+              "explication": "Faux : prescription très (trop) répandue, plus de 250 000 par an au CHU de Rennes."
+            },
+            {
+              "id": "l",
+              "reponse": "La pesée du patient n'apporte aucune information sur son état d'hydratation.",
+              "explication": "Faux (oral) : elle apporte parfois autant d'information que l'ionogramme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Les principaux éléments de l'ionogramme"
+      },
+      "questions": [
+        {
+          "id": "q-phqy1qk3",
+          "type": "qcu",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Pour quelle raison principale la kaliémie fait-elle l'objet d'une surveillance étroite ? (une seule réponse attendue)",
+          "cours": {
+            "page": 11,
+            "surligner": "troubles du rythme cardiaque ; le laboratoire téléphone"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La kaliémie est surveillée pour sa gravité : ses variations exposent à des troubles du rythme cardiaque.",
+              "explication": "Vrai (insistance) : le laboratoire téléphone si le résultat est inquiétant."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "b",
+              "reponse": "La kaliémie est surveillée pour sa fréquence, comme reflet de l'état d'hydratation.",
+              "explication": "Faux : c'est la raison de la surveillance de la natrémie."
+            },
+            {
+              "id": "c",
+              "reponse": "La kaliémie conditionne les mouvements d'eau entre secteurs intracellulaire et extracellulaire.",
+              "explication": "Faux : c'est le rôle du sodium."
+            },
+            {
+              "id": "d",
+              "reponse": "La kaliémie reflète le principal tampon du pH sanguin.",
+              "explication": "Faux : ce sont les bicarbonates."
+            },
+            {
+              "id": "e",
+              "reponse": "La kaliémie reflète la pression oncotique du plasma.",
+              "explication": "Faux : la pression oncotique dépend des protéines (surtout l'albumine)."
+            },
+            {
+              "id": "f",
+              "reponse": "La kaliémie sert au calcul du trou anionique.",
+              "explication": "Faux : le trou anionique utilise Na⁺, HCO₃⁻ et Cl⁻."
+            }
+          ]
+        },
+        {
+          "id": "q-1u3xnkm8",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les méthodes de dosage des ions de l'ionogramme, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 11,
+            "surligner": "Elle utilise une électrode spécifique sélective aux ions"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La potentiométrie est la méthode actuelle de dosage du sodium, du potassium et du chlore.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "La potentiométrie utilise une électrode spécifique sélective aux ions.",
+              "explication": "Vrai : elle mesure une différence de potentiel."
+            },
+            {
+              "id": "c",
+              "reponse": "La photométrie de flamme par émission est la méthode de référence historique du dosage du sodium et du potassium.",
+              "explication": "Vrai : abandonnée en routine."
+            },
+            {
+              "id": "d",
+              "reponse": "La potentiométrie indirecte, réalisée après dilution, est la méthode des automates à haut débit.",
+              "explication": "Vrai : très rapide."
+            },
+            {
+              "id": "e",
+              "reponse": "La potentiométrie directe peut se faire sur sang total, dans les appareils de gaz du sang.",
+              "explication": "Vrai : la mesure est plus lente."
+            },
+            {
+              "id": "f",
+              "reponse": "Le système de mesure potentiométrique se comporte comme une pile, avec une électrode de référence et une électrode de mesure.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "g",
+              "reponse": "La mesure potentiométrique se fait par comparaison à une solution étalon.",
+              "explication": "Vrai : courbe d'étalonnage."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "La photométrie de flamme est la méthode actuelle de dosage en routine.",
+              "explication": "Faux : elle est abandonnée en routine au profit de la potentiométrie."
+            },
+            {
+              "id": "i",
+              "reponse": "La photométrie de flamme permet le dosage du chlore.",
+              "explication": "Faux : elle dose Na⁺ et K⁺ ; le chlore se dose par potentiométrie."
+            },
+            {
+              "id": "j",
+              "reponse": "La potentiométrie directe est la méthode rapide des automates à haut débit.",
+              "explication": "Faux : c'est la potentiométrie indirecte ; la directe est lente."
+            },
+            {
+              "id": "k",
+              "reponse": "La potentiométrie indirecte se fait sur l'échantillon non dilué.",
+              "explication": "Faux : elle se fait après dilution ; c'est la directe qui se fait sans dilution."
+            },
+            {
+              "id": "l",
+              "reponse": "L'électrode de référence a un potentiel qui varie avec l'activité de l'ion à doser.",
+              "explication": "Faux : son potentiel est stable ; c'est l'électrode de mesure qui varie."
+            },
+            {
+              "id": "m",
+              "reponse": "L'électrode de mesure porte une membrane non sélective.",
+              "explication": "Faux : elle porte une membrane sélective."
+            }
+          ]
+        },
+        {
+          "id": "q-kkra5ggg",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le choix du tube pour l'ionogramme sanguin, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 12,
+            "surligner": "Proscrire l'héparine de sodium et l'EDTA potassique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Un tube sans anticoagulant (tube sec) donne du sérum après centrifugation.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Un tube à l'héparine de lithium donne du plasma après centrifugation.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Au CHU de Rennes, l'ionogramme se dose sur plasma hépariné au lithium.",
+              "explication": "Vrai (oral)."
+            },
+            {
+              "id": "d",
+              "reponse": "Le sérum s'enrichit en potassium par lyse des plaquettes pendant la coagulation.",
+              "explication": "Vrai (oral) : l'attente de la coagulation est en outre longue."
+            },
+            {
+              "id": "e",
+              "reponse": "Un tube à l'EDTA potassique donne un potassium très élevé et un calcium effondré.",
+              "explication": "Vrai (oral) : tube violet réservé à la numération."
+            },
+            {
+              "id": "f",
+              "reponse": "L'héparinate de sodium fausse la natrémie.",
+              "explication": "Vrai (oral) : il ne sert qu'à doser le lithium."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "L'héparine de sodium est l'anticoagulant recommandé pour l'ionogramme.",
+              "explication": "Faux : elle est à proscrire (fausse la natrémie) ; on utilise l'héparine de lithium."
+            },
+            {
+              "id": "h",
+              "reponse": "Le tube à l'EDTA potassique (violet) est adapté au dosage de l'ionogramme.",
+              "explication": "Faux : il est à proscrire ; il est réservé à la numération."
+            },
+            {
+              "id": "i",
+              "reponse": "Un tube sec donne du plasma après centrifugation.",
+              "explication": "Faux : il donne du sérum."
+            },
+            {
+              "id": "j",
+              "reponse": "Un tube à l'héparine de lithium donne du sérum après centrifugation.",
+              "explication": "Faux : il donne du plasma."
+            },
+            {
+              "id": "k",
+              "reponse": "On peut transvaser le contenu d'un tube dans un autre pour compléter un ionogramme.",
+              "explication": "Faux (oral) : on ne transvase jamais un tube dans un autre."
+            },
+            {
+              "id": "l",
+              "reponse": "Le sérum s'appauvrit en potassium pendant la coagulation.",
+              "explication": "Faux : il s'enrichit en potassium par lyse des plaquettes."
+            }
+          ]
+        },
+        {
+          "id": "q-uu9vz4oq",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les conditions de prélèvement et d'acheminement pour l'ionogramme, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 12,
+            "surligner": "Rejeter les prélèvements hémolysés"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Un prélèvement hémolysé doit être rejeté.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "L'hémolyse d'un prélèvement entraîne une fausse hyperkaliémie.",
+              "explication": "Vrai : libération du potassium cellulaire."
+            },
+            {
+              "id": "c",
+              "reponse": "Les urines de 24 heures se recueillent sans antiseptique.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "L'acheminement des prélèvements au laboratoire doit être rapide.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Un transport « sur glace » doit se faire dans de l'eau glacée.",
+              "explication": "Vrai (oral) : la glace à −20 °C au contact hémolyse le prélèvement."
+            },
+            {
+              "id": "f",
+              "reponse": "Les échantillons traités peuvent être conservés quelques jours à +4 °C s'il y a un gel séparateur.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "g",
+              "reponse": "La centrifugation des urines élimine les cristaux urinaires.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "L'hémolyse d'un prélèvement entraîne une fausse hypokaliémie.",
+              "explication": "Faux : une fausse hyperkaliémie."
+            },
+            {
+              "id": "i",
+              "reponse": "Le potassium du sang veineux diffère nettement de celui du sang artériel.",
+              "explication": "Faux (oral) : cette idée est fausse."
+            },
+            {
+              "id": "j",
+              "reponse": "Le borate de sodium est un conservateur urinaire sans effet sur le dosage du sodium.",
+              "explication": "Faux (oral) : il fausse le sodium."
+            },
+            {
+              "id": "k",
+              "reponse": "Un transport « sur glace » se fait au contact direct de glace à −20 °C.",
+              "explication": "Faux (oral) : cela hémolyse le prélèvement ; il faut de l'eau glacée."
+            },
+            {
+              "id": "l",
+              "reponse": "Les urines de 24 heures doivent être recueillies avec un antiseptique.",
+              "explication": "Faux : sans antiseptique."
+            },
+            {
+              "id": "m",
+              "reponse": "Les échantillons traités se conservent plusieurs mois à température ambiante.",
+              "explication": "Faux : quelques jours à +4 °C, avec gel séparateur."
+            }
+          ]
+        },
+        {
+          "id": "q-pja2cih9",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les interférences analytiques sur la natrémie, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 12,
+            "surligner": "Elles conduisent à de fausses hyponatrémies"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une hypertriglycéridémie (sérum lactescent) peut donner une fausse hyponatrémie.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Une hyperprotidémie peut donner une fausse hyponatrémie.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "En potentiométrie indirecte, l'automate suppose que le plasma contient toujours 93 % d'eau.",
+              "explication": "Vrai : d'où une natrémie faussement basse si la part d'eau diminue."
+            },
+            {
+              "id": "d",
+              "reponse": "En cas de suspicion d'interférence, on refait la mesure de la natrémie en potentiométrie directe.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "La potentiométrie directe est insensible à l'interférence des lipides et des protéines.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Une hypertriglycéridémie peut donner une fausse hypernatrémie.",
+              "explication": "Faux : une fausse hyponatrémie."
+            },
+            {
+              "id": "g",
+              "reponse": "La potentiométrie indirecte est insensible à l'interférence des lipides.",
+              "explication": "Faux : c'est elle qui est sujette à l'interférence ; la directe y est insensible."
+            },
+            {
+              "id": "h",
+              "reponse": "En cas de suspicion d'interférence, on refait la mesure en photométrie de flamme.",
+              "explication": "Faux : on la refait en potentiométrie directe ; la photométrie de flamme est abandonnée en routine."
+            },
+            {
+              "id": "i",
+              "reponse": "En potentiométrie indirecte, l'automate mesure la part d'eau réelle de chaque plasma.",
+              "explication": "Faux : il suppose toujours 93 % d'eau."
+            },
+            {
+              "id": "j",
+              "reponse": "Les interférences des lipides et des protéines conduisent à de fausses hyperkaliémies.",
+              "explication": "Faux : elles conduisent à de fausses hyponatrémies ; la fausse hyperkaliémie vient de l'hémolyse."
+            },
+            {
+              "id": "k",
+              "reponse": "Une hyperprotidémie augmente la part d'eau du plasma.",
+              "explication": "Faux : les protéines occupent une plus grande part de l'échantillon et la part d'eau diminue."
+            }
+          ]
+        },
+        {
+          "id": "q-14nz7izc",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le sodium plasmatique, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 13,
+            "surligner": "Le sodium est le principal cation extracellulaire"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le sodium est le principal cation extracellulaire.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Les membranes cellulaires sont quasi imperméables au sodium.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Le sodium a un fort pouvoir osmotique.",
+              "explication": "Vrai : par son abondance et la quasi-imperméabilité des membranes."
+            },
+            {
+              "id": "d",
+              "reponse": "Le sodium conditionne les mouvements d'eau entre secteurs intracellulaire et extracellulaire.",
+              "explication": "Vrai : rôle prépondérant dans l'état d'hydratation."
+            },
+            {
+              "id": "e",
+              "reponse": "La valeur de référence de la natrémie est de 135 à 145 mmol/l.",
+              "explication": "Vrai (insistance)."
+            },
+            {
+              "id": "f",
+              "reponse": "La valeur de référence de la natrémie ne varie pas selon le sexe ou l'âge.",
+              "explication": "Vrai (oral)."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Le sodium est le principal cation intracellulaire.",
+              "explication": "Faux : c'est le potassium."
+            },
+            {
+              "id": "h",
+              "reponse": "La valeur de référence de la natrémie est une natrémie inférieure à 135 mmol/l.",
+              "explication": "Faux : erreur corrigée des notes ; < 135 mmol/l est le seuil de l'hyponatrémie."
+            },
+            {
+              "id": "i",
+              "reponse": "La valeur de référence de la natrémie est de 95 à 105 mmol/l.",
+              "explication": "Faux : 95 à 105 mmol/l est la référence de la chlorémie."
+            },
+            {
+              "id": "j",
+              "reponse": "Les membranes cellulaires sont librement perméables au sodium.",
+              "explication": "Faux : elles lui sont quasi imperméables."
+            },
+            {
+              "id": "k",
+              "reponse": "La valeur de référence de la natrémie est plus basse chez la femme que chez l'homme.",
+              "explication": "Faux (oral) : pas de variation selon le sexe."
+            },
+            {
+              "id": "l",
+              "reponse": "Le sodium est le principal tampon du pH sanguin.",
+              "explication": "Faux : ce sont les bicarbonates."
+            }
+          ]
+        },
+        {
+          "id": "q-xxi55btz",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la classification des hyponatrémies, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 14,
+            "surligner": "Hyponatrémies vraies (hypotoniques)"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une hyponatrémie vraie est hypotonique.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Une hyponatrémie hypovolémique s'accompagne de signes de déshydratation extracellulaire.",
+              "explication": "Vrai : pli cutané, perte de poids, hypotonie des globes oculaires."
+            },
+            {
+              "id": "c",
+              "reponse": "Des vomissements ou des diarrhées peuvent donner une hyponatrémie hypovolémique.",
+              "explication": "Vrai : pertes digestives de sel."
+            },
+            {
+              "id": "d",
+              "reponse": "Les diurétiques peuvent donner une hyponatrémie hypovolémique.",
+              "explication": "Vrai : pertes rénales de sel."
+            },
+            {
+              "id": "e",
+              "reponse": "La sécrétion inappropriée d'hormone antidiurétique donne une hyponatrémie normovolémique.",
+              "explication": "Vrai : pas de signes de déshydratation extracellulaire."
+            },
+            {
+              "id": "f",
+              "reponse": "L'insuffisance cardiaque peut donner une hyponatrémie hypervolémique.",
+              "explication": "Vrai : rétention hydrosodée."
+            },
+            {
+              "id": "g",
+              "reponse": "Des œdèmes périphériques avec signe du godet orientent vers une hyponatrémie hypervolémique.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "h",
+              "reponse": "Une hyperlipidémie peut donner une pseudo-hyponatrémie par artéfact de mesure.",
+              "explication": "Vrai : pseudo-hyponatrémie isotonique des mesures indirectes."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "La sécrétion inappropriée d'hormone antidiurétique donne une hyponatrémie hypervolémique avec œdèmes.",
+              "explication": "Faux : elle donne une hyponatrémie normovolémique."
+            },
+            {
+              "id": "j",
+              "reponse": "La potomanie donne une hyponatrémie hypovolémique.",
+              "explication": "Faux : surcharge aqueuse, hyponatrémie normovolémique."
+            },
+            {
+              "id": "k",
+              "reponse": "Le syndrome néphrotique donne une hyponatrémie hypovolémique.",
+              "explication": "Faux : il donne une hyponatrémie hypervolémique."
+            },
+            {
+              "id": "l",
+              "reponse": "Un pli cutané oriente vers une hyponatrémie hypervolémique.",
+              "explication": "Faux : c'est un signe de déshydratation extracellulaire (hypovolémique)."
+            },
+            {
+              "id": "m",
+              "reponse": "Une hyponatrémie hypervolémique s'accompagne d'une hypotonie des globes oculaires.",
+              "explication": "Faux : hypertonie ; l'hypotonie est un signe de déshydratation extracellulaire."
+            },
+            {
+              "id": "n",
+              "reponse": "Une hyponatrémie hypervolémique s'accompagne d'une augmentation de l'hématocrite.",
+              "explication": "Faux : l'hématocrite baisse."
+            },
+            {
+              "id": "o",
+              "reponse": "Une hyponatrémie hypovolémique s'accompagne d'une prise de poids.",
+              "explication": "Faux : perte de poids ; la prise de poids est un signe d'hyperhydratation extracellulaire."
+            }
+          ]
+        },
+        {
+          "id": "q-w7upefdw",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on la polydipsie psychogène, cause de surcharge aqueuse et d'hyponatrémie ?",
+          "cours": {
+            "page": 14,
+            "surligner": "surcharge aqueuse (potomanie : polydipsie psychogène)"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Potomanie",
+              "explication": "Cause d'hyponatrémie normovolémique."
+            }
+          ]
+        },
+        {
+          "id": "q-z7vga75z",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les hypernatrémies, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 14,
+            "surligner": "Elles s'accompagnent de signes de déshydratation cellulaire"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une hypernatrémie se définit par une natrémie supérieure à 145 mmol/l.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Les hypernatrémies s'accompagnent de signes de déshydratation cellulaire.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "La soif et la sécheresse des muqueuses sont des signes d'hypernatrémie.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Les hypernatrémies s'accompagnent d'une hyperosmolalité plasmatique.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Une insuffisance d'apport d'eau chez un patient intubé peut provoquer une hypernatrémie.",
+              "explication": "Vrai : il ne peut exprimer sa soif."
+            },
+            {
+              "id": "f",
+              "reponse": "Le diabète insipide peut provoquer une hypernatrémie.",
+              "explication": "Vrai : perte excessive d'eau."
+            },
+            {
+              "id": "g",
+              "reponse": "Un excès d'hormones minéralocorticoïdes peut provoquer une hypernatrémie.",
+              "explication": "Vrai : surcharge en sel."
+            },
+            {
+              "id": "h",
+              "reponse": "Une confusion entre moles et osmoles lors d'une réanimation peut provoquer une intoxication par le sel.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "Les hypernatrémies s'accompagnent d'une hypo-osmolalité plasmatique.",
+              "explication": "Faux : d'une hyperosmolalité."
+            },
+            {
+              "id": "j",
+              "reponse": "Une hypernatrémie se définit par une natrémie supérieure à 155 mmol/l.",
+              "explication": "Faux : supérieure à 145 mmol/l."
+            },
+            {
+              "id": "k",
+              "reponse": "Le diabète insipide donne des urines concentrées et sucrées.",
+              "explication": "Faux : urines diluées et non sucrées."
+            },
+            {
+              "id": "l",
+              "reponse": "La potomanie est une cause classique d'hypernatrémie.",
+              "explication": "Faux : c'est une cause d'hyponatrémie (surcharge aqueuse)."
+            },
+            {
+              "id": "m",
+              "reponse": "Les hypernatrémies s'accompagnent de signes d'hyperhydratation cellulaire.",
+              "explication": "Faux : de déshydratation cellulaire."
+            },
+            {
+              "id": "n",
+              "reponse": "La sécrétion inappropriée d'hormone antidiurétique est une cause d'hypernatrémie.",
+              "explication": "Faux : c'est une cause d'hyponatrémie normovolémique."
+            }
+          ]
+        },
+        {
+          "id": "q-xio4un5s",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on l'insuffisance de sécrétion de l'hormone antidiurétique, responsable d'urines diluées et non sucrées ?",
+          "cours": {
+            "page": 14,
+            "surligner": "diabète insipide (insuffisance de sécrétion de l'hormone"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Diabète insipide",
+              "explication": "Cause d'hypernatrémie par perte excessive d'eau."
+            }
+          ]
+        },
+        {
+          "id": "q-n83cczlw",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le potassium et les hypokaliémies, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 15,
+            "surligner": "Le potassium est le principal cation cellulaire"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le potassium est le principal cation cellulaire.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Environ 98 % du potassium de l'organisme est intracellulaire.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Les variations de la kaliémie entraînent de gros risques cardiovasculaires.",
+              "explication": "Vrai : sa surveillance est primordiale."
+            },
+            {
+              "id": "d",
+              "reponse": "Les hypokaliémies s'accompagnent de troubles de la repolarisation cardiaque.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Les hypokaliémies peuvent provoquer une paralysie du grêle (iléus paralytique).",
+              "explication": "Vrai : avec douleurs abdominales."
+            },
+            {
+              "id": "f",
+              "reponse": "Les vomissements et les diarrhées peuvent provoquer une hypokaliémie.",
+              "explication": "Vrai : fuites digestives."
+            },
+            {
+              "id": "g",
+              "reponse": "Certains médicaments peuvent provoquer une hypokaliémie par fuite rénale.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Le potassium est le principal cation extracellulaire.",
+              "explication": "Faux : c'est le sodium ; le potassium est le principal cation cellulaire."
+            },
+            {
+              "id": "i",
+              "reponse": "Une onde T ample à l'électrocardiogramme est typique de l'hypokaliémie.",
+              "explication": "Faux : c'est un signe d'hyperkaliémie."
+            },
+            {
+              "id": "j",
+              "reponse": "L'insuffisance rénale est une cause classique d'hypokaliémie.",
+              "explication": "Faux : elle provoque une hyperkaliémie (défaut d'élimination)."
+            },
+            {
+              "id": "k",
+              "reponse": "L'hémolyse d'un prélèvement donne une fausse hypokaliémie.",
+              "explication": "Faux : elle donne une fausse hyperkaliémie."
+            },
+            {
+              "id": "l",
+              "reponse": "Les brûlures étendues provoquent une hypokaliémie par catabolisme cellulaire.",
+              "explication": "Faux : le catabolisme cellulaire provoque une hyperkaliémie."
+            },
+            {
+              "id": "m",
+              "reponse": "Les variations de la kaliémie sont sans risque cardiaque.",
+              "explication": "Faux : elles entraînent de gros risques cardiovasculaires."
+            }
+          ]
+        },
+        {
+          "id": "q-n0c78lbw",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les hyperkaliémies, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 15,
+            "surligner": "Le pronostic vital est en jeu pour"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le pronostic vital est en jeu pour une kaliémie supérieure à 6,5 mmol/l.",
+              "explication": "Vrai (insistance) : par arythmie ventriculaire."
+            },
+            {
+              "id": "b",
+              "reponse": "Une hyperkaliémie peut donner une onde T ample à l'électrocardiogramme.",
+              "explication": "Vrai : trouble de la conduction."
+            },
+            {
+              "id": "c",
+              "reponse": "Une hyperkaliémie peut allonger l'espace PR et faire disparaître l'onde P.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "L'insuffisance rénale peut provoquer une hyperkaliémie.",
+              "explication": "Vrai : défaut d'élimination rénale."
+            },
+            {
+              "id": "e",
+              "reponse": "L'insuffisance surrénale peut provoquer une hyperkaliémie.",
+              "explication": "Vrai : défaut de minéralocorticoïdes."
+            },
+            {
+              "id": "f",
+              "reponse": "Une hémorragie digestive peut provoquer une hyperkaliémie.",
+              "explication": "Vrai : les globules rouges digérés libèrent leur potassium."
+            },
+            {
+              "id": "g",
+              "reponse": "Une surcharge intraveineuse en potassium peut provoquer une hyperkaliémie.",
+              "explication": "Vrai : toute correction d'hypokaliémie doit être lente."
+            },
+            {
+              "id": "h",
+              "reponse": "La levée d'une compression prolongée des membres peut provoquer une hyperkaliémie brutale.",
+              "explication": "Vrai (oral) : syndrome de levée d'obstacle, risque d'arrêt cardiaque."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "Les vomissements abondants sont une cause classique d'hyperkaliémie.",
+              "explication": "Faux : les fuites digestives provoquent une hypokaliémie."
+            },
+            {
+              "id": "j",
+              "reponse": "Un excès d'hormones minéralocorticoïdes peut provoquer une hyperkaliémie.",
+              "explication": "Faux : c'est le défaut de minéralocorticoïdes (insuffisance surrénale) qui la provoque."
+            },
+            {
+              "id": "k",
+              "reponse": "Une hyperkaliémie raccourcit l'espace PR.",
+              "explication": "Faux : elle l'allonge."
+            },
+            {
+              "id": "l",
+              "reponse": "Une hypokaliémie doit être corrigée rapidement par voie intraveineuse.",
+              "explication": "Faux : la correction doit être lente, pour éviter l'hyperkaliémie."
+            },
+            {
+              "id": "m",
+              "reponse": "Chez l'insuffisant rénal dialysé, une baisse rapide de la kaliémie est toujours bien tolérée.",
+              "explication": "Faux (oral) : habitué à une kaliémie élevée, il peut mal la tolérer."
+            },
+            {
+              "id": "n",
+              "reponse": "Le pronostic vital n'est en jeu qu'au-delà d'une kaliémie de 9 mmol/l.",
+              "explication": "Faux : il est en jeu au-delà de 6,5 mmol/l."
+            }
+          ]
+        },
+        {
+          "id": "q-zg8oj7pa",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la chlorémie et ses perturbations, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 15,
+            "surligner": "Le chlore est le principal anion des liquides extracellulaires"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le chlore est le principal anion des liquides extracellulaires.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "La valeur de référence de la chlorémie est de 95 à 105 mmol/l.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Une hypochlorémie peut accompagner une hyponatrémie.",
+              "explication": "Vrai : maintien de la neutralité électrique."
+            },
+            {
+              "id": "d",
+              "reponse": "Des vomissements abondants peuvent provoquer une hypochlorémie.",
+              "explication": "Vrai : ils sont riches en HCl."
+            },
+            {
+              "id": "e",
+              "reponse": "La sténose du pylore du nourrisson donne une alcalose hypochlorémique.",
+              "explication": "Vrai (oral)."
+            },
+            {
+              "id": "f",
+              "reponse": "Une diarrhée peut donner une hyperchlorémie avec acidose métabolique.",
+              "explication": "Vrai : pertes digestives de bicarbonates."
+            },
+            {
+              "id": "g",
+              "reponse": "Les néphropathies tubulaires peuvent donner une hyperchlorémie avec acidose métabolique.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "La sténose du pylore du nourrisson donne une acidose hyperchlorémique.",
+              "explication": "Faux : une alcalose hypochlorémique ; l'acidose hyperchlorémique se voit dans les diarrhées."
+            },
+            {
+              "id": "i",
+              "reponse": "Les vomissements font perdre surtout des bicarbonates.",
+              "explication": "Faux (oral) : par voie haute on perd surtout de l'HCl ; par voie basse des bicarbonates."
+            },
+            {
+              "id": "j",
+              "reponse": "Les diarrhées font perdre surtout de l'acide chlorhydrique.",
+              "explication": "Faux (oral) : elles font perdre surtout des bicarbonates."
+            },
+            {
+              "id": "k",
+              "reponse": "Une hyperchlorémie se définit par une chlorémie supérieure à 145 mmol/l.",
+              "explication": "Faux : supérieure à 110 mmol/l ; 145 mmol/l est le seuil de l'hypernatrémie."
+            },
+            {
+              "id": "l",
+              "reponse": "Une hypochlorémie se définit par une chlorémie inférieure à 135 mmol/l.",
+              "explication": "Faux : inférieure à 90 mmol/l ; 135 mmol/l est le seuil de l'hyponatrémie."
+            },
+            {
+              "id": "m",
+              "reponse": "Une alcalose respiratoire s'accompagne d'une hypochlorémie.",
+              "explication": "Faux : le cours décrit une hyperchlorémie avec alcalose respiratoire."
+            }
+          ]
+        },
+        {
+          "id": "q-tvknus27",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on l'indicateur calculé égal à Na⁺ − (HCO₃⁻ + Cl⁻) ?",
+          "cours": {
+            "page": 16,
+            "surligner": "Ce n'est pas une valeur dosée mais un indicateur calculé"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Trou anionique",
+              "synonymes": [
+                "TA"
+              ],
+              "explication": "Normalement autour de 13 mmol/l (12 ± 3)."
+            }
+          ]
+        },
+        {
+          "id": "q-6ckp6mve",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les bicarbonates et le trou anionique, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 16,
+            "surligner": "Les bicarbonates sont le principal tampon"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les bicarbonates sont le principal tampon du pH sanguin.",
+              "explication": "Vrai : CO₂ + H₂O ⇌ HCO₃⁻ + H⁺."
+            },
+            {
+              "id": "b",
+              "reponse": "La valeur de référence des bicarbonates est de 22 à 27 mmol/l.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Les bicarbonates diminuent en cas d'acidose.",
+              "explication": "Vrai : ils sont transformés en CO₂, éliminé par les poumons."
+            },
+            {
+              "id": "d",
+              "reponse": "Les bicarbonates augmentent en cas d'alcalose.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Le trou anionique est normalement d'environ 12 ± 3 mmol/l.",
+              "explication": "Vrai : autour de 13 mmol/l."
+            },
+            {
+              "id": "f",
+              "reponse": "Le trou anionique est un indicateur calculé et non une valeur dosée.",
+              "explication": "Vrai : souvent demandé en réanimation."
+            },
+            {
+              "id": "g",
+              "reponse": "Une acidose métabolique par lactates augmente le trou anionique.",
+              "explication": "Vrai : la charge négative de l'acide est compensée par la baisse de HCO₃⁻ et de Cl⁻."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Les bicarbonates augmentent en cas d'acidose.",
+              "explication": "Faux : ils diminuent ; ils augmentent en cas d'alcalose."
+            },
+            {
+              "id": "i",
+              "reponse": "Le trou anionique est dosé directement par potentiométrie.",
+              "explication": "Faux : c'est une valeur calculée."
+            },
+            {
+              "id": "j",
+              "reponse": "Le trou anionique est normalement d'environ 30 mmol/l.",
+              "explication": "Faux : environ 12 ± 3 mmol/l."
+            },
+            {
+              "id": "k",
+              "reponse": "La présence d'un acide endogène fait baisser le trou anionique.",
+              "explication": "Faux : elle l'augmente."
+            },
+            {
+              "id": "l",
+              "reponse": "La valeur de référence des bicarbonates est de 95 à 105 mmol/l.",
+              "explication": "Faux : 22 à 27 mmol/l ; 95 à 105 mmol/l est la référence de la chlorémie."
+            },
+            {
+              "id": "m",
+              "reponse": "En cas d'acidose, le CO₂ issu des bicarbonates est éliminé par le rein.",
+              "explication": "Faux : il est éliminé par les poumons."
+            }
+          ]
+        },
+        {
+          "id": "q-knlxd2sp",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'ionogramme urinaire, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 16,
+            "surligner": "il n'existe pas de valeurs normales fixes"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Dans l'ionogramme urinaire, on ne dose en pratique que le sodium et le potassium.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "L'ionogramme urinaire n'a pas de valeurs normales fixes.",
+              "explication": "Vrai : le rein adapte l'excrétion aux entrées et aux sorties."
+            },
+            {
+              "id": "c",
+              "reponse": "La connaissance de la diurèse des 24 heures est nécessaire à l'interprétation de l'ionogramme urinaire.",
+              "explication": "Vrai : sinon le laboratoire rend une concentration par litre, difficile à interpréter."
+            },
+            {
+              "id": "d",
+              "reponse": "À défaut de diurèse connue, on peut peser les urines.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Chez un sujet normal sous régime habituel, la natriurèse est de 50 à 220 mmol/24 h.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "L'excrétion urinaire des électrolytes dépend des apports alimentaires et de l'état d'hydratation.",
+              "explication": "Vrai : la capacité d'adaptation du rein est très large."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "L'ionogramme urinaire a des valeurs normales fixes, comme l'ionogramme plasmatique.",
+              "explication": "Faux : il n'existe pas de valeurs normales fixes."
+            },
+            {
+              "id": "h",
+              "reponse": "L'ionogramme urinaire comprend systématiquement le chlore et les bicarbonates.",
+              "explication": "Faux : on ne dose en pratique que Na⁺ et K⁺."
+            },
+            {
+              "id": "i",
+              "reponse": "Une concentration urinaire par litre, sans diurèse connue, est facile à interpréter.",
+              "explication": "Faux : elle est difficile à interpréter."
+            },
+            {
+              "id": "j",
+              "reponse": "Chez un sujet normal sous régime habituel, la natriurèse est de 135 à 145 mmol/24 h.",
+              "explication": "Faux : 50 à 220 mmol/24 h ; 135 à 145 mmol/l est la référence de la natrémie."
+            },
+            {
+              "id": "k",
+              "reponse": "Le rein a une capacité très étroite d'adaptation de l'excrétion des électrolytes.",
+              "explication": "Faux : elle est très large."
+            }
+          ]
+        },
+        {
+          "id": "q-ro207p9j",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Reins et voies urinaires",
+                "discipline": "Biochimie",
+                "annee": "2024-2025",
+                "qcm": 2
+              }
+            ]
+          },
+          "question": "Concernant les hyponatrémies, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 14,
+            "surligner": "Hyponatrémies vraies (hypotoniques)"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le diabète insulinodépendant décompensé est une cause de pseudo-hyponatrémie.",
+              "annale": true,
+              "explication": "Correction officielle : vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Un trouble psychogène peut être à l'origine d'une hyponatrémie vraie.",
+              "annale": true,
+              "explication": "Correction officielle : vrai, c'est la potomanie."
+            },
+            {
+              "id": "c",
+              "reponse": "Une hyponatrémie avec volume extracellulaire augmenté se rencontre notamment dans la cirrhose.",
+              "annale": true,
+              "explication": "Correction officielle : vrai (l'item d'origine parlait de « volume cellulaire » ; le cours classe la cirrhose ascitique dans les hyponatrémies à volume extracellulaire augmenté)."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "d",
+              "reponse": "Une hyponatrémie se définit par une natrémie inférieure à 135 µmol/l.",
+              "annale": true,
+              "explication": "Correction officielle : faux, inférieure à 135 mmol/l."
+            },
+            {
+              "id": "e",
+              "reponse": "On parle d'hyponatrémie hypervolémique quand les pertes de sel sont supérieures aux pertes d'eau.",
+              "annale": true,
+              "explication": "Correction officielle : faux, c'est une hyponatrémie hypovolémique."
+            }
+          ]
+        },
+        {
+          "id": "q-0u440gzu",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Reins et voies urinaires",
+                "discipline": "Biochimie",
+                "annee": "2025-2026",
+                "qcm": 3
+              }
+            ]
+          },
+          "question": "Concernant le chlore plasmatique, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 15,
+            "surligner": "Le chlore est le principal anion des liquides extracellulaires"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les fluctuations de la chlorémie suivent généralement celles de la natrémie.",
+              "annale": true,
+              "explication": "Correction officielle : vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "b",
+              "reponse": "Le chlore est le principal cation des liquides extracellulaires.",
+              "annale": true,
+              "explication": "Correction officielle : faux, c'est le principal anion."
+            },
+            {
+              "id": "c",
+              "reponse": "La valeur de référence de la chlorémie est de 3,5 à 4,5 mmol/l.",
+              "annale": true,
+              "explication": "Correction officielle : faux, 95 à 105 mmol/l."
+            },
+            {
+              "id": "d",
+              "reponse": "Une hypochlorémie peut se rencontrer en cas d'alcalose respiratoire.",
+              "annale": true,
+              "explication": "Correction officielle : faux, c'est une hyperchlorémie."
+            },
+            {
+              "id": "e",
+              "reponse": "Des vomissements abondants peuvent entraîner une hyperchlorémie isolée.",
+              "annale": true,
+              "explication": "Correction officielle : faux, ils entraînent une hypochlorémie."
+            }
+          ]
+        },
+        {
+          "id": "q-xslozukn",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant une hyperkaliémie découverte sur un ionogramme sanguin, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 15,
+            "surligner": "Le pronostic vital est en jeu pour"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une hémolyse du prélèvement peut donner une fausse hyperkaliémie.",
+              "explication": "Vrai : libération du potassium cellulaire ; le prélèvement doit être rejeté."
+            },
+            {
+              "id": "b",
+              "reponse": "Un prélèvement sur tube à l'EDTA potassique peut donner une fausse hyperkaliémie.",
+              "explication": "Vrai (oral) : potassium très élevé et calcium effondré."
+            },
+            {
+              "id": "c",
+              "reponse": "La lyse cellulaire libère le potassium intracellulaire dans le milieu extracellulaire.",
+              "explication": "Vrai : le liquide intracellulaire est riche en potassium."
+            },
+            {
+              "id": "d",
+              "reponse": "Une hyperkaliémie peut donner une onde T ample à l'électrocardiogramme.",
+              "explication": "Vrai : trouble de la conduction."
+            },
+            {
+              "id": "e",
+              "reponse": "Une insuffisance rénale peut expliquer une hyperkaliémie vraie.",
+              "explication": "Vrai : défaut d'élimination rénale."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Un dosage sur sérum donne une kaliémie plus basse que sur plasma.",
+              "explication": "Faux (oral) : le sérum s'enrichit en potassium par lyse des plaquettes."
+            },
+            {
+              "id": "g",
+              "reponse": "Le sang artériel donne une kaliémie nettement différente du sang veineux.",
+              "explication": "Faux (oral) : cette idée est fausse."
+            },
+            {
+              "id": "h",
+              "reponse": "Le potassium de l'organisme est surtout extracellulaire.",
+              "explication": "Faux : il est intracellulaire à 98 %."
+            },
+            {
+              "id": "i",
+              "reponse": "Des vomissements abondants peuvent expliquer une hyperkaliémie.",
+              "explication": "Faux : les fuites digestives provoquent une hypokaliémie."
+            },
+            {
+              "id": "j",
+              "reponse": "Un excès d'hormones minéralocorticoïdes peut expliquer une hyperkaliémie.",
+              "explication": "Faux : c'est leur défaut (insuffisance surrénale)."
+            },
+            {
+              "id": "k",
+              "reponse": "Le laboratoire attend l'envoi du compte rendu écrit pour signaler une kaliémie inquiétante.",
+              "explication": "Faux : il téléphone si le résultat est inquiétant."
+            }
+          ]
+        },
+        {
+          "id": "q-gdgph2z8",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant un patient cirrhotique avec ascite et hyponatrémie, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 14,
+            "surligner": "insuffisance hépatique avec cirrhose ascitique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'hyponatrémie d'un patient cirrhotique avec ascite est hypervolémique.",
+              "explication": "Vrai : insuffisance hépatique avec cirrhose ascitique."
+            },
+            {
+              "id": "b",
+              "reponse": "La baisse de production d'albumine par le foie diminue la pression oncotique du cirrhotique.",
+              "explication": "Vrai : l'albumine assure 80 % de la pression oncotique."
+            },
+            {
+              "id": "c",
+              "reponse": "Dans la cirrhose, le foie fibrosé crée une contre-pression sur le retour veineux digestif, à l'origine de l'ascite.",
+              "explication": "Vrai (oral)."
+            },
+            {
+              "id": "d",
+              "reponse": "Des œdèmes périphériques avec signe du godet sont attendus chez le cirrhotique en rétention hydrosodée.",
+              "explication": "Vrai : signes d'hyperhydratation extracellulaire."
+            },
+            {
+              "id": "e",
+              "reponse": "Une prise de poids traduit la rétention hydrosodée du cirrhotique.",
+              "explication": "Vrai : toute variation rapide de poids fait suspecter une variation d'eau."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'hyponatrémie d'un patient cirrhotique avec ascite est hypovolémique, par perte de sel.",
+              "explication": "Faux : elle est hypervolémique, par rétention hydrosodée."
+            },
+            {
+              "id": "g",
+              "reponse": "La pression oncotique du cirrhotique est augmentée.",
+              "explication": "Faux : elle baisse par défaut de production d'albumine."
+            },
+            {
+              "id": "h",
+              "reponse": "Une hypotonie des globes oculaires est attendue chez le cirrhotique en rétention hydrosodée.",
+              "explication": "Faux : hypertonie ; l'hypotonie est un signe de déshydratation extracellulaire."
+            },
+            {
+              "id": "i",
+              "reponse": "Une augmentation de l'hématocrite est attendue chez le cirrhotique en rétention hydrosodée.",
+              "explication": "Faux : l'hématocrite baisse."
+            },
+            {
+              "id": "j",
+              "reponse": "Une hyperprotidémie est attendue chez le cirrhotique en rétention hydrosodée.",
+              "explication": "Faux : on attend une hypoprotidémie."
+            },
+            {
+              "id": "k",
+              "reponse": "L'hyponatrémie d'un patient cirrhotique avec ascite est normovolémique.",
+              "explication": "Faux : la forme normovolémique se voit dans la sécrétion inappropriée d'ADH et la potomanie."
+            }
+          ]
+        },
+        {
+          "id": "q-zeoogzna",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant une hyponatrémie mesurée sur un sérum lactescent, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 12,
+            "surligner": "Elles conduisent à de fausses hyponatrémies"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une hyponatrémie mesurée sur un sérum lactescent peut être une fausse hyponatrémie liée à une hypertriglycéridémie.",
+              "explication": "Vrai : interférence analytique."
+            },
+            {
+              "id": "b",
+              "reponse": "Sur un sérum lactescent, la part d'eau du plasma est inférieure aux 93 % habituels.",
+              "explication": "Vrai : les lipides occupent une plus grande part de l'échantillon."
+            },
+            {
+              "id": "c",
+              "reponse": "La fausse hyponatrémie du sérum lactescent est liée à la mesure en potentiométrie indirecte.",
+              "explication": "Vrai : l'automate suppose toujours 93 % d'eau."
+            },
+            {
+              "id": "d",
+              "reponse": "Le contrôle d'une hyponatrémie sur sérum lactescent se fait en potentiométrie directe.",
+              "explication": "Vrai : méthode insensible à cette interférence."
+            },
+            {
+              "id": "e",
+              "reponse": "Sur un sérum lactescent, l'écart entre osmolalité et osmolarité plasmatiques est augmenté.",
+              "explication": "Vrai : la part d'eau du plasma est plus faible."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Sur un sérum lactescent, la part d'eau du plasma est supérieure à 93 %.",
+              "explication": "Faux : elle est inférieure."
+            },
+            {
+              "id": "g",
+              "reponse": "Le contrôle d'une hyponatrémie sur sérum lactescent se fait en potentiométrie indirecte sur automate à haut débit.",
+              "explication": "Faux : c'est la méthode sujette à l'interférence ; on contrôle en potentiométrie directe."
+            },
+            {
+              "id": "h",
+              "reponse": "Un sérum lactescent contient un excès de glucose.",
+              "explication": "Faux : la lactescence traduit une hypertriglycéridémie."
+            },
+            {
+              "id": "i",
+              "reponse": "Une fausse hyponatrémie sur sérum lactescent est une hyponatrémie vraie hypotonique.",
+              "explication": "Faux : c'est une pseudo-hyponatrémie isotonique (artéfact analytique)."
+            },
+            {
+              "id": "j",
+              "reponse": "Une fausse hyponatrémie sur sérum lactescent s'accompagne obligatoirement de signes de déshydratation extracellulaire.",
+              "explication": "Faux : c'est un artéfact de mesure, sans trouble réel du volume."
+            },
+            {
+              "id": "k",
+              "reponse": "Une hyperprotidémie associée corrige l'interférence d'un sérum lactescent.",
+              "explication": "Faux : l'hyperprotidémie provoque elle aussi une fausse hyponatrémie."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
