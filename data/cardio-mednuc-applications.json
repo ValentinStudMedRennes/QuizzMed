@@ -1,0 +1,2997 @@
+{
+  "meta": {
+    "theme": "Appareil cardio-vasculaire",
+    "section": "Médecine nucléaire",
+    "titre": "Applications de la médecine nucléaire en cardiologie",
+    "description": "Principes de la médecine nucléaire, imagerie de la perfusion myocardique et autres applications cardiologiques : fraction d'éjection, viabilité, inflammation et amylose.",
+    "version": "6.3",
+    "cours": {
+      "fichier": "cardio-mednuc-applications.pdf"
+    }
+  },
+  "chapitres": [
+    {
+      "meta": {
+        "titre": "La médecine nucléaire"
+      },
+      "questions": [
+        {
+          "id": "q-tigffhvb",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la médecine nucléaire, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 1,
+            "surligner": "fait à la fois de l'imagerie et de la thérapie"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La médecine nucléaire fait à la fois de l'imagerie et de la thérapie.",
+              "explication": "Vrai : spécialité diagnostique et thérapeutique."
+            },
+            {
+              "id": "b",
+              "reponse": "La médecine nucléaire est une spécialité multi-organes.",
+              "explication": "Vrai : cancérologie, os, thyroïde, neurologie, cœur…"
+            },
+            {
+              "id": "c",
+              "reponse": "Les médicaments radiopharmaceutiques émettent des rayonnements ionisants.",
+              "explication": "Vrai : c'est le sens du terme « nucléaire »."
+            },
+            {
+              "id": "d",
+              "reponse": "L'énergie des rayonnements des médicaments radiopharmaceutiques s'exprime en kiloélectronvolts.",
+              "explication": "Vrai : énergies variables, en keV."
+            },
+            {
+              "id": "e",
+              "reponse": "Selon le niveau d'énergie de son rayonnement, un médicament radiopharmaceutique sert au diagnostic ou à la thérapie.",
+              "explication": "Vrai : le but dépend du niveau d'énergie."
+            },
+            {
+              "id": "f",
+              "reponse": "Certains médicaments radiopharmaceutiques sont produits directement dans le service grâce à un générateur.",
+              "explication": "Vrai : c'est le cas du technétium 99m."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La médecine nucléaire est une activité uniquement diagnostique.",
+              "explication": "Faux : elle fait aussi de la thérapie."
+            },
+            {
+              "id": "h",
+              "reponse": "La médecine nucléaire est une spécialité dédiée à la seule pathologie cardio-vasculaire.",
+              "explication": "Faux : elle est multi-organes et multidisciplinaire."
+            },
+            {
+              "id": "i",
+              "reponse": "L'énergie des rayonnements des médicaments radiopharmaceutiques s'exprime en millisieverts.",
+              "explication": "Faux : l'énergie s'exprime en keV ; le millisievert mesure l'irradiation."
+            },
+            {
+              "id": "j",
+              "reponse": "Tous les médicaments radiopharmaceutiques sont fabriqués dans le service à partir d'un générateur.",
+              "explication": "Faux : beaucoup sont produits dans quelques sites (réacteurs, cyclotrons), comme le fluor 18."
+            },
+            {
+              "id": "k",
+              "reponse": "Le médicament radiopharmaceutique se distribue dans l'organisme sans cible particulière.",
+              "explication": "Faux : il joue un rôle de sonde dirigée vers une cible."
+            },
+            {
+              "id": "l",
+              "reponse": "La cardiologie nucléaire n'étudie que la perfusion myocardique.",
+              "explication": "Faux : elle étudie aussi la fonction, les volumes, l'amylose, l'inflammation et l'infection."
+            }
+          ]
+        },
+        {
+          "id": "q-c6zfamhv",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on la partie « sonde » d'un médicament radiopharmaceutique, qui le guide vers la cible à étudier ?",
+          "cours": {
+            "page": 2,
+            "surligner": "partie « sonde » qui guide le médicament"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Vecteur",
+              "explication": "Le vecteur guide le médicament vers sa cible (perfusion, inflammation, dépôts amyloïdes, innervation…)."
+            }
+          ]
+        },
+        {
+          "id": "q-w8ewiazi",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Dans un médicament radiopharmaceutique, comment appelle-t-on l'élément émetteur des rayonnements ionisants détectés par une caméra, qui révèle où se trouve la cible ?",
+          "cours": {
+            "page": 2,
+            "surligner": "émetteur des rayonnements ionisants détectés par une caméra"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Traceur",
+              "synonymes": [
+                "Radio-isotope",
+                "Radionucléide"
+              ],
+              "explication": "Le traceur est le radio-isotope (radionucléide) du médicament."
+            }
+          ]
+        },
+        {
+          "id": "q-f02k8po4",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'imagerie d'émission de médecine nucléaire, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 3,
+            "surligner": "la source du rayonnement est dans le patient"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "En imagerie d'émission, la source du rayonnement est dans le patient.",
+              "explication": "Vrai : c'est le médicament injecté."
+            },
+            {
+              "id": "b",
+              "reponse": "L'imagerie d'émission de médecine nucléaire est une imagerie fonctionnelle.",
+              "explication": "Vrai : elle s'oppose à l'imagerie anatomique de transmission."
+            },
+            {
+              "id": "c",
+              "reponse": "La scintigraphie et la TEP sont les deux types de caméras de médecine nucléaire.",
+              "explication": "Vrai : deux types d'appareils."
+            },
+            {
+              "id": "d",
+              "reponse": "Les caméras de médecine nucléaire utilisent des détecteurs à cristaux.",
+              "explication": "Vrai : souvent disposés en couronne autour du patient."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "En imagerie d'émission, un tube externe envoie des rayons X qui traversent le patient.",
+              "explication": "Faux : c'est l'imagerie de transmission de la radiologie."
+            },
+            {
+              "id": "f",
+              "reponse": "L'imagerie d'émission de médecine nucléaire est avant tout une imagerie anatomique.",
+              "explication": "Faux : elle est fonctionnelle ; l'anatomie vient du scanner ou de l'IRM."
+            },
+            {
+              "id": "g",
+              "reponse": "Le scanner est une imagerie d'émission.",
+              "explication": "Faux : le scanner est une imagerie de transmission."
+            },
+            {
+              "id": "h",
+              "reponse": "En imagerie d'émission, le rayonnement est détecté à l'intérieur du patient.",
+              "explication": "Faux : il est émis dans le patient et détecté à l'extérieur."
+            },
+            {
+              "id": "i",
+              "reponse": "Les caméras de médecine nucléaire ne peuvent pas être couplées à un scanner ou à une IRM.",
+              "explication": "Faux : les équipements sont de plus en plus mixtes (imagerie hybride)."
+            }
+          ]
+        },
+        {
+          "id": "q-wcjszp96",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on l'imagerie qui associe l'imagerie fonctionnelle de médecine nucléaire à une imagerie anatomique (scanner ou IRM) ?",
+          "cours": {
+            "page": 3,
+            "surligner": "c'est l'imagerie hybride"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Imagerie hybride",
+              "synonymes": [
+                "Hybride"
+              ],
+              "explication": "Hybride = fonctionnelle (médecine nucléaire) + anatomique (IRM ou scanner)."
+            }
+          ]
+        },
+        {
+          "id": "q-kzgurlol",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la scintigraphie (TEMP), quelles propositions sont exactes ?",
+          "cours": {
+            "page": 4,
+            "surligner": "émettent un seul photon à chaque désintégration"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La scintigraphie correspond à la tomographie par émission monophotonique (TEMP ou SPECT).",
+              "explication": "Vrai : définition du cours."
+            },
+            {
+              "id": "b",
+              "reponse": "En scintigraphie, le médicament émet un seul photon à chaque désintégration.",
+              "explication": "Vrai : imagerie monophotonique."
+            },
+            {
+              "id": "c",
+              "reponse": "L'image de scintigraphie est obtenue par une gamma-caméra.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La gamma-caméra cardio-dédiée a des détecteurs plus petits, plus sensibles et plus nombreux.",
+              "explication": "Vrai : design optimisé, détecteurs au plus près du cœur."
+            },
+            {
+              "id": "e",
+              "reponse": "Avec une gamma-caméra cardio-dédiée, le patient peut être installé assis.",
+              "explication": "Vrai : l'examen est plus confortable."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "En scintigraphie, chaque désintégration produit une paire de photons émis dans des directions opposées.",
+              "explication": "Faux : c'est le principe de la TEP."
+            },
+            {
+              "id": "g",
+              "reponse": "Les détecteurs d'une gamma-caméra cardio-dédiée sont disposés à 360 degrés autour du thorax.",
+              "explication": "Faux : ils sont disposés à 180 degrés, au plus près du cœur."
+            },
+            {
+              "id": "h",
+              "reponse": "La gamma-caméra cardio-dédiée éloigne ses détecteurs du cœur pour élargir le champ de vue.",
+              "explication": "Faux : les détecteurs sont placés au plus près du cœur."
+            },
+            {
+              "id": "i",
+              "reponse": "Le médicament le plus utilisé en scintigraphie est le 18F-FDG.",
+              "explication": "Faux : c'est le technétium 99m ; le FDG est le médicament de la TEP."
+            },
+            {
+              "id": "j",
+              "reponse": "En scintigraphie, le médicament émet des positons.",
+              "explication": "Faux : l'émission de positons est propre à la TEP."
+            },
+            {
+              "id": "k",
+              "reponse": "La scintigraphie a une meilleure résolution spatiale que la TEP.",
+              "explication": "Faux : la TEP est plus précise, avec une meilleure résolution."
+            }
+          ]
+        },
+        {
+          "id": "q-1fv732ba",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la tomographie par émission de positons (TEP), quelles propositions sont exactes ?",
+          "cours": {
+            "page": 6,
+            "surligner": "une paire de photons émis dans des directions diamétralement opposées"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "En TEP, le médicament émet un positon à chaque désintégration.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "En TEP, la rencontre d'un positon et d'un électron produit deux photons émis dans des directions opposées.",
+              "explication": "Vrai : la machine retrouve les deux photons de chaque paire."
+            },
+            {
+              "id": "c",
+              "reponse": "La TEP est systématiquement couplée au scanner.",
+              "explication": "Vrai : TEP-TDM."
+            },
+            {
+              "id": "d",
+              "reponse": "La TEP a une meilleure résolution spatiale et temporelle que la scintigraphie.",
+              "explication": "Vrai : caméra plus sensible et plus précise."
+            },
+            {
+              "id": "e",
+              "reponse": "Une TEP-scanner peut s'accompagner d'une injection intraveineuse de produit de contraste iodé.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "Les caméras TEP « total body » réalisent un examen en quelques minutes.",
+              "explication": "Vrai : 1 à 6 minutes."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "En TEP, le médicament n'émet qu'un seul photon à chaque désintégration.",
+              "explication": "Faux : c'est la scintigraphie (monophotonique)."
+            },
+            {
+              "id": "h",
+              "reponse": "La TEP est moins sensible que la scintigraphie.",
+              "explication": "Faux : elle est plus sensible."
+            },
+            {
+              "id": "i",
+              "reponse": "La TEP n'est jamais couplée à une imagerie anatomique.",
+              "explication": "Faux : elle est systématiquement couplée au scanner."
+            },
+            {
+              "id": "j",
+              "reponse": "Une caméra TEP de moyenne génération réalise l'examen en 1 minute.",
+              "explication": "Faux : environ 20 minutes ; 1 à 6 minutes pour les caméras « total body »."
+            },
+            {
+              "id": "k",
+              "reponse": "Le principal médicament de la TEP est le technétium 99m.",
+              "explication": "Faux : c'est le 18F-FDG ; le technétium sert à la scintigraphie."
+            }
+          ]
+        },
+        {
+          "id": "q-9h068hx5",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le technétium 99m et le 18F-FDG, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 8,
+            "surligner": "Il est obtenu à partir d'un générateur"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le technétium 99m est obtenu à partir d'un générateur présent dans le service.",
+              "explication": "Vrai : on l'a sur place, tous les jours."
+            },
+            {
+              "id": "b",
+              "reponse": "Le technétium 99m peut être fixé sur différents vecteurs au laboratoire chaud du service.",
+              "explication": "Vrai : par exemple sestamibi ou tétrofosmine."
+            },
+            {
+              "id": "c",
+              "reponse": "Le technétium 99m n'émet qu'un photon.",
+              "explication": "Vrai : c'est le médicament principal de la scintigraphie."
+            },
+            {
+              "id": "d",
+              "reponse": "Le 18F-FDG est un analogue du glucose.",
+              "explication": "Vrai : fluorodésoxyglucose."
+            },
+            {
+              "id": "e",
+              "reponse": "Le 18F-FDG est produit dans un cyclotron puis livré au service.",
+              "explication": "Vrai : par camion ou avion, dans un pot blindé."
+            },
+            {
+              "id": "f",
+              "reponse": "Le 18F-FDG représente environ 90 % des examens TEP.",
+              "explication": "Vrai : c'est le médicament principal de la TEP."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Le technétium 99m est un émetteur de positons.",
+              "explication": "Faux : il n'émet qu'un photon ; c'est le fluor 18 qui émet des positons."
+            },
+            {
+              "id": "h",
+              "reponse": "Le technétium 99m est produit par un cyclotron et livré chaque jour dans un pot blindé.",
+              "explication": "Faux : c'est le mode de production du 18F-FDG."
+            },
+            {
+              "id": "i",
+              "reponse": "Le 18F-FDG est obtenu à partir d'un générateur présent dans le service.",
+              "explication": "Faux : il n'est pas disponible sur place ; c'est le technétium qui vient d'un générateur."
+            },
+            {
+              "id": "j",
+              "reponse": "Le 18F-FDG est un analogue du potassium.",
+              "explication": "Faux : c'est le thallium 201 qui est un analogue du potassium."
+            },
+            {
+              "id": "k",
+              "reponse": "Le 18F-FDG est le médicament le plus utilisé en scintigraphie.",
+              "explication": "Faux : en scintigraphie, c'est le technétium 99m."
+            },
+            {
+              "id": "l",
+              "reponse": "Le 18F-FDG représente environ 10 % des examens TEP.",
+              "explication": "Faux : environ 90 %."
+            }
+          ]
+        },
+        {
+          "id": "q-zqqxvyry",
+          "type": "qcu",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Quelle part de l'activité de scintigraphie en France représente la cardiologie nucléaire ? (une seule réponse attendue)",
+          "cours": {
+            "page": 8,
+            "surligner": "La cardiologie nucléaire est donc une activité majeure"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Environ la moitié (48 % en moyenne).",
+              "explication": "Vrai : la cardiologie nucléaire est une activité majeure."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "b",
+              "reponse": "Environ 5 %.",
+              "explication": "Faux : environ la moitié."
+            },
+            {
+              "id": "c",
+              "reponse": "Environ 15 %.",
+              "explication": "Faux : environ la moitié."
+            },
+            {
+              "id": "d",
+              "reponse": "Environ 25 %.",
+              "explication": "Faux : environ la moitié."
+            },
+            {
+              "id": "e",
+              "reponse": "Environ 75 %.",
+              "explication": "Faux : environ la moitié (48 %)."
+            },
+            {
+              "id": "f",
+              "reponse": "Environ 90 %.",
+              "explication": "Faux : environ la moitié ; 90 % est la part du FDG parmi les examens TEP."
+            }
+          ]
+        },
+        {
+          "id": "q-zoj7r83g",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les médicaments radiopharmaceutiques utilisés en cardiologie nucléaire, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 8,
+            "surligner": "on utilise surtout le technétium 99m"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les traceurs technétiés de perfusion associent le technétium 99m à un vecteur comme le sestamibi ou la tétrofosmine.",
+              "explication": "Vrai : préparés à partir d'un kit au laboratoire chaud."
+            },
+            {
+              "id": "b",
+              "reponse": "Le thallium 201 est le traceur de perfusion de remplacement en cas de pénurie de technétium 99m.",
+              "explication": "Vrai : traceur historique et contraignant."
+            },
+            {
+              "id": "c",
+              "reponse": "Le 18F-FDG permet de rechercher une viabilité myocardique.",
+              "explication": "Vrai : il étudie le métabolisme glucidique."
+            },
+            {
+              "id": "d",
+              "reponse": "La scintigraphie osseuse de l'amylose utilise des bisphosphonates marqués au technétium 99m.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "En angioscintigraphie, on peut marquer in vivo les globules rouges avec du technétium 99m.",
+              "explication": "Vrai : pyrophosphate stanneux puis technétium libre."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Le thallium 201 est obtenu à partir d'un générateur dans le service.",
+              "explication": "Faux : il est produit par cyclotron ; c'est le technétium qui vient d'un générateur."
+            },
+            {
+              "id": "g",
+              "reponse": "Le 18F-FDG sert à l'imagerie de la perfusion myocardique en scintigraphie.",
+              "explication": "Faux : il étudie le métabolisme glucidique, en TEP."
+            },
+            {
+              "id": "h",
+              "reponse": "La scintigraphie osseuse de l'amylose utilise du 18F-FDG.",
+              "explication": "Faux : elle utilise des bisphosphonates marqués au technétium 99m."
+            },
+            {
+              "id": "i",
+              "reponse": "L'angioscintigraphie cavitaire utilise du thallium 201.",
+              "explication": "Faux : elle marque le pool sanguin au technétium 99m."
+            },
+            {
+              "id": "j",
+              "reponse": "Les traceurs technétiés de perfusion ont une période de 73 heures.",
+              "explication": "Faux : 6 heures ; 73 heures est la période du thallium 201."
+            },
+            {
+              "id": "k",
+              "reponse": "Le sestamibi marqué au technétium entre dans la cellule par la pompe sodium/potassium.",
+              "explication": "Faux : il entre par diffusion passive et se bloque sur les mitochondries ; la pompe Na/K concerne le thallium."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Imagerie de la perfusion myocardique"
+      },
+      "questions": [
+        {
+          "id": "q-2n0sjx4b",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les ventricules et la vascularisation coronaire, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 10,
+            "surligner": "épaisseur juxta-centimétrique, 8 à 12 millimètres"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La paroi du ventricule gauche mesure 8 à 12 millimètres d'épaisseur.",
+              "explication": "Vrai : épaisseur juxta-centimétrique."
+            },
+            {
+              "id": "b",
+              "reponse": "Le ventricule droit est une cavité à basse pression.",
+              "explication": "Vrai : paroi de 3 à 5 millimètres."
+            },
+            {
+              "id": "c",
+              "reponse": "Le tronc commun donne l'artère interventriculaire antérieure et l'artère circonflexe.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "L'artère interventriculaire antérieure vascularise la paroi antérieure du ventricule gauche.",
+              "explication": "Vrai : territoire antérieur."
+            },
+            {
+              "id": "e",
+              "reponse": "L'artère circonflexe vascularise la paroi latérale du ventricule gauche.",
+              "explication": "Vrai : territoire latéral."
+            },
+            {
+              "id": "f",
+              "reponse": "L'artère coronaire droite vascularise la partie inférieure du ventricule gauche.",
+              "explication": "Vrai : territoire inférieur."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La paroi du ventricule droit mesure 8 à 12 millimètres d'épaisseur.",
+              "explication": "Faux : 3 à 5 millimètres ; 8 à 12 millimètres est l'épaisseur du ventricule gauche."
+            },
+            {
+              "id": "h",
+              "reponse": "Le ventricule gauche est une cavité à basse pression.",
+              "explication": "Faux : c'est une cavité à haute pression ; le ventricule droit est à basse pression."
+            },
+            {
+              "id": "i",
+              "reponse": "L'artère circonflexe vascularise la paroi antérieure du ventricule gauche.",
+              "explication": "Faux : la paroi antérieure dépend de l'interventriculaire antérieure."
+            },
+            {
+              "id": "j",
+              "reponse": "L'artère coronaire droite naît du tronc commun.",
+              "explication": "Faux : elle a une origine propre."
+            },
+            {
+              "id": "k",
+              "reponse": "L'artère interventriculaire antérieure vascularise la paroi inférieure du ventricule gauche.",
+              "explication": "Faux : la paroi inférieure dépend de la coronaire droite."
+            }
+          ]
+        },
+        {
+          "id": "q-gsiksy6x",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on le rapport du débit coronaire maximal (stress) sur le débit coronaire basal (repos) ?",
+          "cours": {
+            "page": 12,
+            "surligner": "La réserve coronaire est le rapport du débit coronaire maximal"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Réserve coronaire",
+              "explication": "Le débit coronaire est multiplié par 3 au minimum à l'effort (jusqu'à 6 chez le sportif)."
+            }
+          ]
+        },
+        {
+          "id": "q-9hslv6iq",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la réserve coronaire et le retentissement d'une sténose, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 12,
+            "surligner": "une sténose devient symptomatique à l'effort"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La vasodilatation coronaire est le facteur déterminant de l'augmentation du débit coronaire à l'effort.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Entre le repos et l'effort, le débit coronaire est multiplié par 3 au minimum.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Chez le sportif, le débit coronaire peut être multiplié jusqu'à 6 à l'effort.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Une sténose retentit sur le débit d'effort à partir d'environ 40 à 50 % de réduction du diamètre.",
+              "explication": "Vrai : courbes de Gould."
+            },
+            {
+              "id": "e",
+              "reponse": "Une sténose ne retentit sur le débit de repos qu'à partir d'environ 80 % de réduction du diamètre.",
+              "explication": "Vrai : seuil de repos tardif."
+            },
+            {
+              "id": "f",
+              "reponse": "Une sténose devient symptomatique à l'effort bien avant d'avoir des conséquences au repos.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Une sténose retentit sur le débit de repos dès 40 % de réduction du diamètre.",
+              "explication": "Faux : au repos, le seuil est d'environ 80 % ; 40 à 50 % est le seuil d'effort."
+            },
+            {
+              "id": "h",
+              "reponse": "Une sténose ne retentit sur le débit d'effort qu'au-delà de 80 % de réduction du diamètre.",
+              "explication": "Faux : à l'effort, le seuil est de 40 à 50 % ; 80 % est le seuil de repos."
+            },
+            {
+              "id": "i",
+              "reponse": "La réserve coronaire est le rapport du débit basal sur le débit maximal.",
+              "explication": "Faux : c'est le débit maximal sur le débit basal."
+            },
+            {
+              "id": "j",
+              "reponse": "Chez le sujet sain, le débit coronaire reste stable entre le repos et l'effort.",
+              "explication": "Faux : il est multiplié par 3 au minimum."
+            },
+            {
+              "id": "k",
+              "reponse": "L'augmentation du débit coronaire à l'effort repose surtout sur une vasoconstriction coronaire.",
+              "explication": "Faux : c'est la vasodilatation coronaire."
+            },
+            {
+              "id": "l",
+              "reponse": "Une sténose coronaire augmente la réserve coronaire.",
+              "explication": "Faux : elle plafonne la réserve coronaire."
+            }
+          ]
+        },
+        {
+          "id": "q-xycdnwlz",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on le rétrécissement de la lumière d'une artère coronaire ?",
+          "cours": {
+            "page": 11,
+            "surligner": "rétrécissement de la lumière d'une coronaire"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Sténose coronaire",
+              "synonymes": [
+                "Sténose"
+              ],
+              "explication": "Elle peut évoluer jusqu'à l'obstruction complète."
+            }
+          ]
+        },
+        {
+          "id": "q-5t3eg0wg",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on le déséquilibre entre les apports et les besoins en oxygène du myocarde à l'effort, provoqué par une sténose coronaire ?",
+          "cours": {
+            "page": 11,
+            "surligner": "un déséquilibre entre les apports et les besoins en oxygène"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ischémie",
+              "synonymes": [
+                "Ischémie myocardique"
+              ],
+              "explication": "La réserve coronaire ne peut plus être mobilisée aussi bien à l'effort."
+            }
+          ]
+        },
+        {
+          "id": "q-1r6pgs9k",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on la mort cellulaire du myocarde due à l'absence d'apport d'oxygène lors d'une obstruction coronaire ?",
+          "cours": {
+            "page": 11,
+            "surligner": "l'absence d'apport d'oxygène entraîne la mort cellulaire"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Nécrose",
+              "synonymes": [
+                "Infarctus",
+                "Infarctus du myocarde",
+                "Nécrose myocardique"
+              ],
+              "explication": "Nécrose ou infarctus ; aiguë, c'est l'infarctus du myocarde."
+            }
+          ]
+        },
+        {
+          "id": "q-bgjtpfyu",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'angor d'effort et l'évolution d'une sténose coronaire, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 11,
+            "surligner": "douleur thoracique rétro-sternale, constrictive"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'angor d'effort est une douleur thoracique rétro-sternale, constrictive, « en barre ».",
+              "explication": "Vrai : traduction clinique de l'ischémie."
+            },
+            {
+              "id": "b",
+              "reponse": "La douleur de l'angor d'effort peut irradier dans la mâchoire.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "L'angor d'effort peut s'accompagner d'un essoufflement.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Une sténose peut évoluer jusqu'à l'obstruction complète par accumulation de lipides dans la paroi.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "L'infarctus du myocarde est le plus souvent dû à la rupture d'une plaque instable.",
+              "explication": "Vrai : obstruction aiguë."
+            },
+            {
+              "id": "f",
+              "reponse": "Une obstruction coronaire chronique s'accompagne de la formation d'un réseau de collatérales.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Une obstruction coronaire aiguë s'accompagne de la formation d'un réseau de collatérales.",
+              "explication": "Faux : les collatérales se forment lors d'une obstruction chronique ; l'obstruction aiguë donne l'infarctus."
+            },
+            {
+              "id": "h",
+              "reponse": "Les signes cliniques d'angor sont la première anomalie de la cascade de l'ischémie.",
+              "explication": "Faux : ils sont la dernière ; la première est l'anomalie de perfusion."
+            },
+            {
+              "id": "i",
+              "reponse": "Une occlusion coronaire complète entraîne une ischémie réversible, sans mort cellulaire.",
+              "explication": "Faux : l'occlusion entraîne la nécrose (mort cellulaire)."
+            },
+            {
+              "id": "j",
+              "reponse": "L'infarctus du myocarde est le plus souvent dû à une vasodilatation coronaire excessive.",
+              "explication": "Faux : il est le plus souvent dû à la rupture d'une plaque instable."
+            },
+            {
+              "id": "k",
+              "reponse": "L'angor d'effort est une douleur latéro-thoracique en coup de poignard.",
+              "explication": "Faux : douleur rétro-sternale, constrictive, en barre."
+            }
+          ]
+        },
+        {
+          "id": "q-fgbsch7a",
+          "type": "qcu",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Quelle est la première anomalie à apparaître dans la cascade de l'ischémie ? (une seule réponse attendue)",
+          "cours": {
+            "page": 13,
+            "surligner": "d'abord l'anomalie de perfusion"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'anomalie de perfusion.",
+              "explication": "Vrai : c'est la plus précoce, celle qu'il faut dépister."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "b",
+              "reponse": "Les troubles de la relaxation (diastole).",
+              "explication": "Faux : ils viennent après l'anomalie de perfusion."
+            },
+            {
+              "id": "c",
+              "reponse": "Les troubles de la contraction (systole).",
+              "explication": "Faux : ils viennent après les troubles de la relaxation."
+            },
+            {
+              "id": "d",
+              "reponse": "Les anomalies de l'électrocardiogramme.",
+              "explication": "Faux : elles sont tardives, après les troubles de la contraction."
+            },
+            {
+              "id": "e",
+              "reponse": "L'angor.",
+              "explication": "Faux : les signes cliniques sont les derniers, à un stade très avancé."
+            },
+            {
+              "id": "f",
+              "reponse": "La nécrose myocardique.",
+              "explication": "Faux : la nécrose ne fait pas partie de la cascade de l'ischémie ; elle résulte d'une occlusion."
+            }
+          ]
+        },
+        {
+          "id": "q-k02045wm",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'épreuve d'effort physiologique de l'imagerie de perfusion myocardique, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 13,
+            "surligner": "La validité repose sur la fréquence maximale théorique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le test d'effort provoque une vasodilatation coronaire qui permet de détecter l'ischémie.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Le test d'effort physiologique, sur tapis ou vélo, est l'option de première intention.",
+              "explication": "Vrai : dans la majorité des cas."
+            },
+            {
+              "id": "c",
+              "reponse": "La fréquence maximale théorique se calcule par la formule 220 − âge.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "L'effort est significatif au-delà de 85 % de la fréquence maximale théorique.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "L'effort est maximal au-delà de 95 % de la fréquence maximale théorique.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "En effort physiologique, le traceur est injecté au pic de l'effort maximal.",
+              "explication": "Vrai : fréquence supérieure à 95 % de la fréquence maximale théorique."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La fréquence maximale théorique se calcule par la formule 200 − âge.",
+              "explication": "Faux : 220 − âge."
+            },
+            {
+              "id": "h",
+              "reponse": "L'effort est significatif dès 50 % de la fréquence maximale théorique.",
+              "explication": "Faux : au-delà de 85 %."
+            },
+            {
+              "id": "i",
+              "reponse": "L'effort est maximal dès 85 % de la fréquence maximale théorique.",
+              "explication": "Faux : 85 % rend l'effort significatif ; il est maximal au-delà de 95 %."
+            },
+            {
+              "id": "j",
+              "reponse": "En effort physiologique, le traceur est injecté au repos, avant le début de l'effort.",
+              "explication": "Faux : il est injecté au pic de l'effort maximal."
+            },
+            {
+              "id": "k",
+              "reponse": "Le stress pharmacologique seul est l'option de première intention.",
+              "explication": "Faux : c'est la troisième option ; l'effort physiologique est la première."
+            },
+            {
+              "id": "l",
+              "reponse": "Le but de l'épreuve d'effort est de diminuer la fréquence cardiaque.",
+              "explication": "Faux : le but est d'augmenter nettement la fréquence cardiaque."
+            }
+          ]
+        },
+        {
+          "id": "q-1zm6k1lm",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le stress mixte et le stress pharmacologique, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 13,
+            "surligner": "Stress pharmacologique seul en troisième option"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le stress mixte associe un effort physiologique et un médicament.",
+              "explication": "Vrai : deuxième option."
+            },
+            {
+              "id": "b",
+              "reponse": "Le stress mixte s'adresse au patient sous bêtabloquant qui risque de ne pas atteindre 85 % de la fréquence maximale théorique.",
+              "explication": "Vrai : ou en cas d'incapacité physique partielle."
+            },
+            {
+              "id": "c",
+              "reponse": "Le stress pharmacologique seul est indiqué chez un patient porteur d'un bloc de branche gauche.",
+              "explication": "Vrai : l'effort créerait des artéfacts sur l'imagerie."
+            },
+            {
+              "id": "d",
+              "reponse": "Le stress pharmacologique seul est indiqué chez un patient incapable de monter sur un vélo ou un tapis.",
+              "explication": "Vrai : incapacité totale."
+            },
+            {
+              "id": "e",
+              "reponse": "Le dipyridamole est un vasodilatateur utilisé pour le stress pharmacologique en scintigraphie.",
+              "explication": "Vrai : Persantine®."
+            },
+            {
+              "id": "f",
+              "reponse": "Le régadénoson est un vasodilatateur utilisé pour le stress pharmacologique en scintigraphie.",
+              "explication": "Vrai : Rapiscan®."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Le dipyridamole est un vasoconstricteur coronaire.",
+              "explication": "Faux : c'est un vasodilatateur."
+            },
+            {
+              "id": "h",
+              "reponse": "Le régadénoson est un inotrope positif utilisé surtout en échographie de stress.",
+              "explication": "Faux : c'est un vasodilatateur ; l'inotrope positif de l'échographie de stress est la dobutamine."
+            },
+            {
+              "id": "i",
+              "reponse": "En stress mixte ou pharmacologique, le traceur est injecté au pic d'un effort supérieur à 95 % de la fréquence maximale théorique.",
+              "explication": "Faux : il est injecté à un temps prédéfini selon le médicament ; le pic d'effort concerne l'effort physiologique."
+            },
+            {
+              "id": "j",
+              "reponse": "Un bloc de branche gauche impose un test d'effort physiologique pour éviter les artéfacts.",
+              "explication": "Faux : c'est l'effort qui crée les artéfacts ; on fait un stress pharmacologique seul."
+            },
+            {
+              "id": "k",
+              "reponse": "Le vasodilatateur commercialisé sous le nom de Rapiscan® s'appelle le regadoson.",
+              "explication": "Faux : son nom exact est le régadénoson (« regadoson » est une erreur des diapositives)."
+            },
+            {
+              "id": "l",
+              "reponse": "Le stress pharmacologique seul est réservé aux patients qui dépassent facilement 95 % de la fréquence maximale théorique.",
+              "explication": "Faux : il est réservé aux patients incapables de faire un effort ou porteurs d'un bloc de branche gauche."
+            }
+          ]
+        },
+        {
+          "id": "q-cvu1m4jq",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le thallium 201, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 15,
+            "surligner": "analogue du potassium, il se distribue proportionnellement"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le thallium 201 est un analogue du potassium.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Le thallium 201 est produit par cyclotron.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Le thallium 201 a une période de 73 heures.",
+              "explication": "Vrai : longue période."
+            },
+            {
+              "id": "d",
+              "reponse": "Le thallium 201 émet des rayons X et gamma.",
+              "explication": "Vrai : d'où une irradiation plus importante."
+            },
+            {
+              "id": "e",
+              "reponse": "Le thallium 201 entre dans les cardiomyocytes notamment par la pompe sodium/potassium.",
+              "explication": "Vrai : diffusion passive et transport actif."
+            },
+            {
+              "id": "f",
+              "reponse": "Le thallium 201 présente un phénomène de redistribution.",
+              "explication": "Vrai : propre au thallium."
+            },
+            {
+              "id": "g",
+              "reponse": "Le thallium 201 est utilisé en cas de pénurie de technétium 99m.",
+              "explication": "Vrai : traceur de remplacement."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Le thallium 201 est obtenu à partir d'un générateur dans le service.",
+              "explication": "Faux : il est produit par cyclotron ; le générateur fournit le technétium."
+            },
+            {
+              "id": "i",
+              "reponse": "Le thallium 201 a une période de 6 heures.",
+              "explication": "Faux : 73 heures ; 6 heures est la période des traceurs technétiés."
+            },
+            {
+              "id": "j",
+              "reponse": "Le thallium 201 émet exclusivement un rayonnement gamma de 140 kiloélectronvolts.",
+              "explication": "Faux : c'est le rayonnement des traceurs technétiés."
+            },
+            {
+              "id": "k",
+              "reponse": "Le thallium 201 se bloque sur la membrane des mitochondries.",
+              "explication": "Faux : c'est le mécanisme des traceurs technétiés."
+            },
+            {
+              "id": "l",
+              "reponse": "Le thallium 201 est le traceur de perfusion de routine actuel.",
+              "explication": "Faux : ce sont les traceurs technétiés ; le thallium est un traceur de remplacement."
+            },
+            {
+              "id": "m",
+              "reponse": "Le thallium 201 est moins irradiant que les traceurs technétiés.",
+              "explication": "Faux : il est plus irradiant (rayons X et gamma, longue période)."
+            }
+          ]
+        },
+        {
+          "id": "q-mnshd4kz",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les traceurs technétiés de perfusion myocardique, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 15,
+            "surligner": "Ce sont les traceurs actuels en routine"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les traceurs technétiés sont les traceurs de perfusion utilisés en routine.",
+              "explication": "Vrai : disponibles et moins irradiants."
+            },
+            {
+              "id": "b",
+              "reponse": "Les traceurs technétiés de perfusion ont une période courte de 6 heures.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Les traceurs technétiés de perfusion émettent exclusivement un rayonnement gamma de 140 kiloélectronvolts.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Les traceurs technétiés de perfusion sont des cations lipophiles qui entrent par diffusion passive dans la cellule.",
+              "explication": "Vrai : proportionnellement au débit sanguin régional."
+            },
+            {
+              "id": "e",
+              "reponse": "Les traceurs technétiés de perfusion se bloquent sur la membrane des mitochondries.",
+              "explication": "Vrai : grâce au potentiel de membrane mitochondrial."
+            },
+            {
+              "id": "f",
+              "reponse": "Les traceurs technétiés de perfusion sont moins irradiants que le thallium 201.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Les traceurs technétiés de perfusion sont des analogues du potassium.",
+              "explication": "Faux : c'est le thallium 201."
+            },
+            {
+              "id": "h",
+              "reponse": "Les traceurs technétiés de perfusion ont une période de 73 heures.",
+              "explication": "Faux : 6 heures ; 73 heures est la période du thallium 201."
+            },
+            {
+              "id": "i",
+              "reponse": "Les traceurs technétiés de perfusion émettent des rayons X et gamma.",
+              "explication": "Faux : uniquement un gamma de 140 keV ; X et gamma, c'est le thallium 201."
+            },
+            {
+              "id": "j",
+              "reponse": "Les traceurs technétiés de perfusion présentent un phénomène de redistribution.",
+              "explication": "Faux : pas de redistribution ; elle est propre au thallium."
+            },
+            {
+              "id": "k",
+              "reponse": "Les traceurs technétiés de perfusion sont produits par cyclotron.",
+              "explication": "Faux : le technétium vient d'un générateur du service ; c'est le thallium qui vient d'un cyclotron."
+            },
+            {
+              "id": "l",
+              "reponse": "Les traceurs technétiés de perfusion ne se fixent pas en dehors du myocarde.",
+              "explication": "Faux : ils se fixent aussi dans le foie et la vésicule biliaire, avec une excrétion rénale."
+            }
+          ]
+        },
+        {
+          "id": "q-33zmlnlc",
+          "type": "liste",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Quels sont les deux vecteurs couplés au technétium 99m pour l'imagerie de perfusion myocardique ?",
+          "cours": {
+            "page": 15,
+            "surligner": "MIBI (sestamibi) ou tétrofosmine"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Sestamibi",
+              "synonymes": [
+                "MIBI",
+                "Méthoxy-isobutyl-isonitrile"
+              ],
+              "explication": "Le MIBI, préparé à partir d'un kit au laboratoire chaud."
+            },
+            {
+              "id": "b",
+              "reponse": "Tétrofosmine",
+              "synonymes": [
+                "Myoview"
+              ],
+              "explication": "Commercialisée sous le nom de Myoview."
+            }
+          ]
+        },
+        {
+          "id": "q-ytfdwwvn",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le principe de fixation des traceurs de perfusion myocardique, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 16,
+            "surligner": "fixation dans l'image est corrélé à la perfusion"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La captation du traceur par les cardiomyocytes dépend directement du débit de perfusion régional.",
+              "explication": "Vrai : en millilitres par minute et par gramme de tissu."
+            },
+            {
+              "id": "b",
+              "reponse": "Le niveau de fixation dans l'image est corrélé à la perfusion myocardique régionale.",
+              "explication": "Vrai : plus ou moins linéairement selon l'extraction du traceur."
+            },
+            {
+              "id": "c",
+              "reponse": "Les traceurs technétiés sous-estiment les hauts débits myocardiques.",
+              "explication": "Vrai : leur courbe de captation forme un plateau aux débits élevés."
+            },
+            {
+              "id": "d",
+              "reponse": "L'eau marquée à l'oxygène 15 a une captation proportionnelle au débit myocardique.",
+              "explication": "Vrai : courbe en droite."
+            },
+            {
+              "id": "e",
+              "reponse": "Sur l'échelle de couleurs, plus la couleur est chaude, plus la fixation est forte.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "La captation du traceur dépend du volume de la cavité ventriculaire.",
+              "explication": "Faux : elle dépend du débit de perfusion régional."
+            },
+            {
+              "id": "g",
+              "reponse": "Les traceurs technétiés surestiment les hauts débits myocardiques.",
+              "explication": "Faux : ils les sous-estiment (plateau)."
+            },
+            {
+              "id": "h",
+              "reponse": "La captation des traceurs technétiés est parfaitement proportionnelle au débit, quel que soit le débit.",
+              "explication": "Faux : c'est le cas de l'eau marquée à l'oxygène 15 ; les technétiés forment un plateau."
+            },
+            {
+              "id": "i",
+              "reponse": "Sur l'échelle de couleurs, plus la couleur est froide, plus la fixation est forte.",
+              "explication": "Faux : plus la couleur est chaude, plus la fixation est forte."
+            },
+            {
+              "id": "j",
+              "reponse": "Le niveau de fixation d'un traceur de perfusion reflète le métabolisme glucidique du myocarde.",
+              "explication": "Faux : il reflète la perfusion ; le métabolisme glucidique est étudié par le 18F-FDG."
+            }
+          ]
+        },
+        {
+          "id": "q-agwtf9uv",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les performances diagnostiques de l'imagerie de la maladie coronaire, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 17,
+            "surligner": "La TEP de perfusion est plus précise que la scintigraphie"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La TEP de perfusion a une précision diagnostique de la maladie coronaire d'environ 90 %.",
+              "explication": "Vrai : 90,8 %."
+            },
+            {
+              "id": "b",
+              "reponse": "La scintigraphie de perfusion a une précision diagnostique de la maladie coronaire d'environ 70 %.",
+              "explication": "Vrai : 70,9 %."
+            },
+            {
+              "id": "c",
+              "reponse": "Le test d'effort sur électrocardiogramme seul a une sensibilité d'environ 60 %.",
+              "explication": "Vrai : et une spécificité d'environ 70 %."
+            },
+            {
+              "id": "d",
+              "reponse": "Le test d'effort sur électrocardiogramme seul ne renseigne ni sur l'étendue ni sur la localisation de l'ischémie.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Le flurpiridaz marqué au fluor 18 est un traceur TEP de perfusion myocardique.",
+              "explication": "Vrai : nouveau traceur, approuvé aux États-Unis en 2024."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "La scintigraphie de perfusion a une précision diagnostique supérieure à celle de la TEP.",
+              "explication": "Faux : la TEP est plus précise (90,8 % contre 70,9 %)."
+            },
+            {
+              "id": "g",
+              "reponse": "Le test d'effort sur électrocardiogramme seul a une sensibilité d'environ 90 %.",
+              "explication": "Faux : environ 60 %."
+            },
+            {
+              "id": "h",
+              "reponse": "Le test d'effort sur électrocardiogramme seul localise précisément le territoire ischémique.",
+              "explication": "Faux : il ne dit ni l'étendue ni la localisation."
+            },
+            {
+              "id": "i",
+              "reponse": "La TEP au flurpiridaz est plus irradiante que la scintigraphie au technétium.",
+              "explication": "Faux : 6,3 mSv contre 12,4 mSv dans l'étude présentée."
+            },
+            {
+              "id": "j",
+              "reponse": "La TEP de perfusion a une précision diagnostique de la maladie coronaire d'environ 50 %.",
+              "explication": "Faux : environ 90 %."
+            }
+          ]
+        },
+        {
+          "id": "q-1x1ar2q3",
+          "type": "liste",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Quels sont les trois plans de coupe de référence du ventricule gauche en imagerie de perfusion myocardique ?",
+          "cours": {
+            "page": 18,
+            "surligner": "trois plans de coupe de référence du ventricule gauche"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Petit axe",
+              "synonymes": [
+                "SA",
+                "Short axis"
+              ],
+              "explication": "Coupes en anneau (« short axis », SA)."
+            },
+            {
+              "id": "b",
+              "reponse": "Grand axe vertical",
+              "synonymes": [
+                "VLA",
+                "Vertical long axis"
+              ],
+              "explication": "Vue pseudo-sagittale, de profil (« vertical long axis », VLA)."
+            },
+            {
+              "id": "c",
+              "reponse": "Grand axe horizontal",
+              "synonymes": [
+                "HLA",
+                "Horizontal long axis"
+              ],
+              "explication": "Coupe axiale transverse (« horizontal long axis », HLA)."
+            }
+          ]
+        },
+        {
+          "id": "q-z2e15l5k",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'acquisition synchronisée à l'électrocardiogramme (gated SPECT) et le post-traitement, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 19,
+            "surligner": "on calcule indirectement les volumes systolique et"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le gated SPECT permet d'apprécier la cinétique segmentaire des parois du ventricule gauche.",
+              "explication": "Vrai : mouvement de l'endocarde et de l'épicarde, épaississement."
+            },
+            {
+              "id": "b",
+              "reponse": "Le gated SPECT permet de calculer indirectement les volumes du ventricule gauche et sa fraction d'éjection.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Le logiciel QPS analyse la perfusion.",
+              "explication": "Vrai : quantitative perfusion SPECT."
+            },
+            {
+              "id": "d",
+              "reponse": "Le logiciel QGS analyse la fonction.",
+              "explication": "Vrai : quantitative gated SPECT."
+            },
+            {
+              "id": "e",
+              "reponse": "En scintigraphie de perfusion, on ne visualise que le ventricule gauche.",
+              "explication": "Vrai : le ventricule droit, plus fin, est mal vu."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Le logiciel QPS analyse la fonction ventriculaire.",
+              "explication": "Faux : QPS analyse la perfusion ; la fonction relève de QGS."
+            },
+            {
+              "id": "g",
+              "reponse": "En scintigraphie de perfusion, le ventricule droit est bien visible dans les conditions physiologiques.",
+              "explication": "Faux : sa paroi est trop fine pour la résolution de la caméra."
+            },
+            {
+              "id": "h",
+              "reponse": "La scintigraphie voit nettement les structures de moins de 1 centimètre d'épaisseur.",
+              "explication": "Faux : la résolution spatiale est insuffisante en dessous de 1 centimètre."
+            },
+            {
+              "id": "i",
+              "reponse": "Le gated SPECT étudie le métabolisme glucidique du myocarde.",
+              "explication": "Faux : il étudie la cinétique et les volumes ; le métabolisme glucidique relève de la TEP au FDG."
+            },
+            {
+              "id": "j",
+              "reponse": "Le gated SPECT ne donne aucune information sur l'épaississement du myocarde.",
+              "explication": "Faux : il montre l'épaississement des parois."
+            }
+          ]
+        },
+        {
+          "id": "q-ehlxwhrt",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'analyse segmentaire de la perfusion myocardique, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 21,
+            "surligner": "modèle à 17 segments de l'American Heart Association"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'analyse segmentaire de la perfusion utilise le modèle à 17 segments de l'American Heart Association.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "L'analyse segmentaire apprécie l'amplitude et l'étendue des anomalies de perfusion.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Pour l'analyse, le cœur est découpé en trois territoires coronaires : antérieur, latéral et inférieur.",
+              "explication": "Vrai : un par coronaire."
+            },
+            {
+              "id": "d",
+              "reponse": "La pointe (segment 17) appartient au territoire de l'artère interventriculaire antérieure.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Dans la cotation segmentaire, le score 0 correspond à une fixation normale.",
+              "explication": "Vrai : de 0 (normal) à 4 (absence de fixation)."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'analyse segmentaire de la perfusion utilise un modèle à 12 segments.",
+              "explication": "Faux : modèle à 17 segments."
+            },
+            {
+              "id": "g",
+              "reponse": "La pointe (segment 17) appartient au territoire de l'artère coronaire droite.",
+              "explication": "Faux : elle appartient au territoire de l'interventriculaire antérieure."
+            },
+            {
+              "id": "h",
+              "reponse": "Dans la cotation segmentaire, le score 4 correspond à une fixation normale.",
+              "explication": "Faux : 4 = absence de fixation ; 0 = normal."
+            },
+            {
+              "id": "i",
+              "reponse": "La cotation segmentaire va de 0 à 10.",
+              "explication": "Faux : de 0 à 4."
+            },
+            {
+              "id": "j",
+              "reponse": "L'analyse segmentaire ne précise pas l'étendue des anomalies de perfusion.",
+              "explication": "Faux : elle apprécie l'amplitude et l'étendue."
+            }
+          ]
+        },
+        {
+          "id": "q-gxcimg75",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'interprétation d'une scintigraphie de perfusion myocardique, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 24,
+            "surligner": "perfusion pathologique au stress, normale au repos"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une perfusion pathologique au stress et normale au repos (défaut réversible) traduit une ischémie.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Une perfusion pathologique au stress et au repos (défaut irréversible) traduit une nécrose.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Si l'imagerie de stress et la cinétique sont normales, l'imagerie de repos n'est pas nécessaire.",
+              "explication": "Vrai : pas de seconde dose."
+            },
+            {
+              "id": "d",
+              "reponse": "Si l'imagerie de stress est anormale, une seconde injection est obligatoire pour l'imagerie de repos.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "La dose injectée pour l'imagerie de repos est environ 3 fois plus importante que celle du stress.",
+              "explication": "Vrai : elle supplante de façon relative l'activité de la première injection."
+            },
+            {
+              "id": "f",
+              "reponse": "En cas d'ischémie, on compte le nombre de segments atteints pour décider d'une coronarographie.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Un défaut de perfusion qui se normalise au repos traduit une nécrose.",
+              "explication": "Faux : un défaut réversible traduit une ischémie."
+            },
+            {
+              "id": "h",
+              "reponse": "Une perfusion normale au stress et pathologique au repos est le profil typique de l'ischémie.",
+              "explication": "Faux : l'ischémie est pathologique au stress et normale au repos."
+            },
+            {
+              "id": "i",
+              "reponse": "L'imagerie de repos est systématique, même si l'imagerie de stress est normale.",
+              "explication": "Faux : si le stress et la cinétique sont normaux, on ne fait pas d'imagerie de repos."
+            },
+            {
+              "id": "j",
+              "reponse": "La dose injectée au repos est 3 fois plus faible que celle du stress.",
+              "explication": "Faux : elle est 3 fois plus importante."
+            },
+            {
+              "id": "k",
+              "reponse": "Sur la planche de lecture, l'imagerie de repos est en haut et l'imagerie de stress en dessous.",
+              "explication": "Faux : le stress est en haut, le repos en dessous."
+            },
+            {
+              "id": "l",
+              "reponse": "Un défaut irréversible de la pointe et du septum oriente vers une occlusion de l'artère circonflexe.",
+              "explication": "Faux : pointe et septum relèvent de l'interventriculaire antérieure."
+            }
+          ]
+        },
+        {
+          "id": "q-jvhn2l37",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les indications de la scintigraphie de perfusion myocardique, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 24,
+            "surligner": "Suivi de cardiomyopathie ischémique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La scintigraphie de perfusion est indiquée chez un patient symptomatique (douleurs thoraciques, dyspnée) pour dépister une insuffisance coronaire.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "La scintigraphie de perfusion est indiquée chez un patient asymptomatique ayant plusieurs facteurs de risque cardiovasculaire.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "La scintigraphie de perfusion est indiquée avant une chirurgie à haut risque.",
+              "explication": "Vrai : pour maîtriser le risque opératoire."
+            },
+            {
+              "id": "d",
+              "reponse": "La réapparition de symptômes chez un patient coronarien justifie une scintigraphie de perfusion.",
+              "explication": "Vrai : instabilité clinique."
+            },
+            {
+              "id": "e",
+              "reponse": "Chez un patient à haut risque, un contrôle est proposé 2 ans après une scintigraphie normale.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "Un contrôle est proposé 5 ans après un pontage aorto-coronarien.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "g",
+              "reponse": "Un contrôle est proposé 2 ans après la pose d'un stent.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Un contrôle est proposé 5 ans après la pose d'un stent.",
+              "explication": "Faux : 2 ans après un stent ; 5 ans après un pontage."
+            },
+            {
+              "id": "i",
+              "reponse": "Un contrôle est proposé 2 ans après un pontage aorto-coronarien.",
+              "explication": "Faux : 5 ans après un pontage ; 2 ans après un stent."
+            },
+            {
+              "id": "j",
+              "reponse": "La scintigraphie de perfusion est indiquée avant toute chirurgie, même à faible risque.",
+              "explication": "Faux : seulement avant une chirurgie à haut risque."
+            },
+            {
+              "id": "k",
+              "reponse": "Un contrôle systématique est proposé 6 mois après une scintigraphie normale.",
+              "explication": "Faux : 2 ans après une scintigraphie normale."
+            },
+            {
+              "id": "l",
+              "reponse": "La scintigraphie de perfusion est l'examen de choix pour mesurer la fraction d'éjection pendant une chimiothérapie cardio-toxique.",
+              "explication": "Faux : c'est l'indication de l'angioscintigraphie cavitaire."
+            }
+          ]
+        },
+        {
+          "id": "q-5eitpkg4",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant un défaut de perfusion myocardique présent à l'effort et au repos, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 24,
+            "surligner": "hypoperfusion à l'effort inchangée au repos"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Un défaut de perfusion présent à l'effort et au repos est un défaut irréversible.",
+              "explication": "Vrai : il est inchangé au repos."
+            },
+            {
+              "id": "b",
+              "reponse": "Un défaut de perfusion irréversible peut correspondre à du myocarde hibernant encore viable.",
+              "explication": "Vrai : l'hibernation mime une nécrose avec une hypoperfusion irréversible."
+            },
+            {
+              "id": "c",
+              "reponse": "La TEP au 18F-FDG permet de distinguer un myocarde hibernant d'une nécrose.",
+              "explication": "Vrai : recherche de viabilité."
+            },
+            {
+              "id": "d",
+              "reponse": "Un territoire hypoperfusé qui fixe le 18F-FDG (mismatch) est viable.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Une revascularisation est envisagée si le myocarde est viable.",
+              "explication": "Vrai : c'est l'enjeu de la recherche de viabilité."
+            },
+            {
+              "id": "f",
+              "reponse": "Un défaut fixe de la paroi antérieure, du septum et de la pointe oriente vers une occlusion de l'artère interventriculaire antérieure.",
+              "explication": "Vrai : territoire antérieur."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Un défaut de perfusion présent à l'effort et au repos est un défaut réversible typique d'ischémie.",
+              "explication": "Faux : il est irréversible ; l'ischémie se normalise au repos."
+            },
+            {
+              "id": "h",
+              "reponse": "Un territoire hypoperfusé qui ne fixe pas le 18F-FDG (match) est du myocarde hibernant.",
+              "explication": "Faux : le match (FDG absent, perfusion absente) traduit une nécrose."
+            },
+            {
+              "id": "i",
+              "reponse": "Le myocarde hibernant se contracte normalement.",
+              "explication": "Faux : il est akinétique."
+            },
+            {
+              "id": "j",
+              "reponse": "La recherche de viabilité en TEP au 18F-FDG étudie la perfusion myocardique.",
+              "explication": "Faux : elle étudie le métabolisme glucidique."
+            },
+            {
+              "id": "k",
+              "reponse": "La recherche de viabilité se fait par scintigraphie osseuse aux bisphosphonates.",
+              "explication": "Faux : la scintigraphie osseuse sert à l'amylose ; la viabilité relève de la TEP au FDG."
+            }
+          ]
+        },
+        {
+          "id": "q-snumhd64",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le déroulement d'une scintigraphie myocardique de perfusion, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 14,
+            "surligner": "On injecte le médicament par voie intraveineuse"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le traceur de perfusion est injecté par voie intraveineuse.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "En effort physiologique, le traceur est injecté au pic de l'effort maximal.",
+              "explication": "Vrai : au-delà de 95 % de la fréquence maximale théorique."
+            },
+            {
+              "id": "c",
+              "reponse": "Les images de perfusion sont acquises sur une gamma-caméra.",
+              "explication": "Vrai : imagerie monophotonique (TEMP)."
+            },
+            {
+              "id": "d",
+              "reponse": "Le traceur technétié est préparé à partir d'un kit au laboratoire chaud du service.",
+              "explication": "Vrai : technétium du générateur couplé au vecteur."
+            },
+            {
+              "id": "e",
+              "reponse": "Avec une gamma-caméra cardio-dédiée, le patient est installé assis.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "En effort physiologique, le traceur est injecté 30 minutes après la fin de l'effort.",
+              "explication": "Faux : il est injecté au pic de l'effort."
+            },
+            {
+              "id": "g",
+              "reponse": "Les images de perfusion au technétium 99m sont acquises sur une caméra TEP.",
+              "explication": "Faux : le technétium émet un seul photon ; on utilise une gamma-caméra."
+            },
+            {
+              "id": "h",
+              "reponse": "Le traceur technétié est livré par camion depuis un cyclotron.",
+              "explication": "Faux : c'est le cas du 18F-FDG ; le technétium vient d'un générateur du service."
+            },
+            {
+              "id": "i",
+              "reponse": "Avant l'injection du traceur de perfusion, le patient reçoit une charge en glucose pour provoquer un pic d'insuline.",
+              "explication": "Faux : c'est la préparation de la TEP au FDG de viabilité."
+            },
+            {
+              "id": "j",
+              "reponse": "La scintigraphie de perfusion visualise le ventricule droit aussi bien que le ventricule gauche.",
+              "explication": "Faux : on ne visualise que le ventricule gauche."
+            }
+          ]
+        },
+        {
+          "id": "q-ljxknhge",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Cardiologie",
+                "discipline": "Médecine nucléaire",
+                "annee": "2024-2025",
+                "qcm": 45
+              }
+            ]
+          },
+          "question": "À propos de la scintigraphie myocardique de perfusion, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 13,
+            "surligner": "le défaut de perfusion à l'effort, est celle"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Dans la cascade de l'ischémie, les anomalies de perfusion décelables en imagerie fonctionnelle de médecine nucléaire précèdent théoriquement les troubles de la cinétique, les anomalies électriques et l'angor.",
+              "annale": true,
+              "explication": "Vrai : la perfusion est la première anomalie de la cascade. (réponse déduite du cours)"
+            },
+            {
+              "id": "b",
+              "reponse": "L'acquisition des images est le plus souvent synchronisée à l'électrocardiogramme.",
+              "annale": true,
+              "explication": "Vrai : gated SPECT. (réponse déduite du cours)"
+            },
+            {
+              "id": "c",
+              "reponse": "En routine, on utilise plutôt des médicaments radiopharmaceutiques technétiés (99mTc).",
+              "annale": true,
+              "explication": "Vrai : traceurs actuels de routine. (réponse déduite du cours)"
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "d",
+              "reponse": "Après une épreuve d'effort mixte ou pharmacologique, la scintigraphie nécessite l'injection de vasoconstricteurs tels que le dipyridamole ou le régadénoson.",
+              "annale": true,
+              "explication": "Faux : ce sont des vasodilatateurs. (réponse déduite du cours)"
+            },
+            {
+              "id": "e",
+              "reponse": "Un défaut de perfusion présent à l'effort et au repos est un signe d'ischémie myocardique.",
+              "annale": true,
+              "explication": "Faux : un défaut irréversible traduit une nécrose. (réponse déduite du cours)"
+            }
+          ]
+        },
+        {
+          "id": "q-lqnhlsk1",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Cardiologie",
+                "discipline": "Médecine nucléaire",
+                "annee": "2023-2024",
+                "qcm": 15
+              }
+            ]
+          },
+          "question": "Concernant l'imagerie de l'insuffisance coronaire, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 24,
+            "surligner": "selon la probabilité pré-test"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Plusieurs modalités d'imagerie permettent d'évaluer l'insuffisance coronaire.",
+              "annale": true,
+              "explication": "Vrai : scintigraphie, TEP, échographie de stress… (réponse déduite du cours)"
+            },
+            {
+              "id": "b",
+              "reponse": "Le dépistage d'une ischémie myocardique chez un patient à risque peut se faire par scintigraphie myocardique de perfusion.",
+              "annale": true,
+              "explication": "Vrai : indication de dépistage. (réponse déduite du cours)"
+            },
+            {
+              "id": "c",
+              "reponse": "L'évaluation après une angioplastie peut se faire par scintigraphie myocardique de perfusion.",
+              "annale": true,
+              "explication": "Vrai : contrôle à distance d'une revascularisation (2 ans après un stent). (réponse déduite du cours)"
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "d",
+              "reponse": "Le traitement d'un infarctus du myocarde peut se faire par scintigraphie myocardique.",
+              "annale": true,
+              "explication": "Faux : la scintigraphie de perfusion est un examen diagnostique, pas un traitement. (réponse déduite du cours)"
+            }
+          ]
+        },
+        {
+          "id": "q-kmzua79s",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Cardiologie",
+                "discipline": "Médecine nucléaire",
+                "annee": "2023-2024",
+                "qcm": 16
+              },
+              {
+                "sujet": "Cardiologie",
+                "discipline": "Médecine nucléaire",
+                "annee": "2022-2023",
+                "qcm": 43
+              }
+            ]
+          },
+          "question": "Concernant les traceurs de la scintigraphie myocardique de perfusion, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 14,
+            "surligner": "reflète la perfusion myocardique au moment de l'injection"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La distribution du traceur reflète la perfusion myocardique au moment de l'injection.",
+              "annale": true,
+              "explication": "Vrai : et non au moment de l'acquisition des images. (réponse déduite du cours)"
+            },
+            {
+              "id": "b",
+              "reponse": "Le sestamibi est un traceur technétié (marqué au 99mTc) de la scintigraphie myocardique de perfusion.",
+              "annale": true,
+              "explication": "Vrai. (réponse déduite du cours)"
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "c",
+              "reponse": "La distribution du traceur reflète le volume endocavitaire au moment de l'injection.",
+              "annale": true,
+              "explication": "Faux : elle reflète la perfusion ; le volume du pool sanguin est étudié en angioscintigraphie. (réponse déduite du cours)"
+            },
+            {
+              "id": "d",
+              "reponse": "Le thallium 201 est un traceur technétié (marqué au 99mTc) de la scintigraphie myocardique de perfusion.",
+              "annale": true,
+              "explication": "Faux : le thallium 201 est un radio-isotope à part, analogue du potassium. (réponse déduite du cours)"
+            }
+          ]
+        },
+        {
+          "id": "q-pbrk4hkl",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Cardiologie",
+                "discipline": "Médecine nucléaire",
+                "annee": "2022-2023",
+                "qcm": 42
+              }
+            ]
+          },
+          "question": "À propos de la réalisation d'une scintigraphie myocardique de perfusion, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 15,
+            "surligner": "il n'y a pas de phénomène de"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La fixation du traceur sur le myocarde est proportionnelle au débit coronaire au moment de l'injection.",
+              "annale": true,
+              "explication": "Vrai : le traceur se distribue selon le débit sanguin régional. (réponse déduite du cours)"
+            },
+            {
+              "id": "b",
+              "reponse": "Les traceurs technétiés ne se redistribuent pas : il faut une injection pour la première image et une nouvelle injection pour la seconde.",
+              "annale": true,
+              "explication": "Vrai : pas de redistribution avec les traceurs technétiés. (réponse déduite du cours)"
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "c",
+              "reponse": "L'évaluation de l'ischémie nécessite une seule acquisition, après l'effort.",
+              "annale": true,
+              "explication": "Faux : si le stress est anormal, une imagerie de repos après une seconde injection est obligatoire pour juger la réversibilité. (réponse déduite du cours)"
+            },
+            {
+              "id": "d",
+              "reponse": "Les traceurs technétiés sont produits en routine à partir d'un cyclotron.",
+              "annale": true,
+              "explication": "Faux : le technétium 99m vient d'un générateur présent dans le service. (réponse déduite du cours)"
+            }
+          ]
+        },
+        {
+          "id": "q-9kbfi7m1",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Cardiologie",
+                "discipline": "Physiologie",
+                "annee": "2020-2021",
+                "qcm": 12
+              },
+              {
+                "sujet": "Cardiologie",
+                "discipline": "Physiologie",
+                "annee": "2018-2019",
+                "qcm": 20
+              }
+            ]
+          },
+          "question": "Concernant la cascade de l'ischémie, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 13,
+            "surligner": "puis les anomalies électriques (électrocardiogramme), et enfin les signes cliniques"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les modifications de la contractilité myocardique apparaissent avant les modifications de l'électrocardiogramme.",
+              "annale": true,
+              "explication": "Vrai : troubles de la contraction puis anomalies électriques. (réponse déduite du cours)"
+            },
+            {
+              "id": "b",
+              "reponse": "Les anomalies de la relaxation ventriculaire apparaissent avant les modifications de la contractilité.",
+              "annale": true,
+              "explication": "Vrai : diastole avant systole. (réponse déduite du cours)"
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "c",
+              "reponse": "La douleur thoracique apparaît avant les modifications de l'électrocardiogramme.",
+              "annale": true,
+              "explication": "Faux : l'angor est le dernier signe de la cascade. (réponse déduite du cours)"
+            },
+            {
+              "id": "d",
+              "reponse": "La douleur thoracique apparaît avant les modifications de la contractilité myocardique.",
+              "annale": true,
+              "explication": "Faux : l'angor apparaît en dernier. (réponse déduite du cours)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Autres applications"
+      },
+      "questions": [
+        {
+          "id": "q-4ikkk47p",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'angioscintigraphie cavitaire, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 25,
+            "surligner": "Cet examen sert à quantifier la fraction"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'angioscintigraphie cavitaire sert à quantifier la fraction d'éjection du ventricule gauche.",
+              "explication": "Vrai : elle n'étudie pas la perfusion."
+            },
+            {
+              "id": "b",
+              "reponse": "L'angioscintigraphie cavitaire repose sur le marquage radioactif du pool sanguin.",
+              "explication": "Vrai : « angio »."
+            },
+            {
+              "id": "c",
+              "reponse": "Le pool sanguin peut être marqué par une injection d'albumine marquée au technétium 99m.",
+              "explication": "Vrai : grosse protéine qui reste dans le sang."
+            },
+            {
+              "id": "d",
+              "reponse": "Le marquage in vivo des globules rouges associe une injection de pyrophosphate stanneux puis, 30 minutes plus tard, de technétium 99m libre.",
+              "explication": "Vrai : marquage indirect."
+            },
+            {
+              "id": "e",
+              "reponse": "Le détecteur est placé en oblique antérieure gauche à 45 degrés pour bien séparer les deux ventricules.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "L'acquisition, synchronisée à l'électrocardiogramme, enregistre environ 500 cycles cardiaques en 10 minutes.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "g",
+              "reponse": "La variation de radioactivité dans le ventricule gauche est proportionnelle à sa variation de volume.",
+              "explication": "Vrai : variation de radioactivité = k × variation de volume."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "L'angioscintigraphie cavitaire étudie la perfusion myocardique.",
+              "explication": "Faux : elle quantifie la fraction d'éjection."
+            },
+            {
+              "id": "i",
+              "reponse": "Le pyrophosphate stanneux fragilise la membrane des globules rouges.",
+              "explication": "Faux : il « sature en étain » les globules rouges, ce qui permet au pertechnétate de s'y fixer."
+            },
+            {
+              "id": "j",
+              "reponse": "Le technétium 99m libre est injecté avant le pyrophosphate stanneux.",
+              "explication": "Faux : on injecte d'abord le pyrophosphate stanneux, puis le technétium 30 minutes plus tard."
+            },
+            {
+              "id": "k",
+              "reponse": "L'acquisition d'angioscintigraphie dure environ 1 minute.",
+              "explication": "Faux : 500 cycles en 10 minutes."
+            },
+            {
+              "id": "l",
+              "reponse": "Le pool sanguin est marqué par des bisphosphonates marqués au technétium 99m.",
+              "explication": "Faux : les bisphosphonates servent à la scintigraphie osseuse (amylose)."
+            },
+            {
+              "id": "m",
+              "reponse": "L'angioscintigraphie cavitaire est une acquisition TEP.",
+              "explication": "Faux : c'est une scintigraphie sur gamma-caméra, avec un détecteur planaire."
+            }
+          ]
+        },
+        {
+          "id": "q-wse3i16o",
+          "type": "qcu",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment calcule-t-on la fraction d'éjection du ventricule gauche (VTD : volume télédiastolique ; VTS : volume télésystolique) ? (une seule réponse attendue)",
+          "cours": {
+            "page": 26,
+            "surligner": "On en extrait la fraction d'éjection"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "(VTD − VTS) / VTD.",
+              "explication": "Vrai : en angioscintigraphie, on utilise les activités, proportionnelles aux volumes."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "b",
+              "reponse": "(VTD − VTS) / VTS.",
+              "explication": "Faux : on divise par le volume télédiastolique."
+            },
+            {
+              "id": "c",
+              "reponse": "VTS / VTD.",
+              "explication": "Faux : c'est la part du volume qui reste dans le ventricule."
+            },
+            {
+              "id": "d",
+              "reponse": "(VTS − VTD) / VTD.",
+              "explication": "Faux : le résultat serait négatif ; c'est VTD − VTS."
+            },
+            {
+              "id": "e",
+              "reponse": "VTD − VTS.",
+              "explication": "Faux : c'est le volume éjecté, pas la fraction d'éjection."
+            },
+            {
+              "id": "f",
+              "reponse": "(VTD + VTS) / VTD.",
+              "explication": "Faux : on soustrait le VTS au VTD."
+            },
+            {
+              "id": "g",
+              "reponse": "VTD / VTS.",
+              "explication": "Faux : la fraction d'éjection est (VTD − VTS) / VTD."
+            }
+          ]
+        },
+        {
+          "id": "q-hgyx5mzw",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la fraction d'éjection isotopique mesurée en angioscintigraphie, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 28,
+            "surligner": "surveillance des traitements cardio-toxiques"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La fraction d'éjection isotopique est plus précise et reproductible que celle de l'échographie cardiaque.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "La fraction d'éjection isotopique n'est pas opérateur-dépendante.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "La fraction d'éjection isotopique est indépendante du morphotype du patient.",
+              "explication": "Vrai : pas de problème d'échogénicité ou d'atténuation."
+            },
+            {
+              "id": "d",
+              "reponse": "L'angioscintigraphie est plus disponible et plus rapide que l'IRM cardiaque.",
+              "explication": "Vrai : 10 minutes contre 30 minutes."
+            },
+            {
+              "id": "e",
+              "reponse": "La surveillance des traitements anticancéreux cardio-toxiques est une indication majeure de l'angioscintigraphie.",
+              "explication": "Vrai : bilan initial puis suivi (cardio-oncologie)."
+            },
+            {
+              "id": "f",
+              "reponse": "La fraction d'éjection est un paramètre pronostique indépendant après un infarctus et dans l'insuffisance cardiaque.",
+              "explication": "Vrai : risque d'événements cardiovasculaires majeurs."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La fraction d'éjection isotopique est plus opérateur-dépendante que celle de l'échographie.",
+              "explication": "Faux : elle n'est pas opérateur-dépendante, contrairement à l'échographie."
+            },
+            {
+              "id": "h",
+              "reponse": "L'angioscintigraphie dure plus longtemps que l'IRM cardiaque.",
+              "explication": "Faux : 10 minutes contre 30 minutes."
+            },
+            {
+              "id": "i",
+              "reponse": "La fraction d'éjection isotopique est mal mesurée chez les patients peu échogènes.",
+              "explication": "Faux : elle ne dépend pas de l'échogénicité ; c'est une limite de l'échographie."
+            },
+            {
+              "id": "j",
+              "reponse": "L'angioscintigraphie cavitaire est l'examen de recherche d'une endocardite sur prothèse.",
+              "explication": "Faux : c'est la TEP au 18F-FDG."
+            },
+            {
+              "id": "k",
+              "reponse": "La fraction d'éjection n'a pas de valeur pronostique après un infarctus.",
+              "explication": "Faux : c'est un paramètre pronostique indépendant."
+            }
+          ]
+        },
+        {
+          "id": "q-zvei9toh",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on le fait que les cardiomyocytes d'un territoire qui ne se contracte plus et n'est plus perfusé soient encore vivants, et non morts ?",
+          "cours": {
+            "page": 28,
+            "surligner": "rechercher la viabilité myocardique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Viabilité myocardique",
+              "synonymes": [
+                "Viabilité"
+              ],
+              "explication": "Elle se recherche en TEP au 18F-FDG."
+            }
+          ]
+        },
+        {
+          "id": "q-uyfm8f14",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on l'état de cardiomyocytes encore vivants qui, en cas d'ischémie profonde et prolongée, miment une nécrose (hypoperfusion irréversible et akinésie) ?",
+          "cours": {
+            "page": 28,
+            "surligner": "les cellules se mettent en hibernation"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Hibernation",
+              "synonymes": [
+                "Myocarde hibernant",
+                "Hibernation myocardique"
+              ],
+              "explication": "Le myocarde hibernant est viable : on revascularise."
+            }
+          ]
+        },
+        {
+          "id": "q-d7ve3u9q",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la recherche de viabilité myocardique en TEP au 18F-FDG, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 28,
+            "surligner": "on revascularise si le myocarde est viable"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le métabolisme physiologique préférentiel du cardiomyocyte est le glucose.",
+              "explication": "Vrai : d'où l'usage du FDG."
+            },
+            {
+              "id": "b",
+              "reponse": "La TEP de viabilité étudie le métabolisme glucidique du myocarde.",
+              "explication": "Vrai : et non la perfusion."
+            },
+            {
+              "id": "c",
+              "reponse": "Un territoire qui fixe le 18F-FDG correspond à du myocarde hibernant, viable.",
+              "explication": "Vrai : hypermétabolique."
+            },
+            {
+              "id": "d",
+              "reponse": "Le motif « mismatch » (FDG présent, perfusion absente) traduit un myocarde viable.",
+              "explication": "Vrai : discordance."
+            },
+            {
+              "id": "e",
+              "reponse": "Le motif « match » (FDG absent, perfusion absente) traduit une nécrose.",
+              "explication": "Vrai : concordance."
+            },
+            {
+              "id": "f",
+              "reponse": "On revascularise un territoire si le myocarde est viable.",
+              "explication": "Vrai : c'est l'enjeu de la recherche de viabilité."
+            },
+            {
+              "id": "g",
+              "reponse": "Le myocarde hibernant est akinétique.",
+              "explication": "Vrai : il ne se contracte plus."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Le motif « match » (FDG absent, perfusion absente) traduit un myocarde viable.",
+              "explication": "Faux : il traduit une nécrose."
+            },
+            {
+              "id": "i",
+              "reponse": "Le motif « mismatch » (FDG présent, perfusion absente) traduit une nécrose.",
+              "explication": "Faux : il traduit un myocarde viable."
+            },
+            {
+              "id": "j",
+              "reponse": "Un territoire qui ne fixe pas le 18F-FDG correspond à du myocarde hibernant.",
+              "explication": "Faux : il correspond à du myocarde réellement nécrotique."
+            },
+            {
+              "id": "k",
+              "reponse": "Le myocarde hibernant est formé de cellules mortes.",
+              "explication": "Faux : les cellules sont vivantes ; elles miment une nécrose."
+            },
+            {
+              "id": "l",
+              "reponse": "Le myocarde nécrotique est hypermétabolique en TEP au 18F-FDG.",
+              "explication": "Faux : il est hypométabolique (pas de fixation)."
+            }
+          ]
+        },
+        {
+          "id": "q-nrm59rb0",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la préparation du patient pour une TEP au 18F-FDG de viabilité myocardique, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 28,
+            "surligner": "patient à jeun depuis 6 à 12 heures"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le patient est à jeun depuis 6 à 12 heures.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "On réalise une charge en glucose par voie orale ou intraveineuse.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "La charge en glucose a pour but de provoquer un pic d'insuline.",
+              "explication": "Vrai : pour « booster » la captation du glucose."
+            },
+            {
+              "id": "d",
+              "reponse": "Le 18F-FDG est injecté à partir de 40 minutes, sous contrôle de la glycémie capillaire.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Une glycémie qui ne diminue pas après la charge en glucose traduit l'absence de pic d'insuline.",
+              "explication": "Vrai : la glycémie doit monter puis redescendre."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Le patient suit un régime pauvre en sucres et riche en graisses pendant 24 heures.",
+              "explication": "Faux : c'est la préparation de la TEP d'inflammation."
+            },
+            {
+              "id": "g",
+              "reponse": "On administre de l'héparine avant l'injection du FDG.",
+              "explication": "Faux : l'héparine fait partie de la préparation de la TEP d'inflammation (hors contexte infectieux)."
+            },
+            {
+              "id": "h",
+              "reponse": "La préparation cherche à éteindre le métabolisme glucidique des cardiomyocytes.",
+              "explication": "Faux : en viabilité, on cherche à l'augmenter au maximum ; on l'éteint pour l'inflammation."
+            },
+            {
+              "id": "i",
+              "reponse": "Le 18F-FDG est injecté sans pic d'insuline.",
+              "explication": "Faux : c'est le cas de la TEP d'inflammation."
+            },
+            {
+              "id": "j",
+              "reponse": "Le patient doit être à jeun depuis au moins 24 heures.",
+              "explication": "Faux : 6 à 12 heures."
+            }
+          ]
+        },
+        {
+          "id": "q-e1us6sp0",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la TEP au 18F-FDG dans l'inflammation cardiaque, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 30,
+            "surligner": "les macrophages captent intensément le FDG"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "En cas d'inflammation, les macrophages captent intensément le 18F-FDG.",
+              "explication": "Vrai : ils se logent dans la zone inflammatoire ou infectieuse."
+            },
+            {
+              "id": "b",
+              "reponse": "L'inflammation se traduit en TEP par un hypermétabolisme glucidique.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "L'endocardite sur valve prothétique est une indication de la TEP au 18F-FDG.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La sarcoïdose cardiaque est une indication de la TEP au 18F-FDG.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "La préparation impose un jeûne prolongé de plus de 12 heures.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "La préparation associe un régime pauvre en sucres et riche en graisses pendant 24 heures.",
+              "explication": "Vrai : le cœur utilise alors les acides gras."
+            },
+            {
+              "id": "g",
+              "reponse": "La préparation vise à éteindre le métabolisme glucidique physiologique des cardiomyocytes.",
+              "explication": "Vrai : pour améliorer le contraste."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "La préparation vise à provoquer un pic d'insuline avant l'injection du 18F-FDG.",
+              "explication": "Faux : c'est la préparation de la viabilité ; ici, on injecte sans pic d'insuline."
+            },
+            {
+              "id": "i",
+              "reponse": "En cas d'inflammation, la fixation du 18F-FDG est due aux cardiomyocytes hibernants.",
+              "explication": "Faux : elle est due aux macrophages."
+            },
+            {
+              "id": "j",
+              "reponse": "L'inflammation se traduit en TEP par un hypométabolisme glucidique.",
+              "explication": "Faux : par un hypermétabolisme."
+            },
+            {
+              "id": "k",
+              "reponse": "La TEP au 18F-FDG a une excellente valeur prédictive négative sur valve native.",
+              "explication": "Faux : sa valeur prédictive négative est faible sur valve native."
+            },
+            {
+              "id": "l",
+              "reponse": "Sans régime de préparation, la fixation physiologique du myocarde est éteinte.",
+              "explication": "Faux : sans régime, tout le myocarde fixe le FDG, ce qui masque une lésion."
+            }
+          ]
+        },
+        {
+          "id": "q-gkqk7wwy",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'amylose cardiaque, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 32,
+            "surligner": "maladie systémique de dépôts protéiques"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'amylose cardiaque est une maladie systémique de dépôts protéiques dans la matrice extracellulaire.",
+              "explication": "Vrai : infiltration cardiaque évolutive."
+            },
+            {
+              "id": "b",
+              "reponse": "L'amylose cardiaque se présente comme une cardiomyopathie hypertrophique par infiltration, de fonctionnement restrictif.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "L'amylose à transthyrétine (ATTR) peut être mutée ou sauvage.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "L'amylose AL est due à la production de chaînes légères d'immunoglobulines par un clone de lymphocytes B.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "L'amylose AL est une urgence thérapeutique.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "L'amylose cardiaque peut se manifester par des syncopes et une bradycardie.",
+              "explication": "Vrai : troubles de conduction."
+            },
+            {
+              "id": "g",
+              "reponse": "La survie de l'amylose à transthyrétine s'améliore avec un diagnostic plus précoce.",
+              "explication": "Vrai : médiane de survie passée de 3 ans à plus de 5 ans."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "L'amylose AL est due à l'agrégation de la transthyrétine.",
+              "explication": "Faux : c'est l'amylose ATTR."
+            },
+            {
+              "id": "i",
+              "reponse": "L'amylose à transthyrétine est due à des chaînes légères d'immunoglobulines produites par un clone de lymphocytes B.",
+              "explication": "Faux : c'est l'amylose AL."
+            },
+            {
+              "id": "j",
+              "reponse": "Les dépôts amyloïdes siègent dans les mitochondries des cardiomyocytes.",
+              "explication": "Faux : ils siègent dans la matrice extracellulaire."
+            },
+            {
+              "id": "k",
+              "reponse": "L'amylose cardiaque est une cardiomyopathie hypertrophique d'origine génétique sarcomérique.",
+              "explication": "Faux : l'hypertrophie est due à l'infiltration par les dépôts."
+            },
+            {
+              "id": "l",
+              "reponse": "L'amylose cardiaque est une maladie bénigne, d'évolution favorable.",
+              "explication": "Faux : elle est grave, évolutive et fatale sans traitement."
+            },
+            {
+              "id": "m",
+              "reponse": "L'amylose cardiaque se traduit par un amincissement du septum interventriculaire.",
+              "explication": "Faux : le septum est épaissi."
+            }
+          ]
+        },
+        {
+          "id": "q-h2kcwvv0",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la scintigraphie osseuse dans l'amylose cardiaque, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 33,
+            "surligner": "constante et intense dans l'amylose ATTR"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La scintigraphie osseuse utilise des bisphosphonates marqués au technétium 99m.",
+              "explication": "Vrai : normalement utilisés pour le remodelage osseux."
+            },
+            {
+              "id": "b",
+              "reponse": "La fixation cardiaque des bisphosphonates marqués est constante et intense dans l'amylose ATTR.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "La fixation cardiaque des bisphosphonates marqués est inconstante et faible dans l'amylose AL.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "L'échelle de Perugini compare la fixation du cœur à celle des os.",
+              "explication": "Vrai : échelle visuelle de 2005."
+            },
+            {
+              "id": "e",
+              "reponse": "Un grade 0 de Perugini exclut l'amylose.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "Un grade 2 ou 3 de Perugini sans protéine monoclonale permet de porter le diagnostic d'amylose ATTR sans biopsie.",
+              "explication": "Vrai : étude de 2016."
+            },
+            {
+              "id": "g",
+              "reponse": "Une insuffisance cardiaque avec hypertrophie myocardique fait rechercher une amylose par scintigraphie osseuse.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "h",
+              "reponse": "Le bilan avant TAVI est une indication de recherche d'amylose par scintigraphie osseuse.",
+              "explication": "Vrai : prévalence de 16 %."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "La fixation cardiaque des bisphosphonates marqués est constante et intense dans l'amylose AL.",
+              "explication": "Faux : elle est inconstante et faible dans l'AL ; constante et intense dans l'ATTR."
+            },
+            {
+              "id": "j",
+              "reponse": "Un grade 3 de Perugini exclut l'amylose.",
+              "explication": "Faux : c'est le grade 0 qui l'exclut."
+            },
+            {
+              "id": "k",
+              "reponse": "En présence d'une protéine monoclonale, un grade 2 ou 3 suffit au diagnostic d'amylose ATTR sans biopsie.",
+              "explication": "Faux : une protéine monoclonale impose une confirmation histologique."
+            },
+            {
+              "id": "l",
+              "reponse": "L'échelle de Perugini comporte 5 grades, de 1 à 5.",
+              "explication": "Faux : 4 grades, de 0 à 3."
+            },
+            {
+              "id": "m",
+              "reponse": "Les bisphosphonates marqués ont été conçus spécifiquement pour l'imagerie de l'amylose cardiaque.",
+              "explication": "Faux : ils servent normalement à étudier le remodelage osseux."
+            },
+            {
+              "id": "n",
+              "reponse": "La scintigraphie osseuse aux bisphosphonates est un examen TEP.",
+              "explication": "Faux : c'est une scintigraphie au technétium 99m."
+            }
+          ]
+        },
+        {
+          "id": "q-602ndh7t",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la TEP au 18F-FDG en cardiologie, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 28,
+            "surligner": "On fait donc une TEP au FDG"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le 18F-FDG est un analogue du glucose marqué par un émetteur de positons.",
+              "explication": "Vrai : le fluor 18."
+            },
+            {
+              "id": "b",
+              "reponse": "Le 18F-FDG est produit dans un cyclotron.",
+              "explication": "Vrai : il est livré au service."
+            },
+            {
+              "id": "c",
+              "reponse": "En recherche de viabilité, on cherche à augmenter au maximum la captation myocardique du glucose.",
+              "explication": "Vrai : charge en glucose et pic d'insuline."
+            },
+            {
+              "id": "d",
+              "reponse": "En recherche d'inflammation, on cherche à éteindre la captation physiologique du glucose par le myocarde.",
+              "explication": "Vrai : pour ne voir que les macrophages."
+            },
+            {
+              "id": "e",
+              "reponse": "En recherche d'inflammation, le cœur est forcé à utiliser les acides gras au lieu du glucose.",
+              "explication": "Vrai : jeûne prolongé et régime riche en graisses."
+            },
+            {
+              "id": "f",
+              "reponse": "En recherche de viabilité, une charge en glucose provoque un pic d'insuline avant l'injection.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "En recherche d'inflammation, une charge en glucose provoque un pic d'insuline avant l'injection.",
+              "explication": "Faux : en inflammation, on injecte sans pic d'insuline ; la charge en glucose est propre à la viabilité."
+            },
+            {
+              "id": "h",
+              "reponse": "En recherche de viabilité, le patient suit un régime pauvre en sucres et riche en graisses.",
+              "explication": "Faux : ce régime est propre à la recherche d'inflammation."
+            },
+            {
+              "id": "i",
+              "reponse": "Le 18F-FDG émet un seul photon détecté par une gamma-caméra.",
+              "explication": "Faux : il émet des positons, détectés en TEP."
+            },
+            {
+              "id": "j",
+              "reponse": "En TEP au 18F-FDG, l'image reflète la perfusion myocardique au moment de l'injection.",
+              "explication": "Faux : elle reflète le métabolisme glucidique ; c'est la perfusion que reflètent les traceurs de perfusion."
+            },
+            {
+              "id": "k",
+              "reponse": "En recherche de viabilité, le myocarde nécrotique fixe intensément le 18F-FDG.",
+              "explication": "Faux : il ne le fixe pas (hypométabolique)."
+            }
+          ]
+        },
+        {
+          "id": "q-na9d0qzp",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la mesure de la fraction d'éjection du ventricule gauche en médecine nucléaire, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 28,
+            "surligner": "Avantages de la fraction d'éjection isotopique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La fraction d'éjection peut être calculée en scintigraphie de perfusion grâce à l'acquisition synchronisée à l'électrocardiogramme (gated SPECT).",
+              "explication": "Vrai : calcul indirect des volumes."
+            },
+            {
+              "id": "b",
+              "reponse": "En gated SPECT, le logiciel QGS analyse la fonction ventriculaire.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "L'angioscintigraphie cavitaire quantifie la fraction d'éjection à partir de la variation de radioactivité du pool sanguin.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "En angioscintigraphie, on délimite le ventricule gauche en télésystole et en télédiastole.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "L'angioscintigraphie cavitaire utilise une acquisition planaire en oblique antérieure gauche.",
+              "explication": "Vrai : à 45 degrés."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'angioscintigraphie cavitaire repose sur la fixation du traceur dans les cardiomyocytes.",
+              "explication": "Faux : elle repose sur le marquage du pool sanguin ; la fixation myocardique concerne les traceurs de perfusion."
+            },
+            {
+              "id": "g",
+              "reponse": "La scintigraphie de perfusion ne fournit aucune information sur la fonction ventriculaire.",
+              "explication": "Faux : le gated SPECT donne cinétique, volumes et fraction d'éjection."
+            },
+            {
+              "id": "h",
+              "reponse": "L'angioscintigraphie cavitaire est réalisée sur une caméra TEP.",
+              "explication": "Faux : sur une gamma-caméra."
+            },
+            {
+              "id": "i",
+              "reponse": "En angioscintigraphie, la variation de radioactivité du ventricule gauche n'a pas de lien avec sa variation de volume.",
+              "explication": "Faux : elles sont proportionnelles."
+            },
+            {
+              "id": "j",
+              "reponse": "Le logiciel QPS calcule la fraction d'éjection en angioscintigraphie cavitaire.",
+              "explication": "Faux : QPS analyse la perfusion en scintigraphie de perfusion."
+            }
+          ]
+        },
+        {
+          "id": "q-4wivzk76",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Cardiologie",
+                "discipline": "Médecine nucléaire",
+                "annee": "2024-2025",
+                "qcm": 46
+              }
+            ]
+          },
+          "question": "Concernant les applications de la médecine nucléaire en cardiologie, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 30,
+            "surligner": "on veut éteindre le métabolisme glucidique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La recherche d'une sarcoïdose cardiaque active en TEP au 18F-FDG nécessite un jeûne prolongé de plus de 12 heures après un dernier repas pauvre en sucres et riche en graisses.",
+              "annale": true,
+              "explication": "Vrai : préparation de la TEP d'inflammation. (réponse déduite du cours)"
+            },
+            {
+              "id": "b",
+              "reponse": "La scintigraphie osseuse est un examen d'orientation diagnostique dans la recherche d'une amylose cardiaque.",
+              "annale": true,
+              "explication": "Vrai. (réponse déduite du cours)"
+            },
+            {
+              "id": "c",
+              "reponse": "L'angioscintigraphie cavitaire synchronisée à l'électrocardiogramme évalue la fraction d'éjection ventriculaire de façon reproductible.",
+              "annale": true,
+              "explication": "Vrai : non opérateur-dépendante. (réponse déduite du cours)"
+            },
+            {
+              "id": "d",
+              "reponse": "La scintigraphie de perfusion myocardique permet le dépistage de l'insuffisance coronaire et le suivi de la cardiomyopathie ischémique.",
+              "annale": true,
+              "explication": "Vrai : ses deux grandes indications. (réponse déduite du cours)"
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "Pour rechercher une endocardite en TEP, la préparation nécessite une charge orale en glucose afin de provoquer un pic d'insuline au moment de l'injection du 18F-FDG.",
+              "annale": true,
+              "explication": "Faux : c'est la préparation de la viabilité ; pour l'inflammation, on éteint le métabolisme glucidique, sans pic d'insuline. (réponse déduite du cours)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

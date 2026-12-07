@@ -1,4 +1,4 @@
-# Prompt de génération de cours — Version v6.2 (28/11/2026)
+# Prompt de génération de cours — Version v6.3 (02/12/2026)
 # Rappel : incrémenter la version à chaque modification de ce prompt (voir "Journal des versions").
 
 Tu vas m'aider à retravailler des notes de cours en générant 2 fichiers PDF.
@@ -195,6 +195,14 @@ par numéro de page et par passage surligné.
   comprendre un terme (fichier 2).
 - Conserve les indications de priorité des notes avec une étiquette :
   [Insistance d'un intervenant], [Non abordé cette année], [Dit à l'oral].
+- Poids des images : le site charge tout le PDF, souvent sur téléphone.
+  - Enregistre chaque image découpée en fichier JPEG (qualité 85) avant de
+    l'insérer : ReportLab garde un JPEG tel quel, alors qu'il stocke une image PNG
+    ou PIL sans perte, 5 à 10 fois plus lourde. PNG seulement pour une image avec
+    transparence.
+  - Réduis-la à 2000 px au plus sur son grand côté (environ 200 ppp à la taille
+    affichée), sans changer la taille à laquelle elle est affichée dans la page.
+  - Vise moins de 10 Mo par fichier.
 
 ## Gestion des conflits et des incertitudes
 - Notes et diapositives contradictoires : recherche web, version retenue indiquée,
@@ -211,6 +219,8 @@ par numéro de page et par passage surligné.
 - Vérifie le rendu visuel de chaque fichier (pas de titre orphelin, pas de caractère
   manquant, figures et tableaux lisibles et non coupés) et l'extraction pdftotext
   du fichier 2.
+- Vérifie le poids de chaque fichier ; au-delà de 10 Mo, contrôle que les images
+  sont bien en JPEG et réduites (voir « Poids des images »).
 - Pour chaque figure, compare l'image avec sa description et avec le texte qui
   l'entoure (côté, localisation, éléments décrits).
 - Relecture indépendante des images d'imagerie, obligatoire : lance toi-même un
@@ -251,6 +261,9 @@ Règle :
 - MINEUR (passage à X.Y, ex. 4.3 → 4.4) : la modification ne change pas radicalement
   la structure (ajustement de forme ou de contenu, reformulation, ajout ou
   modification d'une partie du résumé).
+- v6.3 (02/12/2026) : poids des images : JPEG qualité 85, 2000 px au plus,
+  moins de 10 Mo par fichier, vérification du poids à la livraison (les cours
+  générés jusqu'ici, en PNG pleine résolution, pesaient jusqu'à 56 Mo).
 - v6.2 (28/11/2026) : images d'imagerie décrites d'abord sans les notes, puis
   localisation par raisonnement anatomique explicite, puis comparaison avec les
   notes ; l'image fait foi en cas de désaccord avec les notes ; relecture
