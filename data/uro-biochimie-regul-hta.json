@@ -1,0 +1,2836 @@
+{
+  "meta": {
+    "theme": "Reins et voies urinaires",
+    "section": "Biochimie",
+    "titre": "Régulations endocriniennes de l'activité rénale, HTA et catécholamines",
+    "description": "Surrénales, biosynthèse des corticostéroïdes, aldostérone et système rénine-angiotensine-aldostérone, catécholamines et tumeurs qui les sécrètent (phéochromocytome, neuroblastome).",
+    "version": "6.3",
+    "cours": {
+      "fichier": "uro-biochimie-regul-hta.pdf"
+    }
+  },
+  "chapitres": [
+    {
+      "meta": {
+        "titre": "Régulation rénale et glandes surrénales"
+      },
+      "questions": [
+        {
+          "id": "q-safbuhjp",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la régulation endocrinienne de l'excrétion rénale d'eau et de sel, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 1,
+            "surligner": "sous l'influence de deux systèmes hormonaux interdépendants"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Son objectif principal est d'excréter l'eau et le sel en quantité suffisante pour maintenir l'homéostasie interne.",
+              "explication": "Vrai : objectif principal de la régulation rénale."
+            },
+            {
+              "id": "b",
+              "reponse": "Le système rénine-angiotensine-aldostérone implique la corticosurrénale.",
+              "explication": "Vrai : l'aldostérone est produite par la corticosurrénale."
+            },
+            {
+              "id": "c",
+              "reponse": "Le système neuroendocrine des catécholamines agit via la pression artérielle et implique la médullosurrénale.",
+              "explication": "Vrai : la médullosurrénale sécrète les catécholamines."
+            },
+            {
+              "id": "d",
+              "reponse": "Un déséquilibre des systèmes régulant l'excrétion d'eau et de sel peut aboutir à une hypertension artérielle par rétention hydrosodée.",
+              "explication": "Vrai : augmentation du volume par rétention hydrosodée ; on dose alors ces hormones pour chercher la cause."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "Le système rénine-angiotensine-aldostérone implique la médullosurrénale.",
+              "explication": "Faux : il implique la corticosurrénale ; la médullosurrénale relève des catécholamines."
+            },
+            {
+              "id": "f",
+              "reponse": "Le système des catécholamines implique la corticosurrénale.",
+              "explication": "Faux : il implique la médullosurrénale."
+            },
+            {
+              "id": "g",
+              "reponse": "Les deux systèmes hormonaux qui régulent l'excrétion rénale d'eau et de sel fonctionnent de façon indépendante.",
+              "explication": "Faux : ils sont interdépendants."
+            },
+            {
+              "id": "h",
+              "reponse": "L'hypertension liée à un déséquilibre des systèmes régulant l'excrétion d'eau et de sel s'explique par une diminution du volume sanguin.",
+              "explication": "Faux : c'est une augmentation du volume par rétention hydrosodée."
+            },
+            {
+              "id": "i",
+              "reponse": "Une surrénale hypoperfusée (athérome) tend à abaisser la pression artérielle de tout l'organisme.",
+              "explication": "Faux : elle réagit de façon inadaptée en cherchant à élever la pression artérielle."
+            },
+            {
+              "id": "j",
+              "reponse": "Le dosage des hormones de la régulation rénale n'a pas d'intérêt pour rechercher la cause d'une hypertension.",
+              "explication": "Faux : on les dose justement pour rechercher la cause de l'hypertension."
+            }
+          ]
+        },
+        {
+          "id": "q-mhild7hc",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'anatomie et la morphologie des glandes surrénales, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 2,
+            "surligner": "parties d'origine embryonnaire différente"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les glandes surrénales sont des organes pairs situés au pôle supérieur de chaque rein.",
+              "explication": "Vrai (chez l'homme, en continuité directe avec le rein)."
+            },
+            {
+              "id": "b",
+              "reponse": "Chaque glande surrénale pèse 4 à 6 g.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Les artères surrénaliennes sont issues de l'aorte ou des artères rénales.",
+              "explication": "Vrai : artères surrénaliennes inférieure, moyenne et supérieure."
+            },
+            {
+              "id": "d",
+              "reponse": "La corticosurrénale occupe environ 4/5 de la surrénale et est d'origine mésodermique.",
+              "explication": "Vrai : elle sécrète les hormones stéroïdes."
+            },
+            {
+              "id": "e",
+              "reponse": "La médullosurrénale, d'origine neuroectodermique, sécrète les catécholamines.",
+              "explication": "Vrai : elle occupe environ 1/5 de la surrénale."
+            },
+            {
+              "id": "f",
+              "reponse": "Lorsqu'une sécrétion inappropriée d'aldostérone ne peut être latéralisée, on réalise un cathétérisme avec prélèvements dans les veines surrénaliennes droite et gauche.",
+              "explication": "Vrai : précisé à l'oral."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La corticosurrénale est d'origine neuroectodermique.",
+              "explication": "Faux : elle est d'origine mésodermique ; c'est la médullosurrénale qui est neuroectodermique."
+            },
+            {
+              "id": "h",
+              "reponse": "La médullosurrénale occupe environ 4/5 de la surrénale.",
+              "explication": "Faux : environ 1/5 ; c'est la corticosurrénale qui occupe 4/5."
+            },
+            {
+              "id": "i",
+              "reponse": "La médullosurrénale sécrète des hormones stéroïdes.",
+              "explication": "Faux : elle sécrète les catécholamines ; les stéroïdes viennent de la corticosurrénale."
+            },
+            {
+              "id": "j",
+              "reponse": "Chez le chien comme chez l'homme, la surrénale est en continuité directe avec le rein.",
+              "explication": "Faux : chez le chien, surrénale et rein sont anatomiquement séparés."
+            },
+            {
+              "id": "k",
+              "reponse": "Les glandes surrénales sont peu vascularisées.",
+              "explication": "Faux : elles sont très richement vascularisées."
+            },
+            {
+              "id": "l",
+              "reponse": "Chaque glande surrénale pèse 40 à 60 g.",
+              "explication": "Faux : 4 à 6 g."
+            }
+          ]
+        },
+        {
+          "id": "q-mcj95o9a",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les zones de la corticosurrénale, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 2,
+            "surligner": "sous-couches cellulaires dans la corticosurrénale"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La zone glomérulée est la plus externe de la corticosurrénale et sécrète l'aldostérone.",
+              "explication": "Vrai : environ 15 % de la corticosurrénale."
+            },
+            {
+              "id": "b",
+              "reponse": "Les cellules de la zone glomérulée sont disposées en massifs arrondis.",
+              "explication": "Vrai : d'où le nom de glomérules."
+            },
+            {
+              "id": "c",
+              "reponse": "La zone fasciculée, en position médiane, représente environ 80 % de la corticosurrénale.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La zone fasciculée a des cellules disposées en travées régulières et sécrète le cortisol.",
+              "explication": "Vrai (et un peu d'androgènes)."
+            },
+            {
+              "id": "e",
+              "reponse": "La zone réticulée, la plus profonde, sécrète les androgènes et un peu de cortisol.",
+              "explication": "Vrai : environ 5 % de la corticosurrénale."
+            },
+            {
+              "id": "f",
+              "reponse": "Des androgènes surrénaliens sécrétés en excès peuvent viriliser un individu de sexe féminin.",
+              "explication": "Vrai : précisé à l'oral."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La zone réticulée est la plus externe de la corticosurrénale.",
+              "explication": "Faux : c'est la plus profonde ; la plus externe est la glomérulée."
+            },
+            {
+              "id": "h",
+              "reponse": "La zone fasciculée sécrète l'aldostérone.",
+              "explication": "Faux : elle sécrète le cortisol ; l'aldostérone vient de la zone glomérulée."
+            },
+            {
+              "id": "i",
+              "reponse": "La zone glomérulée représente environ 80 % de la corticosurrénale.",
+              "explication": "Faux : environ 15 % ; c'est la fasciculée qui représente 80 %."
+            },
+            {
+              "id": "j",
+              "reponse": "Les cellules de la zone réticulée sont disposées en travées régulières.",
+              "explication": "Faux : en travées irrégulières (réseau) ; les travées régulières sont celles de la fasciculée."
+            },
+            {
+              "id": "k",
+              "reponse": "La zone glomérulée sécrète principalement les androgènes surrénaliens.",
+              "explication": "Faux : les androgènes viennent de la zone réticulée."
+            },
+            {
+              "id": "l",
+              "reponse": "La zone fasciculée est la plus profonde de la corticosurrénale.",
+              "explication": "Faux : elle est en position médiane ; la plus profonde est la réticulée."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Biosynthèse des corticostéroïdes"
+      },
+      "questions": [
+        {
+          "id": "q-3m7zmdfa",
+          "type": "qcu",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Reins et voies urinaires",
+                "discipline": "Biochimie",
+                "annee": "2024-2025",
+                "qcm": 1
+              }
+            ]
+          },
+          "question": "Concernant l'effet d'une mutation de la 21-hydroxylase, quelle proposition est exacte ? (une seule réponse attendue)",
+          "cours": {
+            "page": 8,
+            "surligner": "le précurseur accumulé étant dérivé vers la voie"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une mutation de la 21-hydroxylase bloque la synthèse d'aldostérone et de cortisol et augmente la production d'androgènes.",
+              "annale": true,
+              "explication": "Vrai : le précurseur accumulé est dérivé vers la voie des androgènes. (correction officielle)"
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "b",
+              "reponse": "Une mutation de la 21-hydroxylase entraîne un hyperaldostéronisme avec hypokaliémie.",
+              "annale": true,
+              "explication": "Faux : elle entraîne un déficit en aldostérone (perte de sel). (correction officielle)"
+            },
+            {
+              "id": "c",
+              "reponse": "Une mutation de la 21-hydroxylase diminue la production d'androgènes surrénaliens.",
+              "annale": true,
+              "explication": "Faux : la production d'androgènes augmente. (correction officielle)"
+            },
+            {
+              "id": "d",
+              "reponse": "Une mutation de la 21-hydroxylase entraîne une surproduction de glucocorticoïdes et de minéralocorticoïdes.",
+              "annale": true,
+              "explication": "Faux : cortisol et aldostérone sont en déficit. (correction officielle)"
+            }
+          ]
+        },
+        {
+          "id": "q-9kmb8cuy",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Reins et voies urinaires",
+                "discipline": "Biochimie",
+                "annee": "2025-2026",
+                "qcm": 1
+              }
+            ]
+          },
+          "question": "Concernant la biosynthèse des corticostéroïdes, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 3,
+            "surligner": "de double origine : plasmatique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La zone fasciculée, en position médiane, sécrète en majorité le cortisol et un peu d'androgènes surrénaliens.",
+              "annale": true,
+              "explication": "Vrai. (correction officielle)"
+            },
+            {
+              "id": "b",
+              "reponse": "La progestérone subit 3 hydroxylations sur des carbones différents pour aboutir au cortisol ou à l'aldostérone.",
+              "annale": true,
+              "explication": "Vrai : 17, 21 et 11 pour le cortisol ; 21, 11 et 18 pour l'aldostérone. (correction officielle)"
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "c",
+              "reponse": "Le cholestérol est le précurseur de la majorité des stéroïdes, principalement d'origine plasmatique (80 %).",
+              "annale": true,
+              "explication": "Faux : il est le précurseur de tous les stéroïdes (l'origine plasmatique à 80 % est juste). (correction officielle)"
+            },
+            {
+              "id": "d",
+              "reponse": "La première étape de la biosynthèse des corticostéroïdes est la transformation du cholestérol en progestérone par la desmolase.",
+              "annale": true,
+              "explication": "Faux : la desmolase donne la prégnénolone. (correction officielle)"
+            },
+            {
+              "id": "e",
+              "reponse": "Le dépistage néonatal systématique de l'hypertrophie congénitale des surrénales concerne la 3-bêta-hydroxystéroïde déshydrogénase.",
+              "annale": true,
+              "explication": "Faux : il concerne la 21-hydroxylase. (correction officielle)"
+            }
+          ]
+        },
+        {
+          "id": "q-ikk3pl0h",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les caractéristiques des stéroïdes et la première étape de leur biosynthèse, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 4,
+            "surligner": "C'est l'étape limitante de toute la biosynthèse"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Tous les stéroïdes dérivent du cholestérol.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Le cortisol, l'aldostérone et la progestérone sont des stéroïdes en C21.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Les androgènes sont des stéroïdes en C19.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La transformation du cholestérol en Δ5-prégnénolone est l'étape limitante de la biosynthèse des corticostéroïdes.",
+              "explication": "Vrai : si elle ralentit, toute la chaîne en aval est affectée."
+            },
+            {
+              "id": "e",
+              "reponse": "La desmolase 20-22 coupe la chaîne latérale du cholestérol entre les carbones 20 et 22.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "La 3-bêta-hydroxystéroïde déshydrogénase transforme la prégnénolone en progestérone.",
+              "explication": "Vrai : premier niveau commun des étapes ultérieures."
+            },
+            {
+              "id": "g",
+              "reponse": "La spectrométrie de masse limite les interférences entre stéroïdes observées avec les anciennes techniques à anticorps.",
+              "explication": "Vrai : précisé à l'oral, les stéroïdes se ressemblant beaucoup."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Les œstrogènes sont des stéroïdes en C21.",
+              "explication": "Faux : ils sont en C18."
+            },
+            {
+              "id": "i",
+              "reponse": "L'aldostérone est un stéroïde en C19.",
+              "explication": "Faux : elle est en C21 ; C19 correspond aux androgènes."
+            },
+            {
+              "id": "j",
+              "reponse": "Le cholestérol utilisé par la surrénale provient surtout d'une synthèse locale.",
+              "explication": "Faux : il est surtout plasmatique (80 %), la synthèse locale n'en fournit que 20 %."
+            },
+            {
+              "id": "k",
+              "reponse": "La desmolase transforme le cholestérol en progestérone.",
+              "explication": "Faux : elle le transforme en Δ5-prégnénolone."
+            },
+            {
+              "id": "l",
+              "reponse": "L'étape limitante de la biosynthèse des corticostéroïdes est catalysée par la 21-hydroxylase.",
+              "explication": "Faux : c'est l'étape de la desmolase 20-22 (cholestérol → prégnénolone)."
+            },
+            {
+              "id": "m",
+              "reponse": "La 3-bêta-hydroxystéroïde déshydrogénase transforme le cholestérol en prégnénolone.",
+              "explication": "Faux : c'est la desmolase ; la 3-bêta-HSD transforme la prégnénolone en progestérone."
+            },
+            {
+              "id": "n",
+              "reponse": "La forte ressemblance des stéroïdes facilite leur dosage par les techniques à anticorps.",
+              "explication": "Faux : elle rend leur dosage difficile (interférences)."
+            }
+          ]
+        },
+        {
+          "id": "q-40b3iafg",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les hydroxylations et la topographie de la biosynthèse des corticostéroïdes, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 4,
+            "surligner": "Spécificité topographique des enzymes et des hormones produites"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La synthèse du cortisol fait intervenir des hydroxylations en 17, 21 et 11.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "La synthèse de l'aldostérone fait intervenir des hydroxylations en 21, 11 et 18.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "La zone glomérulée est dépourvue de 17-hydroxylase et possède une 18-hydroxylase.",
+              "explication": "Vrai : d'où la synthèse d'aldostérone dans cette zone."
+            },
+            {
+              "id": "d",
+              "reponse": "La 21-hydroxylase et la 11-hydroxylase sont communes à la synthèse du cortisol et de l'aldostérone.",
+              "explication": "Vrai : leurs déficits héréditaires peuvent être très graves (insistance du professeur)."
+            },
+            {
+              "id": "e",
+              "reponse": "La métopyrone est un inhibiteur pharmacologique de la 11-hydroxylase.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "La synthèse du cortisol constitue la voie des glucocorticoïdes.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "g",
+              "reponse": "La synthèse de l'aldostérone constitue la voie des minéralocorticoïdes.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "La synthèse de l'aldostérone fait intervenir une 17-hydroxylation.",
+              "explication": "Faux : la 17-hydroxylase est absente de la zone glomérulée ; elle intervient dans la synthèse du cortisol."
+            },
+            {
+              "id": "i",
+              "reponse": "La zone glomérulée est dépourvue de 18-hydroxylase.",
+              "explication": "Faux : elle la possède ; c'est la 17-hydroxylase qui y manque."
+            },
+            {
+              "id": "j",
+              "reponse": "La métopyrone inhibe la 21-hydroxylase.",
+              "explication": "Faux : elle inhibe la 11-hydroxylase ; la 21-hydroxylase est l'enzyme du déficit congénital."
+            },
+            {
+              "id": "k",
+              "reponse": "La 18-hydroxylase est commune à la synthèse du cortisol et de l'aldostérone.",
+              "explication": "Faux : elle est propre à l'aldostérone ; les enzymes communes sont la 21- et la 11-hydroxylase."
+            },
+            {
+              "id": "l",
+              "reponse": "La synthèse du cortisol constitue la voie des minéralocorticoïdes.",
+              "explication": "Faux : c'est la voie des glucocorticoïdes ; les minéralocorticoïdes correspondent à l'aldostérone."
+            },
+            {
+              "id": "m",
+              "reponse": "La voie de synthèse du cortisol est appelée voie des corticostéroïdes.",
+              "explication": "Faux : c'est la voie des glucocorticoïdes ; les corticostéroïdes désignent l'ensemble des stéroïdes de la corticosurrénale."
+            },
+            {
+              "id": "n",
+              "reponse": "Le cortisol est synthétisé principalement dans la zone glomérulée.",
+              "explication": "Faux : dans la zone fasciculée (et réticulée)."
+            }
+          ]
+        },
+        {
+          "id": "q-yel4ubs6",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le déficit en 21-hydroxylase (hypertrophie congénitale des surrénales), quelles propositions sont exactes ?",
+          "cours": {
+            "page": 8,
+            "surligner": "un déficit en aldostérone, très grave"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le déficit en 21-hydroxylase fait l'objet d'un dépistage néonatal systématique.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Le déficit en aldostérone lié au déficit en 21-hydroxylase entraîne chez le nouveau-né un syndrome de perte de sel pouvant être mortel.",
+              "explication": "Vrai : sans réabsorption d'eau et de sel, le nouveau-né se déshydrate rapidement."
+            },
+            {
+              "id": "c",
+              "reponse": "Dans le déficit en 21-hydroxylase, le déficit en cortisol est moins urgent que le déficit en aldostérone.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Dans le déficit en 21-hydroxylase, le précurseur accumulé est dérivé vers la voie des androgènes.",
+              "explication": "Vrai : d'où une surproduction d'androgènes."
+            },
+            {
+              "id": "e",
+              "reponse": "Dans le déficit en 21-hydroxylase, la sécrétion d'ACTH non freinée entretient l'hypertrophie des surrénales.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "Chez une fille, l'excès d'androgènes lié au déficit en 21-hydroxylase virilise les organes génitaux externes.",
+              "explication": "Vrai : le diagnostic est alors évoqué à la naissance (oral)."
+            },
+            {
+              "id": "g",
+              "reponse": "Le dépistage néonatal du déficit en 21-hydroxylase prend tout son sens chez le garçon, chez qui la virilisation passe inaperçue.",
+              "explication": "Vrai : précisé à l'oral."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Dans le déficit en 21-hydroxylase, le déficit en cortisol est la conséquence la plus urgente.",
+              "explication": "Faux : c'est le déficit en aldostérone, très grave ; le déficit en cortisol est moins urgent."
+            },
+            {
+              "id": "i",
+              "reponse": "Le déficit en 21-hydroxylase diminue la production d'androgènes surrénaliens.",
+              "explication": "Faux : il l'augmente."
+            },
+            {
+              "id": "j",
+              "reponse": "Dans le déficit en 21-hydroxylase, la sécrétion d'ACTH est effondrée.",
+              "explication": "Faux : elle n'est pas freinée (pas de cortisol) et entretient l'hypertrophie."
+            },
+            {
+              "id": "k",
+              "reponse": "Le déficit en 21-hydroxylase entraîne une rétention hydrosodée avec hypertension.",
+              "explication": "Faux : il entraîne une perte d'eau et de sel ; la rétention hydrosodée est l'effet de l'aldostérone."
+            },
+            {
+              "id": "l",
+              "reponse": "Chez le garçon, la virilisation due au déficit en 21-hydroxylase est visible dès la naissance.",
+              "explication": "Faux : elle passe inaperçue chez le garçon ; c'est chez la fille qu'elle est visible."
+            },
+            {
+              "id": "m",
+              "reponse": "Le déficit en 21-hydroxylase n'existe que sous des formes complètes, faciles à dépister.",
+              "explication": "Faux : il existe aussi des formes partielles, plus difficiles à dépister."
+            }
+          ]
+        },
+        {
+          "id": "q-153dw4r6",
+          "type": "qroc",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Quel stéroïde dose-t-on, sur papier buvard, pour le dépistage néonatal de l'hypertrophie congénitale des surrénales par déficit en 21-hydroxylase ?",
+          "cours": {
+            "page": 8,
+            "surligner": "on dose la 17-hydroxyprogestérone"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "17-hydroxyprogestérone",
+              "synonymes": [
+                "17-OH-progestérone",
+                "17OHP"
+              ],
+              "explication": "Son augmentation signe le blocage de la 21-hydroxylase."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "L'aldostérone"
+      },
+      "questions": [
+        {
+          "id": "q-e3if3mtj",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Reins et voies urinaires",
+                "discipline": "Biochimie",
+                "annee": "2026-2027",
+                "qcm": 2
+              }
+            ]
+          },
+          "question": "Concernant l'aldostérone et la biosynthèse des hormones surrénaliennes, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 9,
+            "surligner": "Biosynthèse : zone glomérulée, stimulée par"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'aldostérone favorise la réabsorption du sodium et la sécrétion urinaire de potassium.",
+              "annale": true,
+              "explication": "Vrai. (correction officielle)"
+            },
+            {
+              "id": "b",
+              "reponse": "La synthèse de toutes les hormones stéroïdiennes surrénaliennes débute par la transformation du cholestérol en Δ5-prégnénolone par la desmolase.",
+              "annale": true,
+              "explication": "Vrai : étape commune et limitante. (correction officielle)"
+            },
+            {
+              "id": "c",
+              "reponse": "L'angiotensine II et l'hyperkaliémie stimulent la synthèse d'aldostérone.",
+              "annale": true,
+              "explication": "Vrai. (correction officielle)"
+            },
+            {
+              "id": "d",
+              "reponse": "Un déficit en 21-hydroxylase peut entraîner une perte importante d'eau et de sel ainsi qu'une surproduction d'androgènes surrénaliens.",
+              "annale": true,
+              "explication": "Vrai : déficit en cortisol et en aldostérone, dérivation vers les androgènes, syndrome de perte de sel. (correction officielle)"
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "L'aldostérone est synthétisée principalement dans la zone fasciculée de la corticosurrénale.",
+              "annale": true,
+              "explication": "Faux : dans la zone glomérulée, la plus externe. (correction officielle)"
+            }
+          ]
+        },
+        {
+          "id": "q-4mpz0u1s",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la structure et la biosynthèse de l'aldostérone, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 9,
+            "surligner": "stimulée par l'angiotensine II (principalement)"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'aldostérone est un stéroïde en C21.",
+              "explication": "Vrai : hydroxylations en 3, 21, 11 et 18."
+            },
+            {
+              "id": "b",
+              "reponse": "L'angiotensine II est le principal stimulus de la synthèse d'aldostérone.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "L'ACTH stimule la synthèse d'aldostérone.",
+              "explication": "Vrai (stimulus secondaire, avec l'hyperkaliémie)."
+            },
+            {
+              "id": "d",
+              "reponse": "L'aldostérone agit sur le récepteur aux minéralocorticoïdes, principalement au rein.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "L'aldostérone a une sécrétion de type endocrine.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'hypokaliémie stimule la synthèse d'aldostérone.",
+              "explication": "Faux : c'est l'hyperkaliémie qui la stimule."
+            },
+            {
+              "id": "g",
+              "reponse": "L'ACTH stimule la médullosurrénale pour produire l'aldostérone.",
+              "explication": "Faux : l'aldostérone est produite par la corticosurrénale ; la médullosurrénale produit les catécholamines."
+            },
+            {
+              "id": "h",
+              "reponse": "La rénine stimule directement la synthèse d'aldostérone.",
+              "explication": "Faux : la rénine forme l'angiotensine I ; c'est l'angiotensine II qui stimule l'aldostérone."
+            },
+            {
+              "id": "i",
+              "reponse": "L'aldostérone est un stéroïde en C19.",
+              "explication": "Faux : C21 ; C19 correspond aux androgènes."
+            },
+            {
+              "id": "j",
+              "reponse": "L'aldostérone agit principalement de façon paracrine.",
+              "explication": "Faux : sa sécrétion est endocrine."
+            },
+            {
+              "id": "k",
+              "reponse": "L'aldostérone agit principalement sur le récepteur aux glucocorticoïdes.",
+              "explication": "Faux : elle cible le récepteur aux minéralocorticoïdes."
+            }
+          ]
+        },
+        {
+          "id": "q-28mar2e3",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'action de l'aldostérone sur le métabolisme hydrominéral, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 9,
+            "surligner": "via la réabsorption du sodium urinaire et la sécrétion"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'aldostérone provoque une rétention hydrosodée, effet de type minéralocorticoïde.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "L'aldostérone augmente la réabsorption du sodium et l'élimination urinaire du potassium.",
+              "explication": "Vrai : d'où l'hypokaliémie des hyperaldostéronismes."
+            },
+            {
+              "id": "c",
+              "reponse": "L'activité minéralocorticoïde de l'aldostérone est environ 200 fois supérieure à celle du cortisol.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Un cortisol en très grand excès peut produire un effet minéralocorticoïde.",
+              "explication": "Vrai : les stéroïdes se ressemblant, un excès de l'un peut stimuler les récepteurs d'un autre."
+            },
+            {
+              "id": "e",
+              "reponse": "L'aldostérone agit au niveau des tubes contournés distaux du rein.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "L'action de l'aldostérone fait intervenir le canal épithélial à sodium (ENaC) et la pompe Na⁺/K⁺.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "g",
+              "reponse": "L'aldostérone participe au maintien de la volémie, de la tension artérielle et de la kaliémie.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "L'aldostérone augmente l'élimination urinaire du sodium et la réabsorption du potassium.",
+              "explication": "Faux : c'est l'inverse (erreur de la prise de notes)."
+            },
+            {
+              "id": "i",
+              "reponse": "Un hyperaldostéronisme entraîne une hyperkaliémie.",
+              "explication": "Faux : il entraîne une hypokaliémie, l'aldostérone faisant éliminer le potassium."
+            },
+            {
+              "id": "j",
+              "reponse": "L'activité minéralocorticoïde de l'aldostérone est environ 200 fois inférieure à celle du cortisol.",
+              "explication": "Faux : elle est environ 200 fois supérieure."
+            },
+            {
+              "id": "k",
+              "reponse": "L'aldostérone agit principalement au niveau du tube contourné proximal.",
+              "explication": "Faux : elle agit au niveau des tubes contournés distaux."
+            },
+            {
+              "id": "l",
+              "reponse": "Le cortisol n'a jamais d'effet minéralocorticoïde, quelle que soit sa concentration.",
+              "explication": "Faux : en très grand excès, il peut en avoir un."
+            },
+            {
+              "id": "m",
+              "reponse": "L'aldostérone diminue la volémie plasmatique.",
+              "explication": "Faux : par la rétention hydrosodée, elle maintient ou augmente la volémie."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Le système rénine-angiotensine-aldostérone"
+      },
+      "questions": [
+        {
+          "id": "q-e9laxaav",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Reins et voies urinaires",
+                "discipline": "Biochimie",
+                "annee": "2026-2027",
+                "qcm": 1
+              }
+            ]
+          },
+          "question": "Concernant le système rénine-angiotensine-aldostérone, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 10,
+            "surligner": "un rétrocontrôle négatif limite la sécrétion de"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'angiotensinogène est une protéine inactive produite par le foie.",
+              "annale": true,
+              "explication": "Vrai. (correction officielle)"
+            },
+            {
+              "id": "b",
+              "reponse": "L'enzyme de conversion de l'angiotensine (ECA) transforme l'angiotensine I en angiotensine II.",
+              "annale": true,
+              "explication": "Vrai. (correction officielle)"
+            },
+            {
+              "id": "c",
+              "reponse": "L'angiotensine II stimule la sécrétion d'aldostérone et favorise la vasoconstriction.",
+              "annale": true,
+              "explication": "Vrai : elle augmente ainsi la pression artérielle. (correction officielle)"
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "d",
+              "reponse": "La rénine est une hormone sécrétée par les cellules de la zone glomérulée de la corticosurrénale.",
+              "annale": true,
+              "explication": "Faux : la rénine est sécrétée par les cellules juxtaglomérulaires du rein, au niveau de l'artériole afférente. (correction officielle)"
+            },
+            {
+              "id": "e",
+              "reponse": "Une augmentation de la rétention hydrosodée stimule la sécrétion de rénine par rétrocontrôle positif.",
+              "annale": true,
+              "explication": "Faux : elle exerce un rétrocontrôle négatif sur la sécrétion de rénine. (correction officielle)"
+            }
+          ]
+        },
+        {
+          "id": "q-vjkalohu",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Reins et voies urinaires",
+                "discipline": "Biochimie",
+                "annee": "2025-2026",
+                "qcm": 2
+              }
+            ]
+          },
+          "question": "Concernant le système rénine-angiotensine-aldostérone, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 9,
+            "surligner": "par des cellules myoépithéliales"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La rénine est produite par des cellules myoépithéliales différenciées de l'appareil juxtaglomérulaire du rein.",
+              "annale": true,
+              "explication": "Vrai. (correction officielle)"
+            },
+            {
+              "id": "b",
+              "reponse": "La sécrétion de rénine peut être secondaire à une baisse de la natrémie au niveau du tube contourné distal.",
+              "annale": true,
+              "explication": "Vrai. (correction officielle)"
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "c",
+              "reponse": "L'angiotensinogène, produit par le rein, est le précurseur inactif de l'angiotensine et le substrat de la rénine.",
+              "annale": true,
+              "explication": "Faux : l'angiotensinogène est produit par le foie. (correction officielle)"
+            },
+            {
+              "id": "d",
+              "reponse": "La voie dépendante de l'enzyme de conversion est la seule voie de l'organisme permettant de produire l'angiotensine II.",
+              "annale": true,
+              "explication": "Faux : c'est la voie majoritaire ; les voies non-ECA en assurent jusqu'à 40 %. (correction officielle)"
+            }
+          ]
+        },
+        {
+          "id": "q-tc1gaqbi",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Reins et voies urinaires",
+                "discipline": "Biochimie",
+                "annee": "2025-2026",
+                "qcm": 3
+              }
+            ]
+          },
+          "question": "Concernant le système rénine-angiotensine-aldostérone et ses pathologies, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 11,
+            "surligner": "représentent jusqu'à 40 % de la synthèse"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'enzyme de conversion de l'angiotensine, une carboxypeptidase, est sécrétée au niveau pulmonaire.",
+              "annale": true,
+              "explication": "Vrai. (correction officielle)"
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "b",
+              "reponse": "L'hypertrophie congénitale des surrénales responsable d'hypoaldostéronisme est due à un déficit en 17-hydroxylase.",
+              "annale": true,
+              "explication": "Faux : elle est due à un déficit en 21-hydroxylase. (correction officielle)"
+            },
+            {
+              "id": "c",
+              "reponse": "La voie non dépendante de l'enzyme de conversion représente 60 % de la synthèse d'angiotensine II.",
+              "annale": true,
+              "explication": "Faux : jusqu'à 40 %. (correction officielle)"
+            },
+            {
+              "id": "d",
+              "reponse": "La maladie de Conn est une cause primaire d'hypoaldostéronisme.",
+              "annale": true,
+              "explication": "Faux : le syndrome de Conn est une cause d'hyperaldostéronisme primaire. (correction officielle)"
+            }
+          ]
+        },
+        {
+          "id": "q-k9yb5ka7",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Reins et voies urinaires",
+                "discipline": "Biochimie",
+                "annee": "2024-2025",
+                "qcm": 2
+              }
+            ]
+          },
+          "question": "Concernant le système rénine-angiotensine-aldostérone, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 10,
+            "surligner": "sécrétée essentiellement au niveau pulmonaire"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'angiotensine II stimule la sécrétion d'aldostérone au niveau de la zone glomérulée.",
+              "annale": true,
+              "explication": "Vrai. (correction officielle)"
+            },
+            {
+              "id": "b",
+              "reponse": "L'angiotensine II favorise la réabsorption de sodium dans les tubules rénaux.",
+              "annale": true,
+              "explication": "Vrai. (correction officielle)"
+            },
+            {
+              "id": "c",
+              "reponse": "La rénine est sécrétée en réponse à une diminution de la pression dans l'artère rénale.",
+              "annale": true,
+              "explication": "Vrai. (correction officielle)"
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "d",
+              "reponse": "L'enzyme de conversion de l'angiotensine est principalement localisée au niveau du foie.",
+              "annale": true,
+              "explication": "Faux : elle est sécrétée essentiellement au niveau pulmonaire ; le foie produit l'angiotensinogène. (correction officielle)"
+            }
+          ]
+        },
+        {
+          "id": "q-2o35d9p2",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on la cascade de régulations endocriniennes et enzymatiques, gérée par le rein et le poumon, qui sert à préserver l'homéostasie hydrosodée ?",
+          "cours": {
+            "page": 9,
+            "surligner": "est une cascade de régulations"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Système rénine-angiotensine-aldostérone",
+              "synonymes": [
+                "SRAA",
+                "Système rénine-angiotensine",
+                "SRA"
+              ],
+              "explication": "Le foie y fournit l'angiotensinogène."
+            }
+          ]
+        },
+        {
+          "id": "q-e1hzcwd9",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'angiotensinogène et la rénine, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 9,
+            "surligner": "le seul substrat de la"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'angiotensinogène est le seul substrat de la rénine.",
+              "explication": "Vrai : c'est aussi le précurseur des peptides actifs angiotensine I et II."
+            },
+            {
+              "id": "b",
+              "reponse": "La rénine est sécrétée par des cellules myoépithéliales différenciées de l'artériole afférente de l'appareil juxtaglomérulaire.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "La rénine est une enzyme et non une hormone au sens strict.",
+              "explication": "Vrai : insistance du professeur."
+            },
+            {
+              "id": "d",
+              "reponse": "La rénine clive l'angiotensinogène en angiotensine I, un décapeptide inactif.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "L'angiotensinogène circule dans le sang.",
+              "explication": "Vrai : protéine inactive produite par le foie."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'angiotensinogène est produit par le poumon.",
+              "explication": "Faux : il est produit par le foie ; le poumon sécrète l'enzyme de conversion."
+            },
+            {
+              "id": "g",
+              "reponse": "La rénine est sécrétée au niveau de l'artériole efférente.",
+              "explication": "Faux : au niveau de l'artériole afférente."
+            },
+            {
+              "id": "h",
+              "reponse": "La rénine est une hormone au sens strict.",
+              "explication": "Faux : c'est une enzyme."
+            },
+            {
+              "id": "i",
+              "reponse": "L'angiotensine I est un peptide actif vasoconstricteur.",
+              "explication": "Faux : c'est un décapeptide inactif ; la vasoconstriction est due à l'angiotensine II."
+            },
+            {
+              "id": "j",
+              "reponse": "La rénine transforme l'angiotensine I en angiotensine II.",
+              "explication": "Faux : c'est le rôle de l'enzyme de conversion."
+            },
+            {
+              "id": "k",
+              "reponse": "La rénine est sécrétée par la zone glomérulée de la corticosurrénale.",
+              "explication": "Faux : la zone glomérulée sécrète l'aldostérone ; la rénine vient de l'appareil juxtaglomérulaire du rein."
+            }
+          ]
+        },
+        {
+          "id": "q-tgetfu54",
+          "type": "qrp",
+          "nb_bonnes": 3,
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Quels facteurs stimulent la sécrétion de rénine ? (3 réponses attendues)",
+          "cours": {
+            "page": 9,
+            "surligner": "Autres stimuli de la sécrétion de rénine"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une baisse de la pression dans l'artère rénale stimule la sécrétion de rénine.",
+              "explication": "Vrai : stimulus principal."
+            },
+            {
+              "id": "b",
+              "reponse": "Une baisse de la natrémie au niveau du tube contourné distal stimule la sécrétion de rénine.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Les β-agonistes stimulent la sécrétion de rénine.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La prostacycline (PGI2) stimule la sécrétion de rénine.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "La stimulation des cellules juxtaglomérulaires par le système nerveux sympathique augmente la sécrétion de rénine.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Une hausse de la pression dans l'artère rénale stimule la sécrétion de rénine.",
+              "explication": "Faux : c'est une baisse de pression qui la stimule."
+            },
+            {
+              "id": "g",
+              "reponse": "Une augmentation de la volémie stimule la sécrétion de rénine.",
+              "explication": "Faux : la rétention hydrosodée et l'augmentation de la volémie exercent un rétrocontrôle négatif."
+            },
+            {
+              "id": "h",
+              "reponse": "L'ACTH stimule la sécrétion de rénine.",
+              "explication": "Faux : l'ACTH stimule la synthèse d'aldostérone."
+            },
+            {
+              "id": "i",
+              "reponse": "L'hyperkaliémie stimule la sécrétion de rénine.",
+              "explication": "Faux : l'hyperkaliémie stimule directement la synthèse d'aldostérone."
+            },
+            {
+              "id": "j",
+              "reponse": "L'angiotensine II stimule la sécrétion de rénine par rétrocontrôle positif.",
+              "explication": "Faux : le système exerce un rétrocontrôle négatif sur la rénine."
+            },
+            {
+              "id": "k",
+              "reponse": "Les β-bloquants stimulent la sécrétion de rénine.",
+              "explication": "Faux : ce sont les β-agonistes qui la stimulent."
+            }
+          ]
+        },
+        {
+          "id": "q-j3ozz4ap",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la formation de l'angiotensine II, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 11,
+            "surligner": "permettent de passer directement de"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'enzyme de conversion de l'angiotensine est une carboxypeptidase.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "L'enzyme de conversion de l'angiotensine est sécrétée essentiellement au niveau pulmonaire.",
+              "explication": "Vrai (endothélium pulmonaire)."
+            },
+            {
+              "id": "c",
+              "reponse": "Les voies non dépendantes de l'enzyme de conversion représentent jusqu'à 40 % de la synthèse de l'angiotensine II.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La cathepsine G et le t-PA permettent de passer directement de l'angiotensinogène à l'angiotensine II.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Les chymases et la CAGE transforment l'angiotensine I en angiotensine II.",
+              "explication": "Vrai : elles jouent le même rôle que l'enzyme de conversion."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'enzyme de conversion de l'angiotensine est sécrétée essentiellement par le foie.",
+              "explication": "Faux : au niveau pulmonaire ; le foie produit l'angiotensinogène."
+            },
+            {
+              "id": "g",
+              "reponse": "Les voies non dépendantes de l'enzyme de conversion représentent environ 60 % de la synthèse de l'angiotensine II.",
+              "explication": "Faux : jusqu'à 40 %."
+            },
+            {
+              "id": "h",
+              "reponse": "Les chymases transforment directement l'angiotensinogène en angiotensine II.",
+              "explication": "Faux : elles transforment l'angiotensine I ; le passage direct est assuré par la cathepsine G et le t-PA."
+            },
+            {
+              "id": "i",
+              "reponse": "L'enzyme de conversion de l'angiotensine est sécrétée par l'appareil juxtaglomérulaire.",
+              "explication": "Faux : l'appareil juxtaglomérulaire sécrète la rénine."
+            },
+            {
+              "id": "j",
+              "reponse": "La synthèse de l'angiotensine II passe obligatoirement par l'enzyme de conversion.",
+              "explication": "Faux : des voies non-ECA existent."
+            },
+            {
+              "id": "k",
+              "reponse": "L'enzyme de conversion de l'angiotensine clive l'angiotensinogène en angiotensine I.",
+              "explication": "Faux : c'est le rôle de la rénine."
+            }
+          ]
+        },
+        {
+          "id": "q-4t6c46to",
+          "type": "qrp",
+          "nb_bonnes": 3,
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Quels sont les effets de l'angiotensine II ? (3 réponses attendues)",
+          "cours": {
+            "page": 10,
+            "surligner": "L'angiotensine II a plusieurs effets"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'angiotensine II stimule l'activité du système sympathique.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "L'angiotensine II augmente la réabsorption tubulaire de Na⁺ et de Cl⁻.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "L'angiotensine II stimule la sécrétion d'aldostérone.",
+              "explication": "Vrai (et donc la sécrétion de K⁺)."
+            },
+            {
+              "id": "d",
+              "reponse": "L'angiotensine II provoque une vasoconstriction des artérioles.",
+              "explication": "Vrai : augmentation de la pression artérielle."
+            },
+            {
+              "id": "e",
+              "reponse": "L'angiotensine II stimule la libération d'hormone antidiurétique par l'hypophyse postérieure.",
+              "explication": "Vrai : l'ADH augmente la réabsorption d'eau au niveau du tube collecteur."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'angiotensine II provoque une vasodilatation des artérioles.",
+              "explication": "Faux : elle provoque une vasoconstriction."
+            },
+            {
+              "id": "g",
+              "reponse": "L'angiotensine II inhibe l'activité du système sympathique.",
+              "explication": "Faux : elle la stimule."
+            },
+            {
+              "id": "h",
+              "reponse": "L'angiotensine II diminue la réabsorption tubulaire de Na⁺.",
+              "explication": "Faux : elle l'augmente."
+            },
+            {
+              "id": "i",
+              "reponse": "L'angiotensine II stimule la libération d'hormone antidiurétique par l'hypophyse antérieure.",
+              "explication": "Faux : par l'hypophyse postérieure."
+            },
+            {
+              "id": "j",
+              "reponse": "L'angiotensine II stimule la sécrétion de rénine par rétrocontrôle positif.",
+              "explication": "Faux : le rétrocontrôle sur la rénine est négatif."
+            },
+            {
+              "id": "k",
+              "reponse": "L'angiotensine II inhibe la sécrétion d'aldostérone.",
+              "explication": "Faux : elle la stimule."
+            }
+          ]
+        },
+        {
+          "id": "q-81da70ka",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on une sécrétion trop élevée d'aldostérone ?",
+          "cours": {
+            "page": 11,
+            "surligner": "C'est une sécrétion trop élevée d'aldostérone"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Hyperaldostéronisme",
+              "explication": "Il se manifeste par une hypertension artérielle, une asthénie et une hypokaliémie."
+            }
+          ]
+        },
+        {
+          "id": "q-82zyb4wj",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on l'hyperaldostéronisme dans lequel l'augmentation de l'hormone est la conséquence d'une stimulation physiologique de sa production ?",
+          "cours": {
+            "page": 11,
+            "surligner": "la conséquence d'une stimulation physiologique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Hyperaldostéronisme secondaire",
+              "explication": "Cas le plus fréquent, par exemple sténose de l'artère rénale ; rénine et aldostérone augmentées."
+            }
+          ]
+        },
+        {
+          "id": "q-9c69sheh",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on l'hyperaldostéronisme dans lequel la glande surrénale sécrète l'aldostérone de façon autonome ?",
+          "cours": {
+            "page": 11,
+            "surligner": "la glande sécrète de façon autonome"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Hyperaldostéronisme primaire",
+              "synonymes": [
+                "Hyperaldostéronisme primitif"
+              ],
+              "explication": "Syndrome de Conn ou hyperplasie bilatérale ; rénine basse."
+            }
+          ]
+        },
+        {
+          "id": "q-7klb5fp9",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on une sécrétion trop basse d'aldostérone ?",
+          "cours": {
+            "page": 11,
+            "surligner": "C'est une sécrétion trop basse d'aldostérone"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Hypoaldostéronisme",
+              "explication": "Causes : hypertrophie congénitale des surrénales, maladie d'Addison, infection, nécrose, auto-immunité."
+            }
+          ]
+        },
+        {
+          "id": "q-m28ppqnj",
+          "type": "liste",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Par quels signes se manifeste un hyperaldostéronisme ?",
+          "cours": {
+            "page": 11,
+            "surligner": "qui se manifeste par une hypertension"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Hypertension artérielle",
+              "synonymes": [
+                "HTA"
+              ],
+              "explication": "Par rétention hydrosodée."
+            },
+            {
+              "id": "b",
+              "reponse": "Asthénie",
+              "synonymes": [
+                "Fatigue"
+              ],
+              "explication": "Signe clinique cité par le cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Hypokaliémie",
+              "explication": "L'aldostérone fait éliminer le potassium."
+            }
+          ]
+        },
+        {
+          "id": "q-8pjfljcu",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les causes d'hypoaldostéronisme, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 11,
+            "surligner": "déficit de toute la surrénale"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'hypertrophie congénitale des surrénales par bloc en 21-hydroxylase est une cause d'hypoaldostéronisme.",
+              "explication": "Vrai : avec syndrome de perte de sel."
+            },
+            {
+              "id": "b",
+              "reponse": "L'hypertrophie congénitale des surrénales est une maladie pédiatrique suivie toute la vie, avec surveillance du poids.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "La maladie d'Addison est un déficit de toute la surrénale, glucocorticoïde et minéralocorticoïde.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La maladie d'Addison entraîne une hypotension.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "L'hyperpigmentation de la maladie d'Addison s'explique par la POMC, précurseur commun de l'ACTH et de la MSH.",
+              "explication": "Vrai : l'ACTH très élevée s'accompagne de MSH."
+            },
+            {
+              "id": "f",
+              "reponse": "Un contexte infectieux, une nécrose ou une auto-immunité peuvent être à l'origine d'un hypoaldostéronisme.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La sténose de l'artère rénale est une cause d'hypoaldostéronisme.",
+              "explication": "Faux : c'est une cause d'hyperaldostéronisme secondaire."
+            },
+            {
+              "id": "h",
+              "reponse": "Le syndrome de Conn est une cause d'hypoaldostéronisme.",
+              "explication": "Faux : c'est une cause d'hyperaldostéronisme primaire."
+            },
+            {
+              "id": "i",
+              "reponse": "La maladie d'Addison n'atteint que la sécrétion des minéralocorticoïdes.",
+              "explication": "Faux : elle atteint toute la surrénale (glucocorticoïdes et minéralocorticoïdes)."
+            },
+            {
+              "id": "j",
+              "reponse": "La maladie d'Addison entraîne une hypertension artérielle.",
+              "explication": "Faux : elle entraîne une hypotension ; l'hypertension se voit dans l'hyperaldostéronisme."
+            },
+            {
+              "id": "k",
+              "reponse": "L'hyperpigmentation de la maladie d'Addison est due à une ACTH effondrée.",
+              "explication": "Faux : l'ACTH est très élevée."
+            },
+            {
+              "id": "l",
+              "reponse": "L'hyperpigmentation de la maladie d'Addison est due à un excès de catécholamines.",
+              "explication": "Faux : elle est due à la POMC (ACTH et MSH)."
+            }
+          ]
+        },
+        {
+          "id": "q-cjfeuz54",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le prélèvement pour le dosage de la rénine, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 11,
+            "surligner": "acheminé à température ambiante et non"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le prélèvement pour le dosage de la rénine doit être acheminé à température ambiante.",
+              "explication": "Vrai : précisé à l'oral."
+            },
+            {
+              "id": "b",
+              "reponse": "La rénine est une enzyme fragile.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Le froid active la prorénine en rénine (cryoactivation).",
+              "explication": "Vrai : d'où un dosage faussement élevé à +4 °C."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "d",
+              "reponse": "Le prélèvement pour le dosage de la rénine doit être acheminé dans la glace à +4 °C.",
+              "explication": "Faux : le froid active la prorénine en rénine."
+            },
+            {
+              "id": "e",
+              "reponse": "Le froid inactive la rénine et fausse son dosage par défaut.",
+              "explication": "Faux : le froid active la prorénine en rénine."
+            },
+            {
+              "id": "f",
+              "reponse": "La cryoactivation transforme la rénine en prorénine.",
+              "explication": "Faux : c'est l'inverse, la prorénine est activée en rénine."
+            },
+            {
+              "id": "g",
+              "reponse": "Le prélèvement pour le dosage de la rénine est recueilli sur acide chlorhydrique 6 N.",
+              "explication": "Faux : l'acide chlorhydrique sert au recueil urinaire des catécholamines."
+            },
+            {
+              "id": "h",
+              "reponse": "Le prélèvement pour le dosage de la rénine nécessite l'ajout d'un réducteur comme le glutathion.",
+              "explication": "Faux : le réducteur est ajouté pour le dosage plasmatique des catécholamines."
+            }
+          ]
+        },
+        {
+          "id": "q-8vf3zb2k",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'hyperaldostéronisme primaire, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 11,
+            "surligner": "augmentation de l'aldostérone et rénine basse"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'hyperaldostéronisme primaire peut s'inscrire dans le cadre d'un syndrome de Conn ou d'une hyperplasie bilatérale des surrénales.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Dans l'hyperaldostéronisme primaire, la rénine est basse.",
+              "explication": "Vrai : la glande sécrète de façon autonome et freine la rénine."
+            },
+            {
+              "id": "c",
+              "reponse": "L'hypokaliémie de l'hyperaldostéronisme primaire s'explique par l'élimination urinaire du potassium induite par l'aldostérone.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Dans l'hyperaldostéronisme primaire, l'aldostérone en excès provient de la zone glomérulée de la corticosurrénale.",
+              "explication": "Vrai : zone de synthèse de l'aldostérone."
+            },
+            {
+              "id": "e",
+              "reponse": "Dans l'hyperaldostéronisme primaire, un cathétérisme des veines surrénales permet de latéraliser la sécrétion avant une éventuelle chirurgie.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Dans l'hyperaldostéronisme primaire, la rénine est élevée.",
+              "explication": "Faux : elle est basse ; la rénine est élevée dans l'hyperaldostéronisme secondaire."
+            },
+            {
+              "id": "g",
+              "reponse": "L'hyperaldostéronisme primaire est la forme la plus fréquente d'hyperaldostéronisme.",
+              "explication": "Faux : c'est la forme secondaire."
+            },
+            {
+              "id": "h",
+              "reponse": "L'hyperaldostéronisme primaire entraîne une hyperkaliémie.",
+              "explication": "Faux : il entraîne une hypokaliémie."
+            },
+            {
+              "id": "i",
+              "reponse": "Dans l'hyperaldostéronisme primaire, l'aldostérone en excès provient de la zone fasciculée.",
+              "explication": "Faux : la zone fasciculée sécrète le cortisol."
+            },
+            {
+              "id": "j",
+              "reponse": "L'hyperaldostéronisme primaire se révèle typiquement par la triade pâleur, sueurs, céphalées.",
+              "explication": "Faux : c'est la triade du phéochromocytome."
+            },
+            {
+              "id": "k",
+              "reponse": "L'hyperaldostéronisme primaire s'accompagne d'une hyperpigmentation liée à l'excès d'ACTH.",
+              "explication": "Faux : l'hyperpigmentation est un signe de la maladie d'Addison."
+            },
+            {
+              "id": "l",
+              "reponse": "L'hyperaldostéronisme primaire est dépisté à la naissance par le dosage de la 17-hydroxyprogestérone.",
+              "explication": "Faux : ce dépistage concerne le déficit en 21-hydroxylase."
+            }
+          ]
+        },
+        {
+          "id": "q-wp9penq4",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la sténose d'une artère rénale, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 11,
+            "surligner": "le rein hypoperfusé sécrète de la rénine"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La sténose d'une artère rénale est une cause d'hyperaldostéronisme secondaire.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Dans la sténose d'une artère rénale, le rein hypoperfusé sécrète de la rénine pour augmenter sa perfusion.",
+              "explication": "Vrai : la baisse de pression stimule l'appareil juxtaglomérulaire."
+            },
+            {
+              "id": "c",
+              "reponse": "Dans la sténose d'une artère rénale, la rénine et l'aldostérone sont augmentées.",
+              "explication": "Vrai : biologie de l'hyperaldostéronisme secondaire."
+            },
+            {
+              "id": "d",
+              "reponse": "Dans la sténose d'une artère rénale, l'hyperaldostéronisme s'accompagne d'une hypokaliémie.",
+              "explication": "Vrai : l'aldostérone fait éliminer le potassium."
+            },
+            {
+              "id": "e",
+              "reponse": "L'hypertension liée à la sténose d'une artère rénale peut abîmer le rein opposé sain.",
+              "explication": "Vrai : précisé à l'oral."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Dans la sténose d'une artère rénale, la rénine est basse.",
+              "explication": "Faux : une rénine basse évoque un hyperaldostéronisme primaire."
+            },
+            {
+              "id": "g",
+              "reponse": "L'hyperaldostéronisme lié à la sténose d'une artère rénale améliore le fonctionnement du rein sténosé.",
+              "explication": "Faux : il ne l'améliore pas (oral)."
+            },
+            {
+              "id": "h",
+              "reponse": "La sténose d'une artère rénale entraîne une hyperkaliémie.",
+              "explication": "Faux : l'hyperaldostéronisme entraîne une hypokaliémie."
+            },
+            {
+              "id": "i",
+              "reponse": "La sténose d'une artère rénale est une cause d'hypoaldostéronisme.",
+              "explication": "Faux : c'est une cause d'hyperaldostéronisme secondaire."
+            },
+            {
+              "id": "j",
+              "reponse": "Dans la sténose d'une artère rénale, la surrénale sécrète l'aldostérone de façon autonome.",
+              "explication": "Faux : c'est le mécanisme de l'hyperaldostéronisme primaire ; ici la stimulation est physiologique."
+            },
+            {
+              "id": "k",
+              "reponse": "Dans la sténose d'une artère rénale, l'enzyme de conversion est sécrétée par le rein hypoperfusé.",
+              "explication": "Faux : l'enzyme de conversion est sécrétée au niveau pulmonaire ; le rein sécrète la rénine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "La médullosurrénale et les catécholamines"
+      },
+      "questions": [
+        {
+          "id": "q-6bmqw4vt",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Reins et voies urinaires",
+                "discipline": "Biochimie",
+                "annee": "2026-2027",
+                "qcm": 3
+              }
+            ]
+          },
+          "question": "Concernant les catécholamines et leurs applications diagnostiques, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 12,
+            "surligner": "La voie est : tyrosine"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La succession de synthèse des catécholamines est : tyrosine → L-DOPA → dopamine → noradrénaline → adrénaline.",
+              "annale": true,
+              "explication": "Vrai. (correction officielle)"
+            },
+            {
+              "id": "b",
+              "reponse": "Les catécholamines sont dégradées notamment par deux enzymes : la COMT et la MAO.",
+              "annale": true,
+              "explication": "Vrai. (correction officielle)"
+            },
+            {
+              "id": "c",
+              "reponse": "Le neuroblastome est une tumeur maligne de l'enfant pouvant se développer à partir de cellules issues des crêtes neurales.",
+              "annale": true,
+              "explication": "Vrai : il dérive des neuroblastes issus des crêtes neurales. (correction officielle)"
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "d",
+              "reponse": "L'étape limitante de la synthèse des catécholamines est la transformation de la dopamine en noradrénaline.",
+              "annale": true,
+              "explication": "Faux : c'est la transformation de la tyrosine en L-DOPA par la tyrosine hydroxylase. (correction officielle)"
+            },
+            {
+              "id": "e",
+              "reponse": "Le phéochromocytome est une tumeur qui touche principalement l'enfant et qui est toujours maligne.",
+              "annale": true,
+              "explication": "Faux : c'est principalement une tumeur de l'adulte, bénigne dans la majorité des cas. (correction officielle)"
+            }
+          ]
+        },
+        {
+          "id": "q-oo7kh6jv",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la biosynthèse des catécholamines, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 12,
+            "surligner": "La tyrosine dérive de la phénylalanine"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La tyrosine, précurseur des catécholamines, dérive de la phénylalanine.",
+              "explication": "Vrai : insistance du professeur."
+            },
+            {
+              "id": "b",
+              "reponse": "La tyrosine utilisée pour la synthèse des catécholamines est apportée par le sang.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "La synthèse des catécholamines est contrôlée par rétrocontrôle négatif.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La DOPA décarboxylase transforme la L-DOPA en dopamine.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "La dopamine β-hydroxylase transforme la dopamine en noradrénaline.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "La phényléthanolamine-N-méthyltransférase transforme la noradrénaline en adrénaline.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "g",
+              "reponse": "Le stockage vésiculaire des catécholamines permet à la synapse de fonctionner de façon répétée.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "h",
+              "reponse": "Libérées dans la circulation par la médullosurrénale, les catécholamines sont des hormones.",
+              "explication": "Vrai : sécrétées par des neurones, ce sont des neurotransmetteurs."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "La phénylalanine dérive de la tyrosine.",
+              "explication": "Faux : c'est la tyrosine qui dérive de la phénylalanine."
+            },
+            {
+              "id": "j",
+              "reponse": "La DOPA décarboxylase transforme la tyrosine en L-DOPA.",
+              "explication": "Faux : c'est la tyrosine hydroxylase ; la DOPA décarboxylase forme la dopamine."
+            },
+            {
+              "id": "k",
+              "reponse": "La dopamine β-hydroxylase transforme la noradrénaline en adrénaline.",
+              "explication": "Faux : c'est la phényléthanolamine-N-méthyltransférase ; la dopamine β-hydroxylase forme la noradrénaline."
+            },
+            {
+              "id": "l",
+              "reponse": "La phényléthanolamine-N-méthyltransférase transforme la dopamine en noradrénaline.",
+              "explication": "Faux : c'est la dopamine β-hydroxylase."
+            },
+            {
+              "id": "m",
+              "reponse": "Dans la voie de synthèse des catécholamines, l'adrénaline est formée avant la noradrénaline.",
+              "explication": "Faux : la noradrénaline est le précurseur de l'adrénaline."
+            },
+            {
+              "id": "n",
+              "reponse": "La synthèse des catécholamines est contrôlée par rétrocontrôle positif.",
+              "explication": "Faux : par rétrocontrôle négatif."
+            },
+            {
+              "id": "o",
+              "reponse": "Libérées dans la circulation par la médullosurrénale, les catécholamines sont des neurotransmetteurs à action locale.",
+              "explication": "Faux : ce sont alors des hormones (neurohormones agissant à distance)."
+            }
+          ]
+        },
+        {
+          "id": "q-w26lq4ch",
+          "type": "qroc",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Quelle enzyme catalyse l'étape limitante de la synthèse des catécholamines ?",
+          "cours": {
+            "page": 12,
+            "surligner": "de la tyrosine en L-DOPA par la tyrosine hydroxylase"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Tyrosine hydroxylase",
+              "synonymes": [
+                "Tyrosine 3-hydroxylase"
+              ],
+              "explication": "Elle hydroxyle la tyrosine en L-DOPA."
+            }
+          ]
+        },
+        {
+          "id": "q-6jhr79oq",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'action et la dégradation des catécholamines, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 13,
+            "surligner": "Recaptage par les cellules gliales et l'axone"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les catécholamines se fixent sur des récepteurs couplés aux protéines G (Gs ou Gi).",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Les catécholamines sont recaptées par les cellules gliales et l'axone.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Le recaptage des catécholamines est modulable par des médicaments.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Les catécholamines sont dégradées par la MAO et la COMT.",
+              "explication": "Vrai : mono-amine-oxydase et catéchol-O-méthyl-transférase."
+            },
+            {
+              "id": "e",
+              "reponse": "Les métabolites des catécholamines sont retrouvés dans le liquide cérébrospinal, le sang et les urines.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "Le dosage des catécholamines reflète leur sécrétion instantanée.",
+              "explication": "Vrai : leur demi-vie est courte."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Les catécholamines sont dégradées par la tyrosine hydroxylase.",
+              "explication": "Faux : la tyrosine hydroxylase intervient dans leur synthèse ; la dégradation passe par la MAO et la COMT."
+            },
+            {
+              "id": "h",
+              "reponse": "Les catécholamines ont une demi-vie plus longue que celle de leurs dérivés.",
+              "explication": "Faux : leur demi-vie est courte, celle de leurs dérivés plus longue."
+            },
+            {
+              "id": "i",
+              "reponse": "Le dosage des catécholamines reflète l'intégrale de leur sécrétion sur 24 heures.",
+              "explication": "Faux : il reflète la sécrétion instantanée ; on dose les produits de dégradation pour l'intégrale sur 24 h."
+            },
+            {
+              "id": "j",
+              "reponse": "Les dérivés des catécholamines sont présents en plus faible concentration que les catécholamines.",
+              "explication": "Faux : ils sont présents en plus grande concentration."
+            },
+            {
+              "id": "k",
+              "reponse": "Les catécholamines agissent sur le récepteur aux minéralocorticoïdes.",
+              "explication": "Faux : c'est le récepteur de l'aldostérone ; les catécholamines agissent sur des récepteurs couplés aux protéines G."
+            },
+            {
+              "id": "l",
+              "reponse": "Les métabolites des catécholamines ne sont retrouvés que dans les urines.",
+              "explication": "Faux : aussi dans le liquide cérébrospinal et le sang."
+            }
+          ]
+        },
+        {
+          "id": "q-mxc1pdjy",
+          "type": "qrp",
+          "nb_bonnes": 2,
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Quels produits de dégradation proviennent de la dopamine ? (2 réponses attendues)",
+          "cours": {
+            "page": 14,
+            "surligner": "la dopamine la 3-méthoxytyramine"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La 3-méthoxytyramine provient de la dégradation de la dopamine.",
+              "explication": "Vrai : dérivé méthoxylé de la dopamine (COMT)."
+            },
+            {
+              "id": "b",
+              "reponse": "L'acide homovanillique (HVA) provient de la dégradation de la dopamine.",
+              "explication": "Vrai : métabolite final de la voie de la dopamine."
+            },
+            {
+              "id": "c",
+              "reponse": "L'acide dihydroxyphénylacétique provient de la dégradation de la dopamine.",
+              "explication": "Vrai : dérivé acide formé par la MAO."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "d",
+              "reponse": "La métanéphrine provient de la dégradation de la dopamine.",
+              "explication": "Faux : elle provient de l'adrénaline."
+            },
+            {
+              "id": "e",
+              "reponse": "La normétanéphrine provient de la dégradation de la dopamine.",
+              "explication": "Faux : elle provient de la noradrénaline."
+            },
+            {
+              "id": "f",
+              "reponse": "L'acide vanylmandélique (VMA) provient de la dégradation de la dopamine.",
+              "explication": "Faux : il provient de la noradrénaline et de l'adrénaline."
+            },
+            {
+              "id": "g",
+              "reponse": "L'acide 3,4-dihydroxymandélique provient de la dégradation de la dopamine.",
+              "explication": "Faux : il provient de la noradrénaline et de l'adrénaline."
+            },
+            {
+              "id": "h",
+              "reponse": "La L-DOPA provient de la dégradation de la dopamine.",
+              "explication": "Faux : la L-DOPA est le précurseur de la dopamine."
+            },
+            {
+              "id": "i",
+              "reponse": "La 17-hydroxyprogestérone provient de la dégradation de la dopamine.",
+              "explication": "Faux : c'est un stéroïde, dosé pour le dépistage du déficit en 21-hydroxylase."
+            }
+          ]
+        },
+        {
+          "id": "q-3qyc843b",
+          "type": "liste",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Quels dérivés méthoxylés regroupe-t-on, par abus de langage, sous le terme « les métanéphrines » ?",
+          "cours": {
+            "page": 14,
+            "surligner": "désignent le dosage conjoint de la métanéphrine"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Métanéphrine",
+              "synonymes": [
+                "MN"
+              ],
+              "explication": "Dérivé méthoxylé de l'adrénaline."
+            },
+            {
+              "id": "b",
+              "reponse": "Normétanéphrine",
+              "synonymes": [
+                "NMN"
+              ],
+              "explication": "Dérivé méthoxylé de la noradrénaline."
+            },
+            {
+              "id": "c",
+              "reponse": "3-méthoxytyramine",
+              "synonymes": [
+                "3MT",
+                "Méthoxytyramine"
+              ],
+              "explication": "Dérivé méthoxylé de la dopamine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Applications en pathologie"
+      },
+      "questions": [
+        {
+          "id": "q-3uaupdf7",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les tumeurs dérivant du neuroectoderme, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 14,
+            "surligner": "tumeurs des cellules dérivées de la crête neurale"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les tumeurs dérivant du neuroectoderme sont des tumeurs de cellules dérivées de la crête neurale.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Les tumeurs neuro-endocrines sont caractérisées par la sécrétion de marqueurs spécifiques, neurotransmetteurs ou dérivés.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Le phéochromocytome et les paragangliomes sont des tumeurs neuro-endocrines neuroectodermiques.",
+              "explication": "Vrai (comme les tumeurs neuro-endocrines de la thyroïde)."
+            },
+            {
+              "id": "d",
+              "reponse": "Les catécholamines et leurs dérivés sont des marqueurs de diagnostic et de suivi des tumeurs dérivant du neuroectoderme.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Les tumeurs dérivant du neuroectoderme peuvent entraîner une hypertension par sécrétion de catécholamines.",
+              "explication": "Vrai : effets secondaires (hypertension, hyperexcitabilité)."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Les tumeurs neuro-endocrines du poumon et du tube digestif sont d'origine neuroectodermique.",
+              "explication": "Faux : elles sont endodermiques."
+            },
+            {
+              "id": "g",
+              "reponse": "Le phéochromocytome est une tumeur neuro-endocrine endodermique.",
+              "explication": "Faux : il est neuroectodermique."
+            },
+            {
+              "id": "h",
+              "reponse": "Les tumeurs dérivant du neuroectoderme proviennent de cellules d'origine mésodermique.",
+              "explication": "Faux : l'origine mésodermique est celle de la corticosurrénale."
+            },
+            {
+              "id": "i",
+              "reponse": "Les catécholamines servent au diagnostic des tumeurs neuro-endocrines mais pas à leur suivi.",
+              "explication": "Faux : ce sont des marqueurs de diagnostic et de suivi."
+            },
+            {
+              "id": "j",
+              "reponse": "Les tumeurs dérivant du neuroectoderme sécrètent typiquement des hormones stéroïdes.",
+              "explication": "Faux : les stéroïdes viennent de la corticosurrénale (mésodermique)."
+            }
+          ]
+        },
+        {
+          "id": "q-tdjil5hz",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'exploration urinaire des catécholamines et de leurs dérivés, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 15,
+            "surligner": "Recueil urinaire sur acide chlorhydrique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le recueil urinaire des catécholamines se fait sur acide chlorhydrique 6 N, à raison de 1 ml pour 100 ml d'urine.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "L'acidification des urines élimine les bactéries et stabilise les catécholamines et leurs dérivés.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Le recueil des urines de 24 heures annule l'effet du rythme circadien et du stress.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "À défaut d'urines de 24 heures, les résultats urinaires sont exprimés en nmol/mmol de créatinine.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Le recueil urinaire des catécholamines est réalisé 3 jours de suite.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "Un régime excluant thé, café, chocolat et bananes est suivi pendant 48 heures avant le recueil urinaire.",
+              "explication": "Vrai : pour éviter les faux positifs."
+            },
+            {
+              "id": "g",
+              "reponse": "Chez l'enfant, l'urine d'une miction est mise au réfrigérateur et le laboratoire se charge de l'acidifier.",
+              "explication": "Vrai : précisé à l'oral."
+            },
+            {
+              "id": "h",
+              "reponse": "Un pH urinaire inférieur à 1 détruit les catécholamines et leurs dérivés.",
+              "explication": "Vrai : il ne faut pas ajouter l'acide trop tôt ni en excès."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "Le recueil urinaire des catécholamines se fait sur un tube hépariné contenant un réducteur.",
+              "explication": "Faux : c'est le prélèvement plasmatique ; les urines se recueillent sur acide chlorhydrique."
+            },
+            {
+              "id": "j",
+              "reponse": "Le régime excluant thé, café, chocolat et bananes vise à éviter les faux négatifs.",
+              "explication": "Faux : il vise à éviter les faux positifs."
+            },
+            {
+              "id": "k",
+              "reponse": "Les urines doivent être acidifiées jusqu'à un pH inférieur à 1.",
+              "explication": "Faux : un pH inférieur à 1 détruit les molécules."
+            },
+            {
+              "id": "l",
+              "reponse": "Chez l'adulte, les urines de 24 heures peuvent être conservées à température ambiante sans acidification.",
+              "explication": "Faux : il ne faut pas oublier d'acidifier ; la température ambiante dégrade les molécules."
+            },
+            {
+              "id": "m",
+              "reponse": "Chez l'enfant, le recueil des urines de 24 heures est obligatoire.",
+              "explication": "Faux : on recueille une seule miction et on rapporte le résultat à la créatinurie."
+            },
+            {
+              "id": "n",
+              "reponse": "Le régime d'exclusion est suivi pendant 7 jours avant le recueil urinaire.",
+              "explication": "Faux : pendant 48 heures."
+            }
+          ]
+        },
+        {
+          "id": "q-ae5af1z1",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'exploration plasmatique des catécholamines, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 15,
+            "surligner": "chez le sujet allongé depuis"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le prélèvement plasmatique est réalisé le matin, à jeun, chez un sujet allongé depuis 20 minutes.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Le prélèvement plasmatique des catécholamines se fait sur tube hépariné, citrate-dextrose ou EDTA-Na2.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Un réducteur (glutathion, métabisulfite de sodium ou acide ascorbique) est ajouté dans le tube hépariné.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Le tube de prélèvement plasmatique des catécholamines est placé dans la glace, à l'abri de la lumière, et centrifugé dans l'heure.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Le plasma pour le dosage des catécholamines peut être congelé à −80 °C pendant 1 mois au maximum.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "Le dosage plasmatique des catécholamines a surtout un intérêt lors d'une poussée d'hypertension.",
+              "explication": "Vrai : en cas de symptomatologie franche."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "L'exploration plasmatique des catécholamines est préférée à l'exploration urinaire.",
+              "explication": "Faux : l'exploration urinaire est préférée, moins soumise aux variations instantanées."
+            },
+            {
+              "id": "h",
+              "reponse": "Le tube de prélèvement plasmatique des catécholamines est acheminé à température ambiante.",
+              "explication": "Faux : il est placé dans la glace ; c'est la rénine qui voyage à température ambiante."
+            },
+            {
+              "id": "i",
+              "reponse": "Le prélèvement plasmatique des catécholamines est réalisé chez un sujet debout, après un effort.",
+              "explication": "Faux : sujet allongé depuis 20 minutes, en évitant le stress."
+            },
+            {
+              "id": "j",
+              "reponse": "Le prélèvement plasmatique des catécholamines se fait sur acide chlorhydrique 6 N.",
+              "explication": "Faux : l'acide chlorhydrique sert au recueil urinaire."
+            },
+            {
+              "id": "k",
+              "reponse": "Le plasma pour le dosage des catécholamines peut être conservé congelé à −80 °C pendant 1 an.",
+              "explication": "Faux : 1 mois au maximum."
+            },
+            {
+              "id": "l",
+              "reponse": "Le tube de prélèvement plasmatique des catécholamines peut être centrifugé jusqu'à 24 heures après le prélèvement.",
+              "explication": "Faux : il doit être centrifugé dans l'heure."
+            }
+          ]
+        },
+        {
+          "id": "q-dcmcwmtv",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le phéochromocytome, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 16,
+            "surligner": "hypertension permanente dans 50 % des cas"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le phéochromocytome dérive du tissu chromaffine sécrétant les catécholamines.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Le phéochromocytome est une tumeur de l'adulte.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Le phéochromocytome est le plus souvent une tumeur bénigne.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La fréquence du phéochromocytome est d'environ 1/20 000.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "La majorité des phéochromocytomes sont surrénaliens et unilatéraux, ce qui permet la chirurgie.",
+              "explication": "Vrai : 80 % des tumeurs."
+            },
+            {
+              "id": "f",
+              "reponse": "Le phéochromocytome ne représente qu'environ 1 % des hypertensions artérielles.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "g",
+              "reponse": "L'hypertension du phéochromocytome est permanente dans la moitié des cas et paroxystique dans les autres.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "h",
+              "reponse": "Le traitement du phéochromocytome est l'exérèse chirurgicale après localisation par l'imagerie.",
+              "explication": "Vrai : échographie, scanner, IRM ou scintigraphie."
+            },
+            {
+              "id": "i",
+              "reponse": "Une hypotension orthostatique paradoxale est décrite dans le phéochromocytome.",
+              "explication": "Vrai : précisé à l'oral."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "j",
+              "reponse": "Le phéochromocytome est une tumeur maligne du jeune enfant.",
+              "explication": "Faux : c'est le neuroblastome ; le phéochromocytome est une tumeur de l'adulte."
+            },
+            {
+              "id": "k",
+              "reponse": "Le phéochromocytome est la cause la plus fréquente d'hypertension artérielle.",
+              "explication": "Faux : il ne représente qu'environ 1 % des hypertensions."
+            },
+            {
+              "id": "l",
+              "reponse": "L'hypertension du phéochromocytome est toujours paroxystique.",
+              "explication": "Faux : elle est permanente dans 50 % des cas."
+            },
+            {
+              "id": "m",
+              "reponse": "La majorité des phéochromocytomes sont bilatéraux.",
+              "explication": "Faux : 80 % sont surrénaliens et unilatéraux."
+            },
+            {
+              "id": "n",
+              "reponse": "Le phéochromocytome se manifeste typiquement par une hypotension avec hyperpigmentation.",
+              "explication": "Faux : ce sont des signes de la maladie d'Addison."
+            },
+            {
+              "id": "o",
+              "reponse": "Le phéochromocytome régresse souvent spontanément.",
+              "explication": "Faux : la régression spontanée concerne le neuroblastome de l'enfant de moins d'un an."
+            },
+            {
+              "id": "p",
+              "reponse": "Le phéochromocytome est le plus souvent localisé dans le médiastin postérieur.",
+              "explication": "Faux : 80 % sont surrénaliens ; le médiastin postérieur est une localisation du neuroblastome (25 %)."
+            }
+          ]
+        },
+        {
+          "id": "q-t1x7nxgk",
+          "type": "liste",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Quels signes composent la triade clinique du phéochromocytome ?",
+          "cours": {
+            "page": 16,
+            "surligner": "hypertension par hypersécrétion de catécholamines"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Pâleur",
+              "explication": "Signe de la triade, par hypersécrétion de catécholamines."
+            },
+            {
+              "id": "b",
+              "reponse": "Sueurs",
+              "synonymes": [
+                "Sueur",
+                "Sudation",
+                "Hypersudation",
+                "Transpiration"
+              ],
+              "explication": "Signe de la triade."
+            },
+            {
+              "id": "c",
+              "reponse": "Céphalées",
+              "synonymes": [
+                "Céphalée",
+                "Maux de tête"
+              ],
+              "explication": "Signe de la triade."
+            }
+          ]
+        },
+        {
+          "id": "q-ykz3wy31",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le diagnostic biologique d'un phéochromocytome, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 16,
+            "surligner": "Le diagnostic est souvent de deuxième intention"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le dosage des dérivés méthoxylés peut permettre le diagnostic de phéochromocytome même quand les catécholamines ne sont pas augmentées.",
+              "explication": "Vrai : leur demi-vie est plus longue et leur concentration plus élevée."
+            },
+            {
+              "id": "b",
+              "reponse": "Le recueil urinaire pour la recherche d'un phéochromocytome se fait sur acide chlorhydrique.",
+              "explication": "Vrai : acide chlorhydrique 6 N, 1 ml pour 100 ml d'urine."
+            },
+            {
+              "id": "c",
+              "reponse": "La normétanéphrine urinaire, dérivé méthoxylé de la noradrénaline, fait partie du bilan d'un phéochromocytome.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Le diagnostic de phéochromocytome est souvent évoqué en deuxième intention, après avoir écarté une hypertension classique.",
+              "explication": "Vrai : précisé à l'oral."
+            },
+            {
+              "id": "e",
+              "reponse": "Des marqueurs qui ne se normalisent pas après l'exérèse d'un phéochromocytome traduisent l'existence de métastases.",
+              "explication": "Vrai : précisé à l'oral."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Le diagnostic biologique du phéochromocytome repose sur une aldostérone élevée avec une rénine basse.",
+              "explication": "Faux : c'est la biologie de l'hyperaldostéronisme primaire."
+            },
+            {
+              "id": "g",
+              "reponse": "Le dosage des catécholamines plasmatiques reflète l'intégrale de la sécrétion des 24 heures.",
+              "explication": "Faux : il reflète la sécrétion instantanée."
+            },
+            {
+              "id": "h",
+              "reponse": "La normétanéphrine est le dérivé méthoxylé de l'adrénaline.",
+              "explication": "Faux : elle dérive de la noradrénaline ; la métanéphrine dérive de l'adrénaline."
+            },
+            {
+              "id": "i",
+              "reponse": "Pour le dosage plasmatique des catécholamines, le tube est acheminé à température ambiante.",
+              "explication": "Faux : il est placé dans la glace ; la température ambiante concerne la rénine."
+            },
+            {
+              "id": "j",
+              "reponse": "Le phéochromocytome est dépisté systématiquement à la naissance sur papier buvard.",
+              "explication": "Faux : c'est le dépistage du déficit en 21-hydroxylase."
+            },
+            {
+              "id": "k",
+              "reponse": "Le métabolite final de la noradrénaline et de l'adrénaline est l'acide homovanillique.",
+              "explication": "Faux : c'est l'acide vanylmandélique ; l'acide homovanillique provient de la dopamine."
+            }
+          ]
+        },
+        {
+          "id": "q-b68ukg0c",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on la tumeur embryonnaire se développant à partir des neuroblastes issus des crêtes neurales ?",
+          "cours": {
+            "page": 18,
+            "surligner": "Tumeur embryonnaire se développant à partir des neuroblastes"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Neuroblastome",
+              "explication": "Tumeur maligne du jeune enfant."
+            }
+          ]
+        },
+        {
+          "id": "q-ud70el0h",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le neuroblastome, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 18,
+            "surligner": "Localisation rétropéritonéale dans 75 % des cas"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le neuroblastome est une tumeur maligne du jeune enfant.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Le neuroblastome est la 3e cause de cancer chez l'enfant (5 à 10 % des tumeurs malignes).",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Le neuroblastome est de localisation rétropéritonéale dans 75 % des cas, surtout surrénalienne.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Le neuroblastome est de localisation médiastinale postérieure dans 25 % des cas.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Chez l'enfant de moins d'un an, la survie du neuroblastome est de 90 %.",
+              "explication": "Vrai : guérison avec un traitement modéré."
+            },
+            {
+              "id": "f",
+              "reponse": "Chez l'enfant de plus d'un an, le neuroblastome est souvent métastatique d'emblée.",
+              "explication": "Vrai : 70 % des cas."
+            },
+            {
+              "id": "g",
+              "reponse": "Le neuroblastome est la 2e cause de mortalité par cancer avant l'âge de 5 ans.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "h",
+              "reponse": "Le neuroblastome peut se révéler par des signes compressifs, jusqu'à une paraplégie par compression de la moelle.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "Le neuroblastome est de localisation médiastinale antérieure dans 25 % des cas.",
+              "explication": "Faux : médiastinale postérieure."
+            },
+            {
+              "id": "j",
+              "reponse": "Le neuroblastome est de localisation rétropéritonéale dans 25 % des cas.",
+              "explication": "Faux : 75 % ; les 25 % restants sont médiastinaux postérieurs."
+            },
+            {
+              "id": "k",
+              "reponse": "Chez l'enfant de moins d'un an, le neuroblastome est étendu, métastatique et de pronostic sombre.",
+              "explication": "Faux : c'est la forme de l'enfant de plus d'un an."
+            },
+            {
+              "id": "l",
+              "reponse": "Chez l'enfant de plus d'un an, la survie du neuroblastome est de 90 %.",
+              "explication": "Faux : la survie de 90 % concerne l'enfant de moins d'un an."
+            },
+            {
+              "id": "m",
+              "reponse": "Le neuroblastome est la 1re cause de cancer chez l'enfant.",
+              "explication": "Faux : c'est la 3e."
+            },
+            {
+              "id": "n",
+              "reponse": "Le neuroblastome est une tumeur de l'adulte, le plus souvent bénigne.",
+              "explication": "Faux : c'est le phéochromocytome."
+            }
+          ]
+        },
+        {
+          "id": "q-6av242hq",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le bilan biologique et le suivi d'un neuroblastome, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 18,
+            "surligner": "on surveille les métanéphrines et l'imagerie"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le bilan urinaire du neuroblastome comprend l'acide homovanillique, métabolite final de la dopamine.",
+              "explication": "Vrai : le neuroblastome comprend aussi le VMA dans son bilan."
+            },
+            {
+              "id": "b",
+              "reponse": "Le bilan urinaire du neuroblastome comprend l'acide vanylmandélique.",
+              "explication": "Vrai : NA, A, DA, 3MT, NMN, MN, HVA et VMA."
+            },
+            {
+              "id": "c",
+              "reponse": "Chez l'enfant, les résultats urinaires du bilan d'un neuroblastome sont rapportés à la créatinurie.",
+              "explication": "Vrai : on ne recueille qu'une miction."
+            },
+            {
+              "id": "d",
+              "reponse": "Chez l'enfant de moins d'un an, un neuroblastome volumineux peut régresser spontanément, sous surveillance des métanéphrines et de l'imagerie.",
+              "explication": "Vrai : précisé à l'oral."
+            },
+            {
+              "id": "e",
+              "reponse": "Le neuroblastome dérive de cellules issues des crêtes neurales.",
+              "explication": "Vrai : tumeur neuroectodermique."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Le neuroblastome se révèle typiquement par la triade pâleur, sueurs, céphalées.",
+              "explication": "Faux : c'est la triade du phéochromocytome ; le neuroblastome donne surtout des signes compressifs."
+            },
+            {
+              "id": "g",
+              "reponse": "L'acide homovanillique est le métabolite final de la noradrénaline et de l'adrénaline.",
+              "explication": "Faux : il dérive de la dopamine ; le VMA dérive de la noradrénaline et de l'adrénaline."
+            },
+            {
+              "id": "h",
+              "reponse": "Pour le bilan d'un neuroblastome, l'urine de l'enfant est acidifiée dès la miction jusqu'à un pH inférieur à 1.",
+              "explication": "Faux : on la met au réfrigérateur et le laboratoire acidifie ; un pH inférieur à 1 détruit les molécules."
+            },
+            {
+              "id": "i",
+              "reponse": "Le neuroblastome est dépisté à la naissance par le dosage de la 17-hydroxyprogestérone.",
+              "explication": "Faux : ce dosage dépiste le déficit en 21-hydroxylase."
+            },
+            {
+              "id": "j",
+              "reponse": "Le neuroblastome dérive de cellules d'origine mésodermique.",
+              "explication": "Faux : il dérive des crêtes neurales (neuroectoderme) ; l'origine mésodermique est celle de la corticosurrénale."
+            },
+            {
+              "id": "k",
+              "reponse": "Chez l'enfant de plus d'un an, le neuroblastome régresse le plus souvent spontanément.",
+              "explication": "Faux : il est souvent métastatique d'emblée ; la régression concerne l'enfant de moins d'un an."
+            }
+          ]
+        },
+        {
+          "id": "q-j7hio0xe",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'interprétation des dosages de catécholamines et de leurs dérivés, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 19,
+            "surligner": "Elle doit être observée à plusieurs reprises"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une augmentation significative des marqueurs correspond à plus de 2 fois la normale.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Une augmentation significative des marqueurs doit être observée à plusieurs reprises.",
+              "explication": "Vrai : sur un ou plusieurs marqueurs."
+            },
+            {
+              "id": "c",
+              "reponse": "Le dosage de la chromogranine A plasmatique peut être coprescrit.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Une valeur comprise entre la limite supérieure et 2 fois cette limite se situe dans une zone grise.",
+              "explication": "Vrai : augmentation pathologique ou liée à un événement de vie, au régime (oral)."
+            },
+            {
+              "id": "e",
+              "reponse": "Aujourd'hui, tous les marqueurs urinaires des catécholamines sont dosés en même temps.",
+              "explication": "Vrai : précisé à l'oral."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Une augmentation significative des marqueurs correspond à plus de 10 fois la normale.",
+              "explication": "Faux : plus de 2 fois la normale."
+            },
+            {
+              "id": "g",
+              "reponse": "Une seule valeur au-dessus de la limite supérieure suffit à affirmer le diagnostic.",
+              "explication": "Faux : l'augmentation doit dépasser 2 fois la normale et être observée à plusieurs reprises."
+            },
+            {
+              "id": "h",
+              "reponse": "Une valeur comprise entre la limite supérieure et 2 fois cette limite est toujours pathologique.",
+              "explication": "Faux : c'est une zone grise."
+            },
+            {
+              "id": "i",
+              "reponse": "Après chirurgie, la persistance de taux élevés de marqueurs est attendue et sans signification.",
+              "explication": "Faux : elle traduit l'existence de métastases."
+            },
+            {
+              "id": "j",
+              "reponse": "La chromogranine A est dosée dans les urines de 24 heures.",
+              "explication": "Faux : la chromogranine A coprescrite est plasmatique."
+            },
+            {
+              "id": "k",
+              "reponse": "Le bilan urinaire du phéochromocytome repose sur le seul dosage du VMA.",
+              "explication": "Faux : il comprend NA, A, DA, 3MT, NMN et MN."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
