@@ -18,50 +18,56 @@
         {
           "id": "cardio-pharmaco-aht-001",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Concernant la définition de l'hypertension artérielle, quelles propositions sont exactes ?",
           "cours": {
-            "page": 2,
             "surligner": "lors de 3 consultations successives"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'hypertension se définit par une pression systolique supérieure à 140 mmHg ou une pression diastolique supérieure à 90 mmHg.",
               "explication": "Diapositive n°3."
             },
             {
+              "id": "b",
               "reponse": "L'élévation des 2 paramètres (systolique et diastolique) n'est pas nécessaire.",
               "explication": "L'un ou l'autre suffit."
             },
             {
+              "id": "c",
               "reponse": "Les mesures doivent être retrouvées lors de 3 consultations successives, sur une période de 3 à 6 mois.",
               "explication": "Délai raccourci si l'hypertension est très importante."
             },
             {
+              "id": "d",
               "reponse": "C'est une maladie chronique, indolore, souvent non diagnostiquée au départ.",
               "explication": "Description du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "L'hypertension se définit par une pression systolique supérieure à 160 mmHg.",
               "explication": "Le seuil est de 140 mmHg."
             },
             {
+              "id": "f",
               "reponse": "Il faut une élévation simultanée des pressions systolique et diastolique.",
               "explication": "L'une ou l'autre suffit."
             },
             {
+              "id": "g",
               "reponse": "Une seule mesure élevée suffit à poser le diagnostic.",
               "explication": "Il faut 3 consultations successives."
             },
             {
+              "id": "h",
               "reponse": "L'hypertension artérielle est une maladie douloureuse.",
               "explication": "Elle est indolore."
             },
             {
+              "id": "i",
               "reponse": "Le diagnostic impose 10 consultations sur 2 ans.",
               "explication": "3 consultations sur 3 à 6 mois."
             }
@@ -70,54 +76,61 @@
         {
           "id": "cardio-pharmaco-aht-002",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les causes et les facteurs de risque de l'hypertension artérielle, quelles propositions sont exactes ?",
           "cours": {
-            "page": 2,
             "surligner": "sans cause organique"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Environ 90 % des hypertensions sont essentielles, sans cause organique.",
               "explication": "Diapositive n°4."
             },
             {
+              "id": "b",
               "reponse": "Environ 10 % des hypertensions sont secondaires, et il faut en traiter la cause.",
               "explication": "Diapositive n°4."
             },
             {
+              "id": "c",
               "reponse": "Le syndrome de Conn correspond à un adénome sécrétant de l'aldostérone.",
               "explication": "Point de vigilance du cours."
             },
             {
+              "id": "d",
               "reponse": "La sténose de l'artère rénale est une cause d'hypertension secondaire.",
               "explication": "Diapositive n°4."
             },
             {
+              "id": "e",
               "reponse": "Le vieillissement favorise l'hypertension systolique par perte d'élasticité des artères.",
               "explication": "Un système rigide augmente la pression systolique."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Environ 90 % des hypertensions sont secondaires.",
               "explication": "Elles sont essentielles."
             },
             {
+              "id": "g",
               "reponse": "Le syndrome de Conn correspond à une hypersécrétion de cortisol.",
               "explication": "C'est le syndrome de Cushing ; Conn = aldostérone."
             },
             {
+              "id": "h",
               "reponse": "Le vieillissement diminue la pression artérielle systolique.",
               "explication": "Il l'augmente (rigidité artérielle)."
             },
             {
+              "id": "i",
               "reponse": "La coarctation de l'aorte est une cause rénale d'hypertension.",
               "explication": "C'est une cause vasculaire."
             },
             {
+              "id": "j",
               "reponse": "Les estrogènes protègent toujours contre l'hypertension.",
               "explication": "Ils font partie des causes iatrogènes."
             }
@@ -126,54 +139,61 @@
         {
           "id": "cardio-pharmaco-aht-003",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les complications de l'hypertension artérielle (classification OMS 1993), quelles propositions sont exactes ?",
           "cours": {
-            "page": 2,
             "surligner": "On traite l'hypertension pour prévenir"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "On traite l'hypertension pour prévenir les complications organiques, car elle reste asymptomatique pendant des années.",
               "explication": "Diapositive n°5."
             },
             {
+              "id": "b",
               "reponse": "L'accident vasculaire cérébral correspond au stade III.",
               "explication": "Diapositive n°5."
             },
             {
+              "id": "c",
               "reponse": "L'hypertrophie ventriculaire gauche correspond au stade II.",
               "explication": "Diapositive n°5."
             },
             {
+              "id": "d",
               "reponse": "Un rétrécissement des artères rétiniennes au fond d'œil correspond au stade II.",
               "explication": "Diapositive n°5."
             },
             {
+              "id": "e",
               "reponse": "L'insuffisance rénale correspond au stade III.",
               "explication": "Diapositive n°5."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "L'hypertension est symptomatique dès son début.",
               "explication": "Elle est asymptomatique pendant des années."
             },
             {
+              "id": "g",
               "reponse": "L'accident vasculaire cérébral correspond au stade I.",
               "explication": "Il correspond au stade III."
             },
             {
+              "id": "h",
               "reponse": "L'hypertrophie ventriculaire gauche correspond au stade III.",
               "explication": "Elle correspond au stade II."
             },
             {
+              "id": "i",
               "reponse": "Les exsudats et hémorragies rétiniens correspondent au stade I.",
               "explication": "Ils correspondent au stade III."
             },
             {
+              "id": "j",
               "reponse": "L'insuffisance cardiaque correspond au stade I.",
               "explication": "Elle correspond au stade III."
             }
@@ -182,54 +202,61 @@
         {
           "id": "cardio-pharmaco-aht-004",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les équations de l'hémodynamique systémique, quelles propositions sont exactes ?",
           "cours": {
-            "page": 3,
             "surligner": "débit cardiaque × résistances périphériques totales"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Pression artérielle moyenne = débit cardiaque × résistances périphériques totales.",
               "explication": "Équation à bien connaître."
             },
             {
+              "id": "b",
               "reponse": "Débit cardiaque = fréquence cardiaque × volume d'éjection systolique.",
               "explication": "Équation à bien connaître."
             },
             {
+              "id": "c",
               "reponse": "Le rayon des artérioles intervient à la puissance 4 dans les résistances.",
               "explication": "Une vasodilatation diminue fortement les résistances."
             },
             {
+              "id": "d",
               "reponse": "À volémie constante, les 3 cibles sont le volume d'éjection, la fréquence cardiaque et la vasodilatation.",
               "explication": "Description du cours."
             },
             {
+              "id": "e",
               "reponse": "Tous les antihypertenseurs agissent sur le débit cardiaque, les résistances, ou les 2.",
               "explication": "Description du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Pression artérielle moyenne = débit cardiaque + résistances périphériques totales.",
               "explication": "C'est un produit."
             },
             {
+              "id": "g",
               "reponse": "Le rayon des artérioles intervient au carré dans les résistances.",
               "explication": "Il intervient à la puissance 4."
             },
             {
+              "id": "h",
               "reponse": "La viscosité du sang est la principale cible des antihypertenseurs.",
               "explication": "Elle est considérée comme constante."
             },
             {
+              "id": "i",
               "reponse": "Débit cardiaque = fréquence cardiaque / volume d'éjection systolique.",
               "explication": "C'est un produit."
             },
             {
+              "id": "j",
               "reponse": "La longueur de l'arbre artériel varie fortement chez l'adulte et sert de cible thérapeutique.",
               "explication": "Elle est constante chez l'adulte."
             }
@@ -238,54 +265,61 @@
         {
           "id": "cardio-pharmaco-aht-005",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les grandes classes d'antihypertenseurs, quelles propositions sont exactes ?",
           "cours": {
-            "page": 4,
             "surligner": "Action sur la volémie : diurétiques"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les diurétiques agissent sur la volémie.",
               "explication": "Diapositive n°7."
             },
             {
+              "id": "b",
               "reponse": "Les antagonistes calciques agissent sur les fibres musculaires lisses vasculaires.",
               "explication": "Diapositive n°7."
             },
             {
+              "id": "c",
               "reponse": "Bêtabloquants, alphabloquants et antihypertenseurs centraux agissent sur le système sympathique.",
               "explication": "Diapositive n°7."
             },
             {
+              "id": "d",
               "reponse": "Inhibiteurs de l'enzyme de conversion et antagonistes des récepteurs de l'angiotensine II agissent sur le système rénine-angiotensine-aldostérone.",
               "explication": "Diapositive n°7."
             },
             {
+              "id": "e",
               "reponse": "Le système sympathique régule la pression artérielle immédiatement ; le système rénine-angiotensine-aldostérone met plus de temps.",
               "explication": "Précisé à l'oral."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Les inhibiteurs de l'enzyme de conversion agissent sur le système sympathique.",
               "explication": "Ils agissent sur le système rénine-angiotensine-aldostérone."
             },
             {
+              "id": "g",
               "reponse": "Les antihypertenseurs centraux agissent sur la volémie.",
               "explication": "Ils agissent sur le système sympathique."
             },
             {
+              "id": "h",
               "reponse": "Les antagonistes calciques agissent sur la volémie.",
               "explication": "Ils agissent sur les fibres musculaires lisses."
             },
             {
+              "id": "i",
               "reponse": "Le système rénine-angiotensine-aldostérone régule la pression plus vite que le système sympathique.",
               "explication": "C'est l'inverse."
             },
             {
+              "id": "j",
               "reponse": "Les alphabloquants agissent sur le système rénine-angiotensine-aldostérone.",
               "explication": "Ils agissent sur le système sympathique."
             }
@@ -301,54 +335,61 @@
         {
           "id": "cardio-pharmaco-aht-006",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les mouvements ioniques du néphron, quelles propositions sont exactes ?",
           "cours": {
-            "page": 5,
             "surligner": "aucun diurétique n'y agit"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Aucun diurétique n'agit sur le tube contourné proximal.",
               "explication": "Diapositive n°8."
             },
             {
+              "id": "b",
               "reponse": "La partie médullaire de la branche ascendante réabsorbe environ 30 % du sodium filtré.",
               "explication": "Diapositive n°8."
             },
             {
+              "id": "c",
               "reponse": "La partie corticale de la branche ascendante réabsorbe 5 à 10 % du sodium filtré.",
               "explication": "Diapositive n°8."
             },
             {
+              "id": "d",
               "reponse": "Au tube contourné distal, l'aldostérone commande une réabsorption de sodium contre une excrétion de potassium.",
               "explication": "Diapositive n°8."
             },
             {
+              "id": "e",
               "reponse": "Plus le site d'action est distal, plus l'effet des diurétiques est limité.",
               "explication": "Point de vigilance du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Le furosémide agit sur le tube contourné proximal.",
               "explication": "Il agit sur la partie médullaire de l'anse."
             },
             {
+              "id": "g",
               "reponse": "La partie corticale de l'anse réabsorbe environ 30 % du sodium filtré.",
               "explication": "Elle en réabsorbe 5 à 10 %."
             },
             {
+              "id": "h",
               "reponse": "L'hormone antidiurétique commande une réabsorption de sodium au tube collecteur.",
               "explication": "Elle commande une réabsorption d'eau sans sodium."
             },
             {
+              "id": "i",
               "reponse": "Plus le site d'action est distal, plus l'effet diurétique est puissant.",
               "explication": "C'est l'inverse."
             },
             {
+              "id": "j",
               "reponse": "Au tube contourné distal, l'aldostérone fait excréter le sodium et réabsorber le potassium.",
               "explication": "Elle fait réabsorber le sodium contre une excrétion de potassium."
             }
@@ -357,54 +398,61 @@
         {
           "id": "cardio-pharmaco-aht-007",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les diurétiques de l'anse, quelles propositions sont exactes ?",
           "cours": {
-            "page": 5,
             "surligner": "d'où le terme de salidiurétiques"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les diurétiques sont des inhibiteurs spécifiques de la réabsorption du sodium (salidiurétiques).",
               "explication": "Diapositive n°9."
             },
             {
+              "id": "b",
               "reponse": "Le furosémide est le chef de file des diurétiques de l'anse.",
               "explication": "Diapositive n°9."
             },
             {
+              "id": "c",
               "reponse": "Les diurétiques de l'anse sont très puissants.",
               "explication": "Fuite hydrosodée massive."
             },
             {
+              "id": "d",
               "reponse": "La fuite sodée déclenche un hyperaldostéronisme réactionnel, à l'origine d'une hypokaliémie.",
               "explication": "Il faut supplémenter en potassium."
             },
             {
+              "id": "e",
               "reponse": "Le furosémide est utilisé surtout en urgence et dans l'hypertension avec insuffisance rénale avancée.",
               "explication": "Diapositive n°9."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Le furosémide est le traitement de base de l'hypertension chronique.",
               "explication": "C'est l'hydrochlorothiazide."
             },
             {
+              "id": "g",
               "reponse": "L'hyperaldostéronisme réactionnel entraîne une hyperkaliémie.",
               "explication": "Il entraîne une fuite de potassium."
             },
             {
+              "id": "h",
               "reponse": "Les diurétiques de l'anse sont peu puissants.",
               "explication": "Ils sont très puissants."
             },
             {
+              "id": "i",
               "reponse": "Le furosémide est contre-indiqué dans l'hypertension avec insuffisance rénale avancée.",
               "explication": "C'est le seul médicament capable de la traiter."
             },
             {
+              "id": "j",
               "reponse": "L'hyperaldostéronisme réactionnel renforce l'effet du diurétique.",
               "explication": "Il le limite (contre-régulation)."
             }
@@ -413,54 +461,61 @@
         {
           "id": "cardio-pharmaco-aht-008",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les diurétiques thiazidiques et anti-aldostérone, quelles propositions sont exactes ?",
           "cours": {
-            "page": 5,
             "surligner": "C'est le traitement de base de l'hypertension"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'hydrochlorothiazide est le traitement de base de l'hypertension, seul ou en association.",
               "explication": "Diapositive n°9."
             },
             {
+              "id": "b",
               "reponse": "Les thiazidiques sont moins puissants et plus progressifs que le furosémide.",
               "explication": "Adaptés au traitement chronique."
             },
             {
+              "id": "c",
               "reponse": "La spironolactone bloque la réabsorption de sodium pilotée par l'aldostérone : c'est un diurétique hyperkaliémiant.",
               "explication": "Diapositive n°9."
             },
             {
+              "id": "d",
               "reponse": "L'effet diurétique de la spironolactone est modeste : c'est un médicament d'appoint.",
               "explication": "Diapositive n°9."
             },
             {
+              "id": "e",
               "reponse": "L'association thiazidique + anti-aldostérone majore la fuite sodée tout en respectant la kaliémie.",
               "explication": "Association « intelligente »."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La spironolactone est un diurétique hypokaliémiant.",
               "explication": "Elle est hyperkaliémiante."
             },
             {
+              "id": "g",
               "reponse": "L'hydrochlorothiazide est plus puissant que le furosémide.",
               "explication": "Il est moins puissant."
             },
             {
+              "id": "h",
               "reponse": "L'association thiazidique + anti-aldostérone majore l'hypokaliémie.",
               "explication": "Les effets sur le potassium s'annulent."
             },
             {
+              "id": "i",
               "reponse": "La spironolactone agit sur la partie médullaire de l'anse de Henlé.",
               "explication": "Elle agit au tube contourné distal."
             },
             {
+              "id": "j",
               "reponse": "Les thiazidiques n'induisent pas d'hyperaldostéronisme.",
               "explication": "Ils en induisent un, moins brutal."
             }
@@ -469,290 +524,182 @@
         {
           "id": "cardio-pharmaco-aht-009",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets pharmacologiques des diurétiques, quelles propositions sont exactes ?",
           "cours": {
-            "page": 6,
             "surligner": "activation de l'échangeur sodium-calcium"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les diurétiques diminuent la volémie, surtout en administration aiguë.",
               "explication": "Diapositive n°9."
             },
             {
+              "id": "b",
               "reponse": "Les diurétiques entraînent une vasodilatation artériolaire.",
               "explication": "Activation de l'échangeur sodium-calcium."
             },
             {
+              "id": "c",
               "reponse": "Dans la cellule musculaire lisse, l'échangeur fait entrer du sodium et sortir du calcium, d'où une relaxation.",
               "explication": "Diapositive n°9."
             },
             {
+              "id": "d",
               "reponse": "La fuite sodée détectée par la macula densa stimule la rénine, d'où l'hyperaldostéronisme sous diurétiques.",
               "explication": "Diapositive n°23."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Les diurétiques entraînent une vasoconstriction artériolaire.",
               "explication": "Ils entraînent une vasodilatation."
             },
             {
+              "id": "f",
               "reponse": "Les diurétiques augmentent la volémie.",
               "explication": "Ils la diminuent."
             },
             {
+              "id": "g",
               "reponse": "L'échangeur sodium-calcium fait entrer du calcium dans la cellule musculaire lisse sous diurétique.",
               "explication": "Il fait sortir le calcium."
             },
             {
+              "id": "h",
               "reponse": "La fuite sodée inhibe la sécrétion de rénine.",
               "explication": "Elle la stimule."
             },
             {
+              "id": "i",
               "reponse": "Les diurétiques agissent en bloquant la réabsorption d'eau seule sans sodium.",
               "explication": "Ce sont des salidiurétiques."
             }
           ]
         },
         {
-          "id": "cardio-pharmaco-aht-010",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2020-2021",
-                "qcm": 23
-              }
-            ]
-          },
-          "question": "Concernant les diurétiques utilisés dans l'hypertension artérielle, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 5,
-            "surligner": "Plus on va du proximal vers le distal"
-          },
-          "bonnes": [
-            {
-              "reponse": "Ils possèdent tous un effet natriurétique.",
-              "annale": true,
-              "explication": "Ce sont des inhibiteurs de la réabsorption du sodium. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Ils peuvent être répartis en 3 classes définies par des sites d'action différents.",
-              "annale": true,
-              "explication": "Anse, thiazidiques, anti-aldostérone. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Leur site d'action permet de prédire l'intensité maximale de leur effet diurétique.",
-              "annale": true,
-              "explication": "Plus le site est distal, plus l'effet est limité. (réponse déduite du cours)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Les diurétiques de l'anse et les thiazidiques sont généralement prescrits en association.",
-              "annale": true,
-              "explication": "L'association pertinente est thiazidique + anti-aldostérone. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "En administration chronique, leur effet antihypertenseur s'explique par une hypovolémie.",
-              "annale": true,
-              "hors_cours": true,
-              "explication": "En chronique, la volémie revient à la normale ; la baisse de pression est surtout due à la baisse des résistances (passage non abordé cette année). (hors cours : notion non abordée dans ce cours, réponse issue des connaissances générales)"
-            },
-            {
-              "reponse": "Les diurétiques de l'anse agissent sur le tube contourné distal.",
-              "explication": "Ils agissent sur la partie médullaire de l'anse."
-            },
-            {
-              "reponse": "Les anti-aldostérone sont les diurétiques les plus puissants.",
-              "explication": "Leur effet est modeste."
-            },
-            {
-              "reponse": "Les anti-aldostérone sont hypokaliémiants.",
-              "explication": "Ils sont hyperkaliémiants."
-            }
-          ]
-        },
-        {
           "id": "cardio-pharmaco-aht-040",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets indésirables des diurétiques de l'anse (furosémide), quelles propositions sont exactes ?",
           "cours": {
-            "page": 18,
             "surligner": "Hyponatrémie et hypokaliémie"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Ils agissent sur environ 30 % du sodium filtré, d'où une diurèse majeure.",
               "explication": "Diapositive n°3, série 2."
             },
             {
+              "id": "b",
               "reponse": "Donnés de manière prolongée ou répétée, ils peuvent entraîner une hypovolémie avec déshydratation.",
               "explication": "Précisé à l'oral."
             },
             {
+              "id": "c",
               "reponse": "Ils entraînent une hyponatrémie et une hypokaliémie.",
               "explication": "Diapositive n°3, série 2."
             },
             {
+              "id": "d",
               "reponse": "Ils entraînent une alcalose hypochlorémique.",
               "explication": "Pertes de chlore et de protons."
             },
             {
+              "id": "e",
               "reponse": "Ils peuvent entraîner une hyperglycémie, via l'hypokaliémie.",
               "explication": "Problématique chez le diabétique."
             },
             {
+              "id": "f",
               "reponse": "Ils peuvent entraîner une hyperuricémie, avec des crises de goutte chez les patients prédisposés.",
               "explication": "Diapositive n°3, série 2."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "Ils entraînent une hyperkaliémie.",
               "explication": "Ils entraînent une hypokaliémie."
             },
             {
+              "id": "h",
               "reponse": "Ils entraînent une acidose hyperchlorémique.",
               "explication": "C'est le cas des anti-aldostérone ; l'anse donne une alcalose."
             },
             {
+              "id": "i",
               "reponse": "Ils entraînent une hypoglycémie.",
               "explication": "Ils entraînent une hyperglycémie."
             },
             {
+              "id": "j",
               "reponse": "Ils diminuent l'uricémie et protègent de la goutte.",
               "explication": "Ils entraînent une hyperuricémie."
             },
             {
+              "id": "k",
               "reponse": "L'hyperaldostéronisme réactionnel diminue la fuite de potassium.",
               "explication": "Il l'augmente."
             }
           ]
         },
         {
-          "id": "cardio-pharmaco-aht-041",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2022-2023",
-                "qcm": 27
-              }
-            ]
-          },
-          "question": "Concernant le furosémide (diurétique), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 18,
-            "surligner": "la fuite sodée déclenche un hyperaldostéronisme"
-          },
-          "bonnes": [
-            {
-              "reponse": "Il induit un hyperaldostéronisme secondaire.",
-              "annale": true,
-              "explication": "Réaction à la fuite sodée. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut induire une hypokaliémie.",
-              "annale": true,
-              "explication": "Hyperaldostéronisme réactionnel. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut entraîner une hyperuricémie.",
-              "explication": "Diapositive n°3, série 2."
-            },
-            {
-              "reponse": "Il agit sur la partie médullaire de la branche ascendante de l'anse de Henlé.",
-              "explication": "Site des diurétiques de l'anse, 30 % du sodium filtré."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Il inhibe la réabsorption du sodium au niveau du tube contourné distal.",
-              "annale": true,
-              "explication": "Il agit sur la partie médullaire de la branche ascendante de l'anse de Henlé. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut induire une gynécomastie.",
-              "annale": true,
-              "explication": "C'est un effet hormonal de la spironolactone. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut induire des troubles gastro-intestinaux.",
-              "annale": true,
-              "a_verifier": true,
-              "explication": "Le cours attribue les troubles gastro-intestinaux à l'amiloride ; réponse attendue pour le furosémide non confirmée. (à vérifier : réponse non trouvée dans le cours ni confirmée par une source fiable)"
-            },
-            {
-              "reponse": "Il induit une acidose hyperchlorémique.",
-              "explication": "Il induit une alcalose hypochlorémique."
-            },
-            {
-              "reponse": "Il est hyperkaliémiant.",
-              "explication": "Il est hypokaliémiant."
-            }
-          ]
-        },
-        {
           "id": "cardio-pharmaco-aht-042",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets indésirables des diurétiques thiazidiques, quelles propositions sont exactes ?",
           "cours": {
-            "page": 18,
             "surligner": "moins puissants et plus lents"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Ils ont les mêmes effets indésirables que les diurétiques de l'anse, mais moins puissants et plus lents à apparaître.",
               "explication": "Diapositive n°3, série 2."
             },
             {
+              "id": "b",
               "reponse": "Ils augmentent les triglycérides et le cholestérol.",
               "explication": "À surveiller, surtout en association avec un bêtabloquant."
             },
             {
+              "id": "c",
               "reponse": "L'hypokaliémie qu'ils induisent peut provoquer des troubles du rythme cardiaque.",
               "explication": "Point de vigilance du cours."
             },
             {
+              "id": "d",
               "reponse": "L'hydrochlorothiazide est le chef de file des thiazidiques.",
               "explication": "Diapositive n°3, série 2."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Leurs effets indésirables sont plus puissants et plus rapides que ceux des diurétiques de l'anse.",
               "explication": "Ils sont moins puissants et plus lents."
             },
             {
+              "id": "f",
               "reponse": "Ils diminuent le cholestérol.",
               "explication": "Ils l'augmentent."
             },
             {
+              "id": "g",
               "reponse": "Ils entraînent une hyperkaliémie.",
               "explication": "Ils entraînent une hypokaliémie."
             },
             {
+              "id": "h",
               "reponse": "Leurs effets indésirables sont opposés à ceux des diurétiques de l'anse.",
               "explication": "Ce sont les mêmes, en moins puissant."
             },
             {
+              "id": "i",
               "reponse": "L'hypokaliémie sous thiazidique ne peut pas entraîner de trouble du rythme.",
               "explication": "Elle le peut."
             }
@@ -761,195 +708,124 @@
         {
           "id": "cardio-pharmaco-aht-043",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets indésirables des diurétiques anti-aldostérone, quelles propositions sont exactes ?",
           "cours": {
-            "page": 18,
             "surligner": "les « inverses » des diurétiques de l'anse"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Ils entraînent une hyperkaliémie.",
               "explication": "Le potassium n'est plus excrété."
             },
             {
+              "id": "b",
               "reponse": "Ils entraînent une acidose hyperchlorémique.",
               "explication": "L'exact contraire des diurétiques de l'anse."
             },
             {
+              "id": "c",
               "reponse": "La spironolactone, de structure stéroïde, peut entraîner une gynécomastie, une galactorrhée, des troubles des règles et une impuissance.",
               "explication": "Effets hormonaux."
             },
             {
+              "id": "d",
               "reponse": "L'amiloride (pseudo-anti-aldostérone) peut entraîner des troubles gastro-intestinaux et des réactions cutanées, sans effet hormonal.",
               "explication": "Diapositive n°4, série 2."
             },
             {
+              "id": "e",
               "reponse": "L'hypokaliémie (anse, thiazidiques) et l'hyperkaliémie (anti-aldostérone) sont des effets indésirables graves.",
               "explication": "Point sur lequel l'intervenant a insisté."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La spironolactone entraîne une hypokaliémie.",
               "explication": "Elle entraîne une hyperkaliémie."
             },
             {
+              "id": "g",
               "reponse": "L'amiloride entraîne une gynécomastie.",
               "explication": "Il n'a pas d'effet hormonal."
             },
             {
+              "id": "h",
               "reponse": "Les anti-aldostérone entraînent une alcalose hypochlorémique.",
               "explication": "Ils entraînent une acidose hyperchlorémique."
             },
             {
+              "id": "i",
               "reponse": "La spironolactone n'a pas de structure stéroïdienne.",
               "explication": "C'est une molécule stéroïde."
             },
             {
+              "id": "j",
               "reponse": "L'amiloride est un antagoniste direct, de structure stéroïde.",
               "explication": "C'est un pseudo-anti-aldostérone non stéroïdien."
             }
           ]
         },
         {
-          "id": "cardio-pharmaco-aht-044",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2021-2022",
-                "qcm": 30
-              },
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2019-2020",
-                "qcm": 29
-              }
-            ]
-          },
-          "question": "Concernant la spironolactone et les diurétiques anti-aldostérone, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 19,
-            "surligner": "agissent sur le récepteur de l'aldostérone"
-          },
-          "bonnes": [
-            {
-              "reponse": "La spironolactone peut entraîner une gynécomastie.",
-              "annale": true,
-              "explication": "Effet hormonal. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La spironolactone peut entraîner des troubles gastro-intestinaux.",
-              "annale": true,
-              "a_verifier": true,
-              "explication": "Le cours les attribue à l'amiloride ; réponse attendue pour la spironolactone non confirmée. (à vérifier : réponse non trouvée dans le cours ni confirmée par une source fiable)"
-            },
-            {
-              "reponse": "Les anti-aldostérone peuvent induire une hyperkaliémie.",
-              "annale": true,
-              "explication": "Diapositive n°4, série 2. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les anti-aldostérone peuvent induire une acidose hyperchlorémique.",
-              "annale": true,
-              "explication": "Diapositive n°4, série 2. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La spironolactone bloque la réabsorption de sodium pilotée par l'aldostérone au tube contourné distal.",
-              "explication": "D'où son effet hyperkaliémiant."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "La spironolactone inhibe la réabsorption du sodium dans le tube contourné proximal.",
-              "annale": true,
-              "explication": "Elle agit au tube contourné distal ; aucun diurétique n'agit sur le tube proximal. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La spironolactone peut entraîner un hyperaldostéronisme secondaire.",
-              "annale": true,
-              "explication": "L'hyperaldostéronisme réactionnel concerne les diurétiques de l'anse et thiazidiques. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La spironolactone peut entraîner une hypokaliémie.",
-              "annale": true,
-              "explication": "Elle est hyperkaliémiante. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les anti-aldostérone peuvent induire une hypovolémie par déshydratation.",
-              "annale": true,
-              "explication": "C'est un effet des diurétiques de l'anse ; les anti-aldostérone ont un effet diurétique modeste. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les anti-aldostérone peuvent induire une hyperglycémie.",
-              "annale": true,
-              "explication": "C'est un effet de l'anse et des thiazidiques, via l'hypokaliémie. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les anti-aldostérone peuvent induire une hyperuricémie.",
-              "annale": true,
-              "explication": "C'est un effet de l'anse et des thiazidiques. (réponse déduite du cours)"
-            }
-          ]
-        },
-        {
           "id": "cardio-pharmaco-aht-045",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les associations comportant un ou des diurétiques, quelles propositions sont exactes ?",
           "cours": {
-            "page": 19,
             "surligner": "un hypokaliémiant et l'autre hyperkaliémiant"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'association idéale associe un diurétique hypokaliémiant et un diurétique hyperkaliémiant.",
               "explication": "Excrétion sodée plus importante, kaliémie neutre."
             },
             {
+              "id": "b",
               "reponse": "Il faut vérifier l'ionogramme, car les effets sur le potassium ne se compensent pas parfaitement.",
               "explication": "Diapositive n°5, série 2."
             },
             {
+              "id": "c",
               "reponse": "Avec un bêtabloquant, la réponse est variable ; l'association n'est pas conseillée sur le plan pharmacologique.",
               "explication": "Précisé à l'oral."
             },
             {
+              "id": "d",
               "reponse": "Un inhibiteur de l'enzyme de conversion ou un antagoniste AT1 limite le risque d'hypokaliémie d'un diurétique.",
               "explication": "Ils sont hyperkaliémiants."
             },
             {
+              "id": "e",
               "reponse": "Avec un diurétique anti-aldostérone, l'ajout d'un inhibiteur de l'enzyme de conversion expose à une hyperkaliémie.",
               "explication": "Point de vigilance."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Les effets sur le potassium se compensent parfaitement : le ionogramme est inutile.",
               "explication": "Il faut le vérifier."
             },
             {
+              "id": "g",
               "reponse": "Un inhibiteur de l'enzyme de conversion majore l'hypokaliémie d'un thiazidique.",
               "explication": "Il la limite."
             },
             {
+              "id": "h",
               "reponse": "L'association diurétique + bêtabloquant est particulièrement recommandée sur le plan pharmacologique.",
               "explication": "Elle n'est pas conseillée."
             },
             {
+              "id": "i",
               "reponse": "Un inhibiteur de l'enzyme de conversion associé à un anti-aldostérone expose à une hypokaliémie.",
               "explication": "Il expose à une hyperkaliémie."
             },
             {
+              "id": "j",
               "reponse": "On associe d'emblée 2 diurétiques chez tout hypertendu.",
               "explication": "On le fait quand un seul ne suffit pas."
             }
@@ -958,58 +834,66 @@
         {
           "id": "cardio-pharmaco-aht-067",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'hydrochlorothiazide (diurétique thiazidique), quelles propositions sont exactes ?",
           "cours": {
-            "page": 5,
             "surligner": "C'est le traitement de base de l'hypertension"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "C'est le traitement de base de l'hypertension artérielle, seul ou en association.",
               "explication": "Diapositive n°9."
             },
             {
+              "id": "b",
               "reponse": "Il induit un hyperaldostéronisme réactionnel.",
               "explication": "Moins brutal qu'avec le furosémide."
             },
             {
+              "id": "c",
               "reponse": "Il peut entraîner une hypokaliémie, qui expose à des troubles du rythme cardiaque.",
               "explication": "Diapositive n°3, série 2."
             },
             {
+              "id": "d",
               "reponse": "Il peut augmenter les triglycérides et le cholestérol.",
               "explication": "Diapositive n°3, série 2."
             },
             {
+              "id": "e",
               "reponse": "Son association à un diurétique anti-aldostérone permet de respecter la kaliémie.",
               "explication": "Les effets sur le potassium s'annulent."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "C'est un diurétique hyperkaliémiant.",
               "explication": "Il est hypokaliémiant."
             },
             {
+              "id": "g",
               "reponse": "Il est plus puissant que le furosémide.",
               "explication": "Il est beaucoup moins puissant et plus progressif."
             },
             {
+              "id": "h",
               "reponse": "C'est le seul diurétique capable de traiter une hypertension en cas d'insuffisance rénale avancée.",
               "explication": "C'est le furosémide."
             },
             {
+              "id": "i",
               "reponse": "Il entraîne une acidose hyperchlorémique.",
               "explication": "Il entraîne une alcalose hypochlorémique, comme les diurétiques de l'anse."
             },
             {
+              "id": "j",
               "reponse": "Il peut entraîner une gynécomastie par effet hormonal.",
               "explication": "C'est un effet de la spironolactone, de structure stéroïde."
             },
             {
+              "id": "k",
               "reponse": "Son association à un inhibiteur de l'enzyme de conversion majore le risque d'hypokaliémie.",
               "explication": "Les inhibiteurs de l'enzyme de conversion sont hyperkaliémiants et limitent ce risque."
             }
@@ -1025,54 +909,61 @@
         {
           "id": "cardio-pharmaco-aht-011",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les mouvements du calcium dans la cellule musculaire lisse, quelles propositions sont exactes ?",
           "cours": {
-            "page": 6,
             "surligner": "C'est le calcium qui commande la contraction"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le calcium est très concentré dans le milieu extracellulaire et tend à entrer dans la cellule.",
               "explication": "Diapositive n°10."
             },
             {
+              "id": "b",
               "reponse": "La concentration intracellulaire de calcium est d'environ 10-7 mole par litre au repos et 10-5 pendant la contraction.",
               "explication": "Diapositive n°11."
             },
             {
+              "id": "c",
               "reponse": "Le calcium entre par des canaux, notamment voltage-dépendants, dans le sens du gradient.",
               "explication": "Diapositive n°11."
             },
             {
+              "id": "d",
               "reponse": "Le calcium sort par des pompes et par l'échangeur sodium-calcium, contre le gradient.",
               "explication": "Diapositive n°11."
             },
             {
+              "id": "e",
               "reponse": "L'entrée de calcium provoque le relargage du calcium du réticulum sarcoplasmique.",
               "explication": "« Calcium-induced calcium release »."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Le calcium est plus concentré dans la cellule qu'à l'extérieur.",
               "explication": "Il est très concentré à l'extérieur."
             },
             {
+              "id": "g",
               "reponse": "Le calcium sort de la cellule par des canaux passifs.",
               "explication": "Il sort par des pompes consommant de l'énergie."
             },
             {
+              "id": "h",
               "reponse": "L'entrée de calcium provoque la relaxation de la cellule.",
               "explication": "Elle provoque la contraction."
             },
             {
+              "id": "i",
               "reponse": "Le calcium entre dans la cellule par des pompes consommant de l'ATP.",
               "explication": "Il entre par des canaux."
             },
             {
+              "id": "j",
               "reponse": "L'échangeur sodium-calcium fait entrer le calcium contre la sortie de sodium.",
               "explication": "Il fait sortir le calcium contre l'entrée de sodium."
             }
@@ -1081,54 +972,61 @@
         {
           "id": "cardio-pharmaco-aht-012",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les potentiels d'action cardiaques, quelles propositions sont exactes ?",
           "cours": {
-            "page": 8,
             "surligner": "phase calcique, qui correspond à la contraction"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Dans la cellule cardiaque rapide, la phase 0 est une dépolarisation brutale par entrée de sodium.",
               "explication": "Diapositive n°12."
             },
             {
+              "id": "b",
               "reponse": "Le plateau (phase 2) est la phase calcique, qui correspond à la contraction.",
               "explication": "Diapositive n°12."
             },
             {
+              "id": "c",
               "reponse": "La repolarisation (phase 3) se fait par sortie de potassium.",
               "explication": "Diapositive n°12."
             },
             {
+              "id": "d",
               "reponse": "Agir sur l'entrée de calcium pendant le plateau donne un effet inotrope négatif.",
               "explication": "Point de vigilance du cours."
             },
             {
+              "id": "e",
               "reponse": "Dans la cellule nodale, atténuer la pente de dépolarisation diastolique fait baisser la fréquence cardiaque.",
               "explication": "Diapositive n°13."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La phase 0 de la cellule rapide est due à une entrée de calcium.",
               "explication": "Elle est due à une entrée de sodium."
             },
             {
+              "id": "g",
               "reponse": "Le plateau est dû à une sortie de potassium.",
               "explication": "Il est dû à une entrée de calcium."
             },
             {
+              "id": "h",
               "reponse": "La repolarisation est due à une entrée de sodium.",
               "explication": "Elle est due à une sortie de potassium."
             },
             {
+              "id": "i",
               "reponse": "Le nœud sinusal et le nœud auriculo-ventriculaire sont une seule et même structure.",
               "explication": "Ce sont 2 structures distinctes."
             },
             {
+              "id": "j",
               "reponse": "La cellule nodale présente une dépolarisation diastolique rapide sodique.",
               "explication": "Elle est lente et calcique."
             }
@@ -1137,54 +1035,61 @@
         {
           "id": "cardio-pharmaco-aht-013",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les dihydropyridines (antagonistes calciques sélectifs), quelles propositions sont exactes ?",
           "cours": {
-            "page": 9,
             "surligner": "tous les antagonistes calciques sont vasodilatateurs"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "In vitro, tous les antagonistes calciques sont vasodilatateurs, inotropes négatifs et chronotropes négatifs.",
               "explication": "Point essentiel du cours."
             },
             {
+              "id": "b",
               "reponse": "La nifédipine est le chef de file des dihydropyridines (DCI en « -dipine »).",
               "explication": "Diapositive n°14."
             },
             {
+              "id": "c",
               "reponse": "In vivo, les dihydropyridines se comportent comme s'ils n'agissaient que sur les vaisseaux.",
               "explication": "Tropisme vasculaire."
             },
             {
+              "id": "d",
               "reponse": "Sous dihydropyridine, la fréquence cardiaque peut augmenter par un effet réflexe (baroréflexe).",
               "explication": "Stimulation sympathique réflexe."
             },
             {
+              "id": "e",
               "reponse": "La nifédipine fait baisser la pression uniquement par la baisse des résistances.",
               "explication": "Description du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "In vitro, les dihydropyridines n'agissent que sur les vaisseaux.",
               "explication": "In vitro, tous ont des effets cardiaques et vasculaires."
             },
             {
+              "id": "g",
               "reponse": "La nifédipine est bradycardisante in vivo.",
               "explication": "La fréquence peut augmenter par effet réflexe."
             },
             {
+              "id": "h",
               "reponse": "Les DCI des dihydropyridines se terminent par « -pril ».",
               "explication": "Elles se terminent par « -dipine »."
             },
             {
+              "id": "i",
               "reponse": "Les dihydropyridines sont des antagonistes des canaux calciques ouverts par un récepteur.",
               "explication": "Ce sont des antagonistes des canaux voltage-dépendants."
             },
             {
+              "id": "j",
               "reponse": "In vivo, la nifédipine a un effet inotrope négatif marqué.",
               "explication": "L'effet cardiaque est masqué, voire inversé, par le réflexe."
             }
@@ -1193,172 +1098,124 @@
         {
           "id": "cardio-pharmaco-aht-014",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les antagonistes calciques non sélectifs, quelles propositions sont exactes ?",
           "cours": {
-            "page": 10,
             "surligner": "Ils bloquent in vivo les canaux des cellules"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le vérapamil et le diltiazem sont les chefs de file des antagonistes calciques non sélectifs.",
               "explication": "Diapositive n°14."
             },
             {
+              "id": "b",
               "reponse": "Ils baissent la fréquence cardiaque par blocage des nœuds sinusal et auriculo-ventriculaire.",
               "explication": "Bradycardisants."
             },
             {
+              "id": "c",
               "reponse": "Ils ont un effet inotrope négatif qui diminue le volume d'éjection systolique.",
               "explication": "Diapositive n°14."
             },
             {
+              "id": "d",
               "reponse": "Leur vasodilatation est insuffisante pour déclencher une stimulation sympathique réflexe.",
               "explication": "Description du cours."
             },
             {
+              "id": "e",
               "reponse": "Ils font baisser la pression par les 3 paramètres : fréquence, volume d'éjection et résistances.",
               "explication": "Description du cours."
             },
             {
+              "id": "f",
               "reponse": "Les antagonistes calciques traitent aussi l'angor.",
               "explication": "Description du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "Le vérapamil n'a qu'un effet vasculaire in vivo.",
               "explication": "Il bloque aussi les canaux du cœur et du tissu nodal."
             },
             {
+              "id": "h",
               "reponse": "Le diltiazem entraîne une tachycardie réflexe importante.",
               "explication": "Il est bradycardisant."
             },
             {
+              "id": "i",
               "reponse": "La baisse de pression obtenue avec le vérapamil est très supérieure à celle de la nifédipine.",
               "explication": "Elle est similaire."
             },
             {
+              "id": "j",
               "reponse": "Le vérapamil a un effet inotrope positif.",
               "explication": "Il a un effet inotrope négatif."
             },
             {
+              "id": "k",
               "reponse": "Le vérapamil fait baisser la pression uniquement par la baisse des résistances.",
               "explication": "Il agit sur les 3 paramètres."
             }
           ]
         },
         {
-          "id": "cardio-pharmaco-aht-015",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2016-2017",
-                "qcm": 3
-              }
-            ]
-          },
-          "question": "Concernant les antagonistes calciques, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 9,
-            "surligner": "antagonistes spécifiques des canaux calciques voltage-dépendants"
-          },
-          "bonnes": [
-            {
-              "reponse": "Ils peuvent être classés en fonction de leur structure chimique.",
-              "annale": true,
-              "hors_cours": true,
-              "explication": "Dihydropyridines, phénylalkylamines (vérapamil), benzothiazépines (diltiazem). (hors cours : notion non abordée dans ce cours, réponse issue des connaissances générales)"
-            },
-            {
-              "reponse": "Ils ont tous, in vivo, des effets vasodilatateurs.",
-              "annale": true,
-              "explication": "Sélectifs comme non sélectifs. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Leur effet antihypertenseur s'explique partiellement ou exclusivement par une baisse des résistances périphériques totales.",
-              "annale": true,
-              "explication": "Exclusivement pour la nifédipine, partiellement pour le vérapamil. (réponse déduite du cours)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Ils bloquent à la fois les canaux voltage-dépendants et les canaux ouverts par un récepteur.",
-              "annale": true,
-              "explication": "Ce sont des antagonistes spécifiques des canaux voltage-dépendants. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Ils ont tous, in vitro, des effets chronotropes et inotropes positifs.",
-              "annale": true,
-              "explication": "Ils sont tous chronotropes et inotropes négatifs in vitro. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "In vivo, tous les antagonistes calciques sont bradycardisants.",
-              "explication": "Les dihydropyridines ne le sont pas."
-            },
-            {
-              "reponse": "La propriété clinique importante est leur sélectivité vis-à-vis des récepteurs bêta.",
-              "explication": "C'est leur sélectivité vis-à-vis du muscle lisse vasculaire."
-            },
-            {
-              "reponse": "Le diltiazem est une dihydropyridine.",
-              "explication": "C'est un antagoniste non sélectif."
-            }
-          ]
-        },
-        {
           "id": "cardio-pharmaco-aht-046",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets indésirables cardiaques du vérapamil et du diltiazem, quelles propositions sont exactes ?",
           "cours": {
-            "page": 20,
             "surligner": "effet dromotrope négatif"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Ils peuvent entraîner une bradycardie sinusale (effet chronotrope négatif).",
               "explication": "Diapositive n°6, série 2."
             },
             {
+              "id": "b",
               "reponse": "Ils peuvent entraîner des troubles de conduction auriculo-ventriculaire (effet dromotrope négatif).",
               "explication": "Risque de bloc."
             },
             {
+              "id": "c",
               "reponse": "Ils peuvent décompenser une insuffisance cardiaque latente (effet inotrope négatif).",
               "explication": "Comme les bêtabloquants."
             },
             {
+              "id": "d",
               "reponse": "Ils agissent sur le nœud sinusal et le nœud auriculo-ventriculaire.",
               "explication": "Diapositive n°6, série 2."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Ils entraînent une tachycardie sinusale.",
               "explication": "Ils entraînent une bradycardie."
             },
             {
+              "id": "f",
               "reponse": "Ils ont un effet dromotrope positif.",
               "explication": "Il est négatif."
             },
             {
+              "id": "g",
               "reponse": "Ils ont un effet inotrope positif.",
               "explication": "Il est négatif."
             },
             {
+              "id": "h",
               "reponse": "Les dihydropyridines partagent ces effets cardiaques.",
               "explication": "Les dihydropyridines ont des effets uniquement vasculaires."
             },
             {
+              "id": "i",
               "reponse": "Ils n'agissent pas sur le nœud auriculo-ventriculaire.",
               "explication": "Ils y agissent (risque de bloc)."
             }
@@ -1367,257 +1224,58 @@
         {
           "id": "cardio-pharmaco-aht-047",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets indésirables des dihydropyridines, quelles propositions sont exactes ?",
           "cours": {
-            "page": 20,
             "surligner": "Bouffées vasomotrices et céphalées"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Elles peuvent entraîner des bouffées vasomotrices et des céphalées.",
               "explication": "Diapositive n°6, série 2."
             },
             {
+              "id": "b",
               "reponse": "Elles peuvent entraîner une hypotension orthostatique avec vertiges, liée à leur effet vasodilatateur.",
               "explication": "Version retenue ([Correction])."
             },
             {
+              "id": "c",
               "reponse": "Elles peuvent entraîner des œdèmes des membres inférieurs, mal supportés par le patient.",
               "explication": "Ils peuvent limiter le suivi du traitement."
             },
             {
+              "id": "d",
               "reponse": "Nausées, augmentation des transaminases et asthénie sont des effets moins caractéristiques.",
               "explication": "Non spécifiques."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "L'hypotension orthostatique des dihydropyridines est sans lien avec la vasodilatation.",
               "explication": "Erreur des notes : elle découle de l'effet vasodilatateur."
             },
             {
+              "id": "f",
               "reponse": "Les œdèmes des membres inférieurs sont toujours très bien tolérés.",
               "explication": "Ils sont mal supportés."
             },
             {
+              "id": "g",
               "reponse": "Les dihydropyridines entraînent typiquement une bradycardie sinusale.",
               "explication": "Leurs effets sont uniquement vasculaires."
             },
             {
+              "id": "h",
               "reponse": "Les dihydropyridines entraînent typiquement des blocs auriculo-ventriculaires.",
               "explication": "C'est le cas du vérapamil et du diltiazem."
             },
             {
+              "id": "i",
               "reponse": "L'augmentation des transaminases est spécifique des dihydropyridines.",
               "explication": "Elle n'est pas spécifique."
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-aht-048",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2024-2025",
-                "qcm": 8
-              },
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2021-2022",
-                "qcm": 29
-              }
-            ]
-          },
-          "question": "Concernant le vérapamil (inhibiteur calcique), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 19,
-            "surligner": "Ces médicaments agissent sur le nœud sinusal"
-          },
-          "bonnes": [
-            {
-              "reponse": "Il induit une vasodilatation artériolaire.",
-              "annale": true,
-              "explication": "Tous les antagonistes calciques sont vasodilatateurs in vivo (diapositive n°14). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut induire une bradycardie sinusale.",
-              "annale": true,
-              "explication": "Effet chronotrope négatif. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut induire des troubles de conduction auriculo-ventriculaire.",
-              "annale": true,
-              "explication": "Effet dromotrope négatif. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut induire la décompensation d'une insuffisance cardiaque latente.",
-              "annale": true,
-              "explication": "Effet inotrope négatif. (réponse déduite du cours)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Il bloque les canaux calciques ouverts par un récepteur.",
-              "annale": true,
-              "explication": "Les antagonistes calciques sont spécifiques des canaux voltage-dépendants. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il a des effets uniquement vasculaires.",
-              "explication": "Il a aussi des effets cardiaques."
-            },
-            {
-              "reponse": "Il provoque une tachycardie réflexe importante.",
-              "explication": "Il est bradycardisant."
-            },
-            {
-              "reponse": "Il entraîne typiquement des œdèmes et des bouffées vasomotrices comme principal effet indésirable.",
-              "explication": "Ce sont surtout les effets des dihydropyridines."
-            },
-            {
-              "reponse": "Il peut être prescrit sans précaution en cas de bloc auriculo-ventriculaire.",
-              "explication": "Il est contre-indiqué en cas de bloc."
-            },
-            {
-              "reponse": "Il a un effet inotrope positif.",
-              "explication": "Il est inotrope négatif."
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-aht-049",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2022-2023",
-                "qcm": 28
-              }
-            ]
-          },
-          "question": "Concernant le diltiazem (inhibiteur calcique), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 20,
-            "surligner": "bradycardie sinusale : ralentissement"
-          },
-          "bonnes": [
-            {
-              "reponse": "Il induit une vasodilatation artériolaire.",
-              "annale": true,
-              "explication": "Tous les antagonistes calciques sont vasodilatateurs in vivo (diapositive n°14). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut induire des troubles de conduction auriculo-ventriculaire.",
-              "annale": true,
-              "explication": "Effet dromotrope négatif. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut induire la décompensation d'une insuffisance cardiaque latente.",
-              "annale": true,
-              "explication": "Effet inotrope négatif. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il fait baisser la pression par la fréquence cardiaque, le volume d'éjection et les résistances.",
-              "explication": "Les 3 paramètres, à la différence de la nifédipine."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Il bloque les canaux calciques ouverts par un récepteur.",
-              "annale": true,
-              "explication": "Les antagonistes calciques sont spécifiques des canaux voltage-dépendants. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il induit une tachycardie.",
-              "annale": true,
-              "explication": "Il est bradycardisant. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "C'est une dihydropyridine.",
-              "explication": "C'est un inhibiteur calcique non sélectif."
-            },
-            {
-              "reponse": "Il a un effet dromotrope positif.",
-              "explication": "Il est négatif."
-            },
-            {
-              "reponse": "Il n'a aucun effet cardiaque.",
-              "explication": "Il agit sur les nœuds sinusal et auriculo-ventriculaire."
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-aht-050",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2023-2024",
-                "qcm": 5
-              }
-            ]
-          },
-          "question": "Concernant la nifédipine (inhibiteur calcique), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 20,
-            "surligner": "Effets uniquement vasculaires : dihydropyridines"
-          },
-          "bonnes": [
-            {
-              "reponse": "Elle induit une vasodilatation artériolaire.",
-              "annale": true,
-              "explication": "Tous les antagonistes calciques sont vasodilatateurs in vivo (diapositive n°14). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Elle peut entraîner des œdèmes des membres inférieurs.",
-              "explication": "Effet des dihydropyridines."
-            },
-            {
-              "reponse": "Elle peut entraîner des bouffées vasomotrices et des céphalées.",
-              "explication": "Effet des dihydropyridines."
-            },
-            {
-              "reponse": "Elle peut entraîner une tachycardie réflexe.",
-              "explication": "La vasodilatation déclenche le baroréflexe (diapositive n°14)."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Elle bloque les canaux calciques ouverts par un récepteur.",
-              "annale": true,
-              "explication": "Les antagonistes calciques sont spécifiques des canaux voltage-dépendants. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Elle peut induire une bradycardie.",
-              "annale": true,
-              "explication": "Les dihydropyridines ont des effets uniquement vasculaires. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Elle peut induire des troubles de la conduction auriculo-ventriculaire.",
-              "annale": true,
-              "explication": "Effet du vérapamil et du diltiazem. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Elle peut induire la décompensation d'une insuffisance cardiaque latente.",
-              "annale": true,
-              "explication": "Effet du vérapamil et du diltiazem. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Elle a un effet inotrope négatif marqué in vivo.",
-              "explication": "Les dihydropyridines ont des effets uniquement vasculaires."
             }
           ]
         }
@@ -1631,58 +1289,66 @@
         {
           "id": "cardio-pharmaco-aht-016",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les neuromédiateurs et récepteurs adrénergiques, quelles propositions sont exactes ?",
           "cours": {
-            "page": 11,
             "surligner": "Seule la noradrénaline agit sur les récepteurs"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La noradrénaline est le neuromédiateur des terminaisons sympathiques ; l'adrénaline est une hormone de la médullosurrénale.",
               "explication": "Point de vigilance."
             },
             {
+              "id": "b",
               "reponse": "La stimulation des récepteurs alpha-2 présynaptiques diminue la libération de noradrénaline.",
               "explication": "Rétrocontrôle négatif."
             },
             {
+              "id": "c",
               "reponse": "La stimulation des récepteurs bêta-2 présynaptiques augmente la libération de noradrénaline.",
               "explication": "Rétrocontrôle positif."
             },
             {
+              "id": "d",
               "reponse": "Au cœur, les récepteurs bêta-1 ont un effet chronotrope et inotrope positif.",
               "explication": "Diapositive n°16."
             },
             {
+              "id": "e",
               "reponse": "Au niveau des artérioles, les alpha-1 donnent une vasoconstriction et les bêta-2 une vasodilatation.",
               "explication": "Diapositive n°16."
             },
             {
+              "id": "f",
               "reponse": "Les bêta-1 de l'appareil juxtaglomérulaire augmentent la production de rénine.",
               "explication": "Diapositive n°16."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "L'adrénaline agit sur les récepteurs présynaptiques.",
               "explication": "Seule la noradrénaline y agit."
             },
             {
+              "id": "h",
               "reponse": "La stimulation des alpha-2 présynaptiques augmente la libération de noradrénaline.",
               "explication": "Elle la diminue."
             },
             {
+              "id": "i",
               "reponse": "Le cœur porte surtout des récepteurs alpha-1.",
               "explication": "Il porte presque exclusivement des bêta-1."
             },
             {
+              "id": "j",
               "reponse": "Les récepteurs bêta-2 artériolaires entraînent une vasoconstriction.",
               "explication": "Ils entraînent une vasodilatation."
             },
             {
+              "id": "k",
               "reponse": "Les récepteurs alpha-1 de l'appareil juxtaglomérulaire commandent la sécrétion de rénine.",
               "explication": "Ce sont des bêta-1."
             }
@@ -1691,54 +1357,61 @@
         {
           "id": "cardio-pharmaco-aht-017",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le système sympathique et l'arc baroréflexe, quelles propositions sont exactes ?",
           "cours": {
-            "page": 11,
             "surligner": "le baroréflexe entraîne vasodilatation et bradycardie"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le système sympathique est hypertenseur : l'inhiber fait baisser la pression.",
               "explication": "Diapositive n°15."
             },
             {
+              "id": "b",
               "reponse": "Les barorécepteurs sont situés dans le sinus carotidien et la crosse aortique.",
               "explication": "Diapositive n°17."
             },
             {
+              "id": "c",
               "reponse": "Le message des barorécepteurs gagne le noyau du tractus solitaire dans le tronc cérébral.",
               "explication": "Diapositive n°17."
             },
             {
+              "id": "d",
               "reponse": "Quand la pression monte, le baroréflexe entraîne vasodilatation et bradycardie.",
               "explication": "Description du cours."
             },
             {
+              "id": "e",
               "reponse": "Quand la pression baisse, le sympathique est stimulé : vasoconstriction et tachycardie.",
               "explication": "Description du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Quand la pression monte, le baroréflexe entraîne une tachycardie.",
               "explication": "Il entraîne une bradycardie."
             },
             {
+              "id": "g",
               "reponse": "Les barorécepteurs sont situés dans l'oreillette droite.",
               "explication": "Ils sont dans le sinus carotidien et la crosse aortique."
             },
             {
+              "id": "h",
               "reponse": "Quand la pression baisse, le baroréflexe entraîne une bradycardie.",
               "explication": "Il entraîne une tachycardie."
             },
             {
+              "id": "i",
               "reponse": "Le système sympathique est hypotenseur.",
               "explication": "Il est hypertenseur."
             },
             {
+              "id": "j",
               "reponse": "Le sympathique inhibe le système rénine-angiotensine-aldostérone.",
               "explication": "Il le stimule."
             }
@@ -1747,54 +1420,61 @@
         {
           "id": "cardio-pharmaco-aht-018",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la classification des bêtabloquants, quelles propositions sont exactes ?",
           "cours": {
-            "page": 12,
             "surligner": "capacité de certains bêtabloquants à stimuler légèrement"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le propranolol est non sélectif, sans activité sympathomimétique intrinsèque.",
               "explication": "Tableau de la diapositive n°18."
             },
             {
+              "id": "b",
               "reponse": "Le pindolol est non sélectif, avec activité sympathomimétique intrinsèque.",
               "explication": "Tableau de la diapositive n°18."
             },
             {
+              "id": "c",
               "reponse": "L'aténolol est cardiosélectif, sans activité sympathomimétique intrinsèque.",
               "explication": "Tableau de la diapositive n°18."
             },
             {
+              "id": "d",
               "reponse": "L'acébutolol est cardiosélectif, avec activité sympathomimétique intrinsèque.",
               "explication": "Tableau de la diapositive n°18."
             },
             {
+              "id": "e",
               "reponse": "L'activité sympathomimétique intrinsèque minore l'effet de blocage et la bradycardie.",
               "explication": "Description du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Le propranolol est cardiosélectif.",
               "explication": "Il est non sélectif."
             },
             {
+              "id": "g",
               "reponse": "L'aténolol possède une activité sympathomimétique intrinsèque.",
               "explication": "Il n'en a pas."
             },
             {
+              "id": "h",
               "reponse": "Le pindolol est dépourvu d'activité sympathomimétique intrinsèque.",
               "explication": "Il en possède une."
             },
             {
+              "id": "i",
               "reponse": "L'acébutolol est non sélectif.",
               "explication": "Il est cardiosélectif."
             },
             {
+              "id": "j",
               "reponse": "L'activité sympathomimétique intrinsèque majore la bradycardie.",
               "explication": "Elle la minore."
             }
@@ -1803,58 +1483,66 @@
         {
           "id": "cardio-pharmaco-aht-019",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets pharmacologiques des bêtabloquants, quelles propositions sont exactes ?",
           "cours": {
-            "page": 12,
             "surligner": "inhibition de la production de rénine"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les non sélectifs bloquent les bêta-2 présynaptiques, ce qui diminue la noradrénaline dans la fente synaptique.",
               "explication": "Effet favorable."
             },
             {
+              "id": "b",
               "reponse": "Le blocage bêta-1 cardiaque baisse surtout la fréquence cardiaque.",
               "explication": "Effet majeur."
             },
             {
+              "id": "c",
               "reponse": "L'effet inotrope négatif est discret, visible surtout chez l'insuffisant cardiaque.",
               "explication": "Précisé à l'oral."
             },
             {
+              "id": "d",
               "reponse": "Le blocage des bêta-2 artériolaires (non sélectifs) entraîne une vasoconstriction.",
               "explication": "Effet défavorable."
             },
             {
+              "id": "e",
               "reponse": "Le blocage bêta-1 de l'appareil juxtaglomérulaire inhibe la production de rénine.",
               "explication": "Effet essentiel dans l'hypertension."
             },
             {
+              "id": "f",
               "reponse": "On peut traiter l'hypertension avec des bêtabloquants cardiosélectifs comme non sélectifs.",
               "explication": "Description du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "L'effet inotrope négatif des bêtabloquants est majeur chez le sujet sain.",
               "explication": "Il est discret."
             },
             {
+              "id": "h",
               "reponse": "Le blocage des bêta-2 postsynaptiques artériolaires entraîne une vasodilatation.",
               "explication": "Il entraîne une vasoconstriction."
             },
             {
+              "id": "i",
               "reponse": "Les bêtabloquants augmentent la production de rénine.",
               "explication": "Ils l'inhibent."
             },
             {
+              "id": "j",
               "reponse": "Le blocage des bêta-2 présynaptiques augmente la libération de noradrénaline.",
               "explication": "Il la diminue."
             },
             {
+              "id": "k",
               "reponse": "Les bêtabloquants non sélectifs ne peuvent pas être utilisés dans l'hypertension.",
               "explication": "Ils peuvent l'être."
             }
@@ -1863,54 +1551,61 @@
         {
           "id": "cardio-pharmaco-aht-020",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les bêtabloquants à propriétés vasodilatatrices, quelles propositions sont exactes ?",
           "cours": {
-            "page": 12,
             "surligner": "La vasodilatation qu'ils induisent compense"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le carvédilol bloque aussi les récepteurs alpha-1.",
               "explication": "Diapositive n°19."
             },
             {
+              "id": "b",
               "reponse": "Le nébivolol libère du monoxyde d'azote.",
               "explication": "Diapositive n°19."
             },
             {
+              "id": "c",
               "reponse": "Le céliprolol bloque les alpha-1, stimule les bêta-2 et libère du monoxyde d'azote.",
               "explication": "Diapositive n°19."
             },
             {
+              "id": "d",
               "reponse": "Le bétaxolol possède un effet antagoniste calcique.",
               "explication": "Diapositive n°19."
             },
             {
+              "id": "e",
               "reponse": "Leur vasodilatation compense la vasoconstriction des bêtabloquants non sélectifs.",
               "explication": "Description du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Le nébivolol bloque les récepteurs alpha-1.",
               "explication": "Il libère du monoxyde d'azote."
             },
             {
+              "id": "g",
               "reponse": "Le carvédilol est cardiosélectif.",
               "explication": "Il est non sélectif."
             },
             {
+              "id": "h",
               "reponse": "Le bétaxolol libère du monoxyde d'azote.",
               "explication": "Il a un effet antagoniste calcique."
             },
             {
+              "id": "i",
               "reponse": "Le labétalol est un bêtabloquant cardiosélectif.",
               "explication": "Il est non sélectif."
             },
             {
+              "id": "j",
               "reponse": "Le céliprolol est un bêtabloquant non sélectif.",
               "explication": "Il est cardiosélectif."
             }
@@ -1919,54 +1614,61 @@
         {
           "id": "cardio-pharmaco-aht-021",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les alphabloquants, quelles propositions sont exactes ?",
           "cours": {
-            "page": 13,
             "surligner": "Catégorie mineure : antagonistes spécifiques"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La prazosine est un alphabloquant alpha-1 sélectif.",
               "explication": "Diapositive n°20."
             },
             {
+              "id": "b",
               "reponse": "Le blocage des alpha-2 présynaptiques augmente la libération de noradrénaline : effet hypertenseur.",
               "explication": "Sans intérêt thérapeutique."
             },
             {
+              "id": "c",
               "reponse": "Les alphabloquants n'ont pas d'effet cardiaque direct.",
               "explication": "Très peu de récepteurs alpha dans le myocarde."
             },
             {
+              "id": "d",
               "reponse": "Le blocage des alpha-1 donne une vasodilatation, donc une baisse des résistances.",
               "explication": "Diapositive n°20."
             },
             {
+              "id": "e",
               "reponse": "La yohimbine est un alpha-2 sélectif et la phentolamine un alphabloquant non sélectif.",
               "explication": "Diapositive n°20."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La prazosine est un alpha-2 sélectif.",
               "explication": "Elle est alpha-1 sélective."
             },
             {
+              "id": "g",
               "reponse": "Le blocage des alpha-2 présynaptiques est l'effet antihypertenseur recherché.",
               "explication": "Il est hypertenseur."
             },
             {
+              "id": "h",
               "reponse": "Les alphabloquants ont un effet cardiaque majeur.",
               "explication": "Ils n'en ont pas."
             },
             {
+              "id": "i",
               "reponse": "Le blocage des alpha-1 entraîne une vasoconstriction.",
               "explication": "Il entraîne une vasodilatation."
             },
             {
+              "id": "j",
               "reponse": "Les alphabloquants sont une classe majeure de l'hypertension.",
               "explication": "C'est une catégorie mineure."
             }
@@ -1975,553 +1677,119 @@
         {
           "id": "cardio-pharmaco-aht-022",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les antihypertenseurs centraux, quelles propositions sont exactes ?",
           "cours": {
-            "page": 13,
             "surligner": "agonistes des récepteurs alpha-2 centraux"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Ce sont des agonistes des récepteurs alpha-2 centraux et des récepteurs aux imidazolines.",
               "explication": "Diapositive n°21."
             },
             {
+              "id": "b",
               "reponse": "La clonidine et la méthyldopa sont des molécules anciennes ; la moxonidine et la rilménidine plus récentes.",
               "explication": "Diapositive n°21."
             },
             {
+              "id": "c",
               "reponse": "Ils diminuent la libération de noradrénaline : inhibition sympathique centrale.",
               "explication": "Diapositive n°21."
             },
             {
+              "id": "d",
               "reponse": "Ils entraînent une vasodilatation avec baisse des résistances.",
               "explication": "Diapositive n°21."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Ce sont des antagonistes des récepteurs alpha-2 centraux.",
               "explication": "Ce sont des agonistes."
             },
             {
+              "id": "f",
               "reponse": "Ils augmentent la libération de noradrénaline.",
               "explication": "Ils la diminuent."
             },
             {
+              "id": "g",
               "reponse": "La clonidine est un antagoniste des récepteurs aux imidazolines.",
               "explication": "Elle est agoniste."
             },
             {
+              "id": "h",
               "reponse": "Ils entraînent une vasoconstriction.",
               "explication": "Ils entraînent une vasodilatation."
             },
             {
+              "id": "i",
               "reponse": "La rilménidine est un bêtabloquant.",
               "explication": "C'est un antihypertenseur central."
             }
           ]
         },
         {
-          "id": "cardio-pharmaco-aht-023",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2024-2025",
-                "qcm": 9
-              }
-            ]
-          },
-          "question": "Concernant le pindolol (bêtabloquant), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 12,
-            "surligner": "capacité de certains bêtabloquants à stimuler légèrement"
-          },
-          "bonnes": [
-            {
-              "reponse": "Il bloque les récepteurs bêta-1 et bêta-2.",
-              "annale": true,
-              "explication": "Bêtabloquant non sélectif. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il possède une activité sympathomimétique intrinsèque.",
-              "annale": true,
-              "explication": "Tableau de la diapositive n°18. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il diminue les taux de noradrénaline au niveau présynaptique.",
-              "annale": true,
-              "explication": "Les non sélectifs bloquent les bêta-2 présynaptiques. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut induire des troubles de conduction auriculo-ventriculaire.",
-              "annale": true,
-              "explication": "Effet général des bêtabloquants (diapositive n°7, série 2). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut induire la décompensation d'une insuffisance cardiaque latente.",
-              "annale": true,
-              "explication": "Effet inotrope négatif des bêtabloquants (diapositive n°7, série 2). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il est contre-indiqué chez l'asthmatique.",
-              "explication": "Les bêtabloquants sont contre-indiqués dans l'asthme (diapositive n°7, série 2)."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "C'est un bêtabloquant cardiosélectif.",
-              "explication": "Il est non sélectif."
-            },
-            {
-              "reponse": "Il est dépourvu d'activité sympathomimétique intrinsèque.",
-              "explication": "Il en possède une."
-            },
-            {
-              "reponse": "Il augmente la production de rénine.",
-              "explication": "Les bêtabloquants l'inhibent."
-            },
-            {
-              "reponse": "C'est un alphabloquant.",
-              "explication": "C'est un bêtabloquant."
-            },
-            {
-              "reponse": "Il bloque les canaux calciques voltage-dépendants.",
-              "explication": "Il bloque les récepteurs bêta."
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-aht-024",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2023-2024",
-                "qcm": 6
-              },
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2021-2022",
-                "qcm": 28
-              }
-            ]
-          },
-          "question": "Concernant l'acébutolol (bêtabloquant), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 12,
-            "surligner": "Avec activité sympathomimétique intrinsèque"
-          },
-          "bonnes": [
-            {
-              "reponse": "Il possède une activité sympathomimétique intrinsèque.",
-              "annale": true,
-              "explication": "Tableau de la diapositive n°18. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut entraîner des troubles de la conduction auriculo-ventriculaire.",
-              "annale": true,
-              "explication": "Effet général des bêtabloquants (diapositive n°7, série 2). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut induire la décompensation d'une insuffisance cardiaque latente.",
-              "annale": true,
-              "explication": "Effet inotrope négatif des bêtabloquants (diapositive n°7, série 2). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut masquer les signes annonciateurs d'une hypoglycémie.",
-              "explication": "Palpitations, tachycardie et sueurs sont masquées (diapositive n°8, série 2)."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Il bloque les récepteurs bêta-1 et bêta-2.",
-              "annale": true,
-              "explication": "Il est cardiosélectif (bêta-1). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il diminue le taux de noradrénaline au niveau présynaptique.",
-              "annale": true,
-              "explication": "Cet effet passe par le blocage bêta-2, propre aux non sélectifs. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il provoque une vasoconstriction au niveau artériolaire.",
-              "annale": true,
-              "explication": "La vasoconstriction vient du blocage bêta-2 des non sélectifs. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il est dépourvu d'activité sympathomimétique intrinsèque.",
-              "explication": "Il en possède une."
-            },
-            {
-              "reponse": "Il augmente la production de rénine.",
-              "explication": "Les bêtabloquants l'inhibent."
-            },
-            {
-              "reponse": "Il peut entraîner une toux par accumulation de bradykinine.",
-              "explication": "C'est un effet indésirable des inhibiteurs de l'enzyme de conversion."
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-aht-025",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2022-2023",
-                "qcm": 29
-              }
-            ]
-          },
-          "question": "Concernant l'aténolol, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 12,
-            "surligner": "Tableau à bien connaître"
-          },
-          "bonnes": [
-            {
-              "reponse": "Il peut induire la décompensation d'une insuffisance cardiaque latente.",
-              "annale": true,
-              "explication": "Effet inotrope négatif des bêtabloquants (diapositive n°7, série 2). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "C'est un bêtabloquant cardiosélectif, sans activité sympathomimétique intrinsèque.",
-              "explication": "Tableau de la diapositive n°18."
-            },
-            {
-              "reponse": "Il inhibe la production de rénine.",
-              "explication": "Blocage bêta-1 juxtaglomérulaire."
-            },
-            {
-              "reponse": "Il reste contre-indiqué chez l'asthmatique malgré sa cardiosélectivité.",
-              "explication": "Les bêtabloquants sont contre-indiqués dans l'asthme, même cardiosélectifs (diapositive n°14, série 2)."
-            },
-            {
-              "reponse": "Il peut entraîner une bradycardie sinusale excessive.",
-              "explication": "D'où une introduction progressive des doses (diapositive n°7, série 2)."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Il bloque les récepteurs bêta-1 et bêta-2.",
-              "annale": true,
-              "explication": "Il est cardiosélectif. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il possède une activité sympathomimétique intrinsèque.",
-              "annale": true,
-              "explication": "Il n'en a pas. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il diminue les taux de noradrénaline au niveau présynaptique.",
-              "annale": true,
-              "explication": "Effet propre aux non sélectifs (bêta-2). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il induit une vasoconstriction au niveau artériolaire.",
-              "annale": true,
-              "explication": "Effet propre aux non sélectifs (bêta-2). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il stimule les récepteurs bêta-2.",
-              "explication": "C'est un bêtabloquant cardiosélectif sans activité sympathomimétique."
-            },
-            {
-              "reponse": "Chez le diabétique, un bêtabloquant non sélectif est préférable à l'aténolol.",
-              "explication": "Chez le diabétique, il faut privilégier les cardiosélectifs comme l'aténolol."
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-aht-026",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2024-2025",
-                "qcm": 10
-              }
-            ]
-          },
-          "question": "Concernant le céliprolol (bêtabloquant), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 12,
-            "surligner": "bloque les alpha-1, stimule les bêta-2, libère"
-          },
-          "bonnes": [
-            {
-              "reponse": "Il bloque les récepteurs alpha-1.",
-              "annale": true,
-              "explication": "Diapositive n°19. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il est donneur de monoxyde d'azote.",
-              "annale": true,
-              "explication": "Diapositive n°19. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il stimule les récepteurs bêta-2.",
-              "explication": "Diapositive n°19."
-            },
-            {
-              "reponse": "Il peut entraîner des troubles de la conduction auriculo-ventriculaire.",
-              "explication": "Effet général des bêtabloquants (diapositive n°7, série 2)."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Il bloque les récepteurs bêta-1 et bêta-2.",
-              "annale": true,
-              "explication": "Il est cardiosélectif. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il bloque les canaux calciques voltage-dépendants.",
-              "annale": true,
-              "explication": "C'est le bétaxolol qui a un effet antagoniste calcique. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il ne possède pas d'activité sympathomimétique intrinsèque.",
-              "annale": true,
-              "explication": "Il en possède une (stimulation bêta-2). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il est non sélectif.",
-              "explication": "Il est cardiosélectif."
-            },
-            {
-              "reponse": "Il est dépourvu d'effet vasodilatateur.",
-              "explication": "Il est vasodilatateur (alpha-1, bêta-2, monoxyde d'azote)."
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-aht-027",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2016-2017",
-                "qcm": 7
-              },
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2016-2017",
-                "qcm": 2
-              }
-            ]
-          },
-          "question": "Concernant les bêtabloquants, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 12,
-            "surligner": "Classe majeure, à bien connaître"
-          },
-          "bonnes": [
-            {
-              "reponse": "Ils peuvent être répartis en 4 groupes selon leur sélectivité bêta-1 et leur activité sympathomimétique intrinsèque.",
-              "annale": true,
-              "explication": "Tableau de la diapositive n°18. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Ils diminuent la production de rénine.",
-              "annale": true,
-              "explication": "Blocage bêta-1 juxtaglomérulaire. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le blocage des récepteurs bêta-2 présynaptiques diminue la libération de noradrénaline.",
-              "annale": true,
-              "explication": "Effet favorable des non sélectifs. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le blocage des récepteurs bêta-1 postsynaptiques cardiaques entraîne une bradycardie.",
-              "annale": true,
-              "explication": "Effet majeur. (réponse déduite du cours)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Ils bloquent tous les récepteurs bêta-2.",
-              "annale": true,
-              "explication": "Les cardiosélectifs ne bloquent que les bêta-1. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le pindolol est un bêtabloquant non sélectif sans activité sympathomimétique intrinsèque.",
-              "annale": true,
-              "explication": "Il en possède une. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Leur effet antihypertenseur chronique s'explique exclusivement par une diminution du débit cardiaque.",
-              "annale": true,
-              "explication": "L'inhibition de la rénine est aussi essentielle. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le blocage des récepteurs bêta-2 postsynaptiques vasculaires entraîne une vasodilatation.",
-              "annale": true,
-              "explication": "Il entraîne une vasoconstriction. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le blocage des récepteurs bêta-1 cardiaques entraîne un effet inotrope négatif marqué.",
-              "annale": true,
-              "explication": "Il est discret. (réponse déduite du cours)"
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-aht-028",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2023-2024",
-                "qcm": 7
-              },
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2022-2023",
-                "qcm": 30
-              },
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2021-2022",
-                "qcm": 27
-              }
-            ]
-          },
-          "question": "Concernant la prazosine (alphabloquant), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 13,
-            "surligner": "prazosine, alpha-1 sélectif"
-          },
-          "bonnes": [
-            {
-              "reponse": "Elle bloque les récepteurs alpha-1 de façon sélective.",
-              "annale": true,
-              "explication": "Diapositive n°20. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Elle induit une vasodilatation artériolaire.",
-              "annale": true,
-              "explication": "Blocage alpha-1. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Elle peut induire des palpitations.",
-              "annale": true,
-              "explication": "L'hypotension orthostatique des alphabloquants s'accompagne de tachycardie et de palpitations (diapositive n°9, série 2). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Elle peut induire une incontinence urinaire.",
-              "annale": true,
-              "explication": "Il existe des récepteurs alpha sur le tractus urinaire (diapositive n°9, série 2). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il est conseillé de débuter le traitement le soir au coucher.",
-              "explication": "Pour limiter les conséquences de l'hypotension orthostatique (diapositive n°9, série 2)."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Elle bloque les récepteurs alpha-1 et alpha-2.",
-              "annale": true,
-              "explication": "Elle est alpha-1 sélective. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Elle augmente les taux de noradrénaline au niveau présynaptique.",
-              "annale": true,
-              "explication": "Cet effet relève du blocage alpha-2. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Elle induit une vasoconstriction artériolaire.",
-              "annale": true,
-              "explication": "Elle induit une vasodilatation. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Elle peut induire une bradycardie.",
-              "annale": true,
-              "explication": "Elle n'a pas d'effet cardiaque direct ; l'hypotension orthostatique s'accompagne au contraire d'une tachycardie. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Elle peut induire une rétention urinaire.",
-              "annale": true,
-              "explication": "Le blocage alpha relâche la vessie et l'urètre : il favorise l'incontinence et sert même dans l'hypertrophie bénigne de la prostate. (réponse déduite du cours)"
-            }
-          ]
-        },
-        {
           "id": "cardio-pharmaco-aht-051",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets indésirables généraux des bêtabloquants, quelles propositions sont exactes ?",
           "cours": {
-            "page": 20,
             "surligner": "début progressif des doses"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Ils peuvent entraîner une bradycardie sinusale excessive, d'où une introduction progressive.",
               "explication": "Diapositive n°7, série 2."
             },
             {
+              "id": "b",
               "reponse": "Des troubles de conduction préexistants sont une contre-indication formelle.",
               "explication": "Risque de décompensation brutale."
             },
             {
+              "id": "c",
               "reponse": "L'insuffisance cardiaque est une contre-indication non formelle, qui impose un début progressif.",
               "explication": "Diapositive n°7, série 2."
             },
             {
+              "id": "d",
               "reponse": "4 bêtabloquants ont une autorisation de mise sur le marché dans l'insuffisance cardiaque.",
               "explication": "Point de vigilance."
             },
             {
+              "id": "e",
               "reponse": "Même une insuffisance cardiaque bien compensée peut se décompenser sous bêtabloquant.",
               "explication": "Point de vigilance."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Des troubles de conduction préexistants n'empêchent pas la prescription.",
               "explication": "C'est une contre-indication formelle."
             },
             {
+              "id": "g",
               "reponse": "L'insuffisance cardiaque est une contre-indication absolue à tout bêtabloquant.",
               "explication": "C'est une contre-indication non formelle ; 4 molécules y sont indiquées."
             },
             {
+              "id": "h",
               "reponse": "Aucun bêtabloquant n'est indiqué dans l'insuffisance cardiaque.",
               "explication": "4 le sont."
             },
             {
+              "id": "i",
               "reponse": "Les bêtabloquants doivent être introduits d'emblée à pleine dose.",
               "explication": "L'introduction est progressive."
             },
             {
+              "id": "j",
               "reponse": "La fréquence cardiaque n'a pas à être surveillée sous bêtabloquant.",
               "explication": "Il faut la surveiller, notamment au repos."
             }
@@ -2530,54 +1798,61 @@
         {
           "id": "cardio-pharmaco-aht-052",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets respiratoires et circulatoires des bêtabloquants, quelles propositions sont exactes ?",
           "cours": {
-            "page": 21,
             "surligner": "Troubles circulatoires périphériques"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Ils peuvent entraîner dyspnée et bronchospasme.",
               "explication": "Diapositive n°7, série 2."
             },
             {
+              "id": "b",
               "reponse": "Chez le patient atteint de BPCO, on privilégie un bêtabloquant cardiosélectif.",
               "explication": "Même s'il vaut mieux une autre classe."
             },
             {
+              "id": "c",
               "reponse": "Ils sont contre-indiqués dans l'asthme et en cas d'antécédent de réaction anaphylactique.",
               "explication": "Diapositive n°7, série 2."
             },
             {
+              "id": "d",
               "reponse": "Ils peuvent induire ou aggraver un syndrome de Raynaud.",
               "explication": "Vasoconstriction des extrémités."
             },
             {
+              "id": "e",
               "reponse": "Ils peuvent aggraver une artériopathie des membres inférieurs (claudication intermittente).",
               "explication": "Diapositive n°7, série 2."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Les bêtabloquants cardiosélectifs sont autorisés dans l'asthme.",
               "explication": "Ils sont contre-indiqués."
             },
             {
+              "id": "g",
               "reponse": "Les bêtabloquants améliorent le syndrome de Raynaud.",
               "explication": "Ils peuvent l'aggraver."
             },
             {
+              "id": "h",
               "reponse": "Chez le patient atteint de BPCO, on privilégie un bêtabloquant non sélectif.",
               "explication": "On privilégie un cardiosélectif."
             },
             {
+              "id": "i",
               "reponse": "Les bêtabloquants entraînent une vasodilatation périphérique bénéfique dans l'artériopathie.",
               "explication": "Ils aggravent l'artériopathie."
             },
             {
+              "id": "j",
               "reponse": "Les bêtabloquants allongent le périmètre de marche de l'artéritique.",
               "explication": "Ils peuvent aggraver la claudication."
             }
@@ -2586,54 +1861,61 @@
         {
           "id": "cardio-pharmaco-aht-053",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets centraux et métaboliques des bêtabloquants, quelles propositions sont exactes ?",
           "cours": {
-            "page": 21,
             "surligner": "masquer les signes annonciateurs d'une hypoglycémie"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Ils peuvent entraîner asthénie, syndrome dépressif et troubles du sommeil.",
               "explication": "Diapositive n°8, série 2."
             },
             {
+              "id": "b",
               "reponse": "Ils peuvent masquer les signes annonciateurs d'une hypoglycémie (palpitations, tachycardie, sueurs).",
               "explication": "Point sur lequel l'intervenant a insisté."
             },
             {
+              "id": "c",
               "reponse": "Chez le diabétique, il faut privilégier les bêtabloquants cardiosélectifs.",
               "explication": "Diapositive n°8, série 2."
             },
             {
+              "id": "d",
               "reponse": "Ils augmentent les triglycérides, sans augmenter le cholestérol.",
               "explication": "Diapositive n°8, série 2."
             },
             {
+              "id": "e",
               "reponse": "Ils peuvent entraîner une hypoglycémie, ou une hyperglycémie chez le diabétique de type 2.",
               "explication": "Diapositive n°8, série 2."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Les bêtabloquants augmentent le cholestérol.",
               "explication": "Ils augmentent les triglycérides, pas le cholestérol."
             },
             {
+              "id": "g",
               "reponse": "Les bêtabloquants rendent les signes d'hypoglycémie plus visibles.",
               "explication": "Ils les masquent."
             },
             {
+              "id": "h",
               "reponse": "Chez le diabétique, il faut privilégier les bêtabloquants non sélectifs.",
               "explication": "On privilégie les cardiosélectifs."
             },
             {
+              "id": "i",
               "reponse": "Les bêtabloquants diminuent les triglycérides.",
               "explication": "Ils les augmentent."
             },
             {
+              "id": "j",
               "reponse": "Les bêtabloquants ont un effet euphorisant.",
               "explication": "Ils peuvent entraîner un syndrome dépressif."
             }
@@ -2642,54 +1924,61 @@
         {
           "id": "cardio-pharmaco-aht-054",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "difficile",
           "question": "Synthèse : comparaison des effets indésirables des bêtabloquants et des inhibiteurs calciques. Quelles propositions sont exactes ?",
           "cours": {
-            "page": 20,
             "surligner": "ressemblent à ceux des inhibiteurs calciques"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Bêtabloquants et vérapamil/diltiazem peuvent entraîner une bradycardie sinusale.",
               "explication": "Effets généraux comparables."
             },
             {
+              "id": "b",
               "reponse": "Bêtabloquants et vérapamil/diltiazem peuvent entraîner des troubles de conduction auriculo-ventriculaire.",
               "explication": "Effets généraux comparables."
             },
             {
+              "id": "c",
               "reponse": "Bêtabloquants et vérapamil/diltiazem peuvent décompenser une insuffisance cardiaque latente.",
               "explication": "Effet inotrope négatif."
             },
             {
+              "id": "d",
               "reponse": "Le bronchospasme est un effet propre aux bêtabloquants.",
               "explication": "Il n'est pas décrit avec les inhibiteurs calciques."
             },
             {
+              "id": "e",
               "reponse": "Les œdèmes des membres inférieurs sont un effet des dihydropyridines.",
               "explication": "Diapositive n°6, série 2."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Le bronchospasme est un effet typique des dihydropyridines.",
               "explication": "C'est un effet des bêtabloquants."
             },
             {
+              "id": "g",
               "reponse": "Les dihydropyridines entraînent des troubles de conduction comme les bêtabloquants.",
               "explication": "Leurs effets sont uniquement vasculaires."
             },
             {
+              "id": "h",
               "reponse": "Les bêtabloquants entraînent une tachycardie.",
               "explication": "Ils entraînent une bradycardie."
             },
             {
+              "id": "i",
               "reponse": "Le syndrome de Raynaud est un effet typique du vérapamil.",
               "explication": "C'est un effet des bêtabloquants."
             },
             {
+              "id": "j",
               "reponse": "Les effets généraux des bêtabloquants sont opposés à ceux des inhibiteurs calciques.",
               "explication": "Ils se ressemblent."
             }
@@ -2698,54 +1987,61 @@
         {
           "id": "cardio-pharmaco-aht-055",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets indésirables des alphabloquants, quelles propositions sont exactes ?",
           "cours": {
-            "page": 21,
             "surligner": "débuter le traitement le soir au coucher"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Ils entraînent une hypotension orthostatique, car l'adaptation à l'orthostatisme dépend des récepteurs alpha.",
               "explication": "Point sur lequel l'intervenant a insisté."
             },
             {
+              "id": "b",
               "reponse": "L'hypotension orthostatique s'accompagne de tachycardie, de palpitations et de vertiges.",
               "explication": "Diapositive n°9, série 2."
             },
             {
+              "id": "c",
               "reponse": "Il faut débuter le traitement le soir au coucher.",
               "explication": "Pour limiter les conséquences de l'hypotension orthostatique."
             },
             {
+              "id": "d",
               "reponse": "Ils peuvent entraîner une incontinence urinaire.",
               "explication": "Récepteurs alpha du tractus urinaire."
             },
             {
+              "id": "e",
               "reponse": "Ils peuvent entraîner œdèmes, prise de poids, asthénie, syndrome dépressif et sécheresse buccale.",
               "explication": "Diapositive n°9, série 2."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Il faut débuter le traitement le matin au réveil.",
               "explication": "Il faut le débuter le soir au coucher."
             },
             {
+              "id": "g",
               "reponse": "Les alphabloquants entraînent une rétention urinaire.",
               "explication": "Ils favorisent plutôt l'incontinence."
             },
             {
+              "id": "h",
               "reponse": "L'hypotension orthostatique sous alphabloquant s'accompagne d'une bradycardie.",
               "explication": "Elle s'accompagne d'une tachycardie."
             },
             {
+              "id": "i",
               "reponse": "Les alphabloquants ne peuvent pas entraîner d'hypotension orthostatique.",
               "explication": "C'est leur effet indésirable principal."
             },
             {
+              "id": "j",
               "reponse": "Les alphabloquants entraînent une perte de poids.",
               "explication": "Ils peuvent entraîner une prise de poids."
             }
@@ -2754,54 +2050,61 @@
         {
           "id": "cardio-pharmaco-aht-056",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets indésirables des antihypertenseurs centraux, quelles propositions sont exactes ?",
           "cours": {
-            "page": 22,
             "surligner": "peut induire des signes extrapyramidaux"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Ils peuvent entraîner somnolence, asthénie et syndrome dépressif.",
               "explication": "Diapositive n°10, série 2."
             },
             {
+              "id": "b",
               "reponse": "Ils peuvent entraîner une sécheresse buccale.",
               "explication": "Diapositive n°10, série 2."
             },
             {
+              "id": "c",
               "reponse": "Ils peuvent entraîner une baisse de la libido et des difficultés érectiles.",
               "explication": "Diapositive n°10, série 2."
             },
             {
+              "id": "d",
               "reponse": "La méthyldopa peut induire des signes extrapyramidaux.",
               "explication": "Effets sur le système dopaminergique."
             },
             {
+              "id": "e",
               "reponse": "La méthyldopa peut induire une galactorrhée par hyperprolactinémie.",
               "explication": "Diapositive n°10, série 2."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Les antihypertenseurs centraux entraînent une insomnie.",
               "explication": "Ils entraînent une somnolence."
             },
             {
+              "id": "g",
               "reponse": "Les antihypertenseurs centraux augmentent la libido.",
               "explication": "Ils la diminuent."
             },
             {
+              "id": "h",
               "reponse": "La méthyldopa entraîne une hypoprolactinémie.",
               "explication": "Elle entraîne une hyperprolactinémie."
             },
             {
+              "id": "i",
               "reponse": "Les antihypertenseurs centraux entraînent une hypersalivation.",
               "explication": "Ils entraînent une sécheresse buccale."
             },
             {
+              "id": "j",
               "reponse": "La méthyldopa n'a aucun effet sur le système dopaminergique.",
               "explication": "Ses effets indésirables en découlent."
             }
@@ -2810,58 +2113,66 @@
         {
           "id": "cardio-pharmaco-aht-068",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le propranolol (bêtabloquant), quelles propositions sont exactes ?",
           "cours": {
-            "page": 23,
             "surligner": "comme le propranolol, indiqué dans certaines formes"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "C'est un bêtabloquant non sélectif, sans activité sympathomimétique intrinsèque.",
               "explication": "Tableau de la diapositive n°18."
             },
             {
+              "id": "b",
               "reponse": "Il diminue la libération de noradrénaline par blocage des récepteurs bêta-2 présynaptiques.",
               "explication": "Effet favorable des non sélectifs."
             },
             {
+              "id": "c",
               "reponse": "Il inhibe la production de rénine.",
               "explication": "Blocage bêta-1 juxtaglomérulaire."
             },
             {
+              "id": "d",
               "reponse": "Il est indiqué dans certaines formes de migraine.",
               "explication": "Diapositive n°13, série 2."
             },
             {
+              "id": "e",
               "reponse": "Il est contre-indiqué chez l'asthmatique.",
               "explication": "Risque de bronchoconstriction."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "C'est un bêtabloquant cardiosélectif.",
               "explication": "Il est non sélectif."
             },
             {
+              "id": "g",
               "reponse": "Il entraîne une vasodilatation artériolaire par blocage des récepteurs bêta-2 postsynaptiques.",
               "explication": "Ce blocage entraîne une vasoconstriction."
             },
             {
+              "id": "h",
               "reponse": "Il augmente le cholestérol sans modifier les triglycérides.",
               "explication": "C'est l'inverse : triglycérides augmentés, pas le cholestérol."
             },
             {
+              "id": "i",
               "reponse": "Chez le diabétique, il est préféré aux bêtabloquants cardiosélectifs.",
               "explication": "Il faut privilégier les cardiosélectifs."
             },
             {
+              "id": "j",
               "reponse": "Il améliore un syndrome de Raynaud.",
               "explication": "Les bêtabloquants peuvent l'aggraver ou l'induire."
             },
             {
+              "id": "k",
               "reponse": "Il peut être prescrit sans précaution en cas de bloc auriculo-ventriculaire préexistant.",
               "explication": "C'est une contre-indication formelle."
             }
@@ -2877,54 +2188,61 @@
         {
           "id": "cardio-pharmaco-aht-029",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la cascade rénine-angiotensine, quelles propositions sont exactes ?",
           "cours": {
-            "page": 13,
             "surligner": "synthétisée par le foie en grande quantité"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'angiotensinogène est synthétisé par le foie en grande quantité, sans régulation.",
               "explication": "Diapositive n°22."
             },
             {
+              "id": "b",
               "reponse": "La rénine transforme l'angiotensinogène en angiotensine I, peptide inactif.",
               "explication": "Diapositive n°22."
             },
             {
+              "id": "c",
               "reponse": "L'enzyme de conversion, surtout pulmonaire, transforme l'angiotensine I en angiotensine II.",
               "explication": "Diapositive n°22."
             },
             {
+              "id": "d",
               "reponse": "L'angiotensine II augmente le tonus artériolaire et la sécrétion d'aldostérone.",
               "explication": "Diapositive n°22."
             },
             {
+              "id": "e",
               "reponse": "Les effets vasoconstricteurs de l'angiotensine II passent par les récepteurs AT1.",
               "explication": "Version retenue ([Correction])."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "L'angiotensine I est le peptide actif.",
               "explication": "C'est l'angiotensine II."
             },
             {
+              "id": "g",
               "reponse": "La rénine est produite par le foie.",
               "explication": "Elle est produite par l'appareil juxtaglomérulaire."
             },
             {
+              "id": "h",
               "reponse": "L'angiotensine II est vasodilatatrice.",
               "explication": "Elle est vasoconstrictrice."
             },
             {
+              "id": "i",
               "reponse": "Les effets vasoconstricteurs de l'angiotensine II passent par les récepteurs AT2.",
               "explication": "Erreur des notes : ils passent par les AT1."
             },
             {
+              "id": "j",
               "reponse": "L'aldostérone diminue la volémie.",
               "explication": "Elle l'augmente (réabsorption de sodium et d'eau)."
             }
@@ -2933,54 +2251,61 @@
         {
           "id": "cardio-pharmaco-aht-030",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la régulation de la sécrétion de rénine, quelles propositions sont exactes ?",
           "cours": {
-            "page": 14,
             "surligner": "composition de l'urine distale"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La noradrénaline stimule la sécrétion de rénine via les récepteurs bêta-1.",
               "explication": "Diapositive n°23."
             },
             {
+              "id": "b",
               "reponse": "La macula densa analyse la composition de l'urine distale.",
               "explication": "Diapositive n°23."
             },
             {
+              "id": "c",
               "reponse": "Toute fuite sodée, hydrique ou chlorée déclenche la production de rénine.",
               "explication": "D'où l'hyperaldostéronisme sous diurétiques."
             },
             {
+              "id": "d",
               "reponse": "Une baisse de pression dans l'artériole afférente stimule la sécrétion de rénine.",
               "explication": "Diapositive n°23."
             },
             {
+              "id": "e",
               "reponse": "Une sténose de l'artère rénale peut entraîner une hypertension secondaire.",
               "explication": "Le rein interprète la baisse de pression comme systémique."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Les récepteurs alpha-1 stimulent la sécrétion de rénine.",
               "explication": "Ce sont les bêta-1."
             },
             {
+              "id": "g",
               "reponse": "Une hausse de pression dans l'artériole afférente stimule la rénine.",
               "explication": "C'est une baisse."
             },
             {
+              "id": "h",
               "reponse": "Une fuite sodée inhibe la sécrétion de rénine.",
               "explication": "Elle la stimule."
             },
             {
+              "id": "i",
               "reponse": "Une sténose de l'artère rénale diminue la sécrétion de rénine.",
               "explication": "Elle l'augmente."
             },
             {
+              "id": "j",
               "reponse": "La macula densa mesure directement la pression artérielle systémique.",
               "explication": "Elle analyse la composition de l'urine distale."
             }
@@ -2989,50 +2314,56 @@
         {
           "id": "cardio-pharmaco-aht-031",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les interactions avec le système des kinines, quelles propositions sont exactes ?",
           "cours": {
-            "page": 15,
             "surligner": "L'enzyme de conversion est doublement hypertensive"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'enzyme de conversion produit l'angiotensine II.",
               "explication": "Diapositive n°24."
             },
             {
+              "id": "b",
               "reponse": "L'enzyme de conversion dégrade la bradykinine.",
               "explication": "Elle est aussi appelée bradykininase II."
             },
             {
+              "id": "c",
               "reponse": "La bradykinine est natriurétique et vasodilatatrice.",
               "explication": "Diapositive n°24."
             },
             {
+              "id": "d",
               "reponse": "L'enzyme de conversion est doublement hypertensive : c'est une cible très intéressante.",
               "explication": "Point sur lequel l'intervenant a insisté."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "L'enzyme de conversion synthétise la bradykinine.",
               "explication": "Elle la dégrade."
             },
             {
+              "id": "f",
               "reponse": "La bradykinine est vasoconstrictrice.",
               "explication": "Elle est vasodilatatrice."
             },
             {
+              "id": "g",
               "reponse": "La bradykinine fait monter la pression artérielle.",
               "explication": "Elle la fait baisser."
             },
             {
+              "id": "h",
               "reponse": "Les inhibiteurs de l'enzyme de conversion diminuent les taux de bradykinine.",
               "explication": "Ils les augmentent (moindre dégradation)."
             },
             {
+              "id": "i",
               "reponse": "L'enzyme de conversion n'a qu'un seul substrat, l'angiotensine I.",
               "explication": "Elle dégrade aussi la bradykinine."
             }
@@ -3041,264 +2372,124 @@
         {
           "id": "cardio-pharmaco-aht-032",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les inhibiteurs de l'enzyme de conversion et les antagonistes des récepteurs AT1, quelles propositions sont exactes ?",
           "cours": {
-            "page": 16,
             "surligner": "augmentation des taux de rénine ET d'angiotensine II"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les DCI des inhibiteurs de l'enzyme de conversion se terminent par « -pril » (captopril, énalapril).",
               "explication": "Diapositive n°25."
             },
             {
+              "id": "b",
               "reponse": "Les inhibiteurs de l'enzyme de conversion entraînent une vasodilatation et une baisse de la volémie, sans effet cardiaque.",
               "explication": "Diapositive n°25."
             },
             {
+              "id": "c",
               "reponse": "Le losartan est un antagoniste des récepteurs AT1 (DCI en « -sartan »).",
               "explication": "Diapositive n°26."
             },
             {
+              "id": "d",
               "reponse": "Les antagonistes AT1 augmentent les taux de rénine et d'angiotensine II.",
               "explication": "Ils n'inhibent pas l'enzyme de conversion."
             },
             {
+              "id": "e",
               "reponse": "Certains individus produisent de l'angiotensine II par des chymases, non bloquées par les inhibiteurs de l'enzyme de conversion.",
               "explication": "Précisé à l'oral."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Les antagonistes des récepteurs de l'angiotensine II diminuent les taux d'angiotensine II.",
               "explication": "Ils les augmentent."
             },
             {
+              "id": "g",
               "reponse": "Le losartan bloque les récepteurs AT2.",
               "explication": "Il bloque les AT1."
             },
             {
+              "id": "h",
               "reponse": "Les DCI en « -sartan » désignent des inhibiteurs de l'enzyme de conversion.",
               "explication": "Ce sont des antagonistes AT1."
             },
             {
+              "id": "i",
               "reponse": "Les inhibiteurs de l'enzyme de conversion ont un effet inotrope négatif marqué.",
               "explication": "Ils n'ont pas d'effet cardiaque."
             },
             {
+              "id": "j",
               "reponse": "Les inhibiteurs de l'enzyme de conversion bloquent les chymases.",
               "explication": "Les chymases ne sont pas bloquées."
             }
           ]
         },
         {
-          "id": "cardio-pharmaco-aht-033",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2023-2024",
-                "qcm": 8
-              },
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2021-2022",
-                "qcm": 26
-              }
-            ]
-          },
-          "question": "Concernant l'énalapril (inhibiteur de l'enzyme de conversion), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 15,
-            "surligner": "Chefs de file : captopril et énalapril"
-          },
-          "bonnes": [
-            {
-              "reponse": "Il induit une diminution des taux d'angiotensine II circulants.",
-              "annale": true,
-              "explication": "Il bloque l'enzyme de conversion. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il induit une augmentation des taux de rénine circulants.",
-              "annale": true,
-              "hors_cours": true,
-              "explication": "Rétrocontrôle (passage non abordé cette année). (hors cours : notion non abordée dans ce cours, réponse issue des connaissances générales)"
-            },
-            {
-              "reponse": "Il induit une vasodilatation artériolaire.",
-              "annale": true,
-              "explication": "Diapositive n°25. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut induire une insuffisance rénale.",
-              "annale": true,
-              "explication": "Sténose bilatérale ou sur rein unique, diurétique ou régime désodé associé (diapositive n°11, série 2). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut induire une toux irritative.",
-              "annale": true,
-              "explication": "Augmentation des bradykinines bronchiques (diapositive n°11, série 2). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut entraîner une hypotension de 1re dose chez un patient en déplétion sodée.",
-              "explication": "Diapositive n°11, série 2."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Il induit une diminution des taux de rénine circulants.",
-              "annale": true,
-              "hors_cours": true,
-              "explication": "Le blocage augmente la rénine par rétrocontrôle (passage non abordé cette année). (hors cours : notion non abordée dans ce cours, réponse issue des connaissances générales)"
-            },
-            {
-              "reponse": "Il peut induire une hypokaliémie.",
-              "annale": true,
-              "explication": "Il est hyperkaliémiant, par diminution de l'aldostérone. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il bloque les récepteurs AT1 de l'angiotensine II.",
-              "explication": "Il inhibe l'enzyme de conversion."
-            },
-            {
-              "reponse": "Il augmente les taux d'angiotensine II.",
-              "explication": "Il les diminue."
-            },
-            {
-              "reponse": "Il entraîne une vasoconstriction artériolaire.",
-              "explication": "Il entraîne une vasodilatation."
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-aht-034",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2024-2025",
-                "qcm": 11
-              },
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2022-2023",
-                "qcm": 31
-              }
-            ]
-          },
-          "question": "Concernant le losartan (antagoniste des récepteurs AT1 de l'angiotensine II), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 15,
-            "surligner": "Molécule de référence : losartan"
-          },
-          "bonnes": [
-            {
-              "reponse": "Il induit une augmentation des taux de rénine circulants.",
-              "annale": true,
-              "explication": "Diapositive n°26. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il induit une vasodilatation artériolaire.",
-              "annale": true,
-              "explication": "Diapositive n°26. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut induire une toux.",
-              "annale": true,
-              "explication": "Des cas de toux sont rapportés, comme avec les inhibiteurs de l'enzyme de conversion (diapositive n°12, série 2). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut entraîner des angio-œdèmes.",
-              "explication": "Parfois croisés avec les inhibiteurs de l'enzyme de conversion (diapositive n°12, série 2)."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Il induit une diminution des taux d'angiotensine II circulants.",
-              "annale": true,
-              "explication": "Il les augmente. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il peut induire une hypokaliémie.",
-              "annale": true,
-              "explication": "Il a le même profil hyperkaliémiant que les inhibiteurs de l'enzyme de conversion. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Il bloque les récepteurs AT2.",
-              "explication": "Il bloque les AT1."
-            },
-            {
-              "reponse": "Il inhibe l'enzyme de conversion.",
-              "explication": "Il bloque les récepteurs AT1."
-            },
-            {
-              "reponse": "Il entraîne une vasoconstriction artériolaire.",
-              "explication": "Il entraîne une vasodilatation."
-            }
-          ]
-        },
-        {
           "id": "cardio-pharmaco-aht-057",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'hypotension et l'insuffisance rénale sous inhibiteur de l'enzyme de conversion, quelles propositions sont exactes ?",
           "cours": {
-            "page": 22,
             "surligner": "vasoconstriction de l'artériole efférente"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Une hypotension de 1re dose peut survenir en cas d'hypertension rénovasculaire (sténose de l'artère rénale).",
               "explication": "Point sur lequel l'intervenant a insisté."
             },
             {
+              "id": "b",
               "reponse": "Une hypotension de 1re dose peut survenir en cas de déplétion sodée.",
               "explication": "Patient déshydraté."
             },
             {
+              "id": "c",
               "reponse": "En aval d'une sténose, l'angiotensine II maintient la pression de perfusion par vasoconstriction de l'artériole efférente.",
               "explication": "Diapositive n°11, série 2."
             },
             {
+              "id": "d",
               "reponse": "Une sténose bilatérale de l'artère rénale expose à une insuffisance rénale.",
               "explication": "Diapositive n°11, série 2."
             },
             {
+              "id": "e",
               "reponse": "Un diurétique ou un régime désodé associés exposent à une insuffisance rénale.",
               "explication": "Baisse de la volémie."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "L'angiotensine II maintient la perfusion glomérulaire par vasoconstriction de l'artériole afférente.",
               "explication": "Il s'agit de l'artériole efférente."
             },
             {
+              "id": "g",
               "reponse": "L'insuffisance rénale sous inhibiteur de l'enzyme de conversion ne concerne que la sténose unilatérale avec 2 reins.",
               "explication": "Elle concerne la sténose bilatérale ou sur rein unique."
             },
             {
+              "id": "h",
               "reponse": "Un régime riche en sel favorise l'hypotension de 1re dose.",
               "explication": "C'est la déplétion sodée."
             },
             {
+              "id": "i",
               "reponse": "Un traitement diurétique associé protège de l'insuffisance rénale sous inhibiteur de l'enzyme de conversion.",
               "explication": "Il l'expose."
             },
             {
+              "id": "j",
               "reponse": "L'hypotension de 1re dose survient surtout chez le patient hyperhydraté.",
               "explication": "Elle survient en cas de déplétion sodée."
             }
@@ -3307,50 +2498,56 @@
         {
           "id": "cardio-pharmaco-aht-058",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'hyperkaliémie, la toux et les troubles du goût sous inhibiteur de l'enzyme de conversion, quelles propositions sont exactes ?",
           "cours": {
-            "page": 22,
             "surligner": "Toux irritative : les médecins passent"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Ils peuvent entraîner une hyperkaliémie, par diminution de l'aldostérone.",
               "explication": "Diapositive n°11, série 2."
             },
             {
+              "id": "b",
               "reponse": "Ils peuvent entraîner une toux irritative, souvent méconnue des médecins.",
               "explication": "Point sur lequel l'intervenant a insisté."
             },
             {
+              "id": "c",
               "reponse": "La toux est liée à l'augmentation des bradykinines bronchiques.",
               "explication": "Diapositive n°11, série 2."
             },
             {
+              "id": "d",
               "reponse": "Ils peuvent entraîner une agueusie, surtout avec le captopril.",
               "explication": "Diapositive n°11, série 2."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Ils entraînent une hypokaliémie.",
               "explication": "Ils entraînent une hyperkaliémie."
             },
             {
+              "id": "f",
               "reponse": "La toux est liée à l'augmentation de l'angiotensine II.",
               "explication": "Elle est liée à l'augmentation des bradykinines."
             },
             {
+              "id": "g",
               "reponse": "L'agueusie est surtout décrite avec le losartan.",
               "explication": "Elle est surtout décrite avec le captopril."
             },
             {
+              "id": "h",
               "reponse": "Ils diminuent les taux de bradykinines.",
               "explication": "Ils les augmentent."
             },
             {
+              "id": "i",
               "reponse": "La toux sous inhibiteur de l'enzyme de conversion est toujours rapidement reconnue.",
               "explication": "Elle est souvent méconnue."
             }
@@ -3359,50 +2556,56 @@
         {
           "id": "cardio-pharmaco-aht-059",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets indésirables des antagonistes des récepteurs de l'angiotensine II, quelles propositions sont exactes ?",
           "cours": {
-            "page": 22,
             "surligner": "Également appelés AT1 bloqueurs"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Ils ont le même profil que les inhibiteurs de l'enzyme de conversion, avec des cas rapportés de toux et de troubles du goût.",
               "explication": "Diapositive n°12, série 2."
             },
             {
+              "id": "b",
               "reponse": "Ils peuvent entraîner des angio-œdèmes, parfois croisés avec les inhibiteurs de l'enzyme de conversion.",
               "explication": "Diapositive n°12, série 2."
             },
             {
+              "id": "c",
               "reponse": "Ils peuvent entraîner des troubles gastro-intestinaux, des arthralgies et des myalgies.",
               "explication": "Diapositive n°12, série 2."
             },
             {
+              "id": "d",
               "reponse": "C'est une classe plutôt très bien tolérée.",
               "explication": "Point de vigilance."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Ils n'entraînent jamais de toux.",
               "explication": "Des cas sont rapportés."
             },
             {
+              "id": "f",
               "reponse": "Les angio-œdèmes ne sont jamais croisés avec les inhibiteurs de l'enzyme de conversion.",
               "explication": "Ils le sont parfois."
             },
             {
+              "id": "g",
               "reponse": "C'est une classe mal tolérée, aux effets indésirables fréquents.",
               "explication": "Elle est très bien tolérée."
             },
             {
+              "id": "h",
               "reponse": "Ce sont des bloqueurs des récepteurs AT2.",
               "explication": "Ce sont des AT1 bloqueurs."
             },
             {
+              "id": "i",
               "reponse": "Ils entraînent typiquement une hypokaliémie.",
               "explication": "Même profil hyperkaliémiant que les inhibiteurs de l'enzyme de conversion."
             }
@@ -3411,46 +2614,51 @@
         {
           "id": "cardio-pharmaco-aht-060",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "difficile",
           "question": "Synthèse : quels antihypertenseurs peuvent entraîner une hyperkaliémie ?",
           "cours": {
-            "page": 22,
             "surligner": "Hyperkaliémie : à cause d'une diminution"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les diurétiques anti-aldostérone.",
               "explication": "Diapositive n°4, série 2."
             },
             {
+              "id": "b",
               "reponse": "Les inhibiteurs de l'enzyme de conversion.",
               "explication": "Diminution de l'aldostérone."
             },
             {
+              "id": "c",
               "reponse": "Les antagonistes des récepteurs de l'angiotensine II.",
               "explication": "Même profil que les inhibiteurs de l'enzyme de conversion."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "Le furosémide.",
               "explication": "Il est hypokaliémiant."
             },
             {
+              "id": "e",
               "reponse": "L'hydrochlorothiazide.",
               "explication": "Il est hypokaliémiant."
             },
             {
+              "id": "f",
               "reponse": "Les dihydropyridines.",
               "explication": "Leurs effets indésirables sont vasculaires."
             },
             {
+              "id": "g",
               "reponse": "Les alphabloquants.",
               "explication": "Ils donnent surtout une hypotension orthostatique."
             },
             {
+              "id": "h",
               "reponse": "Les antihypertenseurs centraux.",
               "explication": "Ce n'est pas un de leurs effets décrits."
             }
@@ -3459,50 +2667,56 @@
         {
           "id": "cardio-pharmaco-aht-061",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "difficile",
           "question": "Synthèse, à ne pas confondre : inhibiteurs de l'enzyme de conversion et antagonistes AT1. Quelles propositions sont exactes ?",
           "cours": {
-            "page": 22,
             "surligner": "parfois croisés avec les inhibiteurs"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les 2 classes peuvent entraîner une hyperkaliémie.",
               "explication": "Même profil."
             },
             {
+              "id": "b",
               "reponse": "La toux est un effet indésirable classique des inhibiteurs de l'enzyme de conversion, plus rarement rapporté avec les antagonistes AT1.",
               "explication": "Diapositives n°11 et 12, série 2."
             },
             {
+              "id": "c",
               "reponse": "Les angio-œdèmes peuvent être croisés entre les 2 classes.",
               "explication": "Diapositive n°12, série 2."
             },
             {
+              "id": "d",
               "reponse": "Les 2 classes sont globalement bien tolérées.",
               "explication": "Point de vigilance."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Les antagonistes AT1 sont hypokaliémiants alors que les inhibiteurs de l'enzyme de conversion sont hyperkaliémiants.",
               "explication": "Les 2 sont hyperkaliémiants."
             },
             {
+              "id": "f",
               "reponse": "La toux des inhibiteurs de l'enzyme de conversion est due à une baisse des bradykinines.",
               "explication": "Elle est due à leur augmentation."
             },
             {
+              "id": "g",
               "reponse": "Les antagonistes AT1 sont mal tolérés.",
               "explication": "Ils sont très bien tolérés."
             },
             {
+              "id": "h",
               "reponse": "L'agueusie est surtout décrite avec l'énalapril.",
               "explication": "Elle est surtout décrite avec le captopril."
             },
             {
+              "id": "i",
               "reponse": "Les 2 classes entraînent un syndrome extrapyramidal.",
               "explication": "C'est un effet de la méthyldopa."
             }
@@ -3518,54 +2732,61 @@
         {
           "id": "cardio-pharmaco-aht-035",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "difficile",
           "question": "Concernant l'efficacité comparée des antihypertenseurs en monothérapie (Materson, 1993), quelles propositions sont exactes ?",
           "cours": {
-            "page": 17,
             "surligner": "des patients sont normalisés sous placebo"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Environ 25 % des patients sont normalisés sous placebo.",
               "explication": "Diapositive n°32."
             },
             {
+              "id": "b",
               "reponse": "Les taux de normalisation oscillent entre 40 et 60 % selon les classes.",
               "explication": "Diapositive n°32."
             },
             {
+              "id": "c",
               "reponse": "Une monothérapie normalise environ 1 patient sur 2.",
               "explication": "Soit 1 de plus sur 4 par rapport au placebo."
             },
             {
+              "id": "d",
               "reponse": "Ces résultats justifient les associations d'antihypertenseurs.",
               "explication": "Contre-régulations."
             },
             {
+              "id": "e",
               "reponse": "Les différences entre classes ne sont pas significatives.",
               "explication": "Seule la comparaison au placebo l'est."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Aucun patient n'est normalisé sous placebo.",
               "explication": "Environ 25 % le sont."
             },
             {
+              "id": "g",
               "reponse": "Une monothérapie normalise environ 90 % des patients.",
               "explication": "Environ 1 sur 2."
             },
             {
+              "id": "h",
               "reponse": "Le diltiazem est significativement supérieur à toutes les autres classes.",
               "explication": "Les différences ne sont pas significatives."
             },
             {
+              "id": "i",
               "reponse": "Les associations d'antihypertenseurs sont inutiles.",
               "explication": "Elles sont justifiées."
             },
             {
+              "id": "j",
               "reponse": "L'effet des antihypertenseurs n'est pas différent de celui du placebo.",
               "explication": "La différence est significative."
             }
@@ -3574,54 +2795,61 @@
         {
           "id": "cardio-pharmaco-aht-036",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Concernant les dénominations et les chefs de file, quelles propositions sont exactes ?",
           "cours": {
-            "page": 1,
             "surligner": "dénominations communes internationales le sont"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les dénominations communes internationales sont à connaître, pas les noms de spécialités.",
               "explication": "Consigne donnée en cours."
             },
             {
+              "id": "b",
               "reponse": "Les DCI en « -dipine » désignent des dihydropyridines.",
               "explication": "Diapositive n°14."
             },
             {
+              "id": "c",
               "reponse": "Les DCI en « -pril » désignent des inhibiteurs de l'enzyme de conversion.",
               "explication": "Diapositive n°25."
             },
             {
+              "id": "d",
               "reponse": "Les DCI en « -sartan » désignent des antagonistes des récepteurs de l'angiotensine II.",
               "explication": "Diapositive n°26."
             },
             {
+              "id": "e",
               "reponse": "Furosémide, hydrochlorothiazide et spironolactone sont les chefs de file des 3 classes de diurétiques.",
               "explication": "Diapositive n°9."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Les noms de spécialités sont à connaître pour l'examen.",
               "explication": "Seules les DCI le sont."
             },
             {
+              "id": "g",
               "reponse": "Les DCI en « -pril » désignent des antagonistes des récepteurs de l'angiotensine II.",
               "explication": "Ce sont des inhibiteurs de l'enzyme de conversion."
             },
             {
+              "id": "h",
               "reponse": "Les DCI en « -sartan » désignent des inhibiteurs de l'enzyme de conversion.",
               "explication": "Ce sont des antagonistes AT1."
             },
             {
+              "id": "i",
               "reponse": "Le propranolol est un inhibiteur de l'enzyme de conversion.",
               "explication": "C'est un bêtabloquant."
             },
             {
+              "id": "j",
               "reponse": "La clonidine est une dihydropyridine.",
               "explication": "C'est un antihypertenseur central."
             }
@@ -3630,54 +2858,61 @@
         {
           "id": "cardio-pharmaco-aht-037",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "difficile",
           "question": "Synthèse : par quel mécanisme hémodynamique ces médicaments baissent-ils la pression artérielle ?",
           "cours": {
-            "page": 3,
             "surligner": "Tous les antihypertenseurs agissent sur l'un"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La nifédipine baisse la pression par la seule baisse des résistances.",
               "explication": "Dihydropyridine."
             },
             {
+              "id": "b",
               "reponse": "Le vérapamil baisse la pression par la fréquence, le volume d'éjection et les résistances.",
               "explication": "Antagoniste non sélectif."
             },
             {
+              "id": "c",
               "reponse": "La prazosine baisse la pression par la baisse des résistances (blocage alpha-1).",
               "explication": "Diapositive n°20."
             },
             {
+              "id": "d",
               "reponse": "Les bêtabloquants baissent la pression notamment par la baisse de fréquence et l'inhibition de la rénine.",
               "explication": "Diapositive n°18."
             },
             {
+              "id": "e",
               "reponse": "Les inhibiteurs de l'enzyme de conversion baissent la pression par vasodilatation et baisse de la volémie.",
               "explication": "Diapositive n°25."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La nifédipine baisse la pression par une bradycardie marquée.",
               "explication": "Elle agit par la baisse des résistances."
             },
             {
+              "id": "g",
               "reponse": "La prazosine baisse la pression par un effet inotrope négatif.",
               "explication": "Elle n'a pas d'effet cardiaque."
             },
             {
+              "id": "h",
               "reponse": "Les inhibiteurs de l'enzyme de conversion baissent la pression par un effet chronotrope négatif.",
               "explication": "Ils n'ont pas d'effet cardiaque."
             },
             {
+              "id": "i",
               "reponse": "Les diurétiques augmentent les résistances périphériques.",
               "explication": "Ils entraînent une vasodilatation."
             },
             {
+              "id": "j",
               "reponse": "Les bêtabloquants augmentent la production de rénine.",
               "explication": "Ils l'inhibent."
             }
@@ -3686,50 +2921,56 @@
         {
           "id": "cardio-pharmaco-aht-038",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "difficile",
           "question": "Synthèse : concernant les systèmes de régulation de la pression artérielle, quelles propositions sont exactes ?",
           "cours": {
-            "page": 11,
             "surligner": "Quand la pression monte, le baroréflexe"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le système sympathique régule la pression immédiatement, par exemple au passage en position debout.",
               "explication": "Précisé à l'oral."
             },
             {
+              "id": "b",
               "reponse": "Le système rénine-angiotensine-aldostérone met plus de temps à agir, par exemple lors d'une hémorragie.",
               "explication": "Précisé à l'oral."
             },
             {
+              "id": "c",
               "reponse": "La tachycardie sous dihydropyridine traduit la mise en jeu du baroréflexe.",
               "explication": "Stimulation sympathique réflexe."
             },
             {
+              "id": "d",
               "reponse": "Le sympathique stimule le système rénine-angiotensine par les récepteurs bêta-1.",
               "explication": "Diapositive n°16."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Le système rénine-angiotensine régule la pression de façon immédiate.",
               "explication": "Il met plus de temps."
             },
             {
+              "id": "f",
               "reponse": "La tachycardie sous dihydropyridine est due à un effet chronotrope positif direct.",
               "explication": "C'est un effet réflexe."
             },
             {
+              "id": "g",
               "reponse": "Le baroréflexe n'intervient pas lors d'une baisse brutale de pression.",
               "explication": "Il stimule alors le sympathique."
             },
             {
+              "id": "h",
               "reponse": "Le sympathique inhibe la sécrétion de rénine.",
               "explication": "Il la stimule."
             },
             {
+              "id": "i",
               "reponse": "Le système sympathique est un système hypotenseur.",
               "explication": "Il est hypertenseur."
             }
@@ -3738,54 +2979,61 @@
         {
           "id": "cardio-pharmaco-aht-039",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "difficile",
           "question": "Synthèse : concernant les contre-régulations, quelles propositions sont exactes ?",
           "cours": {
-            "page": 14,
             "surligner": "composition de l'urine distale"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Sous diurétique, la fuite sodée déclenche un hyperaldostéronisme réactionnel qui limite l'effet du médicament.",
               "explication": "Description du cours."
             },
             {
+              "id": "b",
               "reponse": "L'hyperaldostéronisme réactionnel explique l'hypokaliémie sous diurétique de l'anse ou thiazidique.",
               "explication": "Description du cours."
             },
             {
+              "id": "c",
               "reponse": "L'association thiazidique + anti-aldostérone bloque cette contre-régulation.",
               "explication": "Association « intelligente »."
             },
             {
+              "id": "d",
               "reponse": "Les antagonistes AT1 augmentent la rénine et l'angiotensine II.",
               "explication": "Diapositive n°26."
             },
             {
+              "id": "e",
               "reponse": "Les contre-régulations justifient les associations d'antihypertenseurs.",
               "explication": "Diapositive n°32."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "L'hyperaldostéronisme réactionnel majore l'effet des diurétiques.",
               "explication": "Il le limite."
             },
             {
+              "id": "g",
               "reponse": "L'hyperaldostéronisme réactionnel explique une hyperkaliémie sous diurétique de l'anse.",
               "explication": "Il explique une hypokaliémie."
             },
             {
+              "id": "h",
               "reponse": "Les antagonistes AT1 diminuent la rénine.",
               "explication": "Ils l'augmentent."
             },
             {
+              "id": "i",
               "reponse": "Les contre-régulations rendent les associations inutiles.",
               "explication": "Elles les justifient."
             },
             {
+              "id": "j",
               "reponse": "L'association thiazidique + anti-aldostérone renforce l'hyperaldostéronisme.",
               "explication": "Elle le bloque."
             }
@@ -3801,50 +3049,56 @@
         {
           "id": "cardio-pharmaco-aht-062",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les comorbidités qui orientent favorablement le choix de l'antihypertenseur, quelles propositions sont exactes ?",
           "cours": {
-            "page": 23,
             "surligner": "Hypertension artérielle et migraine"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "En cas d'hypertension et d'angor, les bêtabloquants et les inhibiteurs calciques sont intéressants.",
               "explication": "Diapositive n°13, série 2."
             },
             {
+              "id": "b",
               "reponse": "En cas d'hypertension et de tachycardie, les bêtabloquants sont utilisés en 1re intention.",
               "explication": "Diapositive n°13, série 2."
             },
             {
+              "id": "c",
               "reponse": "En cas d'hypertension et de tachycardie, le vérapamil, bradycardisant, est une option.",
               "explication": "Diapositive n°13, série 2."
             },
             {
+              "id": "d",
               "reponse": "En cas d'hypertension et de migraine, certains bêtabloquants comme le propranolol sont indiqués.",
               "explication": "Diapositive n°13, série 2."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "En cas d'hypertension et de tachycardie, les dihydropyridines sont le meilleur choix car bradycardisantes.",
               "explication": "Elles ne sont pas bradycardisantes ; c'est le vérapamil."
             },
             {
+              "id": "f",
               "reponse": "En cas d'hypertension et de migraine, les inhibiteurs de l'enzyme de conversion sont la classe de référence.",
               "explication": "Ce sont certains bêtabloquants (propranolol)."
             },
             {
+              "id": "g",
               "reponse": "Les bêtabloquants sont inefficaces dans l'angor.",
               "explication": "Ce sont d'excellents antiangineux."
             },
             {
+              "id": "h",
               "reponse": "En cas d'hypertension et d'angor, les inhibiteurs calciques sont contre-indiqués.",
               "explication": "Ils sont intéressants."
             },
             {
+              "id": "i",
               "reponse": "Le propranolol est contre-indiqué dans la migraine.",
               "explication": "Il est indiqué dans certaines formes."
             }
@@ -3853,50 +3107,56 @@
         {
           "id": "cardio-pharmaco-aht-063",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les comorbidités qui contre-indiquent ou limitent certains antihypertenseurs, quelles propositions sont exactes ?",
           "cours": {
-            "page": 23,
             "surligner": "bêtabloquants contre-indiqués, même cardiosélectifs"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "En cas d'asthme, les bêtabloquants sont contre-indiqués, même cardiosélectifs.",
               "explication": "Risque de bronchoconstriction."
             },
             {
+              "id": "b",
               "reponse": "En cas de dépression, il faut éviter les alphabloquants, les bêtabloquants et les antihypertenseurs centraux.",
               "explication": "Diapositive n°14, série 2."
             },
             {
+              "id": "c",
               "reponse": "En cas de diabète, il faut être prudent avec les bêtabloquants.",
               "explication": "Diapositive n°14, série 2."
             },
             {
+              "id": "d",
               "reponse": "En cas de bloc auriculo-ventriculaire, les bêtabloquants et les inhibiteurs calciques cardiospécifiques sont contre-indiqués.",
               "explication": "Diapositive n°14, série 2."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "En cas d'asthme, les bêtabloquants cardiosélectifs sont autorisés.",
               "explication": "Ils sont contre-indiqués."
             },
             {
+              "id": "f",
               "reponse": "En cas de dépression, les inhibiteurs de l'enzyme de conversion sont contre-indiqués.",
               "explication": "Ce sont les alphabloquants, bêtabloquants et centraux."
             },
             {
+              "id": "g",
               "reponse": "En cas de bloc auriculo-ventriculaire, les dihydropyridines sont contre-indiquées.",
               "explication": "Ce sont les inhibiteurs calciques cardiospécifiques."
             },
             {
+              "id": "h",
               "reponse": "L'insuffisance cardiaque chronique contre-indique tous les bêtabloquants.",
               "explication": "Erreur des notes : 4 bêtabloquants y sont indiqués."
             },
             {
+              "id": "i",
               "reponse": "En cas de bloc auriculo-ventriculaire, les inhibiteurs de l'enzyme de conversion sont contre-indiqués.",
               "explication": "Ce sont les bêtabloquants et le vérapamil/diltiazem."
             }
@@ -3905,46 +3165,51 @@
         {
           "id": "cardio-pharmaco-aht-064",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "difficile",
           "question": "Synthèse : quels antihypertenseurs peuvent entraîner une hypotension orthostatique ou une hypotension de 1re dose ?",
           "cours": {
-            "page": 21,
             "surligner": "Précaution : débuter le traitement le soir"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les alphabloquants (hypotension orthostatique).",
               "explication": "Diapositive n°9, série 2."
             },
             {
+              "id": "b",
               "reponse": "Les dihydropyridines (hypotension orthostatique par vasodilatation).",
               "explication": "Diapositive n°6, série 2."
             },
             {
+              "id": "c",
               "reponse": "Les inhibiteurs de l'enzyme de conversion (hypotension de 1re dose en cas de déplétion sodée ou de sténose de l'artère rénale).",
               "explication": "Diapositive n°11, série 2."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "Les alphabloquants doivent être débutés le matin pour éviter l'hypotension.",
               "explication": "Ils sont débutés le soir."
             },
             {
+              "id": "e",
               "reponse": "L'hypotension de 1re dose des inhibiteurs de l'enzyme de conversion survient chez le patient en surcharge sodée.",
               "explication": "Elle survient en cas de déplétion sodée."
             },
             {
+              "id": "f",
               "reponse": "L'hypotension orthostatique sous alphabloquant s'accompagne d'une bradycardie.",
               "explication": "Elle s'accompagne d'une tachycardie."
             },
             {
+              "id": "g",
               "reponse": "Les dihydropyridines ne peuvent pas entraîner d'hypotension orthostatique.",
               "explication": "Elles le peuvent."
             },
             {
+              "id": "h",
               "reponse": "L'hypotension orthostatique des alphabloquants est due au blocage des récepteurs bêta-2.",
               "explication": "Elle est due au blocage des récepteurs alpha."
             }
@@ -3953,46 +3218,51 @@
         {
           "id": "cardio-pharmaco-aht-065",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "difficile",
           "question": "Synthèse : quels antihypertenseurs peuvent entraîner un syndrome dépressif ?",
           "cours": {
-            "page": 23,
             "surligner": "éviter les médicaments qui induisent un syndrome"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les bêtabloquants.",
               "explication": "Diapositive n°8, série 2."
             },
             {
+              "id": "b",
               "reponse": "Les alphabloquants.",
               "explication": "Diapositive n°9, série 2."
             },
             {
+              "id": "c",
               "reponse": "Les antihypertenseurs centraux.",
               "explication": "Diapositive n°10, série 2."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "Les diurétiques thiazidiques.",
               "explication": "Ce n'est pas un de leurs effets décrits."
             },
             {
+              "id": "e",
               "reponse": "Les antagonistes des récepteurs de l'angiotensine II.",
               "explication": "Ce n'est pas un de leurs effets décrits."
             },
             {
+              "id": "f",
               "reponse": "Les inhibiteurs de l'enzyme de conversion.",
               "explication": "Ce n'est pas un de leurs effets décrits."
             },
             {
+              "id": "g",
               "reponse": "Les dihydropyridines.",
               "explication": "Ce n'est pas un de leurs effets décrits."
             },
             {
+              "id": "h",
               "reponse": "Le furosémide.",
               "explication": "Ce n'est pas un de ses effets décrits."
             }
@@ -4001,54 +3271,61 @@
         {
           "id": "cardio-pharmaco-aht-066",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "difficile",
           "question": "Synthèse : concernant les effets métaboliques des antihypertenseurs, quelles propositions sont exactes ?",
           "cours": {
-            "page": 21,
             "surligner": "Tolérance lipidique : pas d'augmentation"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les diurétiques de l'anse peuvent entraîner une hyperglycémie via l'hypokaliémie.",
               "explication": "Diapositive n°3, série 2."
             },
             {
+              "id": "b",
               "reponse": "Les thiazidiques augmentent les triglycérides et le cholestérol.",
               "explication": "Diapositive n°3, série 2."
             },
             {
+              "id": "c",
               "reponse": "Les bêtabloquants augmentent les triglycérides, sans augmenter le cholestérol.",
               "explication": "Diapositive n°8, série 2."
             },
             {
+              "id": "d",
               "reponse": "Les bêtabloquants masquent les signes annonciateurs d'une hypoglycémie.",
               "explication": "Diapositive n°8, série 2."
             },
             {
+              "id": "e",
               "reponse": "Les diurétiques de l'anse peuvent entraîner une hyperuricémie.",
               "explication": "Diapositive n°3, série 2."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Les bêtabloquants augmentent le cholestérol.",
               "explication": "Ils augmentent les triglycérides."
             },
             {
+              "id": "g",
               "reponse": "Les thiazidiques diminuent les triglycérides.",
               "explication": "Ils les augmentent."
             },
             {
+              "id": "h",
               "reponse": "Les anti-aldostérone entraînent une hyperuricémie.",
               "explication": "C'est un effet de l'anse et des thiazidiques."
             },
             {
+              "id": "i",
               "reponse": "Les diurétiques de l'anse entraînent une hypoglycémie.",
               "explication": "Ils entraînent une hyperglycémie."
             },
             {
+              "id": "j",
               "reponse": "Les bêtabloquants révèlent les hypoglycémies en accentuant la tachycardie.",
               "explication": "Ils les masquent."
             }

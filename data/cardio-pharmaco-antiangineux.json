@@ -16,138 +16,63 @@
       },
       "questions": [
         {
-          "id": "cardio-pharmaco-antiangineux-001",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2020-2021",
-                "qcm": 21
-              },
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2019-2020",
-                "qcm": 27
-              },
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2016-2017",
-                "qcm": 5
-              }
-            ]
-          },
-          "question": "Concernant les classes médicamenteuses utilisées comme anti-angineux dans l'insuffisance coronarienne, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 2,
-            "surligner": "inhibiteurs calciques, dérivés nitrés et activateurs des"
-          },
-          "bonnes": [
-            {
-              "reponse": "Les dérivés nitrés peuvent être administrés pour traiter une insuffisance coronarienne.",
-              "annale": true,
-              "explication": "Les dérivés nitrés sont l'une des grandes classes d'anti-angineux (anti-ischémiques). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les bêta-bloquants peuvent être administrés pour traiter une insuffisance coronarienne.",
-              "annale": true,
-              "explication": "Ce sont les anti-angineux de première intention de l'angor stable. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les inhibiteurs calciques peuvent être administrés pour traiter une insuffisance coronarienne.",
-              "annale": true,
-              "explication": "Ils font partie des trois grandes classes d'anti-angineux, en alternative ou en complément des bêta-bloquants. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les activateurs des canaux potassiques, comme le nicorandil, font partie des anti-angineux.",
-              "explication": "Le nicorandil est l'« activateur des canaux potassiques » de la carte des anti-angineux."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Les inhibiteurs de l'enzyme de conversion font partie des classes d'anti-angineux.",
-              "annale": true,
-              "explication": "Les médicaments du système rénine-angiotensine sont classés parmi les anti-hypertenseurs et les médicaments de l'insuffisance cardiaque, pas parmi les anti-angineux ; ils peuvent être prescrits chez un coronarien pour d'autres raisons (pronostic, hypertension), mais ce ne sont pas des anti-ischémiques. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les diurétiques de l'anse font partie des classes d'anti-angineux.",
-              "annale": true,
-              "explication": "Ce sont des anti-hypertenseurs et des médicaments de l'insuffisance cardiaque, pas des anti-angineux. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les inhibiteurs de la rénine font partie des classes d'anti-angineux.",
-              "annale": true,
-              "explication": "Ils agissent sur le système rénine-angiotensine (anti-hypertenseurs), pas sur l'ischémie myocardique. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les alpha-bloquants font partie des classes d'anti-angineux.",
-              "explication": "Sur la carte du cours, les alpha-bloquants sont uniquement des anti-hypertenseurs."
-            },
-            {
-              "reponse": "Les toni-cardiaques font partie des classes d'anti-angineux.",
-              "explication": "Les toni-cardiaques sont des médicaments de l'insuffisance cardiaque."
-            },
-            {
-              "reponse": "Les épargneurs potassiques font partie des classes d'anti-angineux.",
-              "explication": "Ce sont des médicaments de l'insuffisance cardiaque."
-            }
-          ]
-        },
-        {
           "id": "cardio-pharmaco-antiangineux-002",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la place des anti-angineux parmi les médicaments cardio-vasculaires, quelles propositions sont exactes ?",
           "cours": {
-            "page": 2,
             "surligner": "une même classe peut appartenir à plusieurs familles"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les bêta-bloquants sont à la fois anti-hypertenseurs, médicaments de l'insuffisance cardiaque et anti-angineux.",
               "explication": "C'est la classe qui appartient aux trois familles de la carte."
             },
             {
+              "id": "b",
               "reponse": "Les inhibiteurs calciques sont à la fois anti-hypertenseurs et anti-angineux.",
               "explication": "Carte des médicaments cardio-vasculaires (diapositive n°2)."
             },
             {
+              "id": "c",
               "reponse": "Les dérivés nitrés sont à la fois des médicaments de l'insuffisance cardiaque et des anti-angineux.",
               "explication": "Carte des médicaments cardio-vasculaires (diapositive n°2)."
             },
             {
+              "id": "d",
               "reponse": "Comprendre le mécanisme d'action d'une classe permet de retrouver ses indications, ses effets indésirables et ses contre-indications.",
               "explication": "C'est le fil conducteur du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Chaque classe médicamenteuse cardio-vasculaire appartient à une seule famille thérapeutique.",
               "explication": "Une même classe peut appartenir à plusieurs familles (ex : bêta-bloquants)."
             },
             {
+              "id": "f",
               "reponse": "Les inhibiteurs calciques sont classés parmi les médicaments de l'insuffisance cardiaque sur la carte du cours.",
               "explication": "Ils sont anti-hypertenseurs et anti-angineux, pas médicaments de l'insuffisance cardiaque."
             },
             {
+              "id": "g",
               "reponse": "Les dérivés nitrés sont classés parmi les anti-hypertenseurs sur la carte du cours.",
               "explication": "Les nitrés sont des médicaments de l'insuffisance cardiaque et des anti-angineux."
             },
             {
+              "id": "h",
               "reponse": "Les alpha-bloquants sont des médicaments de l'insuffisance cardiaque.",
               "explication": "Les alpha-bloquants figurent uniquement parmi les anti-hypertenseurs."
             },
             {
+              "id": "i",
               "reponse": "Les anti-hypertenseurs d'action centrale sont aussi des anti-angineux.",
               "explication": "Ils ne figurent que parmi les anti-hypertenseurs."
             },
             {
+              "id": "j",
               "reponse": "Les épargneurs potassiques sont classés parmi les anti-hypertenseurs sur la carte du cours.",
               "explication": "Sur la carte, les épargneurs potassiques figurent seulement parmi les médicaments de l'insuffisance cardiaque."
             }
@@ -156,58 +81,66 @@
         {
           "id": "cardio-pharmaco-antiangineux-003",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Concernant la classe pharmacologique de ces molécules, quelles propositions sont exactes ?",
           "cours": {
-            "page": 10,
             "surligner": "les non dihydropyridines : diltiazem, vérapamil, bépridil"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le bisoprolol est un bêta-bloquant.",
               "explication": "La DCI des bêta-bloquants se termine par -olol."
             },
             {
+              "id": "b",
               "reponse": "L'amlodipine est une dihydropyridine.",
               "explication": "Le suffixe -dipine signe les dihydropyridines."
             },
             {
+              "id": "c",
               "reponse": "Le diltiazem est un inhibiteur calcique non dihydropyridine.",
               "explication": "Non dihydropyridines : diltiazem, vérapamil, bépridil."
             },
             {
+              "id": "d",
               "reponse": "Le nicorandil est un apparenté aux dérivés nitrés qui active l'ouverture des canaux potassiques.",
               "explication": "Double mécanisme : type dérivé nitré et activation des canaux potassiques."
             },
             {
+              "id": "e",
               "reponse": "La molsidomine est un donneur de monoxyde d'azote.",
               "explication": "Molsidomine = Corvasal®, donneur de NO."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La félodipine est un bêta-bloquant.",
               "explication": "C'est une dihydropyridine (suffixe -dipine)."
             },
             {
+              "id": "g",
               "reponse": "Le nébivolol est un inhibiteur calcique.",
               "explication": "C'est un bêta-1-bloquant cardiosélectif (suffixe -olol)."
             },
             {
+              "id": "h",
               "reponse": "La nifédipine est un bêta-bloquant cardiosélectif.",
               "explication": "C'est une dihydropyridine (inhibiteur calcique)."
             },
             {
+              "id": "i",
               "reponse": "Le mononitrate d'isosorbide est un activateur des canaux potassiques.",
               "explication": "C'est un dérivé nitré ; l'activateur des canaux potassiques est le nicorandil."
             },
             {
+              "id": "j",
               "reponse": "Le sildénafil est un dérivé nitré.",
               "explication": "C'est un inhibiteur de la phosphodiestérase de type 5, contre-indiqué avec les dérivés nitrés."
             },
             {
+              "id": "k",
               "reponse": "Le bépridil est une dihydropyridine.",
               "explication": "Le bépridil fait partie des non dihydropyridines."
             }
@@ -216,50 +149,56 @@
         {
           "id": "cardio-pharmaco-antiangineux-004",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les mécanismes des trois grandes classes d'anti-angineux, quelles propositions sont exactes ?",
           "cours": {
-            "page": 6,
             "surligner": "grâce à un effet inotrope négatif"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les bêta-bloquants diminuent les besoins en oxygène du myocarde par leurs effets inotrope et chronotrope négatifs.",
               "explication": "Blocage des récepteurs bêta-1 cardiaques : baisse de la fréquence et de la contractilité."
             },
             {
+              "id": "b",
               "reponse": "Les dérivés nitrés diminuent la précharge par vasodilatation veineuse.",
               "explication": "Effet des dérivés nitrés (donneurs de NO), surtout à faibles doses."
             },
             {
+              "id": "c",
               "reponse": "Les inhibiteurs calciques augmentent les apports en oxygène par vasodilatation coronaire.",
               "explication": "Augmentation des apports en oxygène, en particulier avec les inhibiteurs calciques."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "Les bêta-bloquants agissent principalement par vasodilatation veineuse.",
               "explication": "Ils agissent par effets chronotrope, inotrope et dromotrope négatifs ; la vasodilatation veineuse est le fait des dérivés nitrés."
             },
             {
+              "id": "e",
               "reponse": "Les dérivés nitrés ont un effet inotrope négatif direct.",
               "explication": "L'effet inotrope négatif concerne les bêta-bloquants et certains inhibiteurs calciques."
             },
             {
+              "id": "f",
               "reponse": "Les inhibiteurs calciques sont des vasodilatateurs veineux bien plus qu'artériels.",
               "explication": "C'est l'inverse : artériel >>> veineux."
             },
             {
+              "id": "g",
               "reponse": "Les dérivés nitrés agissent en bloquant les canaux calciques de type L.",
               "explication": "C'est le mécanisme des inhibiteurs calciques ; les nitrés libèrent du NO."
             },
             {
+              "id": "h",
               "reponse": "Les bêta-bloquants augmentent la fréquence cardiaque pour améliorer le débit coronarien.",
               "explication": "Ils diminuent la fréquence cardiaque ; l'allongement de la diastole augmente le débit coronarien."
             },
             {
+              "id": "i",
               "reponse": "Les dihydropyridines sont les inhibiteurs calciques les plus bradycardisants.",
               "explication": "Les dihydropyridines sont non bradycardisantes ; le vérapamil et le diltiazem sont bradycardisants."
             }
@@ -268,50 +207,56 @@
         {
           "id": "cardio-pharmaco-antiangineux-005",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Concernant les chiffres clés du cours sur les anti-angineux, quelles propositions sont exactes ?",
           "cours": {
-            "page": 3,
             "surligner": "elle touche 3 millions de personnes"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La maladie coronarienne touche environ 3 millions de personnes en France.",
               "explication": "Donnée épidémiologique du cours."
             },
             {
+              "id": "b",
               "reponse": "La biodisponibilité orale des dérivés nitrés est de l'ordre de 10 à 20 %.",
               "explication": "Effet de premier passage hépatique très important."
             },
             {
+              "id": "c",
               "reponse": "Pour prévenir la tolérance, les dérivés nitrés sont interrompus 8 à 12 heures par jour.",
               "explication": "Fenêtre thérapeutique quotidienne (patch retiré la nuit)."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "La maladie coronarienne touche environ 300 000 personnes en France.",
               "explication": "Elle touche environ 3 millions de personnes."
             },
             {
+              "id": "e",
               "reponse": "La biodisponibilité orale des dérivés nitrés est d'environ 50 %.",
               "explication": "Elle est mauvaise : 10 à 20 %."
             },
             {
+              "id": "f",
               "reponse": "Pour prévenir la tolérance, une interruption quotidienne de 1 à 2 heures des dérivés nitrés suffit.",
               "explication": "L'interruption est de 8 à 12 heures par jour."
             },
             {
+              "id": "g",
               "reponse": "Sous bêta-bloquant, l'objectif de fréquence cardiaque au repos est d'environ 80 battements par minute.",
               "explication": "L'objectif est d'environ 50 à 60 battements par minute."
             },
             {
+              "id": "h",
               "reponse": "La demi-vie des dérivés nitrés se compte en jours.",
               "explication": "Elle est très courte (quelques minutes)."
             },
             {
+              "id": "i",
               "reponse": "Le mononitrate d'isosorbide porte trois groupements nitrate.",
               "explication": "Il en porte un seul ; la trinitrine en porte trois."
             }
@@ -327,50 +272,56 @@
         {
           "id": "cardio-pharmaco-antiangineux-006",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Concernant la définition de la maladie coronarienne, quelles propositions sont exactes ?",
           "cours": {
-            "page": 2,
             "surligner": "atteinte athéromateuse sténosante des artères"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La maladie coronarienne est une atteinte athéromateuse sténosante des artères coronaires épicardiques.",
               "explication": "Définition du cours."
             },
             {
+              "id": "b",
               "reponse": "La maladie coronarienne est la première cause de maladie cardiaque en France.",
               "explication": "Donnée de la prise de notes."
             },
             {
+              "id": "c",
               "reponse": "Une occlusion coronaire peut conduire à un infarctus, avec nécrose du tissu myocardique.",
               "explication": "Souffrance puis nécrose du myocarde."
             },
             {
+              "id": "d",
               "reponse": "Lorsque la sténose devient importante, le débit sanguin coronaire ne couvre plus les besoins du myocarde.",
               "explication": "Mécanisme de l'ischémie liée à la sténose."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "La maladie coronarienne est une atteinte inflammatoire non sténosante des coronaires.",
               "explication": "C'est une atteinte athéromateuse sténosante."
             },
             {
+              "id": "f",
               "reponse": "La maladie coronarienne atteint principalement les veines coronaires.",
               "explication": "Elle atteint les artères coronaires épicardiques."
             },
             {
+              "id": "g",
               "reponse": "Une sténose coronaire n'a de conséquence que lorsqu'elle est totalement occlusive.",
               "explication": "Une sténose importante suffit à rendre le débit insuffisant."
             },
             {
+              "id": "h",
               "reponse": "La maladie coronarienne est rare dans les pays industrialisés.",
               "explication": "C'est une « épidémie » du monde industrialisé."
             },
             {
+              "id": "i",
               "reponse": "L'infarctus du myocarde correspond à une ischémie transitoire sans nécrose.",
               "explication": "L'infarctus comporte une nécrose ; l'ischémie transitoire sans nécrose correspond à l'angor."
             }
@@ -379,50 +330,56 @@
         {
           "id": "cardio-pharmaco-antiangineux-007",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les facteurs de risque de la maladie coronarienne et leur prise en charge, quelles propositions sont exactes ?",
           "cours": {
-            "page": 3,
             "surligner": "sédentarité, les dyslipidémies, le diabète"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La sédentarité est un facteur de risque de la maladie coronarienne.",
               "explication": "Facteurs cités : sédentarité, dyslipidémies, diabète, obésité, tabagisme."
             },
             {
+              "id": "b",
               "reponse": "Le tabagisme et le diabète sont des facteurs de risque de la maladie coronarienne.",
               "explication": "Facteurs de risque cités dans le cours."
             },
             {
+              "id": "c",
               "reponse": "Les facteurs de risque doivent être corrigés ou traités systématiquement pour ralentir la progression de l'athérosclérose.",
               "explication": "Règle du cours."
             },
             {
+              "id": "d",
               "reponse": "Les mesures hygiéno-diététiques comprennent une alimentation riche en fibres, une activité physique régulière et l'arrêt du tabac et de l'alcool.",
               "explication": "Mesures hygiéno-diététiques citées."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "L'activité physique régulière est déconseillée au patient coronarien.",
               "explication": "L'activité physique régulière fait partie des mesures hygiéno-diététiques."
             },
             {
+              "id": "f",
               "reponse": "L'obésité ne fait pas partie des facteurs de risque cités de la maladie coronarienne.",
               "explication": "L'obésité est citée."
             },
             {
+              "id": "g",
               "reponse": "Une alimentation pauvre en fibres est recommandée.",
               "explication": "L'alimentation recommandée est équilibrée et riche en fibres."
             },
             {
+              "id": "h",
               "reponse": "Les facteurs de risque ne doivent être traités qu'après la première crise d'angor.",
               "explication": "Ils doivent être corrigés systématiquement."
             },
             {
+              "id": "i",
               "reponse": "Une maladie coronarienne nécessite obligatoirement la présence d'au moins un facteur de risque identifié.",
               "explication": "Elle peut apparaître chez un patient sans facteur de risque identifié."
             }
@@ -431,58 +388,66 @@
         {
           "id": "cardio-pharmaco-antiangineux-008",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les manifestations cliniques de la maladie coronarienne, quelles propositions sont exactes ?",
           "cours": {
-            "page": 3,
             "surligner": "c'est l'ischémie silencieuse, malgré la présence de plaques"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La maladie coronarienne peut être asymptomatique : on parle d'ischémie silencieuse.",
               "explication": "Absence de symptôme malgré la présence de plaques d'athérome."
             },
             {
+              "id": "b",
               "reponse": "L'angor est une douleur thoracique constrictive, souvent déclenchée par l'effort physique ou le stress.",
               "explication": "Il traduit une ischémie transitoire."
             },
             {
+              "id": "c",
               "reponse": "Le syndrome coronarien aigu, une arythmie ou une insuffisance cardiaque peuvent révéler la maladie coronarienne.",
               "explication": "Manifestations listées (diapositive n°4)."
             },
             {
+              "id": "d",
               "reponse": "Le syndrome coronarien aigu avec sus-décalage du segment ST correspond à une thrombose coronaire pouvant entraîner une nécrose du myocarde.",
               "explication": "Distinction de la prise de notes."
             },
             {
+              "id": "e",
               "reponse": "L'angor provoque des douleurs transitoires, sans nécrose myocardique constituée.",
               "explication": "C'est le stade étudié dans ce cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "L'ischémie silencieuse implique l'absence de plaques d'athérome.",
               "explication": "Elle survient malgré la présence de plaques d'athérome."
             },
             {
+              "id": "g",
               "reponse": "L'angor s'accompagne d'une nécrose myocardique constituée.",
               "explication": "L'angor est sans nécrose constituée."
             },
             {
+              "id": "h",
               "reponse": "Le syndrome coronarien aigu avec sus-décalage du segment ST correspond à une simple souffrance myocardique sans risque de nécrose.",
               "explication": "Il correspond à une thrombose coronaire pouvant entraîner une nécrose."
             },
             {
+              "id": "i",
               "reponse": "L'angor est typiquement déclenché au repos et jamais par l'effort.",
               "explication": "Il est souvent déclenché par l'effort physique ou le stress."
             },
             {
+              "id": "j",
               "reponse": "L'insuffisance cardiaque ne fait pas partie des manifestations de la maladie coronarienne.",
               "explication": "Elle fait partie des manifestations listées."
             },
             {
+              "id": "k",
               "reponse": "L'essoufflement ne fait jamais partie des manifestations de la maladie coronarienne.",
               "explication": "L'essoufflement (dyspnée) est cité parmi les manifestations."
             }
@@ -491,58 +456,66 @@
         {
           "id": "cardio-pharmaco-antiangineux-009",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la douleur d'origine coronarienne, quelles propositions sont exactes ?",
           "cours": {
-            "page": 4,
             "surligner": "constriction en étau ; le mot angor vient du latin"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La douleur coronarienne est de siège rétro-sternal.",
               "explication": "Siège : rétro-sternal."
             },
             {
+              "id": "b",
               "reponse": "La douleur coronarienne est une constriction en étau.",
               "explication": "Type : constriction en étau."
             },
             {
+              "id": "c",
               "reponse": "La douleur coronarienne peut irradier vers l'épaule, le dos, le bras, le cou et la mâchoire.",
               "explication": "Irradiations citées."
             },
             {
+              "id": "d",
               "reponse": "La douleur coronarienne cède à l'arrêt de l'effort et à la prise de dérivés nitrés.",
               "explication": "Circonstances d'arrêt."
             },
             {
+              "id": "e",
               "reponse": "Le mot angor vient du latin angere, qui signifie « serrer ».",
               "explication": "Étymologie donnée en cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La douleur coronarienne est typiquement de siège latéro-thoracique.",
               "explication": "Elle est rétro-sternale."
             },
             {
+              "id": "g",
               "reponse": "La douleur coronarienne est typiquement en coup de poignard.",
               "explication": "C'est une constriction en étau."
             },
             {
+              "id": "h",
               "reponse": "La douleur coronarienne irradie exclusivement vers le bras droit.",
               "explication": "Elle irradie vers l'épaule, le dos, le bras, le cou et la mâchoire."
             },
             {
+              "id": "i",
               "reponse": "La douleur coronarienne est aggravée par la prise de dérivés nitrés.",
               "explication": "Elle cède à la prise de dérivés nitrés."
             },
             {
+              "id": "j",
               "reponse": "La douleur angineuse typique n'est pas modifiée par l'arrêt de l'effort.",
               "explication": "Elle cède à l'arrêt de l'effort."
             },
             {
+              "id": "k",
               "reponse": "Le mot angor vient du latin et signifie « brûler ».",
               "explication": "Angere signifie « serrer »."
             }
@@ -551,62 +524,71 @@
         {
           "id": "cardio-pharmaco-antiangineux-010",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la physiopathologie et les étiologies de l'angor, quelles propositions sont exactes ?",
           "cours": {
-            "page": 4,
             "surligner": "à l'origine d'un épisode ischémique transitoire"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'angor correspond à un déséquilibre entre les apports et les besoins en oxygène du myocarde.",
               "explication": "Définition physiopathologique."
             },
             {
+              "id": "b",
               "reponse": "L'épisode ischémique de l'angor est transitoire et réversible.",
               "explication": "Physiopathologie de l'angor."
             },
             {
+              "id": "c",
               "reponse": "Les plaques d'athérome sont de loin la cause principale d'angor.",
               "explication": "Étiologie principale."
             },
             {
+              "id": "d",
               "reponse": "Le spasme coronaire est responsable de l'angor spastique, appelé angor de Prinzmetal.",
               "explication": "Étiologie citée."
             },
             {
+              "id": "e",
               "reponse": "L'effort, la tachycardie, l'hypertension et le stress augmentent les besoins en oxygène du myocarde.",
               "explication": "Causes d'augmentation des besoins."
             },
             {
+              "id": "f",
               "reponse": "L'anémie et la tachycardie font partie des causes fonctionnelles d'angor.",
               "explication": "Causes fonctionnelles plus secondaires, avec le rétrécissement aortique."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "L'angor résulte d'un excès des apports en oxygène par rapport aux besoins du myocarde.",
               "explication": "Ce sont les besoins qui l'emportent sur les apports."
             },
             {
+              "id": "h",
               "reponse": "Le spasme coronaire est la cause principale d'angor.",
               "explication": "La cause principale est l'athérome."
             },
             {
+              "id": "i",
               "reponse": "L'angor de Prinzmetal est dû à la rupture d'une plaque d'athérome.",
               "explication": "Il est dû à un spasme coronaire."
             },
             {
+              "id": "j",
               "reponse": "La tachycardie diminue les besoins en oxygène du myocarde.",
               "explication": "Elle les augmente."
             },
             {
+              "id": "k",
               "reponse": "L'épisode ischémique de l'angor est définitif et irréversible.",
               "explication": "Il est transitoire et réversible."
             },
             {
+              "id": "l",
               "reponse": "Le rétrécissement aortique est la cause la plus fréquente d'angor.",
               "explication": "C'est une cause fonctionnelle plus rare."
             }
@@ -622,50 +604,56 @@
         {
           "id": "cardio-pharmaco-antiangineux-011",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les objectifs du traitement de la maladie coronarienne, quelles propositions sont exactes ?",
           "cours": {
-            "page": 5,
             "surligner": "Ralentir la progression de l'athérosclérose"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Un objectif du traitement est d'améliorer le pronostic en diminuant la survenue de syndromes coronariens aigus, d'insuffisance cardiaque et de décès cardio-vasculaires.",
               "explication": "Objectif « améliorer le pronostic »."
             },
             {
+              "id": "b",
               "reponse": "Un objectif du traitement est de diminuer les symptômes, notamment en améliorant la tolérance à l'effort.",
               "explication": "Amélioration de la qualité de vie."
             },
             {
+              "id": "c",
               "reponse": "Un objectif du traitement est de ralentir la progression de l'athérosclérose.",
               "explication": "Troisième objectif cité."
             },
             {
+              "id": "d",
               "reponse": "Traiter une crise d'angor ne supprime pas directement la plaque d'athérome.",
               "explication": "Il faut distinguer traitement symptomatique et traitement de la maladie sous-jacente."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Le traitement symptomatique de la crise d'angor fait régresser la plaque d'athérome.",
               "explication": "Il ne supprime pas la cause."
             },
             {
+              "id": "f",
               "reponse": "L'amélioration de la qualité de vie ne fait pas partie des objectifs du traitement.",
               "explication": "Diminuer les symptômes améliore la qualité de vie : c'est un objectif."
             },
             {
+              "id": "g",
               "reponse": "Le seul objectif du traitement de la maladie coronarienne est de soulager la douleur.",
               "explication": "Il vise aussi le pronostic et la progression de l'athérosclérose."
             },
             {
+              "id": "h",
               "reponse": "La prévention de l'évolution vers l'infarctus du myocarde ne fait pas partie des objectifs du traitement.",
               "explication": "Elle fait partie de l'amélioration du pronostic."
             },
             {
+              "id": "i",
               "reponse": "Le traitement symptomatique de l'angor et le traitement de la maladie coronarienne sous-jacente sont synonymes.",
               "explication": "Le cours insiste sur leur distinction."
             }
@@ -674,50 +662,56 @@
         {
           "id": "cardio-pharmaco-antiangineux-012",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les principes du traitement de l'angor, quelles propositions sont exactes ?",
           "cours": {
-            "page": 5,
             "surligner": "rétablir l'adéquation entre les apports et les besoins"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le principe général est de rétablir l'adéquation entre les apports et les besoins en oxygène du myocarde.",
               "explication": "Principe général (diapositive n°8)."
             },
             {
+              "id": "b",
               "reponse": "Réduire l'ischémie myocardique passe par l'augmentation du flux coronaire et la réduction de la consommation en oxygène du myocarde.",
               "explication": "Deuxième axe."
             },
             {
+              "id": "c",
               "reponse": "Prévenir la formation de thrombus fait partie des principes du traitement.",
               "explication": "Troisième axe."
             },
             {
+              "id": "d",
               "reponse": "Le sevrage tabagique, la réduction pondérale et la diminution du stress réduisent les facteurs athérogènes.",
               "explication": "Modifications du style de vie."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Le traitement de l'angor vise à augmenter la consommation en oxygène du myocarde.",
               "explication": "Il vise à la réduire."
             },
             {
+              "id": "f",
               "reponse": "Réduire l'ischémie myocardique passe par une vasoconstriction coronaire.",
               "explication": "Il faut une vasodilatation coronaire."
             },
             {
+              "id": "g",
               "reponse": "La prévention de la formation de thrombus ne fait pas partie des principes du traitement de l'angor.",
               "explication": "C'est un des trois axes."
             },
             {
+              "id": "h",
               "reponse": "Les modifications du style de vie deviennent inutiles une fois le traitement médicamenteux instauré.",
               "explication": "Elles accompagnent toujours le traitement médicamenteux."
             },
             {
+              "id": "i",
               "reponse": "La correction des troubles du métabolisme n'a pas sa place dans la réduction des facteurs athérogènes.",
               "explication": "Elle en fait partie."
             }
@@ -726,58 +720,66 @@
         {
           "id": "cardio-pharmaco-antiangineux-013",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la diminution des besoins en oxygène du myocarde, quelles propositions sont exactes ?",
           "cours": {
-            "page": 6,
             "surligner": "La précharge correspond au remplissage du cœur en amont"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les dérivés nitrés réduisent la précharge par vasodilatation veineuse.",
               "explication": "Ce sont des donneurs de monoxyde d'azote."
             },
             {
+              "id": "b",
               "reponse": "La précharge correspond au remplissage du cœur en amont.",
               "explication": "Définition du cours."
             },
             {
+              "id": "c",
               "reponse": "La postcharge représente la résistance contre laquelle le ventricule éjecte le sang.",
               "explication": "Définition du cours."
             },
             {
+              "id": "d",
               "reponse": "Les inhibiteurs calciques réduisent la postcharge par vasodilatation artérielle.",
               "explication": "Comme les dérivés nitrés à fortes doses."
             },
             {
+              "id": "e",
               "reponse": "Diminuer la précharge ou la postcharge réduit le travail mécanique du cœur.",
               "explication": "D'où la baisse des besoins en oxygène."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La précharge correspond à la résistance contre laquelle le ventricule éjecte le sang.",
               "explication": "C'est la définition de la postcharge."
             },
             {
+              "id": "g",
               "reponse": "La vasodilatation veineuse diminue surtout la postcharge.",
               "explication": "Elle diminue la précharge."
             },
             {
+              "id": "h",
               "reponse": "La vasodilatation artérielle diminue surtout la précharge.",
               "explication": "Elle diminue la postcharge."
             },
             {
+              "id": "i",
               "reponse": "Diminuer la postcharge augmente le travail mécanique du cœur.",
               "explication": "Elle le réduit."
             },
             {
+              "id": "j",
               "reponse": "Un effet inotrope négatif augmente la consommation cardiaque en oxygène.",
               "explication": "Il la réduit."
             },
             {
+              "id": "k",
               "reponse": "Les mécanismes de diminution des besoins en oxygène ne peuvent jamais être associés.",
               "explication": "Ils peuvent être utilisés seuls ou associés."
             }
@@ -786,46 +788,51 @@
         {
           "id": "cardio-pharmaco-antiangineux-014",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'augmentation des apports en oxygène et le traitement de la cause, quelles propositions sont exactes ?",
           "cours": {
-            "page": 6,
             "surligner": "pour améliorer la perfusion malgré la sténose"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'augmentation des apports en oxygène repose sur une vasodilatation coronaire, en particulier avec les inhibiteurs calciques.",
               "explication": "Augmenter les apports en oxygène."
             },
             {
+              "id": "b",
               "reponse": "La vasodilatation coronaire améliore la perfusion du myocarde malgré la sténose.",
               "explication": "Objectif de la vasodilatation coronaire."
             },
             {
+              "id": "c",
               "reponse": "Les traitements hypolipémiants participent au traitement de la cause initiale, l'athérosclérose.",
               "explication": "Avec la correction des habitudes de vie."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "Les bêta-bloquants augmentent les apports en oxygène principalement par une vasodilatation coronaire directe.",
               "explication": "Ils augmentent le débit coronarien en allongeant la diastole ; la vasodilatation coronaire est surtout le fait des inhibiteurs calciques."
             },
             {
+              "id": "e",
               "reponse": "Les traitements hypolipémiants n'ont aucune place dans la maladie coronarienne.",
               "explication": "Ils limitent la progression des plaques."
             },
             {
+              "id": "f",
               "reponse": "La correction des habitudes de vie ne limite pas la progression des plaques d'athérome.",
               "explication": "Elle contribue à la limiter."
             },
             {
+              "id": "g",
               "reponse": "L'augmentation des apports en oxygène passe par une vasoconstriction coronaire.",
               "explication": "Elle passe par une vasodilatation coronaire."
             },
             {
+              "id": "h",
               "reponse": "Une sténose coronaire empêche toute amélioration de la perfusion par vasodilatation.",
               "explication": "La vasodilatation améliore la perfusion malgré la sténose."
             }
@@ -834,54 +841,61 @@
         {
           "id": "cardio-pharmaco-antiangineux-015",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les traitements de l'angor, quelles propositions sont exactes ?",
           "cours": {
-            "page": 6,
             "surligner": "pontage aorto-coronarien (stratégie chirurgicale)"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'angioplastie et la pose de stent sont des traitements non pharmacologiques de revascularisation coronarienne.",
               "explication": "Stratégie interventionnelle."
             },
             {
+              "id": "b",
               "reponse": "Le pontage aorto-coronarien est une stratégie chirurgicale de revascularisation.",
               "explication": "Un vaisseau greffé contourne la zone rétrécie."
             },
             {
+              "id": "c",
               "reponse": "Les médicaments anti-ischémiques comprennent les bêta-bloquants, les inhibiteurs calciques et les dérivés nitrés et apparentés.",
               "explication": "Les trois grandes classes d'anti-angineux."
             },
             {
+              "id": "d",
               "reponse": "Les médicaments anti-thrombotiques font partie des traitements pharmacologiques de l'angor.",
               "explication": "Deuxième groupe de traitements pharmacologiques."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Le pontage aorto-coronarien est une stratégie interventionnelle par voie endovasculaire.",
               "explication": "C'est une stratégie chirurgicale ; l'angioplastie est la stratégie interventionnelle."
             },
             {
+              "id": "f",
               "reponse": "L'angioplastie est une stratégie chirurgicale.",
               "explication": "C'est une stratégie interventionnelle."
             },
             {
+              "id": "g",
               "reponse": "Les médicaments anti-thrombotiques font partie des médicaments anti-ischémiques.",
               "explication": "Ce sont deux groupes distincts de traitements pharmacologiques."
             },
             {
+              "id": "h",
               "reponse": "Le stent est un traitement pharmacologique de l'angor.",
               "explication": "C'est un traitement non pharmacologique (revascularisation)."
             },
             {
+              "id": "i",
               "reponse": "Les inhibiteurs calciques sont des médicaments anti-thrombotiques.",
               "explication": "Ce sont des anti-ischémiques."
             },
             {
+              "id": "j",
               "reponse": "Le pontage aorto-coronarien consiste à dilater la sténose avec un ballonnet.",
               "explication": "Il consiste à greffer un vaisseau qui contourne la sténose."
             }
@@ -897,46 +911,51 @@
         {
           "id": "cardio-pharmaco-antiangineux-016",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Concernant les généralités sur les bêta-bloquants, quelles propositions sont exactes ?",
           "cours": {
-            "page": 7,
             "surligner": "antagonistes compétitifs et spécifiques des catécholamines"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La dénomination commune internationale des bêta-bloquants se termine par le suffixe -olol.",
               "explication": "Ex : aténolol, métoprolol, bisoprolol."
             },
             {
+              "id": "b",
               "reponse": "Les bêta-bloquants sont des antagonistes compétitifs et spécifiques des catécholamines au niveau des récepteurs bêta-adrénergiques.",
               "explication": "Définition du cours."
             },
             {
+              "id": "c",
               "reponse": "Les bêta-bloquants sont les antiarythmiques de classe II.",
               "explication": "Donnée de la prise de notes."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "La dénomination commune internationale des bêta-bloquants se termine par le suffixe -dipine.",
               "explication": "-dipine est le suffixe des dihydropyridines."
             },
             {
+              "id": "e",
               "reponse": "Les bêta-bloquants sont des agonistes des récepteurs bêta-adrénergiques.",
               "explication": "Ce sont des antagonistes."
             },
             {
+              "id": "f",
               "reponse": "Les bêta-bloquants sont les antiarythmiques de classe IV.",
               "explication": "Ce sont les antiarythmiques de classe II ; la classe IV regroupe vérapamil et diltiazem."
             },
             {
+              "id": "g",
               "reponse": "Les bêta-bloquants sont des antagonistes non compétitifs des récepteurs alpha-adrénergiques.",
               "explication": "Antagonistes compétitifs des récepteurs bêta."
             },
             {
+              "id": "h",
               "reponse": "Les bêta-bloquants bloquent les récepteurs muscariniques cardiaques.",
               "explication": "Ils bloquent les récepteurs bêta-adrénergiques."
             }
@@ -945,494 +964,124 @@
         {
           "id": "cardio-pharmaco-antiangineux-017",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la cardiosélectivité des bêta-bloquants, quelles propositions sont exactes ?",
           "cours": {
-            "page": 7,
             "surligner": "capacité à agir préférentiellement sur les récepteurs"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Un bêta-bloquant cardiosélectif agit préférentiellement sur les récepteurs bêta-1 du cœur, ce qui limite les effets périphériques.",
               "explication": "Définition de la cardiosélectivité."
             },
             {
+              "id": "b",
               "reponse": "Un bêta-bloquant non cardiosélectif peut provoquer une vasoconstriction périphérique à l'origine d'un phénomène de Raynaud.",
               "explication": "Blocage des récepteurs bêta-2 périphériques."
             },
             {
+              "id": "c",
               "reponse": "Le blocage des récepteurs bêta-2 bronchiques peut entraîner une bronchoconstriction.",
               "explication": "D'où la contre-indication de l'asthme."
             },
             {
+              "id": "d",
               "reponse": "Le propranolol est un bêta-bloquant non sélectif.",
               "explication": "Classé parmi les non sélectifs sans ASI."
             },
             {
+              "id": "e",
               "reponse": "Le bisoprolol est un bêta-1-bloquant cardiosélectif.",
               "explication": "Classé parmi les cardiosélectifs sans ASI."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Un bêta-bloquant cardiosélectif agit préférentiellement sur les récepteurs bêta-2 bronchiques.",
               "explication": "Il agit préférentiellement sur les récepteurs bêta-1 du cœur."
             },
             {
+              "id": "g",
               "reponse": "Le propranolol est un bêta-1-bloquant cardiosélectif.",
               "explication": "C'est un bêta-bloquant non sélectif."
             },
             {
+              "id": "h",
               "reponse": "L'aténolol est un bêta-bloquant non sélectif.",
               "explication": "C'est un bêta-1-bloquant cardiosélectif."
             },
             {
+              "id": "i",
               "reponse": "Le nébivolol est un bêta-bloquant non sélectif.",
               "explication": "C'est un bêta-1-bloquant cardiosélectif."
             },
             {
+              "id": "j",
               "reponse": "La cardiosélectivité augmente les effets périphériques des bêta-bloquants.",
               "explication": "Elle les limite."
             },
             {
+              "id": "k",
               "reponse": "Le carvédilol est un bêta-1-bloquant cardiosélectif.",
               "explication": "C'est un bêta-bloquant non sélectif."
             }
           ]
         },
         {
-          "id": "cardio-pharmaco-antiangineux-018",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2016-2017",
-                "qcm": 2
-              }
-            ]
-          },
-          "question": "Concernant la classification et les effets des bêta-bloquants, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 7,
-            "surligner": "classant les bêta-bloquants en 4 groupes"
-          },
-          "bonnes": [
-            {
-              "reponse": "Les bêta-bloquants peuvent être répartis en quatre groupes selon leur sélectivité pour les récepteurs bêta-1 et la présence ou non d'une activité sympathomimétique intrinsèque.",
-              "annale": true,
-              "explication": "Tableau du cours : non sélectifs ou cardiosélectifs, avec ou sans ASI. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les bêta-bloquants diminuent la libération de rénine.",
-              "annale": true,
-              "explication": "Effet cité dans le mécanisme d'action. (réponse déduite du cours)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Tous les bêta-bloquants bloquent les récepteurs bêta-2.",
-              "annale": true,
-              "explication": "Les cardiosélectifs agissent préférentiellement sur les récepteurs bêta-1. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le pindolol est un bêta-bloquant non sélectif sans activité sympathomimétique intrinsèque.",
-              "annale": true,
-              "explication": "Le pindolol est non sélectif AVEC activité sympathomimétique intrinsèque. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "L'effet antihypertenseur des bêta-bloquants en administration chronique s'explique exclusivement par une diminution du débit cardiaque.",
-              "annale": true,
-              "explication": "Le mot « exclusivement » est faux : ils diminuent aussi la libération de rénine. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les bêta-bloquants augmentent la libération de rénine.",
-              "explication": "Ils la diminuent."
-            },
-            {
-              "reponse": "Les bêta-bloquants sont classés en quatre groupes selon leur voie d'élimination.",
-              "explication": "Les quatre groupes reposent sur la cardiosélectivité et l'ASI."
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-antiangineux-019",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2016-2017",
-                "qcm": 7
-              }
-            ]
-          },
-          "question": "Concernant les conséquences du blocage des récepteurs bêta-adrénergiques, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 8,
-            "surligner": "un effet chronotrope, inotrope et dromotrope négatif"
-          },
-          "bonnes": [
-            {
-              "reponse": "Le blocage des récepteurs bêta-2 pré-synaptiques entraîne une diminution de la libération de noradrénaline dans la fente synaptique.",
-              "annale": true,
-              "hors_cours": true,
-              "explication": "Les récepteurs bêta-2 pré-synaptiques facilitent la libération de noradrénaline ; leur blocage la diminue. (hors cours : notion non abordée dans ce cours, réponse issue des connaissances générales)"
-            },
-            {
-              "reponse": "Le blocage des récepteurs bêta-1 post-synaptiques cardiaques entraîne une bradycardie.",
-              "annale": true,
-              "explication": "Effet chronotrope négatif. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le blocage des récepteurs bêta-1 post-synaptiques cardiaques entraîne un effet inotrope négatif marqué.",
-              "annale": true,
-              "a_verifier": true,
-              "explication": "Le cours cite un effet inotrope négatif, sans préciser son intensité ; l'item est placé en vrai. (à vérifier : réponse non trouvée dans le cours ni confirmée par une source fiable)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Le blocage des récepteurs bêta-2 post-synaptiques vasculaires entraîne une vasodilatation.",
-              "annale": true,
-              "explication": "Il entraîne une vasoconstriction (troubles de la circulation périphérique, Raynaud). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le blocage des récepteurs bêta-1 cardiaques entraîne une tachycardie.",
-              "explication": "Il entraîne une bradycardie."
-            },
-            {
-              "reponse": "Le blocage des récepteurs bêta-1 cardiaques a un effet dromotrope positif.",
-              "explication": "L'effet dromotrope est négatif."
-            },
-            {
-              "reponse": "Le blocage des récepteurs bêta-1 cardiaques augmente la consommation en oxygène du myocarde.",
-              "explication": "Il la diminue."
-            },
-            {
-              "reponse": "Le blocage des récepteurs bêta-2 bronchiques entraîne une bronchodilatation.",
-              "explication": "Il peut entraîner une bronchoconstriction."
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-antiangineux-020",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2024-2025",
-                "qcm": 9
-              }
-            ]
-          },
-          "question": "Concernant le pindolol (bêta-bloquant), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 7,
-            "surligner": "oxprénolol, cartéolol, pindolol"
-          },
-          "bonnes": [
-            {
-              "reponse": "Le pindolol bloque les récepteurs bêta-1 et bêta-2.",
-              "annale": true,
-              "explication": "C'est un bêta-bloquant non sélectif. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le pindolol possède une activité sympathomimétique intrinsèque.",
-              "annale": true,
-              "explication": "Classé parmi les non sélectifs avec ASI. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le pindolol diminue les taux de noradrénaline au niveau pré-synaptique.",
-              "annale": true,
-              "a_verifier": true,
-              "explication": "Non sélectif, il bloque aussi les récepteurs bêta-2 pré-synaptiques, qui facilitent la libération de noradrénaline ; l'item est placé en vrai. (à vérifier : réponse non trouvée dans le cours ni confirmée par une source fiable)"
-            },
-            {
-              "reponse": "Le pindolol peut induire des troubles de la conduction auriculo-ventriculaire.",
-              "annale": true,
-              "explication": "Effet dromotrope négatif ; troubles de conduction parmi les effets indésirables graves. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le pindolol peut induire la décompensation d'une insuffisance cardiaque latente.",
-              "annale": true,
-              "explication": "L'insuffisance cardiaque est un effet indésirable grave des bêta-bloquants. (réponse déduite du cours)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Le pindolol est un bêta-1-bloquant cardiosélectif.",
-              "explication": "Il est non sélectif."
-            },
-            {
-              "reponse": "Le pindolol peut être arrêté brutalement sans risque.",
-              "explication": "Arrêt progressif obligatoire (risque de rebond)."
-            },
-            {
-              "reponse": "Le pindolol est indiqué chez l'asthmatique.",
-              "explication": "L'asthme contre-indique les bêta-bloquants, surtout non sélectifs."
-            },
-            {
-              "reponse": "Le pindolol soulage immédiatement une crise d'angor en cours.",
-              "explication": "Les bêta-bloquants sont des traitements de fond."
-            },
-            {
-              "reponse": "Le pindolol améliore la perception des signes d'hypoglycémie chez le diabétique.",
-              "explication": "Les bêta-bloquants masquent ces signes."
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-antiangineux-021",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2023-2024",
-                "qcm": 6
-              },
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2021-2022",
-                "qcm": 28
-              }
-            ]
-          },
-          "question": "Concernant l'acébutolol (bêta-bloquant), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 7,
-            "surligner": "cardiosélectifs avec activité sympathomimétique intrinsèque"
-          },
-          "bonnes": [
-            {
-              "reponse": "L'acébutolol possède une activité sympathomimétique intrinsèque.",
-              "annale": true,
-              "explication": "Classé parmi les cardiosélectifs avec ASI. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "L'acébutolol peut entraîner des troubles de la conduction auriculo-ventriculaire.",
-              "annale": true,
-              "explication": "Effet dromotrope négatif des bêta-bloquants. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "L'acébutolol peut induire la décompensation d'une insuffisance cardiaque latente.",
-              "annale": true,
-              "explication": "Effet indésirable grave des bêta-bloquants. (réponse déduite du cours)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "L'acébutolol bloque les récepteurs bêta-1 et bêta-2.",
-              "annale": true,
-              "explication": "C'est un bêta-1-bloquant cardiosélectif. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "L'acébutolol diminue les taux de noradrénaline au niveau pré-synaptique.",
-              "annale": true,
-              "a_verifier": true,
-              "explication": "Cardiosélectif, il bloque peu les récepteurs bêta-2 pré-synaptiques ; l'item est placé en faux. (à vérifier : réponse non trouvée dans le cours ni confirmée par une source fiable)"
-            },
-            {
-              "reponse": "L'acébutolol provoque une vasoconstriction au niveau artériolaire.",
-              "annale": true,
-              "explication": "La vasoconstriction est liée au blocage des récepteurs bêta-2 périphériques, propre aux non cardiosélectifs. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "L'acébutolol est un bêta-bloquant non sélectif sans activité sympathomimétique intrinsèque.",
-              "explication": "Il est cardiosélectif avec ASI."
-            },
-            {
-              "reponse": "L'acébutolol peut être associé sans précaution au vérapamil.",
-              "explication": "Cumul des effets bradycardisants et inotropes négatifs."
-            },
-            {
-              "reponse": "L'acébutolol est un antiarythmique de classe IV.",
-              "explication": "Les bêta-bloquants sont de classe II."
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-antiangineux-022",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2022-2023",
-                "qcm": 29
-              }
-            ]
-          },
-          "question": "Concernant l'aténolol (bêta-bloquant), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 8,
-            "surligner": "voie d'élimination : l'aténolol, très hydrophile"
-          },
-          "bonnes": [
-            {
-              "reponse": "L'aténolol peut induire la décompensation d'une insuffisance cardiaque latente.",
-              "annale": true,
-              "explication": "Effet indésirable grave des bêta-bloquants. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "L'aténolol, très hydrophile, est éliminé par voie rénale.",
-              "explication": "Pharmacocinétique (diapositive n°13)."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "L'aténolol bloque les récepteurs bêta-1 et bêta-2.",
-              "annale": true,
-              "explication": "C'est un bêta-1-bloquant cardiosélectif. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "L'aténolol possède une activité sympathomimétique intrinsèque.",
-              "annale": true,
-              "explication": "Il est classé parmi les cardiosélectifs sans ASI. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "L'aténolol diminue les taux de noradrénaline au niveau pré-synaptique.",
-              "annale": true,
-              "a_verifier": true,
-              "explication": "Cardiosélectif, il bloque peu les récepteurs bêta-2 pré-synaptiques ; l'item est placé en faux. (à vérifier : réponse non trouvée dans le cours ni confirmée par une source fiable)"
-            },
-            {
-              "reponse": "L'aténolol induit une vasoconstriction au niveau artériolaire.",
-              "annale": true,
-              "explication": "La vasoconstriction périphérique est liée au blocage bêta-2, propre aux non cardiosélectifs. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "L'aténolol subit une biotransformation hépatique importante.",
-              "explication": "C'est le propranolol, lipophile, qui est biotransformé par le foie."
-            },
-            {
-              "reponse": "L'aténolol ne nécessite aucune prudence en cas d'insuffisance rénale.",
-              "explication": "Élimination rénale : prudence en cas d'insuffisance rénale."
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-antiangineux-023",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2024-2025",
-                "qcm": 10
-              }
-            ]
-          },
-          "question": "Concernant le céliprolol (bêta-bloquant), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 7,
-            "surligner": "cardiosélectifs avec activité sympathomimétique intrinsèque"
-          },
-          "bonnes": [
-            {
-              "reponse": "Le céliprolol est un bêta-1-bloquant cardiosélectif avec activité sympathomimétique intrinsèque.",
-              "explication": "Tableau de classification des bêta-bloquants."
-            },
-            {
-              "reponse": "L'arrêt d'un traitement par céliprolol doit être progressif.",
-              "explication": "Règle valable pour tous les bêta-bloquants (up-régulation)."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Le céliprolol bloque les récepteurs bêta-1 et bêta-2.",
-              "annale": true,
-              "explication": "C'est un bêta-1-bloquant cardiosélectif. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le céliprolol bloque les récepteurs alpha-1.",
-              "annale": true,
-              "hors_cours": true,
-              "explication": "Le céliprolol n'est pas alpha-1-bloquant ; ce sont par exemple le labétalol et le carvédilol qui associent un blocage alpha-1. (hors cours : notion non abordée dans ce cours, réponse issue des connaissances générales)"
-            },
-            {
-              "reponse": "Le céliprolol bloque les canaux calciques de type VOC.",
-              "annale": true,
-              "hors_cours": true,
-              "explication": "Le blocage des canaux calciques voltage-dépendants est le mécanisme des inhibiteurs calciques, pas du céliprolol. (hors cours : notion non abordée dans ce cours, réponse issue des connaissances générales)"
-            },
-            {
-              "reponse": "Le céliprolol est un donneur de monoxyde d'azote.",
-              "annale": true,
-              "hors_cours": true,
-              "explication": "Le céliprolol n'est pas un donneur de NO (les donneurs de NO sont les dérivés nitrés et la molsidomine). (hors cours : notion non abordée dans ce cours, réponse issue des connaissances générales)"
-            },
-            {
-              "reponse": "Le céliprolol ne possède pas d'activité sympathomimétique intrinsèque.",
-              "annale": true,
-              "explication": "Il est classé parmi les cardiosélectifs avec ASI. (réponse déduite du cours)"
-            }
-          ]
-        },
-        {
           "id": "cardio-pharmaco-antiangineux-024",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le mécanisme d'action et la place des bêta-bloquants dans l'angor, quelles propositions sont exactes ?",
           "cours": {
-            "page": 8,
             "surligner": "anti-angineux de première intention de l'angor stable"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les bêta-bloquants sont les anti-angineux de première intention de l'angor stable, en prophylaxie des crises.",
               "explication": "Place dans l'angor (diapositive n°12)."
             },
             {
+              "id": "b",
               "reponse": "Les bêta-bloquants diminuent la consommation en oxygène du myocarde.",
               "explication": "Baisse de la fréquence cardiaque, du débit et de la contractilité."
             },
             {
+              "id": "c",
               "reponse": "Les bêta-bloquants augmentent la durée de la diastole, ce qui augmente le débit coronarien.",
               "explication": "Les coronaires sont perfusées pendant la diastole."
             },
             {
+              "id": "d",
               "reponse": "Les bêta-bloquants sont des traitements de fond qui préviennent la survenue des crises.",
               "explication": "Ils ne soulagent pas immédiatement une crise."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Les bêta-bloquants servent à soulager immédiatement une crise d'angor en cours.",
               "explication": "Ce sont des traitements de fond."
             },
             {
+              "id": "f",
               "reponse": "Les coronaires sont perfusées principalement pendant la systole.",
               "explication": "Elles sont perfusées pendant la diastole."
             },
             {
+              "id": "g",
               "reponse": "Les bêta-bloquants sont des anti-angineux de seconde intention dans l'angor stable.",
               "explication": "Ils sont de première intention."
             },
             {
+              "id": "h",
               "reponse": "Les bêta-bloquants augmentent la tension pariétale du ventricule gauche.",
               "explication": "Ils la réduisent."
             },
             {
+              "id": "i",
               "reponse": "Les bêta-bloquants augmentent le débit cardiaque de repos.",
               "explication": "Ils le diminuent."
             }
@@ -1441,50 +1090,56 @@
         {
           "id": "cardio-pharmaco-antiangineux-025",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'instauration et le suivi d'un traitement par bêta-bloquant dans l'angor, quelles propositions sont exactes ?",
           "cours": {
-            "page": 8,
             "surligner": "environ 50 à 60 battements par minute"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'objectif est de réduire la fréquence cardiaque au repos à environ 50 à 60 battements par minute.",
               "explication": "Objectif de la prise de notes."
             },
             {
+              "id": "b",
               "reponse": "À l'effort, on cherche à atteindre environ 75 % de la fréquence cardiaque d'apparition de l'ischémie myocardique.",
               "explication": "Objectif à l'effort."
             },
             {
+              "id": "c",
               "reponse": "La posologie d'un bêta-bloquant est débutée progressivement puis augmentée selon l'efficacité et la tolérance.",
               "explication": "Dit à l'oral."
             },
             {
+              "id": "d",
               "reponse": "La fréquence cardiaque est un marqueur simple et mesurable du résultat d'un traitement par bêta-bloquant.",
               "explication": "Dit à l'oral."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "La posologie d'un bêta-bloquant est débutée d'emblée à la dose maximale.",
               "explication": "Elle est débutée progressivement."
             },
             {
+              "id": "f",
               "reponse": "La fréquence cardiaque n'est pas un critère de suivi d'un traitement par bêta-bloquant.",
               "explication": "C'est un marqueur simple du résultat."
             },
             {
+              "id": "g",
               "reponse": "Sous bêta-bloquant, l'objectif de fréquence cardiaque au repos est inférieur à 40 battements par minute.",
               "explication": "L'objectif est d'environ 50 à 60 battements par minute."
             },
             {
+              "id": "h",
               "reponse": "À l'effort, on cherche à dépasser la fréquence cardiaque d'apparition de l'ischémie myocardique.",
               "explication": "On vise environ 75 % de cette fréquence."
             },
             {
+              "id": "i",
               "reponse": "Sous bêta-bloquant, l'objectif de fréquence cardiaque au repos est d'environ 80 à 90 battements par minute.",
               "explication": "L'objectif est d'environ 50 à 60 battements par minute."
             }
@@ -1493,54 +1148,61 @@
         {
           "id": "cardio-pharmaco-antiangineux-026",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la pharmacocinétique des bêta-bloquants, quelles propositions sont exactes ?",
           "cours": {
-            "page": 8,
             "surligner": "propranolol, très lipophile, subit une"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les bêta-bloquants s'administrent par voie orale avec une biodisponibilité variable.",
               "explication": "Absorption (diapositive n°13)."
             },
             {
+              "id": "b",
               "reponse": "La liposolubilité d'un bêta-bloquant conditionne sa voie d'élimination.",
               "explication": "Critère de choix du traitement."
             },
             {
+              "id": "c",
               "reponse": "Le propranolol, très lipophile, subit une biotransformation hépatique.",
               "explication": "À l'inverse de l'aténolol, hydrophile."
             },
             {
+              "id": "d",
               "reponse": "Pour un bêta-bloquant à élimination hépatique, il faut être prudent en cas d'insuffisance hépatique et d'interactions médicamenteuses.",
               "explication": "Interactions liées au métabolisme enzymatique."
             },
             {
+              "id": "e",
               "reponse": "Il n'est pas nécessaire de mémoriser la voie d'élimination de chaque bêta-bloquant, mais il faut savoir la vérifier pour le médicament prescrit.",
               "explication": "Dit à l'oral."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Le propranolol, très hydrophile, est éliminé par voie rénale.",
               "explication": "Le propranolol est lipophile et biotransformé par le foie."
             },
             {
+              "id": "g",
               "reponse": "Tous les bêta-bloquants sont éliminés par voie rénale.",
               "explication": "La voie dépend de la liposolubilité."
             },
             {
+              "id": "h",
               "reponse": "La voie d'élimination n'a aucun intérêt pour le choix d'un bêta-bloquant.",
               "explication": "C'est un critère de choix du traitement."
             },
             {
+              "id": "i",
               "reponse": "Après l'ajout d'un médicament susceptible d'interagir avec un bêta-bloquant, la surveillance de la fréquence cardiaque peut être allégée.",
               "explication": "On la renforce pour repérer un surdosage et une bradycardie."
             },
             {
+              "id": "j",
               "reponse": "Les bêta-bloquants de l'angor stable s'administrent uniquement par voie intraveineuse.",
               "explication": "Ils s'administrent par voie orale."
             }
@@ -1549,46 +1211,51 @@
         {
           "id": "cardio-pharmaco-antiangineux-027",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets centraux du propranolol, quelles propositions sont exactes ?",
           "cours": {
-            "page": 8,
             "surligner": "aussi utilisé dans la prévention de la migraine"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le propranolol passe la barrière hémato-encéphalique et peut entraîner insomnies et cauchemars.",
               "explication": "Effets centraux des bêta-bloquants, en particulier du propranolol."
             },
             {
+              "id": "b",
               "reponse": "Le propranolol est aussi utilisé dans la prévention de la migraine.",
               "explication": "Dit à l'oral."
             },
             {
+              "id": "c",
               "reponse": "Chez un patient qui se plaint de cauchemars apparus après l'introduction du propranolol, il faut penser à un effet indésirable.",
               "explication": "Dit à l'oral."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "Le propranolol ne franchit pas la barrière hémato-encéphalique.",
               "explication": "Il la franchit, d'où ses effets centraux."
             },
             {
+              "id": "e",
               "reponse": "Des cauchemars apparus sous propranolol orientent d'abord vers une cause psychiatrique sans lien avec le traitement.",
               "explication": "Il faut penser à l'effet indésirable du propranolol."
             },
             {
+              "id": "f",
               "reponse": "Le propranolol est contre-indiqué dans la prévention de la migraine.",
               "explication": "Il est utilisé dans cette indication."
             },
             {
+              "id": "g",
               "reponse": "Le propranolol est un bêta-bloquant cardiosélectif et hydrophile.",
               "explication": "Il est non sélectif et très lipophile."
             },
             {
+              "id": "h",
               "reponse": "Les effets centraux des bêta-bloquants concernent surtout les molécules hydrophiles comme l'aténolol.",
               "explication": "Ils concernent les molécules qui passent la barrière hémato-encéphalique, en particulier le propranolol, lipophile."
             }
@@ -1597,54 +1264,61 @@
         {
           "id": "cardio-pharmaco-antiangineux-028",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets indésirables des bêta-bloquants, quelles propositions sont exactes ?",
           "cours": {
-            "page": 9,
             "surligner": "vasoconstriction des petits vaisseaux périphériques"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'insuffisance cardiaque, la bradycardie et les troubles de conduction sont des effets indésirables graves des bêta-bloquants.",
               "explication": "Effets indésirables graves (diapositive n°14)."
             },
             {
+              "id": "b",
               "reponse": "L'asthénie, l'impuissance et la dépression sont des effets indésirables bénins des bêta-bloquants.",
               "explication": "Effets indésirables bénins."
             },
             {
+              "id": "c",
               "reponse": "Le syndrome de Raynaud sous bêta-bloquant est une vasoconstriction des petits vaisseaux périphériques favorisée par le froid ou le stress.",
               "explication": "Les doigts pâlissent puis peuvent rougir."
             },
             {
+              "id": "d",
               "reponse": "Les bêta-bloquants peuvent favoriser une hypoglycémie, notamment par diminution de la glycogénolyse.",
               "explication": "Donnée de la prise de notes."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "La tachycardie est un effet indésirable fréquent des bêta-bloquants.",
               "explication": "Ils entraînent une bradycardie."
             },
             {
+              "id": "f",
               "reponse": "Le syndrome de Raynaud sous bêta-bloquant est dû à une vasodilatation des doigts.",
               "explication": "Il est dû à une vasoconstriction."
             },
             {
+              "id": "g",
               "reponse": "Les bêta-bloquants provoquent une hyperglycémie par stimulation de la glycogénolyse.",
               "explication": "Ils diminuent la glycogénolyse (risque d'hypoglycémie)."
             },
             {
+              "id": "h",
               "reponse": "L'asthénie sous bêta-bloquant est liée à une augmentation du débit cardiaque.",
               "explication": "Elle est liée à la diminution du débit cardiaque."
             },
             {
+              "id": "i",
               "reponse": "Les bêta-bloquants entraînent une bronchodilatation utile chez l'asthmatique.",
               "explication": "Risque de bronchoconstriction : l'asthme est une contre-indication."
             },
             {
+              "id": "j",
               "reponse": "Les effets indésirables des bêta-bloquants sont sans lien avec le blocage des récepteurs bêta.",
               "explication": "Ils sont directement liés à ce blocage."
             }
@@ -1653,58 +1327,66 @@
         {
           "id": "cardio-pharmaco-antiangineux-029",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les précautions d'emploi des bêta-bloquants, quelles propositions sont exactes ?",
           "cours": {
-            "page": 9,
             "surligner": "arrêt progressif obligatoire"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'arrêt d'un bêta-bloquant doit être progressif, en raison d'une up-régulation des récepteurs bêta.",
               "explication": "Phénomène adaptatif au blocage chronique."
             },
             {
+              "id": "b",
               "reponse": "L'arrêt brutal d'un bêta-bloquant expose à un rebond avec tachycardie, hausse tensionnelle, arythmie ou ischémie myocardique.",
               "explication": "Risque de mort subite chez le coronarien selon la prise de notes."
             },
             {
+              "id": "c",
               "reponse": "Les périodes péri-opératoires imposent une vigilance particulière chez un patient sous bêta-bloquant.",
               "explication": "Point de vigilance de la diapositive n°15."
             },
             {
+              "id": "d",
               "reponse": "Chez la personne âgée, le traitement par bêta-bloquant est initié à dose faible.",
               "explication": "Précaution d'emploi."
             },
             {
+              "id": "e",
               "reponse": "Chez le diabétique sous bêta-bloquant, une auto-surveillance glycémique renforcée est nécessaire.",
               "explication": "Les signes annonciateurs d'hypoglycémie sont masqués."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Le blocage chronique des récepteurs bêta entraîne une diminution de leur nombre (down-régulation).",
               "explication": "Il entraîne une up-régulation (augmentation de leur nombre)."
             },
             {
+              "id": "g",
               "reponse": "En cas d'interaction avec un antiviral contenant du ritonavir, le bêta-bloquant doit être suspendu brutalement.",
               "explication": "Le traitement est réévalué, mais l'arrêt se fait par diminution des doses ou remplacement adapté."
             },
             {
+              "id": "h",
               "reponse": "Chez la personne âgée, le traitement par bêta-bloquant est initié à forte dose.",
               "explication": "Il est initié à dose faible."
             },
             {
+              "id": "i",
               "reponse": "Les bêta-bloquants majorent la tachycardie, les palpitations et les sueurs de l'hypoglycémie.",
               "explication": "Ils masquent ces signes."
             },
             {
+              "id": "j",
               "reponse": "L'arrêt brutal d'un bêta-bloquant entraîne une baisse de la fréquence cardiaque et de la tension artérielle.",
               "explication": "Il entraîne une augmentation (rebond)."
             },
             {
+              "id": "k",
               "reponse": "La période péri-opératoire ne demande aucune précaution particulière sous bêta-bloquant.",
               "explication": "Elle demande une vigilance particulière."
             }
@@ -1713,62 +1395,71 @@
         {
           "id": "cardio-pharmaco-antiangineux-030",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les contre-indications des bêta-bloquants, quelles propositions sont exactes ?",
           "cours": {
-            "page": 9,
             "surligner": "angor de Prinzmetal et phéochromocytome non traité"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'asthme et la bronchopneumopathie chronique obstructive contre-indiquent les bêta-bloquants, surtout non cardiosélectifs.",
               "explication": "Risque de bronchoconstriction."
             },
             {
+              "id": "b",
               "reponse": "L'insuffisance cardiaque non contrôlée contre-indique les bêta-bloquants.",
               "explication": "Diminution du débit cardiaque."
             },
             {
+              "id": "c",
               "reponse": "Le bloc auriculo-ventriculaire contre-indique les bêta-bloquants.",
               "explication": "Effet dromotrope négatif."
             },
             {
+              "id": "d",
               "reponse": "La bradycardie importante et l'hypotension artérielle contre-indiquent les bêta-bloquants.",
               "explication": "Contre-indications liées au mécanisme d'action."
             },
             {
+              "id": "e",
               "reponse": "L'angor de Prinzmetal contre-indique les bêta-bloquants.",
               "explication": "Contre-indication citée, avec le phéochromocytome non traité."
             },
             {
+              "id": "f",
               "reponse": "Le phénomène de Raynaud sévère contre-indique les bêta-bloquants.",
               "explication": "Vasoconstriction périphérique."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "L'angor de Prinzmetal est l'indication de choix des bêta-bloquants.",
               "explication": "C'est une contre-indication ; le traitement de choix est un inhibiteur calcique."
             },
             {
+              "id": "h",
               "reponse": "L'asthme ne contre-indique que les bêta-bloquants cardiosélectifs.",
               "explication": "Le risque est particulièrement marqué avec les non cardiosélectifs."
             },
             {
+              "id": "i",
               "reponse": "L'hypertension artérielle contre-indique les bêta-bloquants.",
               "explication": "Les bêta-bloquants sont des anti-hypertenseurs ; c'est l'hypotension qui les contre-indique."
             },
             {
+              "id": "j",
               "reponse": "La tachycardie sinusale contre-indique les bêta-bloquants.",
               "explication": "C'est la bradycardie importante qui les contre-indique."
             },
             {
+              "id": "k",
               "reponse": "Une insuffisance cardiaque non contrôlée ne contre-indique pas les bêta-bloquants.",
               "explication": "Elle les contre-indique."
             },
             {
+              "id": "l",
               "reponse": "Le phéochromocytome non traité est une indication privilégiée des bêta-bloquants seuls.",
               "explication": "C'est une contre-indication."
             }
@@ -1784,58 +1475,66 @@
         {
           "id": "cardio-pharmaco-antiangineux-031",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la classification des inhibiteurs calciques, quelles propositions sont exactes ?",
           "cours": {
-            "page": 10,
             "surligner": "dont l'effet vasculaire est prédominant"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les dihydropyridines ont une dénomination commune internationale en -dipine, comme l'amlodipine, la félodipine ou la nifédipine.",
               "explication": "Diapositive n°17."
             },
             {
+              "id": "b",
               "reponse": "Le diltiazem, le vérapamil et le bépridil sont des inhibiteurs calciques non dihydropyridines.",
               "explication": "Seconde ligne du tableau de classification."
             },
             {
+              "id": "c",
               "reponse": "Les non dihydropyridines ont une action à la fois vasculaire et cardiaque.",
               "explication": "Deux icônes : un vaisseau et un cœur."
             },
             {
+              "id": "d",
               "reponse": "L'effet vasculaire des dihydropyridines est prédominant.",
               "explication": "Une seule icône, un vaisseau."
             },
             {
+              "id": "e",
               "reponse": "Le vérapamil et le diltiazem sont des antiarythmiques de classe IV.",
               "explication": "Donnée de la prise de notes."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Les dihydropyridines ont une action cardiaque prédominante.",
               "explication": "Leur effet est surtout vasculaire."
             },
             {
+              "id": "g",
               "reponse": "La nifédipine est un antiarythmique de classe IV.",
               "explication": "Ce sont le vérapamil et le diltiazem."
             },
             {
+              "id": "h",
               "reponse": "Le vérapamil et le diltiazem sont des antiarythmiques de classe II.",
               "explication": "Ils sont de classe IV ; la classe II correspond aux bêta-bloquants."
             },
             {
+              "id": "i",
               "reponse": "Les inhibiteurs calciques ne peuvent jamais être associés aux bêta-bloquants.",
               "explication": "Ils sont une alternative ou un complément aux bêta-bloquants."
             },
             {
+              "id": "j",
               "reponse": "L'amlodipine appartient aux non dihydropyridines.",
               "explication": "C'est une dihydropyridine."
             },
             {
+              "id": "k",
               "reponse": "La nifédipine appartient au groupe des inhibiteurs calciques à effets cardiaques et vasculaires.",
               "explication": "Ce groupe comprend le vérapamil et le diltiazem ; la nifédipine est une dihydropyridine."
             }
@@ -1844,377 +1543,134 @@
         {
           "id": "cardio-pharmaco-antiangineux-032",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le mécanisme d'action des inhibiteurs calciques, quelles propositions sont exactes ?",
           "cours": {
-            "page": 11,
             "surligner": "s'opposent à la pénétration du calcium"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les inhibiteurs calciques inhibent les canaux calciques voltage-dépendants de type L.",
               "explication": "Mécanisme (diapositives n°18 et n°19)."
             },
             {
+              "id": "b",
               "reponse": "Les inhibiteurs calciques s'opposent à l'entrée de calcium dans les cellules musculaires lisses vasculaires et les cardiomyocytes.",
               "explication": "Le calcium est indispensable à leur contraction."
             },
             {
+              "id": "c",
               "reponse": "L'effet vasodilatateur des inhibiteurs calciques diminue la postcharge.",
               "explication": "Vasodilatation artérielle bien plus que veineuse."
             },
             {
+              "id": "d",
               "reponse": "Les inhibiteurs calciques augmentent le débit coronarien.",
               "explication": "Vasodilatation des coronaires : les apports en oxygène augmentent."
             },
             {
+              "id": "e",
               "reponse": "Les inhibiteurs calciques ont un effet chronotrope, dromotrope et inotrope négatif.",
               "explication": "D'où une diminution de la consommation myocardique en oxygène."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Les inhibiteurs calciques favorisent l'entrée de calcium dans la cellule.",
               "explication": "Ils s'y opposent."
             },
             {
+              "id": "g",
               "reponse": "Les inhibiteurs calciques augmentent la postcharge.",
               "explication": "Ils la diminuent."
             },
             {
+              "id": "h",
               "reponse": "Les inhibiteurs calciques diminuent le débit coronarien.",
               "explication": "Ils l'augmentent."
             },
             {
+              "id": "i",
               "reponse": "Les inhibiteurs calciques ont un effet inotrope positif.",
               "explication": "L'effet est inotrope négatif."
             },
             {
+              "id": "j",
               "reponse": "Le calcium n'intervient pas dans la contraction des cellules musculaires lisses vasculaires.",
               "explication": "Il y est indispensable."
             },
             {
+              "id": "k",
               "reponse": "Les dihydropyridines ont des effets cardiaques plus marqués que le vérapamil.",
               "explication": "C'est l'inverse : les dihydropyridines agissent surtout sur les vaisseaux."
             }
           ]
         },
         {
-          "id": "cardio-pharmaco-antiangineux-033",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2016-2017",
-                "qcm": 3
-              }
-            ]
-          },
-          "question": "Concernant les inhibiteurs calciques (antagonistes calciques), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 10,
-            "surligner": "expliquent leurs différences d'indications et d'effets indésirables"
-          },
-          "bonnes": [
-            {
-              "reponse": "Les inhibiteurs calciques peuvent être classés en fonction de leur structure chimique.",
-              "annale": true,
-              "explication": "Dihydropyridines et non dihydropyridines. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les inhibiteurs calciques ont tous, in vivo, des effets vasodilatateurs.",
-              "annale": true,
-              "explication": "Tous inhibent les canaux calciques des cellules musculaires lisses vasculaires. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "L'effet antihypertenseur des inhibiteurs calciques en administration chronique s'explique partiellement ou exclusivement par une baisse des résistances périphériques totales.",
-              "annale": true,
-              "hors_cours": true,
-              "explication": "Exclusivement pour les dihydropyridines (effet vasculaire), partiellement pour le vérapamil et le diltiazem qui ont aussi des effets cardiaques. (hors cours : notion non abordée dans ce cours, réponse issue des connaissances générales)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Les inhibiteurs calciques bloquent à la fois les canaux de type VOC et les canaux de type ROC.",
-              "annale": true,
-              "explication": "Ils bloquent les canaux voltage-dépendants (VOC) de type L. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les inhibiteurs calciques ont tous, in vitro, des effets chronotropes et inotropes positifs.",
-              "annale": true,
-              "explication": "Leurs effets cardiaques sont chronotrope et inotrope négatifs. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les inhibiteurs calciques agissent en activant l'ouverture des canaux potassiques.",
-              "explication": "C'est le mécanisme du nicorandil."
-            },
-            {
-              "reponse": "Les inhibiteurs calciques sont des donneurs de monoxyde d'azote.",
-              "explication": "Ce sont les dérivés nitrés et la molsidomine."
-            },
-            {
-              "reponse": "La structure chimique des inhibiteurs calciques n'a aucune conséquence sur leurs indications.",
-              "explication": "Les distinctions de structure expliquent leurs différences d'indications et d'effets indésirables."
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-antiangineux-034",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2024-2025",
-                "qcm": 8
-              },
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2021-2022",
-                "qcm": 29
-              }
-            ]
-          },
-          "question": "Concernant le vérapamil (inhibiteur calcique), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 13,
-            "surligner": "les effets cardiaques marqués du vérapamil"
-          },
-          "bonnes": [
-            {
-              "reponse": "Le vérapamil induit une vasodilatation artériolaire.",
-              "annale": true,
-              "explication": "Effet vasculaire de tous les inhibiteurs calciques. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le vérapamil peut induire une bradycardie sinusale.",
-              "annale": true,
-              "explication": "Effet chronotrope négatif marqué : inhibiteur calcique bradycardisant. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le vérapamil peut induire des troubles de conduction auriculo-ventriculaire.",
-              "annale": true,
-              "explication": "Effet dromotrope négatif marqué. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le vérapamil peut induire la décompensation d'une insuffisance cardiaque latente.",
-              "annale": true,
-              "explication": "Effet inotrope négatif. (réponse déduite du cours)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Le vérapamil bloque les canaux calciques de type ROC.",
-              "annale": true,
-              "explication": "Il bloque les canaux calciques voltage-dépendants (VOC) de type L. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le vérapamil est une dihydropyridine.",
-              "explication": "C'est une non dihydropyridine."
-            },
-            {
-              "reponse": "Le vérapamil peut être associé à un bêta-bloquant sans risque de cumul d'effets.",
-              "explication": "Cumul des effets bradycardisants et inotropes négatifs."
-            },
-            {
-              "reponse": "Le vérapamil est contre-indiqué dans l'angor de Prinzmetal.",
-              "explication": "Les inhibiteurs calciques bradycardisants sont le traitement de choix de l'angor de Prinzmetal."
-            },
-            {
-              "reponse": "Le vérapamil a un effet inotrope positif.",
-              "explication": "Son effet est inotrope négatif."
-            },
-            {
-              "reponse": "Le vérapamil peut être prescrit sans précaution en cas de bloc auriculo-ventriculaire du 3e degré.",
-              "explication": "C'est une contre-indication, surtout pour les inhibiteurs calciques bradycardisants."
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-antiangineux-035",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2022-2023",
-                "qcm": 28
-              }
-            ]
-          },
-          "question": "Concernant le diltiazem (inhibiteur calcique), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 12,
-            "surligner": "le vérapamil et le diltiazem ont des effets"
-          },
-          "bonnes": [
-            {
-              "reponse": "Le diltiazem induit une vasodilatation artériolaire.",
-              "annale": true,
-              "explication": "Effet vasculaire des inhibiteurs calciques. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le diltiazem peut induire des troubles de conduction auriculo-ventriculaire.",
-              "annale": true,
-              "explication": "Effet dromotrope négatif marqué. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le diltiazem peut induire la décompensation d'une insuffisance cardiaque latente.",
-              "annale": true,
-              "explication": "Effet inotrope négatif. (réponse déduite du cours)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Le diltiazem bloque les canaux calciques de type ROC.",
-              "annale": true,
-              "explication": "Il bloque les canaux voltage-dépendants (VOC) de type L. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le diltiazem induit une tachycardie.",
-              "annale": true,
-              "explication": "Il a un effet chronotrope négatif : c'est un inhibiteur calcique bradycardisant. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Le diltiazem est une dihydropyridine.",
-              "explication": "C'est une non dihydropyridine."
-            },
-            {
-              "reponse": "Le diltiazem n'a aucun effet cardiaque.",
-              "explication": "Il a des effets cardiaques marqués."
-            },
-            {
-              "reponse": "Le diltiazem est l'inhibiteur calcique à privilégier en association avec un bêta-bloquant.",
-              "explication": "On privilégie une dihydropyridine, non bradycardisante."
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-antiangineux-036",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2023-2024",
-                "qcm": 5
-              }
-            ]
-          },
-          "question": "Concernant la nifédipine (inhibiteur calcique), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 12,
-            "surligner": "les dihydropyridines agissent surtout sur les vaisseaux"
-          },
-          "bonnes": [
-            {
-              "reponse": "La nifédipine induit une vasodilatation artériolaire.",
-              "annale": true,
-              "explication": "Dihydropyridine à effet vasculaire prédominant ; c'était la seule réponse attendue. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La nifédipine est une dihydropyridine.",
-              "explication": "Suffixe -dipine."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "La nifédipine bloque les canaux calciques de type ROC.",
-              "annale": true,
-              "explication": "Elle bloque les canaux voltage-dépendants (VOC) de type L. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La nifédipine peut induire une bradycardie.",
-              "annale": true,
-              "explication": "Dihydropyridine non bradycardisante ; QCM à réponse unique dont la bonne réponse est la vasodilatation. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La nifédipine peut induire des troubles de la conduction auriculo-ventriculaire.",
-              "annale": true,
-              "explication": "Les troubles de conduction concernent surtout le vérapamil et le diltiazem ; QCM à réponse unique. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La nifédipine peut induire la décompensation d'une insuffisance cardiaque latente.",
-              "annale": true,
-              "explication": "Effet surtout vasculaire des dihydropyridines ; QCM à réponse unique dont la bonne réponse est la vasodilatation. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La nifédipine est un inhibiteur calcique bradycardisant de choix dans l'angor de Prinzmetal.",
-              "explication": "Elle n'est pas bradycardisante."
-            },
-            {
-              "reponse": "La nifédipine est contre-indiquée avec un bêta-bloquant car elle est bradycardisante.",
-              "explication": "Les dihydropyridines, non bradycardisantes, sont celles que l'on associe aux bêta-bloquants."
-            }
-          ]
-        },
-        {
           "id": "cardio-pharmaco-antiangineux-037",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la place des inhibiteurs calciques dans le traitement, quelles propositions sont exactes ?",
           "cours": {
-            "page": 12,
             "surligner": "Traitement de choix de l'angor de Prinzmetal"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Dans l'angor stable, les inhibiteurs calciques sont une alternative de seconde intention aux bêta-bloquants en cas d'intolérance ou de contre-indication.",
               "explication": "Place dans le traitement (diapositive n°20)."
             },
             {
+              "id": "b",
               "reponse": "Les inhibiteurs calciques bradycardisants sont le traitement de choix de l'angor de Prinzmetal.",
               "explication": "Grâce à l'effet vasodilatateur coronaire."
             },
             {
+              "id": "c",
               "reponse": "Associé à un bêta-bloquant, l'inhibiteur calcique utilisé est une dihydropyridine non bradycardisante.",
               "explication": "Pour éviter le cumul des effets bradycardisants."
             },
             {
+              "id": "d",
               "reponse": "Les œdèmes des membres inférieurs, dose-dépendants, sont le principal effet indésirable des inhibiteurs calciques.",
               "explication": "Diapositive n°20."
             },
             {
+              "id": "e",
               "reponse": "Le classement d'un traitement en première ou deuxième intention tient compte du bénéfice global démontré, de la balance bénéfice-risque et du coût.",
               "explication": "Dit à l'oral."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Dans l'angor stable, les inhibiteurs calciques sont le traitement de première intention à la place des bêta-bloquants.",
               "explication": "Ce sont des traitements de seconde intention."
             },
             {
+              "id": "g",
               "reponse": "L'association d'un bêta-bloquant et du vérapamil est l'association de choix.",
               "explication": "Elle expose à un cumul bradycardisant et inotrope négatif."
             },
             {
+              "id": "h",
               "reponse": "Les œdèmes des membres inférieurs sous inhibiteur calcique ne dépendent pas de la dose.",
               "explication": "Ils sont dose-dépendants."
             },
             {
+              "id": "i",
               "reponse": "Le classement en première ou deuxième intention repose uniquement sur le mécanisme d'action théorique.",
               "explication": "Il tient compte du bénéfice global, de la balance bénéfice-risque et du coût."
             },
             {
+              "id": "j",
               "reponse": "Dans l'angor de Prinzmetal, on utilise de préférence une dihydropyridine non bradycardisante.",
               "explication": "On utilise les inhibiteurs calciques bradycardisants."
             },
             {
+              "id": "k",
               "reponse": "Les inhibiteurs calciques sont contre-indiqués dans l'angor spastique.",
               "explication": "Ils en sont le traitement de choix."
             }
@@ -2223,58 +1679,66 @@
         {
           "id": "cardio-pharmaco-antiangineux-038",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la pharmacocinétique des inhibiteurs calciques, quelles propositions sont exactes ?",
           "cours": {
-            "page": 12,
             "surligner": "On privilégie donc les formes à libération prolongée"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Une demi-vie courte entraîne des fluctuations de concentration, des variations de l'effet vasodilatateur et une tachycardie réflexe.",
               "explication": "Demi-vies parfois courtes."
             },
             {
+              "id": "b",
               "reponse": "Les formes à libération prolongée sont privilégiées pour obtenir un effet plus stable au cours de la journée.",
               "explication": "Éviter les périodes sans effet protecteur entre deux prises."
             },
             {
+              "id": "c",
               "reponse": "Les inhibiteurs enzymatiques ralentissent le métabolisme des inhibiteurs calciques et exposent à un surdosage.",
               "explication": "Métabolisme hépatique."
             },
             {
+              "id": "d",
               "reponse": "Il faut vérifier le traitement habituel du patient lorsqu'on introduit un inhibiteur calcique.",
               "explication": "Point sur lequel l'enseignante insiste (interactions médicamenteuses)."
             },
             {
+              "id": "e",
               "reponse": "La demi-vie est le temps nécessaire pour que la concentration sanguine d'un médicament diminue de moitié.",
               "explication": "Définition du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Les formes à libération immédiate sont privilégiées pour stabiliser l'effet des inhibiteurs calciques.",
               "explication": "On privilégie les formes à libération prolongée."
             },
             {
+              "id": "g",
               "reponse": "Les inducteurs enzymatiques exposent à un surdosage en inhibiteur calcique.",
               "explication": "Ils accélèrent leur dégradation : risque de perte d'efficacité."
             },
             {
+              "id": "h",
               "reponse": "Les inhibiteurs enzymatiques accélèrent la dégradation des inhibiteurs calciques.",
               "explication": "Ils la ralentissent."
             },
             {
+              "id": "i",
               "reponse": "Les inhibiteurs calciques sont principalement éliminés sous forme inchangée par le rein.",
               "explication": "Ils sont principalement métabolisés par le foie."
             },
             {
+              "id": "j",
               "reponse": "Une demi-vie courte assure une concentration stable entre deux prises.",
               "explication": "Elle entraîne des fluctuations rapides."
             },
             {
+              "id": "k",
               "reponse": "Le traitement habituel du patient n'a pas besoin d'être vérifié avant l'introduction d'un inhibiteur calcique.",
               "explication": "Il doit être vérifié (risque d'interactions)."
             }
@@ -2283,50 +1747,56 @@
         {
           "id": "cardio-pharmaco-antiangineux-039",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets indésirables des inhibiteurs calciques, quelles propositions sont exactes ?",
           "cours": {
-            "page": 13,
             "surligner": "céphalées (surtout en début de traitement)"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les flushes, les céphalées et les œdèmes périphériques sont liés à la vasodilatation.",
               "explication": "Effets périphériques."
             },
             {
+              "id": "b",
               "reponse": "Les céphalées sous inhibiteur calcique surviennent surtout en début de traitement.",
               "explication": "Effets indésirables (prise de notes)."
             },
             {
+              "id": "c",
               "reponse": "Les tachycardies réflexes s'observent notamment avec les formes qui ne sont pas à libération prolongée.",
               "explication": "Fluctuations de concentration."
             },
             {
+              "id": "d",
               "reponse": "Les troubles de conduction et la bradycardie concernent surtout le vérapamil et le diltiazem.",
               "explication": "Effets cardiaques marqués de ces molécules."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Les dihydropyridines exposent surtout aux troubles de conduction auriculo-ventriculaire.",
               "explication": "Elles exposent surtout aux céphalées, flushes et œdèmes."
             },
             {
+              "id": "f",
               "reponse": "Les céphalées sous inhibiteur calcique apparaissent surtout après plusieurs années de traitement.",
               "explication": "Elles surviennent surtout en début de traitement."
             },
             {
+              "id": "g",
               "reponse": "Les flushes sous inhibiteur calcique sont liés à une vasoconstriction cutanée.",
               "explication": "Ils sont liés à la vasodilatation."
             },
             {
+              "id": "h",
               "reponse": "Les formes à libération prolongée exposent davantage à la tachycardie réflexe.",
               "explication": "C'est l'inverse."
             },
             {
+              "id": "i",
               "reponse": "Les inhibiteurs calciques ne peuvent pas décompenser une insuffisance cardiaque.",
               "explication": "La décompensation d'une insuffisance cardiaque fait partie de leurs effets indésirables cardiaques."
             }
@@ -2335,46 +1805,51 @@
         {
           "id": "cardio-pharmaco-antiangineux-040",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les contre-indications des inhibiteurs calciques, quelles propositions sont exactes ?",
           "cours": {
-            "page": 13,
             "surligner": "insuffisance ventriculaire gauche non contrôlée"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le bloc auriculo-ventriculaire du 2e ou du 3e degré contre-indique les inhibiteurs calciques, surtout bradycardisants.",
               "explication": "Contre-indication (prise de notes)."
             },
             {
+              "id": "b",
               "reponse": "L'insuffisance ventriculaire gauche non contrôlée contre-indique les inhibiteurs calciques.",
               "explication": "Contre-indication (prise de notes)."
             },
             {
+              "id": "c",
               "reponse": "L'hypotension artérielle ou la bradycardie sévère contre-indiquent les inhibiteurs calciques.",
               "explication": "Contre-indication (prise de notes)."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "L'angor de Prinzmetal contre-indique les inhibiteurs calciques.",
               "explication": "Il en est l'indication de choix."
             },
             {
+              "id": "e",
               "reponse": "Le bloc auriculo-ventriculaire du 3e degré est une indication du vérapamil.",
               "explication": "C'est une contre-indication."
             },
             {
+              "id": "f",
               "reponse": "L'hypertension artérielle contre-indique les inhibiteurs calciques.",
               "explication": "Ce sont des anti-hypertenseurs."
             },
             {
+              "id": "g",
               "reponse": "L'asthme est la principale contre-indication des inhibiteurs calciques.",
               "explication": "L'asthme contre-indique les bêta-bloquants, pas les inhibiteurs calciques."
             },
             {
+              "id": "h",
               "reponse": "Une insuffisance ventriculaire gauche non contrôlée ne contre-indique pas les inhibiteurs calciques.",
               "explication": "Elle les contre-indique."
             }
@@ -2390,183 +1865,129 @@
         {
           "id": "cardio-pharmaco-antiangineux-041",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Concernant la structure chimique des dérivés nitrés, quelles propositions sont exactes ?",
           "cours": {
-            "page": 14,
             "surligner": "obtenu par nitration du glycérol"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les dérivés nitrés sont des prodrogues, sources de monoxyde d'azote.",
               "explication": "Molécules (diapositive n°22)."
             },
             {
+              "id": "b",
               "reponse": "La trinitrine est la nitroglycérine, obtenue par nitration du glycérol.",
               "explication": "Anecdote de la diapositive n°23."
             },
             {
+              "id": "c",
               "reponse": "Le mononitrate d'isosorbide porte un seul groupement nitrate et le dinitrate d'isosorbide en porte deux.",
               "explication": "Formules de la diapositive n°22."
             },
             {
+              "id": "d",
               "reponse": "La trinitrine porte trois groupements nitrate sur une chaîne de trois carbones.",
               "explication": "Squelette du glycérol."
             },
             {
+              "id": "e",
               "reponse": "Les groupements nitrate des dérivés nitrés sont la source du monoxyde d'azote.",
               "explication": "Groupements encadrés sur la diapositive."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La trinitrine porte un seul groupement nitrate.",
               "explication": "Elle en porte trois."
             },
             {
+              "id": "g",
               "reponse": "Les dérivés nitrés sont des formes actives qui ne nécessitent aucune transformation.",
               "explication": "Ce sont des prodrogues."
             },
             {
+              "id": "h",
               "reponse": "La trinitrine est obtenue par nitration de l'isosorbide.",
               "explication": "Elle est obtenue par nitration du glycérol."
             },
             {
+              "id": "i",
               "reponse": "Les groupements hydroxyle des dérivés nitrés sont la source du monoxyde d'azote.",
               "explication": "Ce sont les groupements nitrate."
             },
             {
+              "id": "j",
               "reponse": "La nitroglycérine pure est dépourvue de tout caractère explosif.",
               "explication": "Elle est potentiellement explosive dans sa forme pure."
             }
           ]
         },
         {
-          "id": "cardio-pharmaco-antiangineux-042",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2016-2017",
-                "qcm": 10
-              }
-            ]
-          },
-          "question": "Concernant les dérivés nitrés, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 13,
-            "surligner": "prodrogues sources de monoxyde d'azote"
-          },
-          "bonnes": [
-            {
-              "reponse": "Les dérivés nitrés comprennent le dinitrate d'isosorbide.",
-              "annale": true,
-              "explication": "Avec le mononitrate d'isosorbide et la trinitrine. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les dérivés nitrés sont des prodrogues.",
-              "annale": true,
-              "explication": "Prodrogues sources de monoxyde d'azote. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les dérivés nitrés peuvent être administrés par voie sublinguale.",
-              "annale": true,
-              "explication": "Voie de la crise d'angor, qui évite l'effet de premier passage hépatique. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les dérivés nitrés ne doivent pas être associés aux inhibiteurs de la phosphodiestérase de type 5.",
-              "annale": true,
-              "explication": "Contre-indication absolue. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les dérivés nitrés peuvent provoquer des céphalées.",
-              "annale": true,
-              "explication": "Effet indésirable lié à la vasodilatation. (réponse déduite du cours)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Les dérivés nitrés comprennent l'amlodipine.",
-              "explication": "L'amlodipine est un inhibiteur calcique (dihydropyridine)."
-            },
-            {
-              "reponse": "Les dérivés nitrés ne peuvent être administrés que par voie orale.",
-              "explication": "Voies sublinguale, transdermique, intraveineuse et orale."
-            },
-            {
-              "reponse": "Les dérivés nitrés peuvent être associés au sildénafil sous simple surveillance.",
-              "explication": "Contre-indication absolue."
-            },
-            {
-              "reponse": "Les dérivés nitrés sont des inhibiteurs des canaux calciques.",
-              "explication": "Ils libèrent du monoxyde d'azote."
-            },
-            {
-              "reponse": "Les dérivés nitrés ne peuvent pas être administrés par voie transdermique.",
-              "explication": "Les patchs transdermiques sont utilisés en traitement de fond."
-            }
-          ]
-        },
-        {
           "id": "cardio-pharmaco-antiangineux-043",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les formes d'action immédiate et prolongée des dérivés nitrés et apparentés, quelles propositions sont exactes ?",
           "cours": {
-            "page": 15,
             "surligner": "l'action immédiate correspond à une rapidité d'action"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Une forme à action immédiate, rapide et de courte durée, est destinée au traitement de la crise.",
               "explication": "Flèche sous le tableau de la prise de notes."
             },
             {
+              "id": "b",
               "reponse": "Une forme à action prolongée, lente et de longue durée, est destinée au traitement de fond.",
               "explication": "Flèche sous le tableau de la prise de notes."
             },
             {
+              "id": "c",
               "reponse": "La trinitrine existe en formes à action immédiate (pulvérisation buccale) et à action prolongée (dispositif transdermique).",
               "explication": "Tableau des formes."
             },
             {
+              "id": "d",
               "reponse": "Le mononitrate d'isosorbide n'existe qu'en forme à action prolongée.",
               "explication": "Action prolongée seulement."
             },
             {
+              "id": "e",
               "reponse": "Le nitroprussiate de sodium est un apparenté à action immédiate administré en perfusion intraveineuse.",
               "explication": "Tableau des apparentés."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Le mononitrate d'isosorbide existe en pulvérisation buccale pour traiter la crise.",
               "explication": "Il n'existe qu'en forme à action prolongée."
             },
             {
+              "id": "g",
               "reponse": "Le dispositif transdermique de trinitrine est un traitement de la crise d'angor.",
               "explication": "C'est une forme à action prolongée (traitement de fond)."
             },
             {
+              "id": "h",
               "reponse": "Les formes à action prolongée agissent rapidement et brièvement.",
               "explication": "Elles agissent lentement et longtemps."
             },
             {
+              "id": "i",
               "reponse": "La molsidomine est une forme à action immédiate.",
               "explication": "C'est une forme à action prolongée."
             },
             {
+              "id": "j",
               "reponse": "Le nicorandil s'administre en perfusion intraveineuse pour traiter la crise.",
               "explication": "C'est une forme orale à action prolongée."
             },
             {
+              "id": "k",
               "reponse": "La trinitrine n'existe qu'en forme à action prolongée.",
               "explication": "Elle existe aussi en formes à action immédiate."
             }
@@ -2575,246 +1996,129 @@
         {
           "id": "cardio-pharmaco-antiangineux-044",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le mécanisme d'action des dérivés nitrés, quelles propositions sont exactes ?",
           "cours": {
-            "page": 15,
             "surligner": "activation de la guanylate cyclase"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Après dénitration, les dérivés nitrés libèrent du monoxyde d'azote, qui active la guanylate cyclase.",
               "explication": "Étapes du mécanisme (diapositive n°24)."
             },
             {
+              "id": "b",
               "reponse": "La guanylate cyclase transforme le GTP en GMP cyclique.",
               "explication": "Schéma de la diapositive n°25."
             },
             {
+              "id": "c",
               "reponse": "Le GMP cyclique est un second messager intracellulaire qui diminue la concentration de calcium cellulaire.",
               "explication": "D'où la relaxation des muscles lisses."
             },
             {
+              "id": "d",
               "reponse": "La déphosphorylation des chaînes légères de la myosine aboutit à la relaxation des muscles lisses.",
               "explication": "Conséquence de l'augmentation du GMP cyclique."
             },
             {
+              "id": "e",
               "reponse": "Le GMP cyclique est dégradé en GMP inactif par la phosphodiestérase de type 5.",
               "explication": "Schéma de la diapositive n°25."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Le monoxyde d'azote libéré par les dérivés nitrés active l'adénylate cyclase.",
               "explication": "Il active la guanylate cyclase."
             },
             {
+              "id": "g",
               "reponse": "Le GMP cyclique augmente la concentration de calcium cellulaire.",
               "explication": "Il la diminue."
             },
             {
+              "id": "h",
               "reponse": "La phosphodiestérase de type 5 synthétise le GMP cyclique à partir du GTP.",
               "explication": "Elle dégrade le GMP cyclique ; la synthèse est assurée par la guanylate cyclase."
             },
             {
+              "id": "i",
               "reponse": "La phosphorylation des chaînes légères de la myosine entraîne la relaxation des muscles lisses.",
               "explication": "C'est leur déphosphorylation."
             },
             {
+              "id": "j",
               "reponse": "Le GMP cyclique est un messager extracellulaire.",
               "explication": "C'est un second messager intracellulaire."
             },
             {
+              "id": "k",
               "reponse": "Les dérivés nitrés agissent en inhibant la phosphodiestérase de type 5.",
               "explication": "Ce sont les IPDE5 qui inhibent cette enzyme ; les nitrés augmentent la formation de GMP cyclique."
             }
           ]
         },
         {
-          "id": "cardio-pharmaco-antiangineux-045",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2019-2020",
-                "qcm": 28
-              },
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2016-2017",
-                "qcm": 4
-              }
-            ]
-          },
-          "question": "Concernant les dérivés nitrés, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 16,
-            "surligner": "elle évite l'effet de premier passage hépatique"
-          },
-          "bonnes": [
-            {
-              "reponse": "Les dérivés nitrés constituent un traitement de choix de la crise d'angor.",
-              "annale": true,
-              "explication": "Formes rapides par voie sublinguale ; la douleur cède à la prise de dérivés nitrés. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les dérivés nitrés sont utilisés dans le traitement de l'angor.",
-              "annale": true,
-              "explication": "En crise comme en traitement de fond. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les dérivés nitrés agissent par libération de monoxyde d'azote.",
-              "annale": true,
-              "explication": "Prodrogues sources de NO. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les dérivés nitrés induisent une réduction de la précharge.",
-              "annale": true,
-              "explication": "Vasodilatation veineuse. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les dérivés nitrés peuvent s'utiliser par voie sublinguale pour améliorer leur biodisponibilité.",
-              "annale": true,
-              "explication": "La voie sublinguale évite l'effet de premier passage hépatique. (réponse déduite du cours)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Les dérivés nitrés agissent par libération de monoxyde de carbone.",
-              "annale": true,
-              "explication": "Ils libèrent du monoxyde d'azote (NO). (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les dérivés nitrés sont métabolisés par les cyclo-oxygénases.",
-              "annale": true,
-              "explication": "Ils subissent une dénitration puis une biotransformation hépatique ; les cyclo-oxygénases n'interviennent pas. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les dérivés nitrés sont métabolisés par la phosphodiestérase de type 5.",
-              "annale": true,
-              "explication": "La PDE5 dégrade le GMP cyclique, pas les dérivés nitrés. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les dérivés nitrés ont une biodisponibilité orale importante, supérieure à 90 %.",
-              "annale": true,
-              "explication": "Elle est mauvaise (10 à 20 %) en raison de l'effet de premier passage hépatique. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les dérivés nitrés augmentent la précharge.",
-              "explication": "Ils la diminuent."
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-antiangineux-046",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Pharmacologie",
-                "annee": "2016-2017",
-                "qcm": 9
-              }
-            ]
-          },
-          "question": "Concernant les propriétés de la trinitrine, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 16,
-            "surligner": "faibles doses : vasodilatation veineuse"
-          },
-          "bonnes": [
-            {
-              "reponse": "La trinitrine est un vasodilatateur veineux.",
-              "annale": true,
-              "explication": "Vasodilatation veineuse dès les faibles doses ; c'était la seule réponse attendue. (réponse déduite du cours)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "La trinitrine augmente le retour veineux.",
-              "annale": true,
-              "explication": "La vasodilatation veineuse diminue le retour veineux, donc la précharge. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La trinitrine augmente la consommation d'oxygène du myocarde.",
-              "annale": true,
-              "explication": "Elle diminue les besoins en oxygène. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La trinitrine ralentit la fréquence cardiaque.",
-              "annale": true,
-              "explication": "Aucun effet bradycardisant n'est décrit ; QCM à réponse unique dont la bonne réponse est la vasodilatation veineuse. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La trinitrine induit une vasoconstriction artérielle à dose thérapeutique.",
-              "annale": true,
-              "explication": "Elle induit une vasodilatation artérielle à fortes doses. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La trinitrine augmente la postcharge à fortes doses.",
-              "explication": "À fortes doses, elle diminue la postcharge."
-            }
-          ]
-        },
-        {
           "id": "cardio-pharmaco-antiangineux-047",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la pharmacodynamie des dérivés nitrés, quelles propositions sont exactes ?",
           "cours": {
-            "page": 16,
             "surligner": "redistribution au profit des zones ischémiques"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les dérivés nitrés sont de puissants vasodilatateurs à action relativement non sélective.",
               "explication": "Ce qui explique effets thérapeutiques et effets indésirables."
             },
             {
+              "id": "b",
               "reponse": "À faibles doses, les dérivés nitrés entraînent une vasodilatation veineuse qui diminue la précharge.",
               "explication": "Diminution des besoins en oxygène."
             },
             {
+              "id": "c",
               "reponse": "À fortes doses, les dérivés nitrés entraînent une vasodilatation artérielle qui diminue la postcharge.",
               "explication": "Diminution des besoins en oxygène."
             },
             {
+              "id": "d",
               "reponse": "La vasodilatation coronaire des dérivés nitrés redistribue le sang au profit des zones ischémiques.",
               "explication": "Augmentation des apports en oxygène."
             },
             {
+              "id": "e",
               "reponse": "Les dérivés nitrés ont une action anti-spastique sur les coronaires.",
               "explication": "Diapositive n°26."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "À faibles doses, les dérivés nitrés entraînent surtout une vasodilatation artérielle.",
               "explication": "À faibles doses, la vasodilatation est veineuse."
             },
             {
+              "id": "g",
               "reponse": "À fortes doses, les dérivés nitrés provoquent une vasoconstriction coronaire.",
               "explication": "Ils provoquent une vasodilatation coronaire."
             },
             {
+              "id": "h",
               "reponse": "La vasodilatation coronaire des dérivés nitrés détourne le sang des zones ischémiques.",
               "explication": "Elle le redistribue au profit des zones ischémiques."
             },
             {
+              "id": "i",
               "reponse": "La relaxation vasculaire induite par les dérivés nitrés est très sélective, d'où peu d'effets indésirables.",
               "explication": "Elle est relativement non sélective."
             },
             {
+              "id": "j",
               "reponse": "Les dérivés nitrés ont une action spasmogène sur les coronaires.",
               "explication": "Leur action est anti-spastique."
             }
@@ -2823,50 +2127,56 @@
         {
           "id": "cardio-pharmaco-antiangineux-048",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la pharmacocinétique des dérivés nitrés, quelles propositions sont exactes ?",
           "cours": {
-            "page": 17,
             "surligner": "La demi-vie est très courte"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les dérivés nitrés subissent un effet de premier passage hépatique très important.",
               "explication": "D'où une mauvaise biodisponibilité orale."
             },
             {
+              "id": "b",
               "reponse": "La voie transdermique évite l'effet de premier passage hépatique et permet une diffusion lente et prolongée pour le traitement de fond.",
               "explication": "Diapositive n°27."
             },
             {
+              "id": "c",
               "reponse": "La voie sublinguale des dérivés nitrés agit rapidement et sert au traitement de la crise.",
               "explication": "Elle évite l'effet de premier passage hépatique."
             },
             {
+              "id": "d",
               "reponse": "La demi-vie des dérivés nitrés est très courte, de quelques minutes.",
               "explication": "Diapositive n°27."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "La voie transdermique est adaptée au traitement de la crise d'angor.",
               "explication": "Elle sert au traitement de fond."
             },
             {
+              "id": "f",
               "reponse": "La demi-vie des dérivés nitrés est de plusieurs jours.",
               "explication": "Elle est de quelques minutes."
             },
             {
+              "id": "g",
               "reponse": "La voie transdermique expose à un effet de premier passage hépatique majeur.",
               "explication": "Elle l'évite."
             },
             {
+              "id": "h",
               "reponse": "Les dérivés nitrés sont éliminés sans biotransformation.",
               "explication": "Ils subissent une biotransformation hépatique."
             },
             {
+              "id": "i",
               "reponse": "La voie sublinguale augmente l'effet de premier passage hépatique.",
               "explication": "Elle l'évite."
             }
@@ -2875,58 +2185,66 @@
         {
           "id": "cardio-pharmaco-antiangineux-049",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la tolérance aux dérivés nitrés, quelles propositions sont exactes ?",
           "cours": {
-            "page": 17,
             "surligner": "patchs transdermiques retirés la nuit"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "En prise continue, l'effet des dérivés nitrés diminue (tolérance ou tachyphylaxie), quelle que soit la voie d'administration.",
               "explication": "Diapositive n°28."
             },
             {
+              "id": "b",
               "reponse": "Pour prévenir la tolérance, le traitement par dérivé nitré est interrompu 8 à 12 heures par jour.",
               "explication": "Conséquence pratique de la tolérance."
             },
             {
+              "id": "c",
               "reponse": "Le patch transdermique de dérivé nitré est posé le matin et retiré le soir.",
               "explication": "Patchs retirés la nuit."
             },
             {
+              "id": "d",
               "reponse": "Le mécanisme de la tolérance aux dérivés nitrés n'est pas élucidé.",
               "explication": "« Mécanisme ? » sur la diapositive."
             },
             {
+              "id": "e",
               "reponse": "La tolérance aux dérivés nitrés a été observée historiquement chez des personnes exposées de manière répétée dans leur milieu professionnel.",
               "explication": "Donnée de la prise de notes."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La tolérance aux dérivés nitrés ne concerne que la voie orale.",
               "explication": "Elle concerne toutes les voies."
             },
             {
+              "id": "g",
               "reponse": "Les patchs transdermiques de dérivé nitré sont laissés en place jour et nuit sans interruption.",
               "explication": "Ils sont retirés la nuit."
             },
             {
+              "id": "h",
               "reponse": "Le patch transdermique de dérivé nitré est posé le soir et retiré le matin.",
               "explication": "Il est posé le matin et retiré le soir."
             },
             {
+              "id": "i",
               "reponse": "La tolérance aux dérivés nitrés se prévient en augmentant les doses en continu.",
               "explication": "Elle se prévient par une interruption quotidienne."
             },
             {
+              "id": "j",
               "reponse": "Le mécanisme de la tolérance aux dérivés nitrés est parfaitement élucidé.",
               "explication": "Il n'est pas élucidé."
             },
             {
+              "id": "k",
               "reponse": "Une interruption d'une heure par jour suffit à prévenir la tolérance aux dérivés nitrés.",
               "explication": "L'interruption est de 8 à 12 heures par jour."
             }
@@ -2935,54 +2253,61 @@
         {
           "id": "cardio-pharmaco-antiangineux-050",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'utilisation clinique des dérivés nitrés, quelles propositions sont exactes ?",
           "cours": {
-            "page": 17,
             "surligner": "Coronaropathies : angor d'effort, crise angineuse"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les dérivés nitrés sont indiqués dans l'angor d'effort, la crise angineuse et le syndrome coronarien aigu.",
               "explication": "Coronaropathies (diapositive n°29)."
             },
             {
+              "id": "b",
               "reponse": "L'œdème aigu pulmonaire est une indication des dérivés nitrés.",
               "explication": "Diapositive n°29."
             },
             {
+              "id": "c",
               "reponse": "Pour la crise d'angor ou la prévention immédiate avant un effort à risque, on utilise le spray de trinitrine par voie sublinguale.",
               "explication": "Forme rapide, d'effet bref."
             },
             {
+              "id": "d",
               "reponse": "En traitement de fond de l'angor stable, les patchs transdermiques peuvent être associés à un bêta-bloquant ou à un inhibiteur calcique.",
               "explication": "Prise de notes."
             },
             {
+              "id": "e",
               "reponse": "Le patient sous traitement de fond doit garder à portée de main une forme rapide de dérivé nitré.",
               "explication": "Pour traiter les crises."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "L'œdème aigu pulmonaire ne fait pas partie des indications des dérivés nitrés.",
               "explication": "C'est une indication."
             },
             {
+              "id": "g",
               "reponse": "Le spray de trinitrine sublingual a un effet lent mais prolongé.",
               "explication": "Son effet est rapide mais de courte durée."
             },
             {
+              "id": "h",
               "reponse": "Un patient sous traitement de fond n'a plus besoin de garder une forme rapide de dérivé nitré.",
               "explication": "Les formes rapides restent à portée de main."
             },
             {
+              "id": "i",
               "reponse": "La trinitrine sublinguale ne peut pas être utilisée en prévention immédiate avant un effort.",
               "explication": "C'est une de ses utilisations."
             },
             {
+              "id": "j",
               "reponse": "Les dérivés nitrés ne peuvent jamais être associés à un bêta-bloquant.",
               "explication": "Ils peuvent l'être en traitement de fond."
             }
@@ -2991,46 +2316,51 @@
         {
           "id": "cardio-pharmaco-antiangineux-051",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la précaution d'emploi des dérivés nitrés lors d'une crise angineuse, quelles propositions sont exactes ?",
           "cours": {
-            "page": 17,
             "surligner": "chute rapide de la pression artérielle"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Lors d'une crise angineuse, le patient doit s'asseoir avant de prendre un dérivé nitré.",
               "explication": "Précaution de la diapositive n°30."
             },
             {
+              "id": "b",
               "reponse": "Le conseil de s'asseoir avant la prise doit être rappelé systématiquement, notamment chez les personnes âgées.",
               "explication": "Point sur lequel l'intervenant insiste."
             },
             {
+              "id": "c",
               "reponse": "La vasodilatation induite par un dérivé nitré peut entraîner une chute rapide de la pression artérielle.",
               "explication": "Risque de malaise ou de chute."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "Le patient doit rester debout lors de la prise d'un dérivé nitré pour faciliter son absorption.",
               "explication": "Il doit s'asseoir."
             },
             {
+              "id": "e",
               "reponse": "La prise d'un dérivé nitré en crise n'expose à aucun risque d'hypotension.",
               "explication": "Elle peut entraîner une hypotension brutale."
             },
             {
+              "id": "f",
               "reponse": "Le conseil de s'asseoir avant la prise ne concerne que les patients jeunes.",
               "explication": "Il concerne tous les patients, notamment âgés."
             },
             {
+              "id": "g",
               "reponse": "Après la prise d'un dérivé nitré, le patient doit reprendre immédiatement l'effort pour vérifier l'efficacité.",
               "explication": "L'arrêt de l'effort fait partie des circonstances d'arrêt de la douleur ; risque de malaise."
             },
             {
+              "id": "h",
               "reponse": "La vasodilatation induite par les dérivés nitrés augmente la pression artérielle.",
               "explication": "Elle la diminue."
             }
@@ -3039,50 +2369,56 @@
         {
           "id": "cardio-pharmaco-antiangineux-052",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'interaction entre dérivés nitrés et inhibiteurs de la phosphodiestérase de type 5, quelles propositions sont exactes ?",
           "cours": {
-            "page": 17,
             "surligner": "Leur association avec les dérivés nitrés a un effet synergique"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le sildénafil, le tadalafil, le vardénafil et l'avanafil sont des inhibiteurs de la phosphodiestérase de type 5.",
               "explication": "Diapositive n°31."
             },
             {
+              "id": "b",
               "reponse": "L'association d'un dérivé nitré et d'un inhibiteur de la phosphodiestérase de type 5 est une contre-indication absolue.",
               "explication": "Risque d'hypotension sévère, voire d'état de choc, ou de syndrome coronarien aigu."
             },
             {
+              "id": "c",
               "reponse": "Les dérivés nitrés augmentent la formation de GMP cyclique, tandis que les inhibiteurs de la phosphodiestérase de type 5 empêchent sa dégradation.",
               "explication": "D'où l'accumulation de GMP cyclique et une vasodilatation excessive."
             },
             {
+              "id": "d",
               "reponse": "Il faut rechercher activement la prise d'un inhibiteur de la phosphodiestérase de type 5 chez un patient traité par dérivé nitré.",
               "explication": "Le patient ne pense pas forcément à la signaler (insistance de l'intervenant)."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "L'association d'un dérivé nitré et du sildénafil est une contre-indication relative.",
               "explication": "C'est une contre-indication absolue."
             },
             {
+              "id": "f",
               "reponse": "Les inhibiteurs de la phosphodiestérase de type 5 diminuent la concentration de GMP cyclique.",
               "explication": "Ils l'augmentent en bloquant sa dégradation."
             },
             {
+              "id": "g",
               "reponse": "Le tadalafil est un dérivé nitré.",
               "explication": "C'est un inhibiteur de la phosphodiestérase de type 5."
             },
             {
+              "id": "h",
               "reponse": "Le patient signale toujours spontanément la prise d'un inhibiteur de la phosphodiestérase de type 5.",
               "explication": "Il ne pense pas forcément à la signaler, surtout si un autre médecin l'a prescrit."
             },
             {
+              "id": "i",
               "reponse": "L'association d'un dérivé nitré et d'un inhibiteur de la phosphodiestérase de type 5 expose à une hypertension artérielle sévère.",
               "explication": "Elle expose à une hypotension sévère."
             }
@@ -3091,54 +2427,61 @@
         {
           "id": "cardio-pharmaco-antiangineux-053",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets indésirables des dérivés nitrés, quelles propositions sont exactes ?",
           "cours": {
-            "page": 18,
             "surligner": "possibilité de méthémoglobinémie"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les céphalées, les bouffées vasomotrices et l'érythème facial sont des effets indésirables des dérivés nitrés.",
               "explication": "Vasodilatation cutanée (diapositive n°33)."
             },
             {
+              "id": "b",
               "reponse": "Les dérivés nitrés peuvent aggraver des migraines.",
               "explication": "Effet indésirable cité."
             },
             {
+              "id": "c",
               "reponse": "Les dérivés nitrés peuvent provoquer une hypotension orthostatique avec vertiges, syncope et risque de chute.",
               "explication": "Diapositive n°33 et prise de notes."
             },
             {
+              "id": "d",
               "reponse": "Les dérivés nitrés peuvent provoquer des nausées et des vomissements.",
               "explication": "Effet indésirable cité."
             },
             {
+              "id": "e",
               "reponse": "Les dérivés nitrés peuvent provoquer une méthémoglobinémie.",
               "explication": "Possibilité citée sur la diapositive."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Les dérivés nitrés améliorent les migraines.",
               "explication": "Ils peuvent les aggraver."
             },
             {
+              "id": "g",
               "reponse": "Les dérivés nitrés provoquent une hypertension orthostatique.",
               "explication": "Ils provoquent une hypotension orthostatique."
             },
             {
+              "id": "h",
               "reponse": "Les dérivés nitrés provoquent une vasoconstriction cutanée avec pâleur du visage.",
               "explication": "Ils provoquent une vasodilatation cutanée avec érythème."
             },
             {
+              "id": "i",
               "reponse": "L'efficacité des dérivés nitrés augmente avec la durée d'une prise continue.",
               "explication": "Elle s'épuise (tolérance)."
             },
             {
+              "id": "j",
               "reponse": "Le bronchospasme est l'effet indésirable caractéristique des dérivés nitrés.",
               "explication": "Le bronchospasme concerne les bêta-bloquants ; il n'est pas cité pour les dérivés nitrés."
             }
@@ -3147,58 +2490,66 @@
         {
           "id": "cardio-pharmaco-antiangineux-054",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les contre-indications des dérivés nitrés, quelles propositions sont exactes ?",
           "cours": {
-            "page": 18,
             "surligner": "cardiomyopathie obstructive et infarctus du myocarde"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'hypotension artérielle et l'état de choc contre-indiquent les dérivés nitrés.",
               "explication": "Contre-indications liées à l'effet vasodilatateur."
             },
             {
+              "id": "b",
               "reponse": "L'hypertension intracrânienne contre-indique les dérivés nitrés.",
               "explication": "Contre-indication (prise de notes)."
             },
             {
+              "id": "c",
               "reponse": "La cardiomyopathie obstructive contre-indique les dérivés nitrés.",
               "explication": "Contre-indication (prise de notes)."
             },
             {
+              "id": "d",
               "reponse": "L'infarctus du myocarde avec extension au ventricule droit contre-indique les dérivés nitrés.",
               "explication": "Contre-indication (prise de notes)."
             },
             {
+              "id": "e",
               "reponse": "L'association avec un inhibiteur de la phosphodiestérase de type 5 est une contre-indication absolue des dérivés nitrés.",
               "explication": "Point de vigilance."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "L'hypertension intracrânienne est une indication des dérivés nitrés.",
               "explication": "C'est une contre-indication."
             },
             {
+              "id": "g",
               "reponse": "L'infarctus du myocarde avec extension au ventricule droit est une indication privilégiée des dérivés nitrés.",
               "explication": "C'est une contre-indication."
             },
             {
+              "id": "h",
               "reponse": "L'asthme est une contre-indication absolue des dérivés nitrés.",
               "explication": "L'asthme contre-indique les bêta-bloquants."
             },
             {
+              "id": "i",
               "reponse": "L'angor de Prinzmetal contre-indique les dérivés nitrés.",
               "explication": "Leur effet vasodilatateur coronaire y est utile."
             },
             {
+              "id": "j",
               "reponse": "L'état de choc ne contre-indique pas les dérivés nitrés.",
               "explication": "Il les contre-indique."
             },
             {
+              "id": "k",
               "reponse": "Le bloc auriculo-ventriculaire est la principale contre-indication des dérivés nitrés.",
               "explication": "Il contre-indique les bêta-bloquants et les inhibiteurs calciques bradycardisants."
             }
@@ -3214,46 +2565,51 @@
         {
           "id": "cardio-pharmaco-antiangineux-055",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la molsidomine, quelles propositions sont exactes ?",
           "cours": {
-            "page": 19,
             "surligner": "donneur de monoxyde d'azote"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La molsidomine est commercialisée sous le nom de Corvasal®.",
               "explication": "Diapositive n°34."
             },
             {
+              "id": "b",
               "reponse": "La molsidomine est un donneur de monoxyde d'azote.",
               "explication": "Apparenté aux dérivés nitrés."
             },
             {
+              "id": "c",
               "reponse": "La molsidomine libère du monoxyde d'azote au terme d'une transformation en plusieurs étapes.",
               "explication": "Schéma de la diapositive n°34."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "La molsidomine est commercialisée sous le nom d'Adancor®.",
               "explication": "Adancor® est du nicorandil."
             },
             {
+              "id": "e",
               "reponse": "La molsidomine agit en activant l'ouverture des canaux potassiques.",
               "explication": "C'est le nicorandil."
             },
             {
+              "id": "f",
               "reponse": "La molsidomine libère du monoxyde de carbone.",
               "explication": "Elle libère du monoxyde d'azote (O=N)."
             },
             {
+              "id": "g",
               "reponse": "La molsidomine est un inhibiteur calcique.",
               "explication": "C'est un donneur de NO, apparenté aux dérivés nitrés."
             },
             {
+              "id": "h",
               "reponse": "La molsidomine est un inhibiteur de la phosphodiestérase de type 5.",
               "explication": "C'est un donneur de NO ; elle est contre-indiquée avec les IPDE5."
             }
@@ -3262,58 +2618,66 @@
         {
           "id": "cardio-pharmaco-antiangineux-056",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le nicorandil, quelles propositions sont exactes ?",
           "cours": {
-            "page": 19,
             "surligner": "activation de l'ouverture des canaux potassiques"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le nicorandil est commercialisé sous les noms d'Adancor® et d'Ikorel®.",
               "explication": "Diapositive n°35."
             },
             {
+              "id": "b",
               "reponse": "Le nicorandil a une action de type dérivé nitré qui augmente la concentration de GMP cyclique.",
               "explication": "Premier mécanisme."
             },
             {
+              "id": "c",
               "reponse": "Le nicorandil active l'ouverture des canaux potassiques, ce qui hyperpolarise les membranes cellulaires vasculaires.",
               "explication": "Second mécanisme."
             },
             {
+              "id": "d",
               "reponse": "Le nicorandil entraîne une vasodilatation artérielle qui diminue la postcharge ventriculaire.",
               "explication": "Relâchement des muscles de la paroi artérielle."
             },
             {
+              "id": "e",
               "reponse": "Le nicorandil est l'« activateur des canaux potassiques » de la carte des anti-angineux.",
               "explication": "Carte des diapositives n°2 et n°36."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Le nicorandil ferme les canaux potassiques.",
               "explication": "Il active leur ouverture."
             },
             {
+              "id": "g",
               "reponse": "L'ouverture des canaux potassiques par le nicorandil dépolarise les membranes vasculaires.",
               "explication": "Elle les hyperpolarise."
             },
             {
+              "id": "h",
               "reponse": "Le nicorandil diminue la concentration de GMP cyclique.",
               "explication": "Il l'augmente."
             },
             {
+              "id": "i",
               "reponse": "Le nicorandil augmente la postcharge ventriculaire.",
               "explication": "Il la diminue."
             },
             {
+              "id": "j",
               "reponse": "Le nicorandil est commercialisé sous le nom de Corvasal®.",
               "explication": "Corvasal® est de la molsidomine."
             },
             {
+              "id": "k",
               "reponse": "Le nicorandil agit uniquement par ouverture des canaux potassiques.",
               "explication": "Il a un double mécanisme, dont une action de type dérivé nitré."
             }
@@ -3322,50 +2686,56 @@
         {
           "id": "cardio-pharmaco-antiangineux-057",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "difficile",
           "question": "Concernant la comparaison entre dérivés nitrés et apparentés, quelles propositions sont exactes ?",
           "cours": {
-            "page": 19,
             "surligner": "pas de phénomène de tolérance"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les apparentés aux dérivés nitrés sont utilisés en traitement prophylactique de la crise d'angor d'effort.",
               "explication": "Traitement de fond."
             },
             {
+              "id": "b",
               "reponse": "Contrairement aux dérivés nitrés, les apparentés n'exposent pas au phénomène de tolérance.",
               "explication": "Point clé des apparentés."
             },
             {
+              "id": "c",
               "reponse": "Les apparentés partagent avec les dérivés nitrés la contre-indication de l'association aux inhibiteurs de la phosphodiestérase de type 5.",
               "explication": "Même interaction médicamenteuse."
             },
             {
+              "id": "d",
               "reponse": "Les dérivés nitrés ont une utilisation à la fois curative et préventive de la crise d'angor.",
               "explication": "Plusieurs voies et durées d'action."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Seuls les dérivés nitrés, et non leurs apparentés, sont contre-indiqués avec les inhibiteurs de la phosphodiestérase de type 5.",
               "explication": "Les apparentés partagent cette interaction."
             },
             {
+              "id": "f",
               "reponse": "Les apparentés imposent, comme les patchs de trinitrine, une interruption quotidienne pour éviter la tolérance.",
               "explication": "Ils n'exposent pas à la tolérance."
             },
             {
+              "id": "g",
               "reponse": "Les apparentés sont utilisés pour traiter la crise d'angor en cours.",
               "explication": "Ils sont utilisés en traitement prophylactique."
             },
             {
+              "id": "h",
               "reponse": "Les dérivés nitrés ne peuvent être utilisés qu'en traitement de fond.",
               "explication": "Ils sont aussi utilisés pour la crise."
             },
             {
+              "id": "i",
               "reponse": "Les apparentés exposent à une tolérance plus marquée que les dérivés nitrés.",
               "explication": "Ils n'exposent pas à la tolérance."
             }
@@ -3374,50 +2744,56 @@
         {
           "id": "cardio-pharmaco-antiangineux-058",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Concernant les noms commerciaux des dérivés nitrés et apparentés, quelles propositions sont exactes ?",
           "cours": {
-            "page": 13,
             "surligner": "mononitrate d'isosorbide : Monicor"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Ikorel® est du nicorandil.",
               "explication": "Nicorandil = Adancor® et Ikorel®."
             },
             {
+              "id": "b",
               "reponse": "Natispray® est de la trinitrine.",
               "explication": "Trinitrine : Natispray®, Discotrine®."
             },
             {
+              "id": "c",
               "reponse": "Monicor® est du mononitrate d'isosorbide.",
               "explication": "Diapositive n°22."
             },
             {
+              "id": "d",
               "reponse": "Isocard® et Risordan® sont du dinitrate d'isosorbide.",
               "explication": "Diapositive n°22."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Corvasal® est du nicorandil.",
               "explication": "Corvasal® est de la molsidomine."
             },
             {
+              "id": "f",
               "reponse": "Adancor® est de la molsidomine.",
               "explication": "Adancor® est du nicorandil."
             },
             {
+              "id": "g",
               "reponse": "Discotrine® est du dinitrate d'isosorbide.",
               "explication": "Discotrine® est de la trinitrine."
             },
             {
+              "id": "h",
               "reponse": "Risordan® est du mononitrate d'isosorbide.",
               "explication": "Risordan® est du dinitrate d'isosorbide."
             },
             {
+              "id": "i",
               "reponse": "Natispray® est de la molsidomine.",
               "explication": "Natispray® est de la trinitrine."
             }
@@ -3426,46 +2802,51 @@
         {
           "id": "cardio-pharmaco-antiangineux-059",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "difficile",
           "question": "Concernant les mécanismes vasodilatateurs à ne pas confondre, quelles propositions sont exactes ?",
           "cours": {
-            "page": 19,
             "surligner": "membranes cellulaires vasculaires"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La molsidomine et les dérivés nitrés ont en commun de libérer du monoxyde d'azote.",
               "explication": "Donneurs de NO."
             },
             {
+              "id": "b",
               "reponse": "L'hyperpolarisation des membranes vasculaires est propre au mécanisme d'ouverture des canaux potassiques du nicorandil.",
               "explication": "Mécanisme de l'activateur des canaux potassiques."
             },
             {
+              "id": "c",
               "reponse": "Les inhibiteurs calciques relâchent le muscle lisse vasculaire en s'opposant à l'entrée de calcium, sans libérer de monoxyde d'azote.",
               "explication": "Inhibition des canaux calciques voltage-dépendants de type L."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "Le nicorandil agit en bloquant les canaux calciques de type L.",
               "explication": "Il agit par action de type dérivé nitré et ouverture des canaux potassiques."
             },
             {
+              "id": "e",
               "reponse": "Les inhibiteurs de la phosphodiestérase de type 5 sont des donneurs de monoxyde d'azote.",
               "explication": "Ils bloquent la dégradation du GMP cyclique."
             },
             {
+              "id": "f",
               "reponse": "Le monoxyde d'azote inhibe la guanylate cyclase.",
               "explication": "Il l'active."
             },
             {
+              "id": "g",
               "reponse": "Les bêta-bloquants sont des donneurs de monoxyde d'azote.",
               "explication": "Ce sont des antagonistes des récepteurs bêta-adrénergiques."
             },
             {
+              "id": "h",
               "reponse": "La molsidomine augmente la dégradation du GMP cyclique.",
               "explication": "En libérant du NO, elle augmente la formation de GMP cyclique."
             }
@@ -3481,50 +2862,56 @@
         {
           "id": "cardio-pharmaco-antiangineux-060",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'instauration d'un traitement anti-angineux, quelles propositions sont exactes ?",
           "cours": {
-            "page": 19,
             "surligner": "augmentation progressive des posologies"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'instauration d'un traitement anti-angineux repose sur une augmentation progressive des posologies jusqu'à une efficacité clinique satisfaisante.",
               "explication": "Traitement en pratique."
             },
             {
+              "id": "b",
               "reponse": "L'efficacité d'un traitement anti-angineux se juge sur la disparition ou la diminution importante des crises d'angor.",
               "explication": "Critère clinique."
             },
             {
+              "id": "c",
               "reponse": "L'absence de signes d'ischémie à l'électrocardiogramme ou lors d'une épreuve d'effort est un critère d'efficacité.",
               "explication": "Critère paraclinique."
             },
             {
+              "id": "d",
               "reponse": "Un traitement anti-angineux est débuté à la dose la plus faible, avec une évaluation parallèle de la tolérance.",
               "explication": "Risque de bradycardie et d'hypotension."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Un traitement anti-angineux est débuté à la dose maximale puis diminué.",
               "explication": "On débute à la dose la plus faible."
             },
             {
+              "id": "f",
               "reponse": "L'efficacité d'un traitement anti-angineux se juge uniquement sur l'électrocardiogramme, sans tenir compte des crises.",
               "explication": "Les crises rapportées sont un critère essentiel."
             },
             {
+              "id": "g",
               "reponse": "La tolérance d'un traitement anti-angineux n'a pas à être évaluée pendant l'adaptation des doses.",
               "explication": "Elle est évaluée en parallèle."
             },
             {
+              "id": "h",
               "reponse": "La persistance de signes d'ischémie à l'épreuve d'effort témoigne d'un traitement anti-angineux efficace.",
               "explication": "Elle témoigne d'une efficacité insuffisante."
             },
             {
+              "id": "i",
               "reponse": "La fréquence cardiaque n'a jamais d'intérêt dans le suivi d'un traitement anti-angineux.",
               "explication": "Selon le traitement, elle sert à adapter les doses."
             }
@@ -3533,46 +2920,51 @@
         {
           "id": "cardio-pharmaco-antiangineux-061",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'adaptation d'un traitement anti-angineux insuffisant ou mal toléré, quelles propositions sont exactes ?",
           "cours": {
-            "page": 19,
             "surligner": "polythérapie raisonnée peut être envisagée en vérifiant"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "En cas d'effets indésirables importants, on change de classe thérapeutique, par exemple des bêta-bloquants vers les inhibiteurs calciques.",
               "explication": "Traitement en pratique."
             },
             {
+              "id": "b",
               "reponse": "Si la monothérapie est insuffisante, une polythérapie raisonnée peut être envisagée.",
               "explication": "En vérifiant interactions, contre-indications et cumul des effets indésirables."
             },
             {
+              "id": "c",
               "reponse": "Avant d'intensifier un traitement anti-angineux, il faut se demander si la sténose ou l'athérosclérose s'est aggravée.",
               "explication": "Traitement en pratique."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "En cas d'effets indésirables importants, on double la dose du traitement en cours.",
               "explication": "On change de classe thérapeutique."
             },
             {
+              "id": "e",
               "reponse": "La polythérapie est la première étape du traitement anti-angineux.",
               "explication": "Elle est envisagée si la monothérapie est insuffisante."
             },
             {
+              "id": "f",
               "reponse": "Avant d'intensifier le traitement, l'évolution de la sténose n'a pas à être reconsidérée.",
               "explication": "Il faut se demander si elle s'est aggravée."
             },
             {
+              "id": "g",
               "reponse": "Une polythérapie anti-angineuse peut être instaurée sans vérifier les interactions médicamenteuses.",
               "explication": "Il faut vérifier interactions, contre-indications et cumul des effets."
             },
             {
+              "id": "h",
               "reponse": "En cas d'intolérance aux bêta-bloquants, on arrête tout traitement anti-angineux.",
               "explication": "On change de classe thérapeutique."
             }
@@ -3581,50 +2973,56 @@
         {
           "id": "cardio-pharmaco-antiangineux-062",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les associations d'anti-angineux, quelles propositions sont exactes ?",
           "cours": {
-            "page": 19,
             "surligner": "le risque de bradycardie et d'hypotension"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Associer deux médicaments ayant chacun un effet bradycardisant, inotrope négatif ou vasodilatateur additionne leurs effets.",
               "explication": "Risque de bradycardie et d'hypotension."
             },
             {
+              "id": "b",
               "reponse": "Associer un bêta-bloquant au vérapamil ou au diltiazem expose à une bradycardie, un bloc auriculo-ventriculaire et une hypotension.",
               "explication": "Cumul des effets bradycardisants et inotropes négatifs."
             },
             {
+              "id": "c",
               "reponse": "Les trois grandes classes d'anti-angineux peuvent être associées en surveillant le cumul des effets indésirables.",
               "explication": "À retenir."
             },
             {
+              "id": "d",
               "reponse": "L'association d'un bêta-bloquant et d'une dihydropyridine est possible car celle-ci n'est pas bradycardisante.",
               "explication": "Place des inhibiteurs calciques."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Associer un bêta-bloquant au vérapamil diminue le risque de bradycardie.",
               "explication": "Le risque augmente."
             },
             {
+              "id": "f",
               "reponse": "Les trois grandes classes d'anti-angineux ne peuvent jamais être associées.",
               "explication": "Elles peuvent l'être, avec surveillance."
             },
             {
+              "id": "g",
               "reponse": "Associer deux vasodilatateurs diminue le risque d'hypotension.",
               "explication": "Le risque augmente."
             },
             {
+              "id": "h",
               "reponse": "Les dihydropyridines sont contre-indiquées en association avec les bêta-bloquants.",
               "explication": "Ce sont les inhibiteurs calciques à privilégier en association."
             },
             {
+              "id": "i",
               "reponse": "Le cumul des effets indésirables n'existe qu'avec les dérivés nitrés.",
               "explication": "Il concerne toute association d'effets bradycardisants, inotropes négatifs ou vasodilatateurs."
             }
@@ -3633,46 +3031,51 @@
         {
           "id": "cardio-pharmaco-antiangineux-063",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les points à retenir du traitement anti-angineux, quelles propositions sont exactes ?",
           "cours": {
-            "page": 20,
             "surligner": "s'accompagne toujours de modifications des habitudes"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le traitement médicamenteux de l'angor s'accompagne toujours de modifications des habitudes de vie.",
               "explication": "À retenir."
             },
             {
+              "id": "b",
               "reponse": "Des traitements hypolipémiants sont parfois nécessaires pour agir sur l'athérosclérose.",
               "explication": "À retenir."
             },
             {
+              "id": "c",
               "reponse": "Les dérivés nitrés ont plusieurs voies d'administration et durées d'action.",
               "explication": "D'où une utilisation curative et préventive."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "Les modifications des habitudes de vie deviennent inutiles sous traitement anti-angineux.",
               "explication": "Elles accompagnent toujours le traitement."
             },
             {
+              "id": "e",
               "reponse": "Les dérivés nitrés n'ont qu'une utilisation curative de la crise d'angor.",
               "explication": "Leur utilisation est curative et préventive."
             },
             {
+              "id": "f",
               "reponse": "Les hypolipémiants font partie des trois grandes classes d'anti-angineux.",
               "explication": "Ils agissent sur l'athérosclérose ; les trois classes sont bêta-bloquants, inhibiteurs calciques et dérivés nitrés."
             },
             {
+              "id": "g",
               "reponse": "Les dérivés nitrés n'existent que sous une seule voie d'administration.",
               "explication": "Ils ont plusieurs voies d'administration."
             },
             {
+              "id": "h",
               "reponse": "Le traitement anti-angineux suffit à stopper la progression de l'athérosclérose sans autre mesure.",
               "explication": "Il faut aussi modifier les habitudes de vie et parfois prescrire des hypolipémiants."
             }
@@ -3681,50 +3084,56 @@
         {
           "id": "cardio-pharmaco-antiangineux-064",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "difficile",
           "question": "Concernant les contre-indications comparées des anti-angineux, quelles propositions sont exactes ?",
           "cours": {
-            "page": 13,
             "surligner": "bloc auriculo-ventriculaire du 2e ou du 3e degré"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'asthme contre-indique les bêta-bloquants.",
               "explication": "Risque de bronchoconstriction."
             },
             {
+              "id": "b",
               "reponse": "Le bloc auriculo-ventriculaire contre-indique les bêta-bloquants et les inhibiteurs calciques bradycardisants.",
               "explication": "Effets dromotropes négatifs."
             },
             {
+              "id": "c",
               "reponse": "L'association aux inhibiteurs de la phosphodiestérase de type 5 contre-indique les dérivés nitrés et leurs apparentés.",
               "explication": "Contre-indication absolue."
             },
             {
+              "id": "d",
               "reponse": "L'hypotension artérielle contre-indique les bêta-bloquants, les inhibiteurs calciques et les dérivés nitrés.",
               "explication": "Contre-indication commune aux trois classes."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "L'angor de Prinzmetal contre-indique les inhibiteurs calciques et les dérivés nitrés.",
               "explication": "Il contre-indique les bêta-bloquants ; les inhibiteurs calciques en sont le traitement de choix."
             },
             {
+              "id": "f",
               "reponse": "L'hypertension intracrânienne contre-indique les inhibiteurs calciques.",
               "explication": "Elle contre-indique les dérivés nitrés."
             },
             {
+              "id": "g",
               "reponse": "L'asthme contre-indique les trois grandes classes d'anti-angineux.",
               "explication": "Il contre-indique les bêta-bloquants."
             },
             {
+              "id": "h",
               "reponse": "Le bloc auriculo-ventriculaire est une contre-indication propre aux dérivés nitrés.",
               "explication": "Il contre-indique les bêta-bloquants et les inhibiteurs calciques bradycardisants."
             },
             {
+              "id": "i",
               "reponse": "L'association aux inhibiteurs de la phosphodiestérase de type 5 est une contre-indication propre aux bêta-bloquants.",
               "explication": "Elle concerne les dérivés nitrés et leurs apparentés."
             }

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>QCM de révision</title>
-<link rel="stylesheet" href="style.css?v=32">
+<link rel="stylesheet" href="style.css?v=33">
 </head>
 <body>
 <main>
@@ -20,7 +20,7 @@
 <div class="card" id="tree">
 <div class="rowhead"><strong>Thèmes, sections et chapitres</strong>
 <span><button class="link" id="expall">Tout déplier</button><button class="link" id="colall">Tout replier</button><button class="link" id="selall">Tout cocher</button><button class="link" id="selnone">Tout décocher</button></span></div>
-<div class="tip">La flèche <b>ouvre ou ferme</b> un groupe. La case à cocher <b>sélectionne</b> tout ce qu’il contient. « ▶ Lancer » démarre tout de suite un QCM sur la ligne.</div>
+<div class="tip">La flèche <b>ouvre ou ferme</b> un groupe. La case à cocher <b>sélectionne</b> tout ce qu’il contient. « ▶ Lancer » démarre tout de suite un QCM sur la ligne. Dans les annales, « 📝 Sujet » refait un sujet en entier, dans l’ordre.</div>
 <div id="treelist"></div>
 </div>
 
@@ -29,12 +29,18 @@
 <div class="hint" id="selinfo"></div>
 <div id="chips" class="chips"></div>
 <div id="moderow" class="modes hidden" role="group" aria-label="Type d’entraînement"></div>
+<div id="nivrow" class="modes hidden" role="group" aria-label="Niveau des questions"></div>
 <label class="chk hidden" id="defrow"><input type="checkbox" id="defonly"> Définitions seulement<span id="defcnt" class="hint"></span></label>
 <details id="annset" class="hidden" open>
 <summary>Annales : filtres et tirage</summary>
 <div class="rowhead"><strong>Années d’annales</strong><span><button class="link" id="yrall">Toutes</button><button class="link" id="yrnone">Aucune</button></span></div>
 <div id="yrlist" class="yrlist"></div>
-<div class="hint">Décocher une année n’écarte que les annales de cette année : les questions générées ne sont pas touchées.</div>
+<div class="hint">Décocher une année n’écarte que les annales de cette année : les questions de cours ne sont pas touchées.</div>
+<div id="dsbox" class="hidden">
+<div class="rowhead"><strong>Disciplines</strong><span><button class="link" id="dsall">Toutes</button><button class="link" id="dsnone">Aucune</button></span></div>
+<div id="dslist" class="yrlist"></div>
+<div class="hint">Les disciplines ne concernent que les fichiers d’annales ; elles s’appliquent aussi à « 📝 Sujet ».</div>
+</div>
 <div class="stepper"><label for="minref">Tombée au moins … fois <span class="hint">(0 = peu importe)</span></label><span><button class="step" data-for="minref" data-d="-1" aria-label="Moins de fois">−</button><input type="number" id="minref" value="0" min="0"><button class="step" data-for="minref" data-d="1" aria-label="Plus de fois">+</button></span></div>
 <label class="chk"><input type="checkbox" id="favor"> Favoriser les questions les plus souvent tombées</label>
 </details>
@@ -109,6 +115,6 @@
 <div id="statbody"></div>
 </aside>
 
-<script src="script.js?v=32"></script>
+<script src="script.js?v=33"></script>
 </body>
 </html>

@@ -18,6 +18,10 @@ let minRefs=0,favor=false;              // tombée au moins N fois · tirage fav
 const yearsOff=new Set();       // années d’annales décochées (par défaut toutes sont cochées)
 let defOnly=false;             // « Définitions seulement » : seulement les réponses écrites marquées "definition": true
 let modeFilter="all";           // type d’entraînement : "all", "revision" (réviser le cours) ou "annale" (vraies annales et questions générées dans leur style)
+let nivFilter="all";            // niveau : "all", "facile", "modere" ou "difficile"
+const discOff=new Set();        // disciplines d’annales décochées (par défaut toutes sont cochées)
+const discs=new Set();          // disciplines rencontrées dans les fichiers d’annales
+let whole=null;                 // « Refaire un sujet » : le sujet d’annales (chapitre) fait en entier, dans l’ordre ; null pour un QCM tiré au hasard
 const years=new Set();          // années d’annales rencontrées dans les données (ex. « 2023-2024 »)
 const yr=a=>{const m=/\d{4}/.exec(a||"");return m?+m[0]:0};
 const srcLabels=new Map();      // clé d’origine → libellé affiché
@@ -41,7 +45,7 @@ function ans(a){
   return{id:typeof a.id==="string"&&a.id.trim()?a.id.trim():"",reponse:String(a.reponse),explication:typeof a.explication==="string"?a.explication:"",annale:a.annale===true,syn:(Array.isArray(a.synonymes)?a.synonymes:[]).filter(x=>typeof x==="string"&&x.trim()).map(x=>x.trim())};   // syn : autres formes acceptées d’une réponse écrite (qroc, liste)   // id : lettre de la proposition, pour le suivi (jamais affichée)
 }
 function uniq(list){const seen=new Set();return list.filter(a=>!seen.has(a.reponse)&&seen.add(a.reponse))}
-// Lien vers le cours : "cours": { "fichier": "cours/x.pdf", "page": 12, "surligner": "texte à retrouver sur la page" }
+// Lien vers le cours : "cours": { "surligner": "texte à retrouver dans le PDF" } (depuis qcm v2.0 : le site cherche le passage dans tout le PDF) ; les anciens JSON ont aussi "page", essayée en premier
 // "fichier" est un simple nom ("x.pdf") : son dossier (cours/, cours/cardio/…) est retrouvé grâce à index.json. Un chemin avec « / » est gardé tel quel.
 function pdfPath(f){
   if(!f||f.includes("/"))return f;
@@ -59,9 +63,9 @@ function asCours(v){
 function coursOf(c,def){
   const x={...def,...asCours(c)};
   const fichier=pdfPath(typeof x.fichier==="string"?x.fichier.trim():"");
-  const page=Math.round(+x.page||0);
-  if(!fichier||page<1)return null;
-  return{fichier,page,surligner:typeof x.surligner==="string"?x.surligner.trim():""};
+  const page=Math.max(0,Math.round(+x.page||0)),surligner=typeof x.surligner==="string"?x.surligner.trim():"";
+  if(!fichier||!surligner&&!page)return null;
+  return{fichier,page,surligner};   // page : 0 si non indiquée
 }
 // ----- Réponses écrites : "qroc" (un mot ou une expression) et "liste" (plusieurs réponses séparées par des virgules, dans n’importe quel ordre) -----
 // Comparaison : majuscules, espaces, tirets, apostrophes et ponctuation finale ignorés ; juste aux accents près = acceptée avec un avertissement.
@@ -80,6 +84,7 @@ function wMatch(items,opts){   // chaque réponse attendue prend au plus une sai
 }
 // Origine de la question : "source": { "type": "annale" | "généré" | …, "references": [ { "sujet", "annee", "qcm" } ] }
 function parseSource(s){
+  if(s===undefined||s===null){srcLabels.set("cours","Cours");return{key:"cours",label:"Cours",refs:[]}}   // pas de "source" (JSON de cours depuis qcm v2.0) : question de cours
   const raw=s&&typeof s==="object"&&!Array.isArray(s)?s:(typeof s==="string"?{type:s}:{});
   const type=typeof raw.type==="string"?raw.type.trim():"";
   const n=type.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
@@ -90,14 +95,17 @@ function parseSource(s){
   const refs=(Array.isArray(raw.references)?raw.references:[]).filter(r=>r&&typeof r==="object").map(r=>({
     sujet:typeof r.sujet==="string"?r.sujet.trim():"",
     annee:r.annee!==undefined&&r.annee!==null?String(r.annee).trim():"",
-    qcm:r.qcm!==undefined&&r.qcm!==null?String(r.qcm).trim():""
+    qcm:r.qcm!==undefined&&r.qcm!==null?String(r.qcm).trim():"",
+    session:r.session!==undefined&&r.session!==null?String(r.session).trim():"",
+    discipline:typeof r.discipline==="string"?r.discipline.trim():"",
+    numero:r.numero!==undefined&&r.numero!==null?String(r.numero).trim():""   // numéro dans le livret (fichiers d’annales)
   }));
   refs.forEach(r=>{if(r.annee)years.add(r.annee)});
   srcLabels.set(key,label);
   return{key,label,refs};
 }
 const yearList=()=>[...years].sort((a,b)=>yr(b)-yr(a)||b.localeCompare(a));   // du plus récent au plus ancien
-const SRC_ORDER=["annale","genere"];
+const SRC_ORDER=["annale","genere","cours"];
 // À quoi sert la question : "mode": "revision" (une notion d’un chapitre) ou "annale" (style des annales, plusieurs chapitres mêlés). Absent : "annale" pour une annale, "revision" sinon. Une annale est toujours en mode annale.
 const MODES=[["all","Tout"],["revision","Réviser le cours"],["annale","Entraînement annales"]];
 function parseMode(v,src,where,warns){
@@ -107,8 +115,17 @@ function parseMode(v,src,where,warns){
   if(src.key==="annale"){if(k==="revision")warns.push(where+" : une annale ne peut pas être en mode revision, mode annale appliqué");return"annale"}
   return k||"revision";
 }
+// Niveau de la question (depuis qcm v2.0) : "facile", "modere" ou "difficile" ; absent : "" (non précisé, ancien JSON)
+const NIVS=[["all","Tous niveaux"],["facile","Facile"],["modere","Modéré"],["difficile","Difficile"]];
+function parseNiv(v,where,warns){
+  if(v===undefined||v===null)return"";
+  const n=typeof v==="string"?v.normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim().toLowerCase():"";
+  if(["facile","modere","difficile"].includes(n))return n;
+  warns.push(where+" : « niveau » inconnu (« "+v+" », attendu facile, modere ou difficile), ignoré");return"";
+}
+const nivName=v=>(NIVS.find(x=>x[0]===v)||["",""])[1];
 const srcSort=(a,b)=>{const x=SRC_ORDER.indexOf(a),y=SRC_ORDER.indexOf(b);return(x<0?99:x)-(y<0?99:y)||(a==="inconnue")-(b==="inconnue")||a.localeCompare(b)};
-function clean(list,where,warns,def){
+function clean(list,where,warns,def,ann){   // ann : { sujet, annee, session } pour une question d’un fichier d’annales (origine annale, discipline, pas de renvoi au cours)
   if(!Array.isArray(list)){warns.push(where+" : « questions » doit être une liste [ … ]");return[]}
   const out=[];
   list.forEach((x,n)=>{
@@ -124,8 +141,10 @@ function clean(list,where,warns,def){
     const nb=x.nb_bonnes;   // QRP : nombre de bonnes réponses affichées, de 2 à 4, au plus le nombre de bonnes du fichier
     if(type==="qrp"&&!(Number.isInteger(nb)&&nb>=2&&nb<PROPS&&nb<=uniq(b).length)){warns.push(where+" : question n°"+(n+1)+" ignorée (QRP : « nb_bonnes » doit être un entier de 2 à "+(PROPS-1)+", sans dépasser le nombre de bonnes réponses)");return}
     if(x.definition!==undefined&&!(W&&typeof x.definition==="boolean"))warns.push(where+" : question n°"+(n+1)+" : « definition » ignoré (true ou false, seulement pour qroc et liste)");
-    const source=parseSource(x.source);
-    out.push({id:x.id!==undefined?String(x.id):null,type,...(type==="qrp"?{n:nb}:{}),question:x.question,bonnes:uniq(b),mauvaises:uniq(m),cours:coursOf(x.cours,def),def:W&&x.definition===true,source,mode:parseMode(x.mode,source,where+" : question n°"+(n+1),warns)});
+    const disc=ann&&typeof x.discipline==="string"?x.discipline.trim():"";if(disc)discs.add(disc);
+    const source=ann?parseSource({type:"annale",references:[{sujet:ann.sujet,annee:ann.annee,session:ann.session,discipline:disc,numero:x.numero}]}):parseSource(x.source);   // "source", "mode" et les tags "annale" peuvent manquer (qcm v2.0) ; encore lus dans les anciens JSON
+    const telQuel=ann?x.ouverte!==true:source.key==="annale"&&[...b,...m].every(a=>a.annale);   // QCM d’annale repris tel quel : tous ses items restent affichés (pas une question ouverte, dont les mauvaises réponses sont "ajoutee")
+    out.push({id:x.id!==undefined?String(x.id):null,type,...(type==="qrp"?{n:nb}:{}),question:x.question,bonnes:uniq(b),mauvaises:uniq(m),cours:ann?null:coursOf(x.cours,def),def:W&&x.definition===true,source,telQuel,disc,niv:parseNiv(x.niveau,where+" : question n°"+(n+1),warns),mode:parseMode(x.mode,source,where+" : question n°"+(n+1),warns)});
   });
   return out;
 }
@@ -134,7 +153,7 @@ function clean(list,where,warns,def){
 // Les fichiers qui ont le même "meta.theme" sont regroupés dans un même thème (une section par fichier).
 function parseFile(raw,file,warns){
   if(!raw||typeof raw!=="object"||!Array.isArray(raw.chapitres))
-    throw new Error("« "+file+" » : format non reconnu (attendu : { \"meta\": {…}, \"chapitres\": [ … ] })");
+    throw new Error("« "+file+" » : format non reconnu (attendu : { \"meta\": {…}, \"chapitres\": [ … ] }, ou { \"meta\": {…}, \"annales\": [ … ] } pour un fichier d’annales)");
   const meta=raw.meta&&typeof raw.meta==="object"?raw.meta:{};
   const str=v=>typeof v==="string"&&v.trim()?v.trim():"";
   const f={titre:str(meta.titre)||String(file).replace(/\.json$/i,""),theme:str(meta.theme),section:str(meta.section),description:str(meta.description),chapitres:[]};
@@ -149,6 +168,28 @@ function parseFile(raw,file,warns){
   });
   return f;
 }
+// Fichier d’annales (<thème>-annales.json, depuis qcm v2.0) : { "meta": {theme, sujet, titre, description}, "annales": [ { "annee", "session"?, "questions": [ … ] } ] }
+// Rattaché à son thème par meta.theme, dans une section « Annales » placée en dernier ; un chapitre par sujet (année, session), questions dans l’ordre du livret.
+// Questions "corrigee": false : jamais proposées, listées à part (« à corriger ») sur la ligne du sujet. Pas de renvoi au cours.
+function parseAnnales(raw,file,warns){
+  const meta=raw.meta&&typeof raw.meta==="object"?raw.meta:{};
+  const str=v=>typeof v==="string"&&v.trim()?v.trim():"";
+  const f={titre:str(meta.titre)||String(file).replace(/\.json$/i,""),theme:str(meta.theme),section:"Annales",description:str(meta.description),ann:true,chapitres:[]};
+  if(!f.theme)warns.push("« "+file+" » : « meta.theme » absent, ces annales ne sont rattachées à aucun thème");
+  const same=new Map();   // énoncé → ses copies (une par année où la question est tombée) : sert à « tombée au moins N fois »
+  raw.annales.forEach((s,n)=>{
+    if(!s||typeof s!=="object")return;
+    const annee=s.annee!==undefined&&s.annee!==null?String(s.annee).trim():"",session=s.session!==undefined&&s.session!==null?String(s.session).trim():"";
+    const titre=(annee||"Sujet "+(n+1))+(session?" · session "+session:"");
+    const all=(Array.isArray(s.questions)?s.questions:[]).filter(x=>x&&typeof x==="object");
+    const todo=all.filter(x=>x.corrigee===false).map(x=>[str(x.discipline),x.numero!==undefined&&x.numero!==null?"n° "+x.numero:""].filter(Boolean).join(" ")||"sans numéro");
+    const questions=clean(all.filter(x=>x.corrigee!==false),file+" › "+titre,warns,{},{sujet:str(meta.sujet),annee,session});
+    questions.forEach(q=>{q.chapitre=titre;const k=wLoose(q.question);same.set(k,[...(same.get(k)||[]),q])});
+    if(questions.length||todo.length)f.chapitres.push({titre,questions,fichier:"",version:"",ann:f.titre,todo});
+  });
+  same.forEach(l=>l.forEach(q=>{q.times=l.length}));
+  return f;
+}
 // Thème > section > cours (un fichier JSON chacun, affiché par son "titre") > chapitres
 // Les fichiers qui ont le même "theme" sont regroupés dans un thème ; ceux qui ont aussi la même "section" sont regroupés dans une section.
 function groupFiles(files){
@@ -156,14 +197,14 @@ function groupFiles(files){
   files.forEach(f=>{
     let t=f.theme?byTheme.get(f.theme.toLowerCase()):null;
     if(!t){t={nom:f.theme||f.titre,description:f.theme?"":f.description,grouped:!!f.theme,sections:[],chapitres:[],_sec:new Map()};out.push(t);if(f.theme)byTheme.set(f.theme.toLowerCase(),t)}
-    const key=f.section?f.section.toLowerCase():"\u0000"+t.sections.length;   // sans "section", chaque fichier a sa propre section
+    const key=f.ann?"\u0001annales":f.section?f.section.toLowerCase():"\u0000"+t.sections.length;   // sans "section", chaque fichier a sa propre section ; les fichiers d’annales ont la leur
     let sec=t._sec.get(key);
-    if(!sec){sec={nom:f.section||f.titre,explicit:!!f.section,files:[],chapitres:[]};t._sec.set(key,sec);t.sections.push(sec)}
+    if(!sec){sec={nom:f.section||f.titre,explicit:!!f.section,ann:!!f.ann,files:[],chapitres:[]};t._sec.set(key,sec);t.sections.push(sec)}
     if(f.chapitres.length)sec.files.push({titre:f.titre,description:f.description,chapitres:f.chapitres});
   });
   out.forEach(t=>{
     delete t._sec;
-    t.sections=t.sections.filter(s=>s.files.length);
+    t.sections=t.sections.filter(s=>s.files.length).sort((a,b)=>a.ann-b.ann);   // annales en dernier
     t.sections.forEach(sec=>{
       sec.show=t.sections.length>1||sec.explicit;   // titre de section affiché s’il y en a plusieurs (ou si "section" est renseignée)
       sec.showFiles=sec.files.length>1;             // sous-groupes par titre de cours quand une section réunit plusieurs fichiers
@@ -189,7 +230,7 @@ async function init(){
       try{const p=parseProg(await getJSON(f),baseName(f),warns);if(p&&p.cours.length)prog.push(p)}catch(err){warns.push(err.message)}
     }
     for(const f of idx.data.filter(f=>typeof f==="string").sort((a,b)=>a.localeCompare(b))){
-      try{files.push(Object.assign(parseFile(await getJSON(f),baseName(f),warns),{file:baseName(f)}))}catch(err){warns.push(err.message)}
+      try{const raw=await getJSON(f);files.push(Object.assign(raw&&Array.isArray(raw.annales)?parseAnnales(raw,baseName(f),warns):parseFile(raw,baseName(f),warns),{file:baseName(f)}))}catch(err){warns.push(err.message)}   // { meta, annales } : fichier d’annales ; sinon JSON de cours
     }
     const ids=new Map();   // id de question → fichiers : un id en double mélangerait le suivi de deux questions
     files.forEach(f=>f.chapitres.forEach(c=>c.questions.forEach(q=>{if(q.id)ids.set(q.id,[...(ids.get(q.id)||[]),f.file])})));
@@ -384,20 +425,25 @@ function showStatBtn(on){   // bouton sur l’accueil seulement, et seulement si
 // ----- Accueil : arbre thèmes › sections › chapitres + panneau « Ton QCM » -----
 function passBy(q,skip){   // une question passe si elle respecte tous les filtres (sauf celui qu’on ignore, pour compter les choix d’un menu)
   if(skip!=="mode"&&modeFilter!=="all"&&q.mode!==modeFilter)return false;
+  if(skip!=="niv"&&nivFilter!=="all"&&q.niv!==nivFilter)return false;   // un niveau choisi écarte les questions sans niveau (anciens JSON)
   if(skip!=="def"&&defOnly&&!q.def)return false;
-  if(skip!=="refs"&&minRefs>0&&q.source.refs.length<minRefs)return false;
+  if(skip!=="disc"&&!discOk(q))return false;
+  if(skip!=="refs"&&minRefs>0&&nref(q)<minRefs)return false;
   if(skip!=="year"&&yearsOff.size>0&&q.source.refs.length&&!q.source.refs.some(r=>r.annee&&!yearsOff.has(r.annee)))return false;   // les années ne concernent que les annales (questions avec références) : il leur faut au moins une référence dans une année cochée ; les autres questions (générées…) ne sont pas touchées
   return true;
 }
 const pass=q=>passBy(q,"");
-const filtersOn=()=>defOnly||modeFilter!=="all"||minRefs>0||yearsOff.size>0;
+const discOk=q=>!q.disc||!discOff.has(q.disc);     // les disciplines ne concernent que les questions des fichiers d’annales
+const nref=q=>q.times||q.source.refs.length;        // nombre de fois où la question est tombée (fichier d’annales : nombre de sujets où elle figure)
+const filtersOn=()=>defOnly||modeFilter!=="all"||nivFilter!=="all"||discOff.size>0||minRefs>0||yearsOff.size>0;
 const qlist=c=>c.questions.filter(pass);          // questions d’un chapitre qui respectent le filtre d’origine
 const qcount=cs=>cs.reduce((n,c)=>n+qlist(c).length,0);
 const allChaps=()=>themes.flatMap(t=>t.chapitres);
 const selected=()=>allChaps().filter(c=>sel.has(c));
 function setAll(chs,on){chs.forEach(c=>on?sel.add(c):sel.delete(c))}
 function toggleSet(set,x){set.has(x)?set.delete(x):set.add(x);renderTree()}
-const courseOf=chs=>{const f=[...new Set(chs.map(c=>c.fichier))];return f.length===1&&f[0]?f[0]:""};   // le PDF d’un groupe, s’il n’y en a qu’un et que tous ses chapitres y sont rattachés
+const courseOf=chs=>{const f=[...new Set(chs.filter(c=>!c.ann).map(c=>c.fichier))];return f.length===1&&f[0]?f[0]:""};   // le PDF d’un groupe, s’il n’y en a qu’un et que tous ses chapitres (hors annales) y sont rattachés
+const todoTxt=chs=>{const l=chs.flatMap(c=>c.todo||[]);return l.length?l.length+" à corriger":""};   // questions d’annales "corrigee": false
 const DOWN="m6 9 6 6 6-6",UP="m18 15-6-6-6 6";
 function row(o){   // une ligne : flèche (ouvrir/fermer), case à cocher, titre, nombre de QCM, bouton Lancer
   const d=document.createElement("div");d.className="item lvl"+o.lvl+(o.checked||o.partial?" on":"");
@@ -414,7 +460,8 @@ function row(o){   // une ligne : flèche (ouvrir/fermer), case à cocher, titre
   const n=document.createElement("span");n.className="cnt";n.textContent=o.count+" QCM";
   const p=document.createElement("button");p.className="play";p.textContent="▶ Lancer";p.disabled=o.count===0;p.onclick=o.onPlay;
   let k=null;
-  if(o.course){k=document.createElement("button");k.className="play crs";k.textContent="📖 Cours";k.title="Consulter le cours";k.setAttribute("aria-label","Ouvrir le cours : "+o.title);k.onclick=()=>openCourseMenu(o.course)}
+  if(o.sujet){k=document.createElement("button");k.className="play crs";k.textContent="📝 Sujet";k.title="Refaire le sujet en entier, dans l’ordre du livret";k.setAttribute("aria-label","Refaire le sujet : "+o.title);k.disabled=!o.sujetN;k.onclick=o.sujet}   // à la place de « Cours » (les annales n’en ont pas)
+  else if(o.course){k=document.createElement("button");k.className="play crs";k.textContent="📖 Cours";k.title="Consulter le cours";k.setAttribute("aria-label","Ouvrir le cours : "+o.title);k.onclick=()=>openCourseMenu(o.course)}
   d.append(c,m,n,...(k?[k]:[]),p);return d;
 }
 function renderTree(){
@@ -423,7 +470,7 @@ function renderTree(){
   themes.forEach(t=>{
     const a=ck(t.chapitres),opened=openT.has(t);
     L.append(row({lvl:0,open:opened,onChev:()=>toggleSet(openT,t),checked:a.all,partial:a.partial,title:t.nom,course:courseOf(t.chapitres),
-      sub:[t.description,t.sections.length>1?t.sections.length+" sections":"",t.chapitres.length+" chapitre(s)",a.partial?a.k+" coché(s)":""].filter(Boolean).join(" · "),
+      sub:[t.description,t.sections.length>1?t.sections.length+" sections":"",t.chapitres.length+" chapitre(s)",todoTxt(t.chapitres),a.partial?a.k+" coché(s)":""].filter(Boolean).join(" · "),
       count:qcount(t.chapitres),onToggle:e=>{setAll(t.chapitres,e.target.checked);renderTree()},
       onMain:()=>toggleSet(openT,t),onPlay:()=>launch(t.chapitres)}));
     if(!opened)return;
@@ -432,7 +479,7 @@ function renderTree(){
       if(sec.show){
         const b=ck(sec.chapitres);
         L.append(row({lvl:1,open:sOpen,onChev:()=>toggleSet(openS,sec),checked:b.all,partial:b.partial,title:sec.nom,course:courseOf(sec.chapitres),
-          sub:[sec.description,sec.showFiles?sec.files.length+" cours":"",sec.chapitres.length+" chapitre(s)",b.k>0?b.k+" coché(s)":""].filter(Boolean).join(" · "),count:qcount(sec.chapitres),
+          sub:[sec.description,sec.showFiles?sec.files.length+" cours":"",sec.chapitres.length+(sec.ann?" sujet(s)":" chapitre(s)"),todoTxt(sec.chapitres),b.k>0?b.k+" coché(s)":""].filter(Boolean).join(" · "),count:qcount(sec.chapitres),
           onToggle:e=>{setAll(sec.chapitres,e.target.checked);renderTree()},onMain:()=>toggleSet(openS,sec),onPlay:()=>launch(sec.chapitres)}));
       }
       if(!sOpen)return;
@@ -442,12 +489,13 @@ function renderTree(){
         if(sec.showFiles){   // plusieurs cours dans la même section : un sous-groupe par titre
           const c=ck(fl.chapitres),fOpen=openF.has(fl);
           L.append(row({lvl:l,open:fOpen,onChev:()=>toggleSet(openF,fl),checked:c.all,partial:c.partial,title:fl.titre,course:courseOf(fl.chapitres),
-            sub:[fl.description,fl.chapitres.length+" chapitre(s)",c.k>0?c.k+" coché(s)":""].filter(Boolean).join(" · "),count:qcount(fl.chapitres),
+            sub:[fl.description,fl.chapitres.length+(sec.ann?" sujet(s)":" chapitre(s)"),todoTxt(fl.chapitres),c.k>0?c.k+" coché(s)":""].filter(Boolean).join(" · "),count:qcount(fl.chapitres),
             onToggle:e=>{setAll(fl.chapitres,e.target.checked);renderTree()},onMain:()=>toggleSet(openF,fl),onPlay:()=>launch(fl.chapitres)}));
           if(!fOpen)return;
           cl=l+1;
         }
         fl.chapitres.forEach(c=>L.append(row({lvl:cl,checked:sel.has(c),title:c.titre,count:qlist(c).length,
+          ...(c.ann?{sujet:()=>launchSujet(c),sujetN:sujetQs(c).length,sub:c.todo.length?"À corriger, pas encore proposée"+(c.todo.length>1?"s":"")+" : "+c.todo.join(", "):""}:{}),
           onToggle:e=>{setAll([c],e.target.checked);renderTree()},onMain:()=>{setAll([c],!sel.has(c));renderTree()},onPlay:()=>launch([c])})));
       });
     });
@@ -491,14 +539,12 @@ function renderSrc(cs){   // filtres : chaque choix affiche le nombre de QCM obt
   const all=allChaps().flatMap(c=>c.questions),hasRefs=all.some(q=>q.source.refs.length);
   $("annset").classList.toggle("hidden",!hasRefs&&!minRefs&&!yearsOff.size);      // filtres d’annales : seulement si les données ont des références
   const base=(cs.length?cs:allChaps()).flatMap(c=>c.questions);
-  const pm=base.filter(q=>passBy(q,"mode")),mb=$("moderow"),fm=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.mode:undefined;
+  const pm=base.filter(q=>passBy(q,"mode")),mb=$("moderow");
   mb.classList.toggle("hidden",new Set(all.map(q=>q.mode)).size<2&&modeFilter==="all");   // inutile si toutes les questions ont le même mode
-  mb.innerHTML="";   // un bouton par type d’entraînement, avec le nombre de QCM obtenu
-  MODES.forEach(([v,t])=>{
-    const b=document.createElement("button");b.dataset.mode=v;b.setAttribute("aria-pressed",String(modeFilter===v));
-    const s=document.createElement("small");s.textContent=(v==="all"?pm.length:pm.filter(q=>q.mode===v).length)+" QCM";b.append(document.createTextNode(t),s);
-    b.onclick=()=>{modeFilter=v;renderTree()};mb.append(b);if(fm===v)b.focus();
-  });
+  btnGroup(mb,MODES,modeFilter,v=>v==="all"?pm.length:pm.filter(q=>q.mode===v).length,v=>{modeFilter=v;renderTree()});   // un bouton par type d’entraînement, avec le nombre de QCM obtenu
+  const pn=base.filter(q=>passBy(q,"niv"));
+  $("nivrow").classList.toggle("hidden",!all.some(q=>q.niv)&&nivFilter==="all");   // seulement si des questions ont un niveau
+  btnGroup($("nivrow"),NIVS,nivFilter,v=>v==="all"?pn.length:pn.filter(q=>q.niv===v).length,v=>{nivFilter=v;renderTree()});
   $("defrow").classList.toggle("hidden",!all.some(q=>q.def)&&!defOnly);   // seulement si des questions sont marquées "definition"
   $("defonly").checked=defOnly;$("defcnt").textContent=" · "+base.filter(q=>q.def&&passBy(q,"def")).length+" QCM";
   const py=base.filter(q=>passBy(q,"year")),box=$("yrlist"),fo=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.yr:undefined;
@@ -510,6 +556,24 @@ function renderSrc(cs){   // filtres : chaque choix affiche le nombre de QCM obt
     c.onchange=()=>{c.checked?yearsOff.delete(y):yearsOff.add(y);renderTree()};
     l.append(c,document.createTextNode(y+" · "+n));box.append(l);
     if(fo===y)c.focus();   // le clavier garde sa place après le rafraîchissement
+  });
+  const pd=base.filter(q=>passBy(q,"disc")),db=$("dslist"),fd=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.ds:undefined;
+  $("dsbox").classList.toggle("hidden",!discs.size);
+  db.innerHTML="";   // une case par discipline d’annales, avec le nombre de QCM concernés
+  [...discs].sort((a,b)=>a.localeCompare(b,"fr")).forEach(d=>{
+    const n=pd.filter(q=>q.disc===d).length,l=document.createElement("label");l.className="chk yr";
+    const c=document.createElement("input");c.type="checkbox";c.checked=!discOff.has(d);c.dataset.ds=d;
+    c.onchange=()=>{c.checked?discOff.delete(d):discOff.add(d);renderTree()};
+    l.append(c,document.createTextNode(d+" · "+n));db.append(l);if(fd===d)c.focus();
+  });
+}
+function btnGroup(box,list,cur,cnt,pick){   // rangée de boutons exclusifs (type d’entraînement, niveau), chacun avec son nombre de QCM ; le clavier garde sa place
+  const a=document.activeElement,fk=a&&a.parentNode===box?a.dataset.v:undefined;
+  box.innerHTML="";
+  list.forEach(([v,t])=>{
+    const b=document.createElement("button");b.dataset.v=v;b.setAttribute("aria-pressed",String(cur===v));
+    const s=document.createElement("small");s.textContent=cnt(v)+" QCM";b.append(document.createTextNode(t),s);
+    b.onclick=()=>pick(v);box.append(b);if(fk===v)b.focus();
   });
 }
 function updateStart(){
@@ -535,7 +599,7 @@ function quizLabel(cs){   // ex. « Thème : Appareil respiratoire (Histologie) 
       sec.files.forEach(f=>{
         const kf=f.chapitres.filter(c=>cs.includes(c));
         if(!kf.length)return;
-        if(sec.showFiles&&kf.length===f.chapitres.length)names.push(f.titre);else names.push(...kf.map(c=>c.titre));
+        if(sec.showFiles&&kf.length===f.chapitres.length)names.push(f.titre);else names.push(...kf.map(c=>(c.ann?"annales ":"")+c.titre));
       });
     });
     parts.push(t.nom+" ("+names.join(", ")+")");
@@ -544,10 +608,15 @@ function quizLabel(cs){   // ex. « Thème : Appareil respiratoire (Histologie) 
 }
 function launch(cs){
   if(!qcount(cs)){$("err").textContent="Aucune question dans cette sélection.";return}
-  current=cs;start();
+  whole=null;current=cs;start();
+}
+const sujetQs=c=>c.questions.filter(discOk);   // « Refaire un sujet » : toutes les questions corrigées, dans l’ordre du livret ; seul le filtre des disciplines s’applique
+function launchSujet(c){
+  if(!sujetQs(c).length){$("err").textContent="Aucune question corrigée dans ce sujet"+(discOff.size?" pour les disciplines cochées":"")+".";return}
+  whole=c;current=[c];start();
 }
 
-function build(q){
+function build(q,ordre){   // ordre : sujet refait en entier, les items d’un QCM d’annale repris tel quel gardent l’ordre du livret (ordre de leurs lettres)
   const G=q.bonnes.length,M=q.mauvaises.length,qrp=q.type==="qrp";
   const multi=q.type==="qcm";               // qcu et qrp : nombre de bonnes réponses fixé, jamais « Toutes les réponses précédentes sont fausses »
   const total=Math.min(PROPS,(qrp?q.n:multi?G:1)+M);   // nombre de propositions affichées
@@ -558,7 +627,6 @@ function build(q){
   const mk=v=>a=>({t:a.reponse,why:a.explication,ok:v,annale:a.annale,key:a.id||"t:"+a.reponse,forms:[a.reponse,...(a.syn||[])]});   // key : clé de suivi (lettre, sinon le texte) · forms : formes acceptées d’une réponse écrite
   if(written(q.type))return{src:q,type:q.type,n:G,question:q.question,path:q.path,cours:q.cours,source:q.source,opts:q.bonnes.map(mk(true)),typed:"",answered:false,skipped:false,sel:[],perfect:false};   // réponse écrite : toutes les réponses attendues
   const good=shuffle(q.bonnes).slice(0,k).map(mk(true));
-  const telQuel=q.source.key==="annale"&&[...q.bonnes,...q.mauvaises].every(a=>a.annale);   // QCM d’annale repris tel quel : tous ses items restent affichés
   let opts;
   if(multi&&G===0){
     // Aucune bonne réponse dans le fichier (QCM d’annale dont tous les items sont faux) : « Toutes les réponses précédentes sont fausses » s’ajoute en dernier (4 items + elle ; au-delà de 4 items, l’un d’eux, tiré au hasard, n’est pas affiché)
@@ -570,34 +638,42 @@ function build(q){
   }else{
     const bad=shuffle(q.mauvaises).slice(0,m).map(mk(false));
     opts=shuffle([...good,...bad]);
-    if(multi&&!telQuel&&k>=1&&m>=1&&Math.random()<NONE_PROB){
+    if(multi&&!q.telQuel&&k>=1&&m>=1&&Math.random()<NONE_PROB){
       // Au moins une bonne réponse : « Toutes les réponses précédentes sont fausses » est un piège, placé en dernier à la place d’une mauvaise réponse
       const drop=bad[rnd(0,bad.length-1)];
       opts=opts.filter(x=>x!==drop);
       opts.push({t:NONE_TEXT,why:NONE_WHY_FALSE,ok:false,key:"toutes-fausses"});
     }
   }
+  if(ordre&&q.telQuel){const r=o=>o.key==="toutes-fausses"?"~":o.key;opts.sort((a,b)=>r(a).length-r(b).length||r(a).localeCompare(r(b)))}   // « a », « b »… puis « toutes fausses » en dernier
   return{src:q,type:q.type,n:k,question:q.question,path:q.path,cours:q.cours,source:q.source,opts,answered:false,skipped:false,sel:[],perfect:false};
 }
 function wshuffle(a){   // tirage au hasard favorisant les questions les plus souvent tombées (poids = 1 + 2 × nombre de références)
-  return a.map(q=>({q,k:Math.pow(Math.random(),1/(1+2*q.source.refs.length))})).sort((x,y)=>y.k-x.k).map(x=>x.q);
+  return a.map(q=>({q,k:Math.pow(Math.random(),1/(1+2*nref(q)))})).sort((x,y)=>y.k-x.k).map(x=>x.q);
 }
 function filterLabel(){
   const p=[];
   if(defOnly)p.push("définitions");
   if(modeFilter!=="all")p.push(MODES.find(m=>m[0]===modeFilter)[1]);
+  if(nivFilter!=="all")p.push("niveau "+nivName(nivFilter).toLowerCase());
+  if(discOff.size)p.push(discLabel());
   if(yearsOff.size){const on=yearList().filter(y=>!yearsOff.has(y));p.push("annales "+(on.length===0?"(aucune année cochée)":on.length>3?on.length+" années":on.join(", ")))}
   if(minRefs)p.push("tombées au moins "+minRefs+" fois");
   if(favor)p.push("favorise les plus tombées");
   if(stats)p.push("répétition espacée");
   return p.length?" · "+p.join(" · "):"";
 }
+const discLabel=()=>{const on=[...discs].filter(d=>!discOff.has(d)).sort((a,b)=>a.localeCompare(b,"fr"));return"disciplines : "+(on.length?on.join(", "):"aucune")};
 function start(){
-  const qs=current.flatMap(qlist);
-  const nq=Math.max(1,Math.min(+$("nq").value||5,qs.length));
-  quiz=(stats?srsPick(qs,nq):(favor?wshuffle(qs):shuffle(qs)).slice(0,nq)).map(build);   // suivi actif : répétition espacée
+  if(whole){   // sujet refait en entier : toutes ses questions, dans l’ordre, sans tirage ni limite de nombre
+    quiz=sujetQs(whole).map(q=>build(q,true));
+  }else{
+    const qs=current.flatMap(qlist);
+    const nq=Math.max(1,Math.min(+$("nq").value||5,qs.length));
+    quiz=(stats?srsPick(qs,nq):(favor?wshuffle(qs):shuffle(qs)).slice(0,nq)).map(q=>build(q));   // suivi actif : répétition espacée
+  }
   i=0;$("err").textContent="";closeCourse();closeProg();closeStats();showProgBtn(false);showStatBtn(false);$("statwarn").classList.add("hidden");
-  $("curtheme").textContent=quizLabel(current)+filterLabel();$("curdesc").textContent="";$("sub").classList.add("hidden");
+  $("curtheme").textContent=whole?"Sujet d’annales : "+whole.ann+" · "+whole.titre+(discOff.size?" · "+discLabel():""):quizLabel(current)+filterLabel();$("curdesc").textContent="";$("sub").classList.add("hidden");
   $("setup").classList.add("hidden");$("end").classList.add("hidden");$("quiz").classList.remove("hidden");
   show();
 }
@@ -615,9 +691,10 @@ function show(){
   $("count").textContent="Question "+(i+1)+" / "+quiz.length;
   $("q").textContent=q.question;$("qtags").textContent=q.path;renderSource(q.source);$("fb").textContent="";$("opts").innerHTML="";
   if(q.type==="qrp"){const t=document.createElement("span");t.className="badge qrp";t.textContent="QRP";t.title=q.n+" réponses attendues";$("qsrc").prepend(t);$("qsrc").classList.remove("hidden")}
+  if(q.src.niv){const t=document.createElement("span");t.className="badge niv "+q.src.niv;t.textContent=nivName(q.src.niv);t.title="Niveau de la question";$("qsrc").append(t);$("qsrc").classList.remove("hidden")}
   if(stats&&q.src.id){const t=document.createElement("span"),l=q.lv?q.lv[0]:q.known?q.known[0]:lvl(q.src);t.className="badge lvb l"+l;t.textContent=LEVELS[l];t.title="Niveau de suivi : "+LV_NAMES[l];$("qsrc").append(t);$("qsrc").classList.remove("hidden")}
   $("qhint").textContent=q.type==="qroc"?"Écris ta réponse.":q.type==="liste"?"Écris les "+q.n+" réponses, séparées par des virgules, dans n’importe quel ordre.":"Coche toutes les bonnes réponses.";
-  const cb=$("seecourse");cb.classList.toggle("hidden",!q.cours);if(q.cours)cb.textContent="Voir dans le cours · p. "+q.cours.page;
+  $("seecourse").classList.toggle("hidden",!q.cours);   // annales : jamais de renvoi au cours
   if(q.cours&&!$("course").classList.contains("hidden"))openCourse(q.cours);   // volet déjà ouvert : il suit la question
   if(written(q.type))showWritten(q);
   else q.opts.forEach((o,n)=>{
@@ -676,12 +753,12 @@ function qrpLimit(n){   // QRP : une fois n cases cochées, les autres sont gris
 }
 function renderSource(s){   // pastille d’origine + références d’annales
   const b=$("qsrc");b.innerHTML="";
-  if(!s||s.key==="inconnue"){b.classList.add("hidden");return}
+  if(!s||s.key==="inconnue"||s.key==="cours"){b.classList.add("hidden");return}   // question de cours : pas de pastille d’origine
   b.classList.remove("hidden");
   const t=document.createElement("span");t.className="badge "+s.key;t.textContent=(s.key==="annale"?"📚 ":s.key==="genere"?"✨ ":"")+s.label;b.append(t);
   if(s.refs.length){
     const r=document.createElement("span");r.className="refs";
-    r.textContent=s.refs.map(x=>[x.sujet,x.annee,x.qcm?"QCM "+x.qcm:""].filter(Boolean).join(" ")).join(" · ");b.append(r);
+    r.textContent=s.refs.map(x=>[x.sujet,x.annee,x.session?"session "+x.session:"",x.qcm?"QCM "+x.qcm:"",x.numero?(x.discipline?x.discipline+" ":"")+"n° "+x.numero:""].filter(Boolean).join(" ")).join(" · ");b.append(r);
   }
 }
 function validate(){
@@ -726,7 +803,7 @@ function finish(){
   $("miss").textContent=ko.length?"À revoir : "+ko.join(" · "):(un?"":"Sans faute, bravo !");
 }
 
-// ----- Volet « Cours » : le PDF s’ouvre à la bonne page, le passage est surligné -----
+// ----- Volet « Cours » : le passage est cherché dans tout le PDF, qui s’ouvre à sa page, passage surligné (introuvable : début du PDF) -----
 // Recherche d’un texte dans les éléments de texte d’une page PDF (accents, majuscules, espaces et césures ignorés).
 // Renvoie les morceaux à surligner : [{i: numéro de l’élément, k0, k1: positions des caractères}]
 function normChars(s){
@@ -759,7 +836,15 @@ function matchSpans(items,term){
 }
 let pdfLibP=null;
 const pdfDocs=new Map();
-let cv={file:"",page:1,target:1,term:"",token:0,zoom:1};   // zoom : 1 = largeur du volet
+let cv={file:"",page:1,target:1,term:"",hint:0,found:false,token:0,zoom:1};   // zoom : 1 = largeur du volet · hint : page d’un ancien JSON, essayée en premier · found : passage trouvé à la page target
+const termPage=new Map();    // PDF + passage → page où il se trouve (0 : introuvable), pour ne chercher qu’une fois
+const pageTexts=new Map();   // PDF + page → éléments de texte de la page (lus une seule fois)
+async function pageText(doc,p){const k=cv.file+"#"+p;if(!pageTexts.has(k))pageTexts.set(k,(await(await doc.getPage(p)).getTextContent()).items);return pageTexts.get(k)}
+async function findPage(doc,term,hint){   // la page indiquée d’abord (anciens JSON), puis toutes les autres dans l’ordre ; même normalisation que le surlignage
+  const order=[...(hint>=1&&hint<=doc.numPages?[hint]:[])];for(let p=1;p<=doc.numPages;p++)if(p!==hint)order.push(p);
+  for(const p of order)if(matchSpans(await pageText(doc,p),term).length)return p;
+  return 0;
+}
 let big=false;                                            // volet agrandi (plein écran sur ordinateur)
 function loadPdfJs(){
   if(window.pdfjsLib)return Promise.resolve(window.pdfjsLib);
@@ -773,9 +858,9 @@ function loadPdfJs(){
 }
 function openCourse(c){
   $("course").classList.remove("hidden");$("quiz").classList.add("course-open");
-  cv.file=c.fichier;cv.target=c.page;cv.term=c.surligner||"";
+  cv.file=c.fichier;cv.term=c.surligner||"";cv.hint=c.page||0;cv.target=c.page||1;cv.found=false;
   $("cname").textContent=c.fichier.split("/").pop();
-  showPage(c.page);
+  showPage(cv.term?null:cv.target);   // null : chercher d’abord le passage
 }
 let cmenu=false;   // cours ouvert depuis l’accueil (en plein écran par-dessus la page) et non pendant un QCM
 function placeCourse(inQuiz){const c=$("course"),t=document.querySelector(inQuiz?".qlayout":"main");if(c.parentNode!==t)t.append(c)}
@@ -795,6 +880,11 @@ async function showPage(n,keep){
     let doc=pdfDocs.get(cv.file);
     if(!doc){doc=await lib.getDocument(encodeURI(cv.file)).promise;pdfDocs.set(cv.file,doc)}
     if(token!==cv.token)return;
+    if(n===null){   // ouverture sur un passage : sa page, sinon la page indiquée par un ancien JSON, sinon le début, sans message d’erreur
+      const k=cv.file+"\n"+cv.term;
+      if(!termPage.has(k)){$("cnote").textContent="Recherche du passage dans le cours…";const p=await findPage(doc,cv.term,cv.hint);termPage.set(k,p);if(token!==cv.token)return}
+      cv.found=termPage.get(k)>0;n=cv.target=cv.found?termPage.get(k):cv.hint||1;
+    }
     n=Math.min(Math.max(1,n),doc.numPages);cv.page=n;
     $("cnum").value=n;$("cnum").max=doc.numPages;$("ctotal").textContent=doc.numPages;$("cfit").textContent=Math.round(cv.zoom*100)+" %";
     $("cprev").disabled=n<=1;$("cnext").disabled=n>=doc.numPages;
@@ -807,8 +897,8 @@ async function showPage(n,keep){
     await page.render({canvasContext:canvas.getContext("2d"),viewport:vp,transform:ratio!==1?[ratio,0,0,ratio,0,0]:null}).promise;
     if(token!==cv.token)return;
     box.innerHTML="";box.append(canvas);$("cnote").textContent="";if(!keep)$("pdfbody").scrollTop=0;
-    if(cv.term&&n===cv.target){
-      const items=(await page.getTextContent()).items,rects=[];
+    if(cv.term&&cv.found&&n===cv.target){
+      const items=await pageText(doc,n),rects=[];
       matchSpans(items,cv.term).forEach(sp=>{
         const it=items[sp.i],len=it.str.length||1,tr=it.transform,h=it.height||Math.hypot(tr[2],tr[3]);
         const x0=tr[4]+it.width*(sp.k0/len),x1=tr[4]+it.width*((sp.k1+1)/len);
@@ -817,14 +907,13 @@ async function showPage(n,keep){
       });
       rects.forEach(r=>{const d=document.createElement("div");d.className="hl";
         d.style.cssText="left:"+(r.l-2)+"px;top:"+(r.t-1)+"px;width:"+(r.w+4)+"px;height:"+(r.h+2)+"px";box.append(d)});
-      if(rects.length){if(!keep)box.querySelector(".hl").scrollIntoView({block:"center",inline:"center"})}
-      else $("cnote").textContent="Passage « "+cv.term+" » introuvable sur cette page (le PDF contient-il du texte sélectionnable ?).";
+      if(rects.length&&!keep)box.querySelector(".hl").scrollIntoView({block:"center",inline:"center"});
     }
   }catch(e){
     if(token!==cv.token)return;
     $("pdfpage").innerHTML="";$("cnote").textContent="";
     const msg=document.createElement("span");msg.textContent="Impossible d’afficher le cours ici ("+e.message+"). ";
-    const a=document.createElement("a");a.href=encodeURI(cv.file)+"#page="+cv.target;a.target="_blank";a.rel="noopener";a.textContent="Ouvrir le PDF dans un nouvel onglet";
+    const a=document.createElement("a");a.href=encodeURI(cv.file)+"#page="+(cv.target||1);a.target="_blank";a.rel="noopener";a.textContent="Ouvrir le PDF dans un nouvel onglet";
     $("cnote").append(msg,a);
   }
 }
@@ -844,6 +933,8 @@ document.querySelectorAll(".step").forEach(b=>b.onclick=()=>{
 $("nq").oninput=updateStart;
 $("yrall").onclick=()=>{yearsOff.clear();renderTree()};
 $("yrnone").onclick=()=>{years.forEach(y=>yearsOff.add(y));renderTree()};
+$("dsall").onclick=()=>{discOff.clear();renderTree()};
+$("dsnone").onclick=()=>{discs.forEach(d=>discOff.add(d));renderTree()};
 $("minref").oninput=e=>{minRefs=Math.max(0,Math.floor(+e.target.value||0));renderTree()};
 $("favor").onchange=e=>{favor=e.target.checked};
 $("defonly").onchange=e=>{defOnly=e.target.checked;renderTree()};

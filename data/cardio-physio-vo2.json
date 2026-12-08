@@ -18,54 +18,61 @@
         {
           "id": "cardio-physio-vo2-001",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Concernant la définition de la consommation d'oxygène (V'O2), quelles propositions sont exactes ?",
           "cours": {
-            "page": 1,
             "surligner": "est le volume d'oxygène prélevé par le"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La V'O2 est le volume d'oxygène prélevé, transporté et utilisé par l'organisme par unité de temps.",
               "explication": "Définition du cours : prélèvement (poumons), transport (sang, cœur) et utilisation (mitochondries)."
             },
             {
+              "id": "b",
               "reponse": "La V'O2 s'exprime en litres par minute.",
               "explication": "C'est un débit : volume d'oxygène par unité de temps."
             },
             {
+              "id": "c",
               "reponse": "Seules les mitochondries sont capables d'utiliser l'oxygène.",
               "explication": "L'utilisation de l'oxygène a lieu dans les mitochondries, seules capables de l'utiliser."
             },
             {
+              "id": "d",
               "reponse": "Le prélèvement de l'oxygène se fait au niveau des poumons.",
               "explication": "Le système ventilatoire prélève l'oxygène au niveau pulmonaire."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "La V'O2 s'exprime en litres par battement.",
               "explication": "Elle s'exprime en litres par minute (c'est le VES qui s'exprime par battement)."
             },
             {
+              "id": "f",
               "reponse": "L'oxygène est utilisé principalement dans le sarcoplasme, au cours de la glycolyse.",
               "explication": "L'oxygène est utilisé dans les mitochondries ; la glycolyse n'en consomme pas."
             },
             {
+              "id": "g",
               "reponse": "La V'O2 correspond au volume d'oxygène inspiré par minute, qu'il soit utilisé ou non.",
               "explication": "La V'O2 est l'oxygène réellement consommé : inspiré moins expiré."
             },
             {
+              "id": "h",
               "reponse": "La V'O2 est le reflet du processus énergétique anaérobie.",
               "explication": "Elle reflète le processus énergétique aérobie."
             },
             {
+              "id": "i",
               "reponse": "Le transport de l'oxygène dans le sang est assuré principalement par la myoglobine.",
               "explication": "Le transport sanguin fait intervenir l'hémoglobine ; la myoglobine est musculaire."
             },
             {
+              "id": "j",
               "reponse": "La V'O2 s'exprime en millimètres de mercure.",
               "explication": "C'est l'unité d'une pression, pas d'un débit d'oxygène."
             }
@@ -74,50 +81,56 @@
         {
           "id": "cardio-physio-vo2-002",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la signification énergétique de la consommation d'oxygène, quelles propositions sont exactes ?",
           "cours": {
-            "page": 1,
             "surligner": "reflet du processus énergétique aérobie"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La V'O2 est le reflet du processus énergétique aérobie, c'est-à-dire des oxydations cellulaires.",
               "explication": "Notion clé du cours, reprise en conclusion."
             },
             {
+              "id": "b",
               "reponse": "La consommation d'oxygène assure l'essentiel de l'apport énergétique au repos.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "c",
               "reponse": "La consommation d'oxygène assure l'essentiel de l'apport énergétique des exercices de la vie courante qui durent plus de 2 à 3 minutes.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "d",
               "reponse": "Certaines voies métaboliques productrices d'énergie ne nécessitent pas d'oxygène.",
               "explication": "Dit à l'oral : seule la voie aérobie intéresse la V'O2, les voies anaérobies n'utilisent pas d'oxygène."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "La V'O2 est le reflet du métabolisme anaérobie lactique.",
               "explication": "Elle reflète le métabolisme aérobie."
             },
             {
+              "id": "f",
               "reponse": "La consommation d'oxygène assure l'essentiel de l'apport énergétique d'un sprint maximal de 6 à 8 secondes.",
               "explication": "Un effort aussi bref repose sur la filière anaérobie alactique (ATP + phosphocréatine)."
             },
             {
+              "id": "g",
               "reponse": "Toutes les voies de production d'ATP de la cellule musculaire consomment de l'oxygène.",
               "explication": "Seule la voie aérobie (chaîne respiratoire) consomme de l'oxygène."
             },
             {
+              "id": "h",
               "reponse": "La transformation du pyruvate en lactate consomme de l'oxygène.",
               "explication": "C'est la voie de l'anaérobiose (lactate déshydrogénase)."
             },
             {
+              "id": "i",
               "reponse": "La consommation d'oxygène ne contribue pas à l'apport énergétique au repos.",
               "explication": "Elle en assure au contraire l'essentiel."
             }
@@ -127,50 +140,56 @@
           "id": "cardio-physio-vo2-003",
           "type": "qrp",
           "nb_bonnes": 3,
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Selon la chaîne de transport de l'oxygène, de quels éléments la V'O2 est-elle le reflet ? (3 réponses attendues)",
           "cours": {
-            "page": 2,
             "surligner": "La consommation d'oxygène est donc le reflet de plusieurs"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La ventilation pulmonaire.",
               "explication": "Niveau pulmonaire : ventilation (FR × volume courant)."
             },
             {
+              "id": "b",
               "reponse": "La diffusion des gaz à travers la membrane alvéolo-capillaire.",
               "explication": "Niveau pulmonaire : diffusion entre l'alvéole et le capillaire."
             },
             {
+              "id": "c",
               "reponse": "Le débit cardiaque.",
               "explication": "Niveau cardiaque : débit cardiaque (FC × VES)."
             },
             {
+              "id": "d",
               "reponse": "La différence artério-veineuse en oxygène (extraction musculaire).",
               "explication": "Niveau périphérique : extraction de l'oxygène par le muscle."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "La réserve musculaire en phosphocréatine.",
               "explication": "Elle relève de la filière anaérobie alactique, sans oxygène."
             },
             {
+              "id": "f",
               "reponse": "La production de lactate par la lactate déshydrogénase.",
               "explication": "C'est la voie anaérobie, qui ne consomme pas d'oxygène."
             },
             {
+              "id": "g",
               "reponse": "La filtration glomérulaire.",
               "explication": "Fonction rénale, sans place dans la chaîne de transport de l'oxygène."
             },
             {
+              "id": "h",
               "reponse": "La sécrétion d'insuline.",
               "explication": "Sans place dans la chaîne de transport de l'oxygène."
             },
             {
+              "id": "i",
               "reponse": "La pression oncotique plasmatique.",
               "explication": "Sans place dans la chaîne de transport de l'oxygène."
             }
@@ -179,54 +198,61 @@
         {
           "id": "cardio-physio-vo2-004",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les étapes de la chaîne de transport de l'oxygène, quelles propositions sont exactes ?",
           "cours": {
-            "page": 2,
             "surligner": "qui traduit l'extraction de l'oxygène par le muscle"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Au niveau pulmonaire, la ventilation dépend de la fréquence respiratoire et du volume courant.",
               "explication": "VE = FR × Vt."
             },
             {
+              "id": "b",
               "reponse": "Au niveau cardiaque, le débit cardiaque dépend de la fréquence cardiaque et du volume d'éjection systolique.",
               "explication": "Qc = FC × VES."
             },
             {
+              "id": "c",
               "reponse": "Au niveau périphérique, la différence artério-veineuse en oxygène traduit l'extraction de l'oxygène par le muscle.",
               "explication": "C(a-v)O2 = extraction par diffusion au niveau musculaire."
             },
             {
+              "id": "d",
               "reponse": "Le passage de l'oxygène de l'alvéole vers le capillaire pulmonaire se fait par diffusion.",
               "explication": "À travers la membrane alvéolo-capillaire."
             },
             {
+              "id": "e",
               "reponse": "Le transport de l'oxygène par la circulation se fait par convection.",
               "explication": "Le débit sanguin assure un transport par convection."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Le débit cardiaque dépend de la fréquence respiratoire et du volume courant.",
               "explication": "Ce sont les déterminants de la ventilation ; le débit cardiaque = FC × VES."
             },
             {
+              "id": "g",
               "reponse": "L'extraction de l'oxygène par le muscle se fait par convection.",
               "explication": "Elle se fait par diffusion."
             },
             {
+              "id": "h",
               "reponse": "La différence artério-veineuse en oxygène traduit la ventilation alvéolaire.",
               "explication": "Elle traduit l'extraction périphérique de l'oxygène."
             },
             {
+              "id": "i",
               "reponse": "Le transport de l'oxygène par la circulation sanguine se fait par diffusion.",
               "explication": "Il se fait par convection (débit sanguin)."
             },
             {
+              "id": "j",
               "reponse": "La ventilation dépend de la fréquence cardiaque et du volume d'éjection systolique.",
               "explication": "Ce sont les déterminants du débit cardiaque."
             }
@@ -235,50 +261,56 @@
         {
           "id": "cardio-physio-vo2-005",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'exploration de la chaîne de transport de l'oxygène, quelles propositions sont exactes ?",
           "cours": {
-            "page": 3,
             "surligner": "donne une vision globale de l'état du patient"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Une atteinte d'un seul système de la chaîne de transport peut rester asymptomatique grâce à des mécanismes compensatoires.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "b",
               "reponse": "De nombreuses maladies touchant la chaîne de transport de l'oxygène peuvent entraîner une dyspnée.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "c",
               "reponse": "Le test d'effort avec mesure des échanges gazeux donne une vision globale de l'état du patient.",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "d",
               "reponse": "Le test d'effort avec mesure des échanges gazeux peut montrer l'origine multifactorielle des difficultés à l'effort.",
               "explication": "Il montre l'origine multifactorielle ou oriente vers l'origine de la gêne."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Le test d'effort avec mesure des échanges gazeux est très spécifique d'une atteinte cardiaque.",
               "explication": "Il n'est pas très spécifique."
             },
             {
+              "id": "f",
               "reponse": "Une atteinte d'un seul système de la chaîne de transport est toujours symptomatique.",
               "explication": "Elle peut être compensée et rester asymptomatique."
             },
             {
+              "id": "g",
               "reponse": "Le test d'effort avec mesure des échanges gazeux n'explore que la fonction pulmonaire.",
               "explication": "Il donne une vision globale (poumon, cœur, muscle)."
             },
             {
+              "id": "h",
               "reponse": "Des mitochondries fonctionnelles ne sont pas nécessaires à l'utilisation de l'oxygène par le muscle.",
               "explication": "Il faut un muscle de bonne qualité et des mitochondries fonctionnelles."
             },
             {
+              "id": "i",
               "reponse": "Le test d'effort avec mesure des échanges gazeux ne permet pas d'orienter vers l'origine d'une gêne à l'effort.",
               "explication": "Il permet d'orienter vers son origine."
             }
@@ -287,58 +319,66 @@
         {
           "id": "cardio-physio-vo2-006",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le métabolisme énergétique de la cellule musculaire, quelles propositions sont exactes ?",
           "cours": {
-            "page": 4,
             "surligner": "la seule qui consomme de l'oxygène"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Dans la cellule musculaire, la chaîne respiratoire mitochondriale est la voie qui consomme de l'oxygène.",
               "explication": "Voie « aérobiose » du schéma : seule voie consommant de l'oxygène."
             },
             {
+              "id": "b",
               "reponse": "La transformation du pyruvate en lactate par la lactate déshydrogénase se fait en anaérobiose.",
               "explication": "Voie entourée « anaérobiose » sur le schéma."
             },
             {
+              "id": "c",
               "reponse": "Le cycle de Krebs se déroule dans la mitochondrie.",
               "explication": "Partie mitochondriale du schéma."
             },
             {
+              "id": "d",
               "reponse": "Les lipides peuvent être dégradés en acétyl-CoA, qui entre dans le cycle de Krebs.",
               "explication": "Le pyruvate et les lipides donnent l'acétyl-CoA."
             },
             {
+              "id": "e",
               "reponse": "La filière aérobie peut utiliser le glycogène puis les acides gras libres.",
               "explication": "Capacité aérobie : glycogène puis acides gras libres."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La glycolyse, du glucose au pyruvate, consomme de l'oxygène.",
               "explication": "Elle se déroule dans le sarcoplasme sans oxygène."
             },
             {
+              "id": "g",
               "reponse": "Le cycle de Krebs se déroule dans le sarcoplasme.",
               "explication": "Il se déroule dans la mitochondrie."
             },
             {
+              "id": "h",
               "reponse": "La lactate déshydrogénase est une enzyme de la chaîne respiratoire mitochondriale.",
               "explication": "Elle transforme le pyruvate en lactate, voie anaérobie."
             },
             {
+              "id": "i",
               "reponse": "La filière anaérobie alactique repose sur la transformation du glycogène en acide lactique.",
               "explication": "La filière alactique repose sur l'ATP et la phosphocréatine ; le glycogène en acide lactique est la filière lactique."
             },
             {
+              "id": "j",
               "reponse": "La chaîne respiratoire produit du lactate à partir de l'oxygène.",
               "explication": "Elle forme de l'ATP et de l'eau."
             },
             {
+              "id": "k",
               "reponse": "Les acides gras libres ne sont jamais utilisés par la filière aérobie.",
               "explication": "La capacité aérobie utilise aussi les acides gras libres."
             }
@@ -347,38 +387,41 @@
         {
           "id": "cardio-physio-vo2-007",
           "type": "qcu",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Quelle filière énergétique fournit l'essentiel de l'énergie d'un effort à puissance maximale de 6 à 8 secondes ? (une seule réponse attendue)",
           "cours": {
-            "page": 5,
             "surligner": "la puissance « anaérobie alactique », d'environ"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La filière anaérobie alactique (ATP et phosphocréatine).",
               "explication": "Puissance anaérobie alactique : environ 6 à 8 secondes."
             }
           ],
           "mauvaises": [
             {
+              "id": "b",
               "reponse": "La filière anaérobie lactique.",
               "explication": "Sa puissance culmine vers 20 à 50 secondes."
             },
             {
+              "id": "c",
               "reponse": "La filière aérobie utilisant le glycogène.",
               "explication": "La filière aérobie monte progressivement ; sa puissance maximale correspond à environ 7 minutes."
             },
             {
+              "id": "d",
               "reponse": "La filière aérobie utilisant les acides gras libres.",
               "explication": "Elle intervient pour les efforts prolongés (capacité aérobie)."
             },
             {
+              "id": "e",
               "reponse": "La chaîne respiratoire mitochondriale.",
               "explication": "C'est la voie aérobie, trop lente pour un effort de quelques secondes."
             },
             {
+              "id": "f",
               "reponse": "Le cycle de Krebs.",
               "explication": "Il appartient à la voie aérobie."
             }
@@ -394,54 +437,61 @@
         {
           "id": "cardio-physio-vo2-008",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le calcul de la consommation d'oxygène à partir des gaz expirés, quelles propositions sont exactes ?",
           "cours": {
-            "page": 6,
             "surligner": "le volume qui entre correspond à celui qui sort"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La V'O2 correspond à la différence entre le débit d'oxygène inspiré et le débit d'oxygène expiré.",
               "explication": "Ce qui est consommé = ce qui entre − ce qui ressort."
             },
             {
+              "id": "b",
               "reponse": "Après simplification, V'O2 = V'E × (FiO2 − FeO2).",
               "explication": "Formule simplifiée du cours."
             },
             {
+              "id": "c",
               "reponse": "La simplification repose sur l'hypothèse que le volume inspiré est égal au volume expiré.",
               "explication": "V'I = V'E : même quantité, mais pas même composition."
             },
             {
+              "id": "d",
               "reponse": "La fraction inspirée en oxygène de l'air ambiant est de 21 %.",
               "explication": "FiO2 = 21 % dans l'air ambiant."
             },
             {
+              "id": "e",
               "reponse": "En pratique, il suffit de mesurer la ventilation expirée et la fraction expirée en oxygène.",
               "explication": "La fraction inspirée est connue (21 %)."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "V'O2 = V'E × (FeO2 − FiO2).",
               "explication": "Ordre inversé : c'est FiO2 − FeO2."
             },
             {
+              "id": "g",
               "reponse": "La simplification suppose que l'air inspiré et l'air expiré ont la même composition.",
               "explication": "Même quantité, mais pas même composition."
             },
             {
+              "id": "h",
               "reponse": "La fraction inspirée en oxygène de l'air ambiant est de 16 %.",
               "explication": "Elle est de 21 %."
             },
             {
+              "id": "i",
               "reponse": "Pour calculer la V'O2, il faut mesurer à la fois la ventilation inspirée et la ventilation expirée.",
               "explication": "On considère V'I = V'E : seule la ventilation expirée est mesurée."
             },
             {
+              "id": "j",
               "reponse": "La V'O2 dépend uniquement de la ventilation, indépendamment des fractions en oxygène.",
               "explication": "Elle dépend de la ventilation et de la différence FiO2 − FeO2."
             }
@@ -450,50 +500,56 @@
         {
           "id": "cardio-physio-vo2-009",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Concernant la composition de l'air sec, quelles propositions sont exactes ?",
           "cours": {
-            "page": 6,
             "surligner": "La composition de l'air sec est la suivante"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'azote représente environ 78 % de l'air sec.",
               "explication": "Fraction 0,78101."
             },
             {
+              "id": "b",
               "reponse": "L'oxygène représente environ 21 % de l'air sec.",
               "explication": "Fraction 0,20946."
             },
             {
+              "id": "c",
               "reponse": "La fraction de vapeur d'eau de l'air est très variable.",
               "explication": "Indiquée « très variable » dans le tableau."
             },
             {
+              "id": "d",
               "reponse": "Le dioxyde de carbone ne représente qu'une très faible fraction de l'air (de l'ordre de 0,03 %).",
               "explication": "Fraction 3,30 × 10⁻⁴, variable."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "L'oxygène représente environ 78 % de l'air sec.",
               "explication": "C'est la fraction de l'azote ; l'oxygène est à environ 21 %."
             },
             {
+              "id": "f",
               "reponse": "Le dioxyde de carbone représente environ 4 % de l'air ambiant.",
               "explication": "Sa fraction est de l'ordre de 3,3 × 10⁻⁴ (0,03 %)."
             },
             {
+              "id": "g",
               "reponse": "La fraction d'oxygène de l'air sec est très variable.",
               "explication": "Elle est constante."
             },
             {
+              "id": "h",
               "reponse": "L'argon est le deuxième gaz le plus abondant de l'air sec.",
               "explication": "C'est l'oxygène ; l'argon est à environ 0,9 %."
             },
             {
+              "id": "i",
               "reponse": "La fraction d'azote de l'air sec est très variable.",
               "explication": "Elle est constante."
             }
@@ -502,54 +558,61 @@
         {
           "id": "cardio-physio-vo2-010",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les conditions STPD, quelles propositions sont exactes ?",
           "cours": {
-            "page": 6,
             "surligner": "en conditions STPD, la température est de"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "En conditions STPD, la température est de 0 °C.",
               "explication": "Température standard."
             },
             {
+              "id": "b",
               "reponse": "En conditions STPD, la pression est de 760 mmHg (1013 hPa).",
               "explication": "Pression standard (1 atmosphère)."
             },
             {
+              "id": "c",
               "reponse": "En conditions STPD, le gaz est sec.",
               "explication": "« D » pour dry."
             },
             {
+              "id": "d",
               "reponse": "Lors d'un test d'effort, l'appareil doit être calibré en pression, en hygrométrie et en température.",
               "explication": "Les volumes gazeux dépendent de ces paramètres."
             },
             {
+              "id": "e",
               "reponse": "Les volumes de gaz dépendent de la température, de la pression et de l'humidité.",
               "explication": "Loi des gaz parfaits."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "En conditions STPD, la température est de 37 °C.",
               "explication": "37 °C correspond aux conditions BTPS."
             },
             {
+              "id": "g",
               "reponse": "En conditions STPD, le gaz est saturé en vapeur d'eau.",
               "explication": "Le gaz est sec."
             },
             {
+              "id": "h",
               "reponse": "En conditions STPD, la pression est la pression ambiante.",
               "explication": "La pression est standard (760 mmHg)."
             },
             {
+              "id": "i",
               "reponse": "Les volumes gazeux sont indépendants de la température et de la pression.",
               "explication": "Ils en dépendent (V = nRT/p)."
             },
             {
+              "id": "j",
               "reponse": "En conditions STPD, la température est la température ambiante.",
               "explication": "Elle est standard (0 °C)."
             }
@@ -558,54 +621,61 @@
         {
           "id": "cardio-physio-vo2-011",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les autres conditions de référence des volumes gazeux, quelles propositions sont exactes ?",
           "cours": {
-            "page": 6,
             "surligner": "Les différentes conditions de référence sont les suivantes"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "En conditions BTPS, la température est de 37 °C.",
               "explication": "B pour « body »."
             },
             {
+              "id": "b",
               "reponse": "En conditions BTPS, le gaz est saturé en vapeur d'eau à 37 °C.",
               "explication": "Gaz humide saturé à 37 °C."
             },
             {
+              "id": "c",
               "reponse": "En conditions ATPS, le gaz est saturé en vapeur d'eau à la température ambiante.",
               "explication": "Gaz humide, saturé à la température ambiante."
             },
             {
+              "id": "d",
               "reponse": "En conditions NTPD, le gaz est sec.",
               "explication": "« D » pour dry."
             },
             {
+              "id": "e",
               "reponse": "En conditions ATPD, la température et la pression sont celles du milieu ambiant.",
               "explication": "A pour ambiante."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "En conditions ATPD, le gaz est saturé en vapeur d'eau.",
               "explication": "Le gaz est sec."
             },
             {
+              "id": "g",
               "reponse": "En conditions BTPS, la pression est la pression standard de 760 mmHg.",
               "explication": "La pression est ambiante."
             },
             {
+              "id": "h",
               "reponse": "En conditions NTPD, la température est de 0 °C.",
               "explication": "La température est « normale » (15, 20 ou 21 °C selon les auteurs)."
             },
             {
+              "id": "i",
               "reponse": "En conditions ATPS, la température est de 37 °C.",
               "explication": "Elle est ambiante."
             },
             {
+              "id": "j",
               "reponse": "En conditions BTPS, le gaz est sec.",
               "explication": "Il est saturé en vapeur d'eau à 37 °C."
             }
@@ -614,62 +684,71 @@
         {
           "id": "cardio-physio-vo2-012",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la mesure « directe » de la consommation d'oxygène, quelles propositions sont exactes ?",
           "cours": {
-            "page": 7,
             "surligner": "Un masque complètement hermétique est"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La mesure « directe » repose sur la mesure du débit ventilatoire expiré par pneumotachographie.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "b",
               "reponse": "La mesure « directe » de la V'O2 se fait en circuit ouvert.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "c",
               "reponse": "La mesure « directe » permet d'analyser la V'O2 cycle respiratoire par cycle respiratoire.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "d",
               "reponse": "Un masque complètement hermétique est placé sur la bouche et le nez du sujet.",
               "explication": "Tout ce qu'il inspire et expire passe par la turbine."
             },
             {
+              "id": "e",
               "reponse": "Une turbine à ailettes permet de mesurer le volume expiré.",
               "explication": "Les ailettes tournent plus ou moins vite selon le débit."
             },
             {
+              "id": "f",
               "reponse": "Un analyseur de gaz mesure la concentration de l'air expiré en oxygène et en dioxyde de carbone.",
               "explication": "Relié au masque par un petit tuyau."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "La mesure « directe » de la V'O2 se fait en circuit fermé.",
               "explication": "Elle se fait en circuit ouvert."
             },
             {
+              "id": "h",
               "reponse": "La mesure « directe » de la V'O2 repose sur un prélèvement de sang artériel.",
               "explication": "Elle repose sur l'analyse des gaz expirés."
             },
             {
+              "id": "i",
               "reponse": "Le volume expiré est mesuré par l'analyseur de gaz.",
               "explication": "Il est mesuré par la turbine ; l'analyseur mesure les concentrations."
             },
             {
+              "id": "j",
               "reponse": "Le masque est placé uniquement sur la bouche, le nez restant libre.",
               "explication": "Le masque, hermétique, couvre la bouche et le nez."
             },
             {
+              "id": "k",
               "reponse": "L'analyseur de gaz mesure uniquement la concentration en oxygène de l'air expiré.",
               "explication": "Il mesure l'oxygène et le dioxyde de carbone."
             },
             {
+              "id": "l",
               "reponse": "La mesure « directe » donne une seule valeur moyenne sur l'ensemble de l'épreuve, sans analyse cycle par cycle.",
               "explication": "L'analyse se fait cycle respiratoire par cycle respiratoire."
             }
@@ -678,54 +757,61 @@
         {
           "id": "cardio-physio-vo2-013",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la réalisation d'un test d'effort avec mesure de la V'O2 et son intérêt, quelles propositions sont exactes ?",
           "cours": {
-            "page": 7,
             "surligner": "Lors de tout test d'effort, il faut étalonner la turbine"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Lors de tout test d'effort, il faut étalonner la turbine (débitmètre).",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "b",
               "reponse": "Lors de tout test d'effort, il faut étalonner les analyseurs de gaz.",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "c",
               "reponse": "La V'O2max correspond au maximum d'oxygène que le sujet peut capter lorsque l'effort devient de plus en plus intense.",
               "explication": "Définition du cours."
             },
             {
+              "id": "d",
               "reponse": "La consommation d'oxygène est un bon marqueur pronostique.",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "e",
               "reponse": "Plus la capacité fonctionnelle est bonne, plus l'espérance de vie est longue.",
               "explication": "Énoncé du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "L'étalonnage des analyseurs de gaz n'est nécessaire qu'en cas de mesure en altitude.",
               "explication": "Il est nécessaire lors de tout test d'effort."
             },
             {
+              "id": "g",
               "reponse": "La V'O2max correspond à la consommation d'oxygène mesurée au repos.",
               "explication": "C'est le maximum atteint lors d'un effort de plus en plus intense."
             },
             {
+              "id": "h",
               "reponse": "Seule la turbine doit être étalonnée avant un test d'effort.",
               "explication": "La turbine et les analyseurs de gaz doivent être étalonnés."
             },
             {
+              "id": "i",
               "reponse": "Une capacité fonctionnelle élevée est associée à une espérance de vie plus courte.",
               "explication": "C'est l'inverse."
             },
             {
+              "id": "j",
               "reponse": "La consommation d'oxygène n'a pas de valeur pronostique.",
               "explication": "C'est un bon marqueur pronostique."
             }
@@ -741,54 +827,61 @@
         {
           "id": "cardio-physio-vo2-014",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la V'O2 selon la masse musculaire et le type d'exercice, quelles propositions sont exactes ?",
           "cours": {
-            "page": 7,
             "surligner": "La V'O2 dépend de la masse musculaire mise en jeu"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La V'O2 dépend de la masse musculaire mise en jeu.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "b",
               "reponse": "Un effort réalisé avec les jambes entraîne une V'O2 plus importante qu'un effort réalisé avec les bras.",
               "explication": "La masse musculaire mise en jeu est plus grande."
             },
             {
+              "id": "c",
               "reponse": "L'exercice rectangulaire est un exercice à charge constante.",
               "explication": "Définition du cours."
             },
             {
+              "id": "d",
               "reponse": "L'exercice triangulaire est un exercice à charge croissante.",
               "explication": "Définition du cours."
             },
             {
+              "id": "e",
               "reponse": "L'exercice triangulaire permet de déterminer la V'O2max.",
               "explication": "Ainsi que la PMA ou la VMA."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Un effort réalisé avec les bras entraîne une V'O2 plus importante qu'un effort réalisé avec les jambes.",
               "explication": "C'est l'inverse : la masse musculaire des jambes est plus importante."
             },
             {
+              "id": "g",
               "reponse": "L'exercice rectangulaire est un exercice à charge croissante.",
               "explication": "Il est à charge constante."
             },
             {
+              "id": "h",
               "reponse": "L'exercice rectangulaire sous-maximal permet de déterminer la V'O2max.",
               "explication": "Il n'est pas utilisé pour déterminer les capacités maximales."
             },
             {
+              "id": "i",
               "reponse": "L'exercice triangulaire est un exercice à charge constante.",
               "explication": "Il est à charge croissante."
             },
             {
+              "id": "j",
               "reponse": "La V'O2 est indépendante de la masse musculaire mise en jeu.",
               "explication": "Elle en dépend."
             }
@@ -797,54 +890,61 @@
         {
           "id": "cardio-physio-vo2-015",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'évolution de la V'O2 au cours d'un exercice rectangulaire sous-maximal, quelles propositions sont exactes ?",
           "cours": {
-            "page": 8,
             "surligner": "La V'O2 n'est donc pas maximale immédiatement"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Au début d'un exercice rectangulaire, la V'O2 n'atteint pas immédiatement sa valeur de plateau.",
               "explication": "Le métabolisme aérobie met un peu de temps à s'installer."
             },
             {
+              "id": "b",
               "reponse": "Au début de l'exercice, les cellules utilisent le métabolisme anaérobie et les réserves d'énergie disponibles.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "c",
               "reponse": "Au cours d'un exercice rectangulaire sous-maximal, la V'O2 atteint un plateau après quelques minutes.",
               "explication": "Plateau vers 3 à 4 minutes sur la figure."
             },
             {
+              "id": "d",
               "reponse": "À l'arrêt de l'effort, la V'O2 baisse progressivement.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "e",
               "reponse": "Le déficit en oxygène correspond à l'écart entre la V'O2 théorique et la V'O2 réelle au début de l'effort.",
               "explication": "Surface A de la figure."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Au cours d'un exercice rectangulaire, la V'O2 atteint son plateau dès la première seconde d'effort.",
               "explication": "Elle monte progressivement et n'atteint le plateau qu'après quelques minutes."
             },
             {
+              "id": "g",
               "reponse": "L'exercice rectangulaire sous-maximal est utilisé pour déterminer les capacités maximales du sujet.",
               "explication": "Il n'est pas utilisé pour cela."
             },
             {
+              "id": "h",
               "reponse": "À l'arrêt de l'effort, la V'O2 revient instantanément à sa valeur de repos.",
               "explication": "Elle baisse progressivement."
             },
             {
+              "id": "i",
               "reponse": "Pendant le plateau d'un exercice rectangulaire, la V'O2 continue d'augmenter de façon linéaire.",
               "explication": "Elle reste constante."
             },
             {
+              "id": "j",
               "reponse": "Au début de l'exercice, le métabolisme aérobie s'installe instantanément.",
               "explication": "Il met un peu de temps à s'installer."
             }
@@ -853,50 +953,56 @@
         {
           "id": "cardio-physio-vo2-016",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la récupération après un exercice rectangulaire, quelles propositions sont exactes ?",
           "cours": {
-            "page": 9,
             "surligner": "sert à reconstituer les réserves utilisées en"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Après l'arrêt de l'exercice, la V'O2 reste supérieure à sa valeur de repos pendant un certain temps.",
               "explication": "Surface B : paiement de la dette d'oxygène."
             },
             {
+              "id": "b",
               "reponse": "L'oxygène consommé en excès après l'effort sert à reconstituer les réserves de phosphocréatine et d'ATP.",
               "explication": "Version corrigée retenue par le cours."
             },
             {
+              "id": "c",
               "reponse": "L'oxygène consommé en excès après l'effort sert à éliminer le lactate accumulé.",
               "explication": "Version corrigée retenue par le cours."
             },
             {
+              "id": "d",
               "reponse": "L'oxygène consommé en excès après l'effort sert à reconstituer l'oxygène lié à la myoglobine.",
               "explication": "Version corrigée retenue par le cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "L'oxygène consommé en excès après l'effort sert à reformer les filières aérobies mises en route au début de l'effort.",
               "explication": "Explication erronée des notes, corrigée : il s'agit de reconstituer les réserves anaérobies et d'éliminer le lactate."
             },
             {
+              "id": "f",
               "reponse": "Après l'arrêt de l'exercice, la V'O2 devient inférieure à sa valeur de repos.",
               "explication": "Elle reste supérieure à la valeur de repos pendant un temps."
             },
             {
+              "id": "g",
               "reponse": "Le paiement de la dette d'oxygène a lieu au début de l'effort.",
               "explication": "Il a lieu après l'arrêt de l'effort (surface B)."
             },
             {
+              "id": "h",
               "reponse": "L'oxygène consommé en excès après l'effort sert à accumuler du lactate.",
               "explication": "Il sert au contraire à éliminer le lactate."
             },
             {
+              "id": "i",
               "reponse": "Le déficit en oxygène du début de l'effort n'est jamais compensé après l'arrêt.",
               "explication": "Il est compensé par le paiement de la dette d'oxygène."
             }
@@ -905,54 +1011,61 @@
         {
           "id": "cardio-physio-vo2-017",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'exercice triangulaire, quelles propositions sont exactes ?",
           "cours": {
-            "page": 9,
             "surligner": "progressif, mené jusqu'à l'épuisement"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'exercice triangulaire est progressif et mené jusqu'à l'épuisement.",
               "explication": "Définition du cours."
             },
             {
+              "id": "b",
               "reponse": "Au cours d'un exercice triangulaire, la V'O2 augmente d'abord de façon linéaire avec la charge.",
               "explication": "Évolution initiale linéaire."
             },
             {
+              "id": "c",
               "reponse": "Au plateau, le sujet poursuit l'effort sans augmentation notable de la V'O2.",
               "explication": "Définition du plateau."
             },
             {
+              "id": "d",
               "reponse": "Au plateau, l'effort supplémentaire est assuré par le métabolisme anaérobie.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "e",
               "reponse": "La V'O2 baisse à l'arrêt de l'effort triangulaire.",
               "explication": "Énoncé du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Au cours d'un exercice triangulaire, la V'O2 augmente de façon exponentielle dès le début de l'effort.",
               "explication": "L'évolution initiale est linéaire."
             },
             {
+              "id": "g",
               "reponse": "Au plateau, la V'O2 continue d'augmenter proportionnellement à la charge.",
               "explication": "Elle n'augmente plus de façon notable."
             },
             {
+              "id": "h",
               "reponse": "Une hausse de la V'O2 inférieure à 150 mL/min malgré une hausse de charge de plus de 20 W caractérise la phase linéaire de l'exercice triangulaire.",
               "explication": "Erreur des notes, corrigée : ce critère définit le plateau."
             },
             {
+              "id": "i",
               "reponse": "Au plateau, l'effort supplémentaire est assuré exclusivement par le métabolisme aérobie.",
               "explication": "Il est assuré par le métabolisme anaérobie."
             },
             {
+              "id": "j",
               "reponse": "La V'O2 augmente brutalement après l'arrêt de l'effort triangulaire.",
               "explication": "Elle baisse à l'arrêt de l'effort."
             }
@@ -961,38 +1074,41 @@
         {
           "id": "cardio-physio-vo2-018",
           "type": "qcu",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Quel critère définit le plateau de V'O2 lors d'un exercice triangulaire sur ergocycle ? (une seule réponse attendue)",
           "cours": {
-            "page": 9,
             "surligner": "augmentation de la V'O2 inférieure à 150 millilitres par"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Une augmentation de la V'O2 inférieure à 150 mL/min malgré une augmentation de la charge de plus de 20 W.",
               "explication": "Critère du plateau (ou plus de 1 km/h en course)."
             }
           ],
           "mauvaises": [
             {
+              "id": "b",
               "reponse": "Une augmentation de la V'O2 supérieure à 150 mL/min malgré une augmentation de la charge de plus de 20 W.",
               "explication": "Le plateau se définit par une augmentation inférieure à 150 mL/min."
             },
             {
+              "id": "c",
               "reponse": "Une augmentation de la V'O2 inférieure à 500 mL/min malgré une augmentation de la charge de plus de 20 W.",
               "explication": "Le seuil est de 150 mL/min."
             },
             {
+              "id": "d",
               "reponse": "Une augmentation de la V'O2 inférieure à 150 L/min malgré une augmentation de la charge de plus de 20 W.",
               "explication": "Mauvaise unité : 150 mL/min."
             },
             {
+              "id": "e",
               "reponse": "Une augmentation de la V'O2 inférieure à 150 mL/min malgré une augmentation de la charge de plus de 200 W.",
               "explication": "Le seuil de charge est de 20 W."
             },
             {
+              "id": "f",
               "reponse": "Une baisse de la V'O2 de plus de 150 mL/min malgré une augmentation de la charge de plus de 20 W.",
               "explication": "Au plateau, la V'O2 n'augmente plus notablement ; elle ne baisse qu'à l'arrêt de l'effort."
             }
@@ -1001,54 +1117,61 @@
         {
           "id": "cardio-physio-vo2-019",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la PMA, la PMT et le plateau de V'O2max, quelles propositions sont exactes ?",
           "cours": {
-            "page": 10,
             "surligner": "Il est rare d'arriver jusqu'au plateau"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La PMA correspond à la puissance à laquelle commence le plateau de V'O2max.",
               "explication": "Flèche de la PMA sur la figure de l'exercice triangulaire."
             },
             {
+              "id": "b",
               "reponse": "La puissance maximale tolérée (PMT) est supérieure à la PMA.",
               "explication": "La PMT, à l'arrêt de l'effort, est plus élevée que la PMA."
             },
             {
+              "id": "c",
               "reponse": "Il est rare d'atteindre le plateau de V'O2 lors d'un exercice triangulaire.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "d",
               "reponse": "Le plateau de V'O2 s'observe chez les personnes entraînées.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "e",
               "reponse": "La plupart des sujets, moins conditionnés, s'arrêtent avant d'atteindre le plateau.",
               "explication": "Énoncé du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La PMT est inférieure à la PMA.",
               "explication": "Elle est supérieure."
             },
             {
+              "id": "g",
               "reponse": "La plupart des sujets sédentaires atteignent facilement le plateau de V'O2.",
               "explication": "Il est rare d'arriver jusqu'au plateau."
             },
             {
+              "id": "h",
               "reponse": "La PMA correspond à la puissance atteinte à l'arrêt de l'effort.",
               "explication": "C'est la PMT ; la PMA correspond au début du plateau."
             },
             {
+              "id": "i",
               "reponse": "Le plateau de V'O2 s'observe surtout chez les sujets peu entraînés.",
               "explication": "Il s'observe chez les personnes entraînées."
             },
             {
+              "id": "j",
               "reponse": "La PMA se détermine au cours d'un exercice rectangulaire sous-maximal.",
               "explication": "Elle se détermine par un exercice triangulaire."
             }
@@ -1057,50 +1180,56 @@
         {
           "id": "cardio-physio-vo2-020",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les valeurs prédites de V'O2, quelles propositions sont exactes ?",
           "cours": {
-            "page": 10,
             "surligner": "La machine tend donc à surestimer les valeurs"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les valeurs de V'O2 attendues dépendent surtout de la proportion de masse grasse.",
               "explication": "Celle-ci diffère selon le sexe, l'âge, etc."
             },
             {
+              "id": "b",
               "reponse": "Les machines prennent en compte le sexe, l'âge et le poids pour calculer les valeurs attendues.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "c",
               "reponse": "Chez le sujet obèse, on s'intéresse plus à la taille qu'au poids pour estimer les valeurs attendues.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "d",
               "reponse": "Chez le sujet obèse, la machine tend à surestimer les valeurs de V'O2 attendues.",
               "explication": "Elle attend un effort plus important alors que le poids est surtout du tissu adipeux."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Chez le sujet obèse, la machine tend à sous-estimer les valeurs de V'O2 attendues.",
               "explication": "Elle tend à les surestimer."
             },
             {
+              "id": "f",
               "reponse": "Chez le sujet obèse, l'excès de poids correspond surtout à de la masse musculaire.",
               "explication": "Il correspond surtout à du tissu adipeux."
             },
             {
+              "id": "g",
               "reponse": "Les valeurs de V'O2 attendues sont les mêmes chez un sujet obèse et chez un sujet non obèse de même poids.",
               "explication": "Elles ne sont pas les mêmes."
             },
             {
+              "id": "h",
               "reponse": "Les machines calculent les valeurs attendues à partir de la seule fréquence cardiaque de repos.",
               "explication": "Elles prennent en compte le sexe, l'âge et le poids."
             },
             {
+              "id": "i",
               "reponse": "Chez le sujet obèse, on s'intéresse plus au poids qu'à la taille pour estimer les valeurs attendues.",
               "explication": "C'est l'inverse."
             }
@@ -1109,50 +1238,56 @@
         {
           "id": "cardio-physio-vo2-021",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'expression de la V'O2 et la classification fonctionnelle, quelles propositions sont exactes ?",
           "cours": {
-            "page": 11,
             "surligner": "La classification fonctionnelle selon la V'O2 mesurée"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La V'O2 peut s'exprimer en valeur absolue (L/min) ou rapportée au poids (mL/kg/min).",
               "explication": "Les deux valeurs figurent dans la classification."
             },
             {
+              "id": "b",
               "reponse": "Dans la classification fonctionnelle, les valeurs seuils de V'O2 diminuent avec l'âge.",
               "explication": "Ordre de grandeur lisible sur le tableau (valeurs exactes non exigibles)."
             },
             {
+              "id": "c",
               "reponse": "Pour une même tranche d'âge, les seuils de V'O2 de la classification sont plus bas chez la femme que chez l'homme.",
               "explication": "Ordre de grandeur lisible sur le tableau (valeurs exactes non exigibles)."
             },
             {
+              "id": "d",
               "reponse": "Avoir une idée de ce que le patient devrait pouvoir faire permet de le classer et de savoir s'il est gêné.",
               "explication": "Énoncé du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Dans la classification fonctionnelle, les valeurs seuils de V'O2 augmentent avec l'âge.",
               "explication": "Elles diminuent avec l'âge."
             },
             {
+              "id": "f",
               "reponse": "La V'O2 rapportée au poids s'exprime en litres par minute.",
               "explication": "Elle s'exprime en mL/kg/min ; le L/min est la valeur absolue."
             },
             {
+              "id": "g",
               "reponse": "Les seuils de la classification fonctionnelle sont identiques chez l'homme et chez la femme.",
               "explication": "Ils sont plus bas chez la femme."
             },
             {
+              "id": "h",
               "reponse": "Les formules de prédiction de la V'O2max ne tiennent pas compte de l'âge.",
               "explication": "Elles font intervenir l'âge (ainsi que le poids ou la taille)."
             },
             {
+              "id": "i",
               "reponse": "Les valeurs prédites de V'O2max ne dépendent pas du sexe.",
               "explication": "Elles dépendent du sexe."
             }
@@ -1166,112 +1301,58 @@
       },
       "questions": [
         {
-          "id": "cardio-physio-vo2-022",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Physiologie",
-                "annee": "2020-2021",
-                "qcm": 13
-              },
-              {
-                "sujet": "Cardiologie",
-                "discipline": "Physiologie",
-                "annee": "2018-2019",
-                "qcm": 21
-              }
-            ]
-          },
-          "question": "Concernant la consommation maximale d'oxygène (V'O2max), quelles propositions sont exactes ?",
-          "cours": {
-            "page": 12,
-            "surligner": "La V'O2max augmente avant 20 ans"
-          },
-          "bonnes": [
-            {
-              "reponse": "La V'O2max est un bon reflet des processus énergétiques aérobies.",
-              "annale": true,
-              "explication": "La consommation d'oxygène reflète le processus énergétique aérobie. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La V'O2max peut être mesurée au cours d'une épreuve d'effort.",
-              "annale": true,
-              "explication": "Mesure des gaz expirés lors d'un exercice triangulaire. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La V'O2max peut augmenter avec l'entraînement.",
-              "annale": true,
-              "explication": "Augmentation de 10 à 20 % avec un entraînement suffisant. (réponse déduite du cours)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "La V'O2max est un bon reflet du processus énergétique anaérobie.",
-              "annale": true,
-              "explication": "Elle reflète le processus aérobie. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La V'O2max augmente jusqu'à l'âge de 50 ans.",
-              "annale": true,
-              "explication": "Elle augmente avant 20 ans, stagne de 20 à 30 ans puis diminue. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La V'O2max augmente jusqu'à l'âge de 40 ans.",
-              "annale": true,
-              "explication": "Elle augmente avant 20 ans, stagne de 20 à 30 ans puis diminue. (réponse déduite du cours)"
-            }
-          ]
-        },
-        {
           "id": "cardio-physio-vo2-023",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les prédispositions génétiques de la V'O2max, quelles propositions sont exactes ?",
           "cours": {
-            "page": 12,
             "surligner": "de la variabilité de la V'O2max initiale"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Il existe des prédispositions génétiques à la V'O2max.",
               "explication": "Chacun a un cœur, des poumons, des muscles et des enzymes différents."
             },
             {
+              "id": "b",
               "reponse": "Environ 25 % de la variabilité de la V'O2max initiale est d'origine génétique.",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "c",
               "reponse": "La part génétique de la V'O2max est liée en particulier au débit cardiaque et aux enzymes du cycle de Krebs.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "d",
               "reponse": "Pour un même entraînement, certaines personnes améliorent moins leur V'O2max que d'autres.",
               "explication": "Inégalité de la réponse à l'entraînement."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Environ 75 % de la variabilité de la V'O2max initiale est d'origine génétique.",
               "explication": "La part génétique est d'environ 25 %."
             },
             {
+              "id": "f",
               "reponse": "La V'O2max initiale ne dépend d'aucun facteur génétique.",
               "explication": "25 % de sa variabilité est d'origine génétique."
             },
             {
+              "id": "g",
               "reponse": "Pour un même entraînement, tous les individus améliorent leur V'O2max de la même façon.",
               "explication": "Certains s'améliorent moins que d'autres."
             },
             {
+              "id": "h",
               "reponse": "La part génétique de la V'O2max est liée en particulier à la proportion de masse grasse.",
               "explication": "Elle est liée au débit cardiaque et aux enzymes du cycle de Krebs."
             },
             {
+              "id": "i",
               "reponse": "L'entraînement n'a aucun effet sur la V'O2max, celle-ci étant entièrement fixée par la génétique.",
               "explication": "L'entraînement a un effet important sur la V'O2max."
             }
@@ -1280,46 +1361,51 @@
         {
           "id": "cardio-physio-vo2-024",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les variations de la V'O2max selon le sexe, quelles propositions sont exactes ?",
           "cours": {
-            "page": 12,
             "surligner": "inférieure de 10 à 20 % chez la femme"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Rapportée à la masse musculaire, la V'O2max ne diffère pas selon le sexe.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "b",
               "reponse": "Rapportée au poids, la V'O2max est inférieure de 10 à 20 % chez la femme pubère par rapport à l'homme.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "c",
               "reponse": "Avant la puberté, les valeurs de V'O2max sont à peu près identiques chez les filles et chez les garçons.",
               "explication": "Précision ajoutée dans les notes."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "Rapportée à la masse musculaire, la V'O2max est inférieure de 10 à 20 % chez la femme.",
               "explication": "Rapportée à la masse musculaire, il n'y a pas de différence."
             },
             {
+              "id": "e",
               "reponse": "Rapportée au poids, la V'O2max est inférieure de 40 à 50 % chez la femme pubère.",
               "explication": "La différence est de 10 à 20 %."
             },
             {
+              "id": "f",
               "reponse": "Rapportée au poids, la V'O2max est supérieure chez la femme pubère par rapport à l'homme.",
               "explication": "Elle est inférieure de 10 à 20 %."
             },
             {
+              "id": "g",
               "reponse": "Avant la puberté, la V'O2max rapportée au poids est inférieure de 10 à 20 % chez la fille.",
               "explication": "Avant la puberté, les valeurs sont à peu près identiques."
             },
             {
+              "id": "h",
               "reponse": "Rapportée au poids, la V'O2max est inférieure de 10 à 20 % chez l'homme par rapport à la femme pubère.",
               "explication": "C'est chez la femme qu'elle est inférieure."
             }
@@ -1328,54 +1414,61 @@
         {
           "id": "cardio-physio-vo2-025",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'évolution de la V'O2max avec l'âge, quelles propositions sont exactes ?",
           "cours": {
-            "page": 12,
             "surligner": "baisse 3 fois plus vite chez le sujet"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La V'O2max augmente avant 20 ans.",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "b",
               "reponse": "La V'O2max stagne entre 20 et 30 ans.",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "c",
               "reponse": "Après 30 ans, la V'O2max diminue d'environ 10 % tous les 10 ans.",
               "explication": "À entraînement constant."
             },
             {
+              "id": "d",
               "reponse": "La V'O2max baisse 3 fois plus vite chez le sujet âgé qui arrête le sport que chez le sujet jeune.",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "e",
               "reponse": "Un sujet de 60 ans sédentaire qui reprend une activité physique régulière peut améliorer sa V'O2max.",
               "explication": "Exemple du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Après 30 ans, la V'O2max diminue d'environ 10 % par an.",
               "explication": "Elle diminue de 10 % tous les 10 ans."
             },
             {
+              "id": "g",
               "reponse": "La V'O2max atteint son maximum vers 45 ans.",
               "explication": "Elle augmente avant 20 ans et stagne de 20 à 30 ans."
             },
             {
+              "id": "h",
               "reponse": "Après 60 ans, la V'O2max ne peut plus être améliorée par l'entraînement.",
               "explication": "Un sujet de 60 ans peut l'améliorer ; l'adaptation est possible à tout âge."
             },
             {
+              "id": "i",
               "reponse": "La V'O2max baisse 3 fois moins vite chez le sujet âgé qui arrête le sport que chez le sujet jeune.",
               "explication": "Elle baisse 3 fois plus vite."
             },
             {
+              "id": "j",
               "reponse": "Après 30 ans, la V'O2max diminue d'environ 30 % tous les 10 ans.",
               "explication": "Elle diminue d'environ 10 % tous les 10 ans."
             }
@@ -1384,66 +1477,76 @@
         {
           "id": "cardio-physio-vo2-026",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les modalités d'entraînement permettant d'augmenter la V'O2max, quelles propositions sont exactes ?",
           "cours": {
-            "page": 13,
             "surligner": "Pour augmenter la V'O2max par l'entraînement, il faut"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Pour augmenter la V'O2max, il faut au moins 2 à 3 semaines d'activité physique.",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "b",
               "reponse": "Pour augmenter la V'O2max, les séances doivent durer au moins 30 minutes, plusieurs fois par semaine.",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "c",
               "reponse": "Pour augmenter la V'O2max, l'intensité doit atteindre au moins 75 % de la fréquence cardiaque maximale.",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "d",
               "reponse": "Un entraînement adapté peut augmenter la V'O2max de 10 à 20 %.",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "e",
               "reponse": "Le gain maximal de V'O2max est atteint à 6 mois d'entraînement.",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "f",
               "reponse": "Le gain de V'O2max est plus important chez le sujet jeune peu entraîné.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "g",
               "reponse": "L'adaptation à l'effort est possible à tout âge.",
               "explication": "Énoncé du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "h",
               "reponse": "Un entraînement adapté peut augmenter la V'O2max de 50 à 60 %.",
               "explication": "Le gain est de 10 à 20 %."
             },
             {
+              "id": "i",
               "reponse": "Une intensité de 40 % de la fréquence cardiaque maximale suffit pour augmenter la V'O2max.",
               "explication": "Il faut au moins 75 % de la FC maximale."
             },
             {
+              "id": "j",
               "reponse": "Le gain maximal de V'O2max est atteint dès 15 jours d'entraînement.",
               "explication": "Il est atteint à 6 mois."
             },
             {
+              "id": "k",
               "reponse": "Le gain de V'O2max est plus important chez le sujet âgé déjà très entraîné.",
               "explication": "Il est plus important chez le sujet jeune peu entraîné."
             },
             {
+              "id": "l",
               "reponse": "Des séances de 10 minutes une fois par semaine suffisent à augmenter la V'O2max.",
               "explication": "Il faut au moins 30 minutes, plusieurs fois par semaine."
             },
             {
+              "id": "m",
               "reponse": "L'adaptation à l'effort n'est plus possible après 70 ans.",
               "explication": "Elle est possible à tout âge."
             }
@@ -1452,58 +1555,66 @@
         {
           "id": "cardio-physio-vo2-027",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets de l'entraînement sur la V'O2 au cours d'un exercice triangulaire, quelles propositions sont exactes ?",
           "cours": {
-            "page": 14,
             "surligner": "le sujet entraîné consomme moins d'oxygène"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La V'O2max est supérieure chez le sujet entraîné.",
               "explication": "Gain de V'O2 sur la figure."
             },
             {
+              "id": "b",
               "reponse": "Pour un même niveau d'effort, le sujet entraîné consomme moins d'oxygène que le sujet non entraîné.",
               "explication": "Meilleur rendement."
             },
             {
+              "id": "c",
               "reponse": "L'entraînement améliore le rendement des fibres musculaires et la qualité des gestes.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "d",
               "reponse": "Après l'effort, la récupération est plus rapide chez le sujet entraîné.",
               "explication": "Décroissance plus rapide de la V'O2."
             },
             {
+              "id": "e",
               "reponse": "L'entraînement diminue la pente de la relation V'O2/puissance.",
               "explication": "Légende de la figure."
             },
             {
+              "id": "f",
               "reponse": "L'entraînement permet un gain de puissance maximale.",
               "explication": "Le plateau se prolonge vers des puissances plus élevées."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "Pour un même niveau d'effort, le sujet entraîné consomme plus d'oxygène que le sujet non entraîné.",
               "explication": "Il en consomme moins (meilleur rendement)."
             },
             {
+              "id": "h",
               "reponse": "Après l'effort, la V'O2 décroît plus lentement chez le sujet entraîné.",
               "explication": "Elle décroît plus rapidement."
             },
             {
+              "id": "i",
               "reponse": "L'entraînement augmente la pente de la relation V'O2/puissance.",
               "explication": "Il la diminue."
             },
             {
+              "id": "j",
               "reponse": "La V'O2max est identique chez le sujet entraîné et non entraîné, seule la puissance maximale change.",
               "explication": "La V'O2max est supérieure chez le sujet entraîné."
             },
             {
+              "id": "k",
               "reponse": "Pour un même niveau d'effort, la consommation d'oxygène ne dépend pas de l'entraînement.",
               "explication": "Le sujet entraîné consomme moins d'oxygène pour un même effort."
             }
@@ -1512,54 +1623,61 @@
         {
           "id": "cardio-physio-vo2-028",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'activité physique chez le patient atteint de maladie chronique, quelles propositions sont exactes ?",
           "cours": {
-            "page": 14,
             "surligner": "bénéfique en termes de morbi-mortalité"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La prescription d'activité physique à un patient atteint de maladie chronique est bénéfique en termes de morbi-mortalité.",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "b",
               "reponse": "Dans le cancer du sein, une activité physique adaptée diminue la récidive.",
               "explication": "Exemple du cours."
             },
             {
+              "id": "c",
               "reponse": "Dans le cancer du sein, une activité physique adaptée diminue la mortalité.",
               "explication": "Exemple du cours."
             },
             {
+              "id": "d",
               "reponse": "Dans le cancer du sein, une activité physique adaptée améliore la qualité de vie.",
               "explication": "Exemple du cours."
             },
             {
+              "id": "e",
               "reponse": "Un sujet malade a une V'O2 plus faible et s'arrête avant un sujet sain, entraîné ou non.",
               "explication": "Énoncé du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "L'activité physique est contre-indiquée chez le patient atteint de maladie chronique.",
               "explication": "Elle est bénéfique en termes de morbi-mortalité."
             },
             {
+              "id": "g",
               "reponse": "Dans le cancer du sein, une activité physique adaptée augmente le risque de récidive.",
               "explication": "Elle diminue la récidive."
             },
             {
+              "id": "h",
               "reponse": "Lors d'un test d'effort, un sujet malade s'arrête après un sujet sain non entraîné.",
               "explication": "Il s'arrête avant un sujet sain, entraîné ou non."
             },
             {
+              "id": "i",
               "reponse": "L'entraînement ne concerne que les sportifs recherchant la performance.",
               "explication": "Il concerne aussi les patients atteints de maladie chronique."
             },
             {
+              "id": "j",
               "reponse": "Le désentraînement n'a pas d'effet sur la V'O2max.",
               "explication": "Il a un effet négatif important."
             }
@@ -1568,58 +1686,66 @@
         {
           "id": "cardio-physio-vo2-029",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la V'O2max en altitude, quelles propositions sont exactes ?",
           "cours": {
-            "page": 15,
             "surligner": "L'acclimatation entraîne une amélioration"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La V'O2max diminue lors de l'exposition à l'altitude.",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "b",
               "reponse": "En altitude, la fraction d'oxygène de l'air reste de 21 %.",
               "explication": "C'est la pression atmosphérique qui diminue."
             },
             {
+              "id": "c",
               "reponse": "En altitude, la pression partielle en oxygène de l'air ambiant est plus basse qu'au niveau de la mer.",
               "explication": "Elle l'est donc aussi dans les alvéoles."
             },
             {
+              "id": "d",
               "reponse": "En altitude, la V'O2max baisse de 1,5 à 3,5 % tous les 300 mètres.",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "e",
               "reponse": "L'acclimatation à l'altitude améliore la V'O2max sans la normaliser.",
               "explication": "Amélioration, mais pas de normalisation."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "En altitude, la fraction d'oxygène de l'air diminue à environ 15 %.",
               "explication": "Elle reste de 21 % ; c'est la pression qui baisse."
             },
             {
+              "id": "g",
               "reponse": "En altitude, la V'O2max baisse de 1,5 à 3,5 % tous les 1000 mètres.",
               "explication": "C'est tous les 300 mètres."
             },
             {
+              "id": "h",
               "reponse": "L'acclimatation normalise la V'O2max après quelques semaines en altitude.",
               "explication": "Elle l'améliore sans la normaliser."
             },
             {
+              "id": "i",
               "reponse": "En altitude, la pression partielle en oxygène alvéolaire est augmentée.",
               "explication": "Elle est diminuée."
             },
             {
+              "id": "j",
               "reponse": "La V'O2max augmente en altitude grâce à l'augmentation de la ventilation.",
               "explication": "Elle diminue."
             },
             {
+              "id": "k",
               "reponse": "La baisse de la V'O2max en altitude a une origine unique, pulmonaire.",
               "explication": "Son origine est plurifactorielle."
             }
@@ -1629,50 +1755,56 @@
           "id": "cardio-physio-vo2-030",
           "type": "qrp",
           "nb_bonnes": 3,
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Quels mécanismes contribuent à la baisse de la V'O2max en altitude ? (3 réponses attendues)",
           "cours": {
-            "page": 15,
             "surligner": "diminution de la capacité de diffusion de l'oxygène"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Diminution du débit cardiaque maximal en hypoxie prolongée.",
               "explication": "Mécanisme cité par le cours."
             },
             {
+              "id": "b",
               "reponse": "Diminution de la fréquence cardiaque maximale.",
               "explication": "C'est elle qui fait baisser le débit cardiaque maximal."
             },
             {
+              "id": "c",
               "reponse": "Diminution de la capacité de diffusion de l'oxygène.",
               "explication": "Mécanisme cité par le cours."
             },
             {
+              "id": "d",
               "reponse": "Diminution de la pression partielle en oxygène dans les alvéoles.",
               "explication": "Conséquence de la baisse de la pression atmosphérique : les échanges sont réduits."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Diminution de la fraction inspirée en oxygène.",
               "explication": "La fraction reste de 21 %."
             },
             {
+              "id": "f",
               "reponse": "Augmentation de la densité de l'air.",
               "explication": "La densité de l'air diminue en altitude."
             },
             {
+              "id": "g",
               "reponse": "Augmentation de la fréquence cardiaque maximale.",
               "explication": "Elle diminue."
             },
             {
+              "id": "h",
               "reponse": "Augmentation de la capacité de diffusion de l'oxygène.",
               "explication": "Elle diminue."
             },
             {
+              "id": "i",
               "reponse": "Augmentation de la pression partielle en oxygène dans les alvéoles.",
               "explication": "Elle diminue."
             }
@@ -1689,50 +1821,56 @@
           "id": "cardio-physio-vo2-031",
           "type": "qrp",
           "nb_bonnes": 3,
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Quels sont les facteurs limitants possibles de la V'O2max ? (3 réponses attendues)",
           "cours": {
-            "page": 17,
             "surligner": "Les facteurs limitants possibles sont la ventilation"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La ventilation.",
               "explication": "Facteur limitant cité par le cours."
             },
             {
+              "id": "b",
               "reponse": "La diffusion alvéolo-capillaire.",
               "explication": "Facteur limitant cité par le cours."
             },
             {
+              "id": "c",
               "reponse": "Le débit cardiaque.",
               "explication": "Facteur limitant cité par le cours."
             },
             {
+              "id": "d",
               "reponse": "L'extraction de l'oxygène au niveau musculaire.",
               "explication": "Facteur limitant cité par le cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "La filtration glomérulaire.",
               "explication": "Sans rôle dans la chaîne de transport de l'oxygène."
             },
             {
+              "id": "f",
               "reponse": "La sécrétion d'insuline.",
               "explication": "Sans rôle dans la chaîne de transport de l'oxygène."
             },
             {
+              "id": "g",
               "reponse": "La vitesse de conduction nerveuse motrice.",
               "explication": "Sans rôle dans la chaîne de transport de l'oxygène."
             },
             {
+              "id": "h",
               "reponse": "La réserve musculaire en phosphocréatine.",
               "explication": "Elle relève de la filière anaérobie, pas de la V'O2."
             },
             {
+              "id": "i",
               "reponse": "L'absorption intestinale du glucose.",
               "explication": "Sans rôle dans la chaîne de transport de l'oxygène."
             }
@@ -1741,54 +1879,61 @@
         {
           "id": "cardio-physio-vo2-032",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la ventilation comme facteur limitant de la V'O2max, quelles propositions sont exactes ?",
           "cours": {
-            "page": 17,
             "surligner": "il reste en fin d'effort une réserve ventilatoire"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le débit ventilatoire est le produit de la fréquence respiratoire par le volume courant.",
               "explication": "V'E = FR × VC."
             },
             {
+              "id": "b",
               "reponse": "Au repos, le débit ventilatoire est d'environ 8 L/min.",
               "explication": "16 × 0,5 = 8 L/min."
             },
             {
+              "id": "c",
               "reponse": "En fin d'effort, le débit ventilatoire atteint 150 à 200 L/min.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "d",
               "reponse": "Chez le sujet sain, la ventilation n'est pas un facteur limitant de la V'O2max.",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "e",
               "reponse": "Chez le sujet sain, il reste en fin d'effort une réserve ventilatoire de 20 à 30 %.",
               "explication": "Notion clé du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "V'E désigne la ventilation maximale du sujet.",
               "explication": "Erreur des notes, corrigée : V'E est le débit ventilatoire, maximal seulement en fin d'effort."
             },
             {
+              "id": "g",
               "reponse": "Au repos, le débit ventilatoire est d'environ 80 L/min.",
               "explication": "Il est d'environ 8 L/min."
             },
             {
+              "id": "h",
               "reponse": "Chez le sujet sain, la ventilation est le principal facteur limitant de la V'O2max.",
               "explication": "Elle n'est pas limitante chez le sujet sain."
             },
             {
+              "id": "i",
               "reponse": "Chez le sujet sain, la réserve ventilatoire est nulle en fin d'effort.",
               "explication": "Il reste 20 à 30 % de réserve."
             },
             {
+              "id": "j",
               "reponse": "En fin d'effort, le débit ventilatoire atteint 15 à 20 L/min.",
               "explication": "Il atteint 150 à 200 L/min."
             }
@@ -1797,54 +1942,61 @@
         {
           "id": "cardio-physio-vo2-033",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la réserve ventilatoire, quelles propositions sont exactes ?",
           "cours": {
-            "page": 17,
             "surligner": "multiplier le VEMS par 35"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'athlète de haut niveau peut ne pas avoir de réserve ventilatoire en fin d'effort.",
               "explication": "Exception citée par le cours (et plus ou moins l'enfant)."
             },
             {
+              "id": "b",
               "reponse": "Chez le sujet sain non athlète, l'absence de réserve ventilatoire en fin d'effort signe un problème.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "c",
               "reponse": "La ventilation maximale théorique peut être estimée en multipliant le VEMS par 35.",
               "explication": "Spirométrie en début de test."
             },
             {
+              "id": "d",
               "reponse": "La ventilation maximale peut être estimée en faisant hyperventiler le sujet pendant 1 minute.",
               "explication": "Méthode plutôt théorique, peu utilisée."
             },
             {
+              "id": "e",
               "reponse": "Une anomalie de la réserve ventilatoire associée à une plainte oriente généralement vers un problème pulmonaire.",
               "explication": "Notion clé du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La ventilation maximale théorique s'estime en multipliant le VEMS par 3,5.",
               "explication": "On multiplie le VEMS par 35."
             },
             {
+              "id": "g",
               "reponse": "La ventilation maximale théorique s'estime en multipliant la fréquence cardiaque maximale par 35.",
               "explication": "On multiplie le VEMS par 35."
             },
             {
+              "id": "h",
               "reponse": "Une anomalie de la réserve ventilatoire associée à une plainte oriente généralement vers un problème cardiaque.",
               "explication": "Elle oriente vers un problème pulmonaire."
             },
             {
+              "id": "i",
               "reponse": "L'hyperventilation volontaire pendant 1 minute est la méthode la plus utilisée pour estimer la ventilation maximale.",
               "explication": "Elle est plutôt théorique et peu utilisée."
             },
             {
+              "id": "j",
               "reponse": "La réserve ventilatoire normale en fin d'effort est de 60 à 70 %.",
               "explication": "Elle est de 20 à 30 %."
             }
@@ -1853,62 +2005,71 @@
         {
           "id": "cardio-physio-vo2-034",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la diffusion alvéolo-capillaire à l'effort, quelles propositions sont exactes ?",
           "cours": {
-            "page": 17,
             "surligner": "hypoxémie d'effort et une légère désaturation"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La diffusion alvéolo-capillaire pourrait être un facteur limitant de la V'O2max.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "b",
               "reponse": "On peut observer une hypoxémie d'effort.",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "c",
               "reponse": "On peut observer une légère désaturation artérielle en oxygène en fin d'effort.",
               "explication": "Notion clé du cours."
             },
             {
+              "id": "d",
               "reponse": "L'hypoxémie d'effort pourrait s'expliquer par l'augmentation du débit sanguin capillaire.",
               "explication": "Hypothèse du cours."
             },
             {
+              "id": "e",
               "reponse": "L'hypoxémie d'effort pourrait s'expliquer par un œdème pulmonaire, par altération de la barrière alvéolo-capillaire.",
               "explication": "Hypothèse du cours."
             },
             {
+              "id": "f",
               "reponse": "La diffusion à l'effort s'explore par des gaz du sang à l'effort.",
               "explication": "Prélèvement artériel radial ou capillaire à l'oreille."
             },
             {
+              "id": "g",
               "reponse": "Les gaz du sang d'effort sont actuellement prélevés au niveau capillaire à l'oreille, plus facile et plus confortable.",
               "explication": "Énoncé du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "h",
               "reponse": "Les gaz du sang d'effort sont actuellement prélevés le plus souvent par ponction veineuse au pli du coude.",
               "explication": "Prélèvement artériel radial ou, actuellement, capillaire à l'oreille."
             },
             {
+              "id": "i",
               "reponse": "Le prélèvement capillaire à l'oreille est moins confortable pour le patient que le prélèvement artériel radial.",
               "explication": "Il est plus facile et plus confortable."
             },
             {
+              "id": "j",
               "reponse": "En fin d'effort, on observe classiquement une hyperoxémie.",
               "explication": "On peut observer une hypoxémie et une légère désaturation."
             },
             {
+              "id": "k",
               "reponse": "À l'effort, l'oxygène diffuse du globule rouge vers l'alvéole.",
               "explication": "Il diffuse de l'alvéole vers le globule rouge."
             },
             {
+              "id": "l",
               "reponse": "La barrière alvéolo-capillaire est épaisse et très résistante aux contraintes.",
               "explication": "Elle est très fine et fragile."
             }
@@ -1917,58 +2078,66 @@
         {
           "id": "cardio-physio-vo2-035",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le transport de l'oxygène et le débit cardiaque, quelles propositions sont exactes ?",
           "cours": {
-            "page": 18,
             "surligner": "Selon le principe de Fick"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Selon le principe de Fick, V'O2 = FC × VES × Da-vO2.",
               "explication": "Formule du cours."
             },
             {
+              "id": "b",
               "reponse": "Au repos, le débit cardiaque est d'environ 5 L/min.",
               "explication": "70 × (70 à 80) ≈ 5 L/min."
             },
             {
+              "id": "c",
               "reponse": "Du repos à l'effort, le débit cardiaque passe d'environ 5 à 25 L/min.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "d",
               "reponse": "Chez le sujet entraîné, le VES peut atteindre 120 à 130 mL.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "e",
               "reponse": "Le volume d'éjection systolique s'exprime en millilitres par battement.",
               "explication": "Version corrigée du cours."
             },
             {
+              "id": "f",
               "reponse": "Le taux d'hémoglobine influence la V'O2max.",
               "explication": "Élément du transport de l'oxygène par le sang."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "Le volume d'éjection systolique s'exprime en millilitres par minute.",
               "explication": "Erreur des notes, corrigée : il s'exprime en millilitres (par battement)."
             },
             {
+              "id": "h",
               "reponse": "Selon le principe de Fick, V'O2 = FR × VC × Da-vO2.",
               "explication": "C'est FC × VES × Da-vO2."
             },
             {
+              "id": "i",
               "reponse": "Au repos, le débit cardiaque est d'environ 25 L/min.",
               "explication": "C'est la valeur d'effort ; au repos, environ 5 L/min."
             },
             {
+              "id": "j",
               "reponse": "À l'effort, le VES reste d'environ 70 mL chez le sujet entraîné.",
               "explication": "Il atteint 120 à 130 mL."
             },
             {
+              "id": "k",
               "reponse": "Les anomalies du test d'effort liées uniquement à une anémie sont fréquentes.",
               "explication": "Elles sont rares : l'anémie est le plus souvent détectée avant."
             }
@@ -1977,38 +2146,41 @@
         {
           "id": "cardio-physio-vo2-036",
           "type": "qcu",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Quel est le principal facteur limitant de la V'O2max chez le sujet entraîné (sportif) ? (une seule réponse attendue)",
           "cours": {
-            "page": 19,
             "surligner": "Le débit cardiaque est le principal facteur limitant"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le débit cardiaque.",
               "explication": "Notion clé du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "b",
               "reponse": "La ventilation.",
               "explication": "Elle n'est pas limitante chez le sujet sain (réserve de 20 à 30 %)."
             },
             {
+              "id": "c",
               "reponse": "La diffusion alvéolo-capillaire.",
               "explication": "Elle pourrait être limitante, mais n'est pas le principal facteur limitant chez le sportif."
             },
             {
+              "id": "d",
               "reponse": "L'extraction de l'oxygène par le muscle périphérique.",
               "explication": "C'est le principal facteur limitant chez le sujet sédentaire."
             },
             {
+              "id": "e",
               "reponse": "Le taux d'hémoglobine.",
               "explication": "Les anomalies liées uniquement à une anémie sont rares."
             },
             {
+              "id": "f",
               "reponse": "La fréquence respiratoire.",
               "explication": "La ventilation n'est pas limitante chez le sujet sain."
             }
@@ -2017,38 +2189,41 @@
         {
           "id": "cardio-physio-vo2-037",
           "type": "qcu",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Quel est le principal facteur limitant de la V'O2max chez le sujet sédentaire sain ? (une seule réponse attendue)",
           "cours": {
-            "page": 19,
             "surligner": "La captation de l'oxygène par le muscle influence"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le muscle périphérique (extraction de l'oxygène).",
               "explication": "Notion clé du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "b",
               "reponse": "Le débit cardiaque.",
               "explication": "C'est le principal facteur limitant chez le sujet entraîné, pas chez le sédentaire."
             },
             {
+              "id": "c",
               "reponse": "La ventilation.",
               "explication": "Elle n'est pas limitante chez le sujet sain."
             },
             {
+              "id": "d",
               "reponse": "La diffusion alvéolo-capillaire.",
               "explication": "Ce n'est pas le principal facteur limitant chez le sédentaire."
             },
             {
+              "id": "e",
               "reponse": "Le taux d'hémoglobine.",
               "explication": "Les anomalies liées uniquement à une anémie sont rares."
             },
             {
+              "id": "f",
               "reponse": "La fréquence respiratoire.",
               "explication": "La ventilation n'est pas limitante chez le sujet sain."
             }
@@ -2057,58 +2232,66 @@
         {
           "id": "cardio-physio-vo2-038",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'extraction musculaire de l'oxygène et l'intérêt de la V'O2, quelles propositions sont exactes ?",
           "cours": {
-            "page": 19,
             "surligner": "capillarisation du muscle et l'extraction"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'entraînement augmente la capillarisation du muscle.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "b",
               "reponse": "L'entraînement augmente l'extraction de l'oxygène par le muscle.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "c",
               "reponse": "Lorsque les fonctions respiratoire et cardiaque sont normales, une limitation à l'effort relève souvent d'une atteinte musculaire.",
               "explication": "Pathologie musculaire ou manque d'activité."
             },
             {
+              "id": "d",
               "reponse": "Le manque d'activité du patient peut être à l'origine d'une limitation musculaire de la V'O2max.",
               "explication": "Énoncé du cours."
             },
             {
+              "id": "e",
               "reponse": "La V'O2max a un intérêt pronostique dans les cardiopathies et les pathologies pulmonaires.",
               "explication": "Conclusion du cours."
             },
             {
+              "id": "f",
               "reponse": "La V'O2 permet l'évaluation des capacités fonctionnelles globales.",
               "explication": "Conclusion du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "L'entraînement diminue la capillarisation du muscle.",
               "explication": "Il l'augmente."
             },
             {
+              "id": "h",
               "reponse": "Lorsque les fonctions respiratoire et cardiaque sont normales, la limitation à l'effort est toujours d'origine génétique.",
               "explication": "Il s'agit souvent d'une atteinte musculaire (pathologie ou manque d'activité)."
             },
             {
+              "id": "i",
               "reponse": "Le muscle périphérique n'intervient pas dans la V'O2max.",
               "explication": "La captation de l'oxygène par le muscle l'influence."
             },
             {
+              "id": "j",
               "reponse": "La V'O2max n'a aucun intérêt pronostique dans les cardiopathies.",
               "explication": "Elle a un intérêt pronostique."
             },
             {
+              "id": "k",
               "reponse": "Le débit cardiaque est le principal facteur limitant de la V'O2max chez le sujet sédentaire.",
               "explication": "Chez le sédentaire, c'est le muscle périphérique."
             }
