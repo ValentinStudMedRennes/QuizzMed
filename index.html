@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>QCM de révision</title>
-<link rel="stylesheet" href="style.css?v=33">
+<link rel="stylesheet" href="style.css?v=35">
 </head>
 <body>
 <main>
@@ -29,7 +29,7 @@
 <div class="hint" id="selinfo"></div>
 <div id="chips" class="chips"></div>
 <div id="moderow" class="modes hidden" role="group" aria-label="Type d’entraînement"></div>
-<div id="nivrow" class="modes hidden" role="group" aria-label="Niveau des questions"></div>
+<div id="nivrow" class="modes hidden" role="group" aria-label="Niveaux des questions (plusieurs possibles)"></div>
 <label class="chk hidden" id="defrow"><input type="checkbox" id="defonly"> Définitions seulement<span id="defcnt" class="hint"></span></label>
 <details id="annset" class="hidden" open>
 <summary>Annales : filtres et tirage</summary>
@@ -41,7 +41,6 @@
 <div id="dslist" class="yrlist"></div>
 <div class="hint">Les disciplines ne concernent que les fichiers d’annales ; elles s’appliquent aussi à « 📝 Sujet ».</div>
 </div>
-<div class="stepper"><label for="minref">Tombée au moins … fois <span class="hint">(0 = peu importe)</span></label><span><button class="step" data-for="minref" data-d="-1" aria-label="Moins de fois">−</button><input type="number" id="minref" value="0" min="0"><button class="step" data-for="minref" data-d="1" aria-label="Plus de fois">+</button></span></div>
 <label class="chk"><input type="checkbox" id="favor"> Favoriser les questions les plus souvent tombées</label>
 </details>
 <details id="settings" open>
@@ -115,6 +114,6 @@
 <div id="statbody"></div>
 </aside>
 
-<script src="script.js?v=33"></script>
+<script src="script.js?v=35"></script>
 </body>
 </html>
