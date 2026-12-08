@@ -1,0 +1,1873 @@
+{
+  "meta": {
+    "theme": "Système nerveux autonome",
+    "section": "Physiologie",
+    "titre": "Le système orthosympathique et parasympathique",
+    "description": "Médiateurs, synthèse et inactivation, récepteurs adrénergiques et cholinergiques, et effets physiologiques des systèmes orthosympathique et parasympathique.",
+    "version": "6.1",
+    "cours": {
+      "fichier": "sna-physio-ortho-para.pdf"
+    }
+  },
+  "chapitres": [
+    {
+      "meta": {
+        "titre": "Introduction"
+      },
+      "questions": [
+        {
+          "id": "q-734tox8r",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le système nerveux autonome, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 1,
+            "surligner": "également appelé système végétatif"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le système nerveux autonome est également appelé système végétatif.",
+              "explication": "Vrai : c'est son autre nom dans le cours."
+            },
+            {
+              "id": "b",
+              "reponse": "Le système nerveux autonome assure la régulation de la digestion, de la respiration, de la circulation et de la reproduction.",
+              "explication": "Vrai : ce sont les grandes fonctions vitales qu'il contrôle."
+            },
+            {
+              "id": "c",
+              "reponse": "Les 2 systèmes qui le composent agissent de façon contradictoire, ce qui assure un tonus de base.",
+              "explication": "Vrai : leur action opposée permet un tonus de base dans l'organisme."
+            },
+            {
+              "id": "d",
+              "reponse": "Le système sympathique est aussi appelé orthosympathique ou adrénergique.",
+              "explication": "Vrai : ce sont ses deux autres noms."
+            },
+            {
+              "id": "e",
+              "reponse": "Le système parasympathique est aussi appelé système cholinergique.",
+              "explication": "Vrai : son médiateur est l'acétylcholine."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Le système parasympathique est aussi appelé système adrénergique.",
+              "explication": "Faux : adrénergique désigne le système sympathique ; le parasympathique est cholinergique."
+            },
+            {
+              "id": "g",
+              "reponse": "Le système sympathique est aussi appelé système cholinergique.",
+              "explication": "Faux : cholinergique désigne le parasympathique ; le sympathique est adrénergique."
+            },
+            {
+              "id": "h",
+              "reponse": "Les 2 systèmes du système nerveux autonome agissent toujours dans le même sens sur un organe.",
+              "explication": "Faux : ils agissent de façon contradictoire."
+            },
+            {
+              "id": "i",
+              "reponse": "Le système orthosympathique et le système sympathique sont deux systèmes distincts.",
+              "explication": "Faux : orthosympathique est un autre nom du système sympathique."
+            },
+            {
+              "id": "j",
+              "reponse": "Le système nerveux autonome comprend 3 systèmes : sympathique, parasympathique et orthosympathique.",
+              "explication": "Faux : il comprend 2 systèmes ; orthosympathique = sympathique."
+            },
+            {
+              "id": "k",
+              "reponse": "Le système nerveux autonome ne participe pas à la régulation de la circulation.",
+              "explication": "Faux : la circulation fait partie des grandes fonctions qu'il régule."
+            }
+          ]
+        },
+        {
+          "id": "q-bw0a9ozz",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les centres végétatifs du système sympathique, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 2,
+            "surligner": "Les centres végétatifs du système sympathique sont sous-corticaux"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les centres végétatifs du système sympathique sont sous-corticaux.",
+              "explication": "Vrai : description du cours."
+            },
+            {
+              "id": "b",
+              "reponse": "Les centres végétatifs du système sympathique sont étroitement reliés au cortex et au système nerveux cérébro-spinal.",
+              "explication": "Vrai : description du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Les centres végétatifs du système sympathique sont en connexion avec le système endocrinien par l'hypothalamus et l'hypophyse.",
+              "explication": "Vrai : c'est le lien avec le système endocrinien décrit dans le cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Des nerfs centripètes renseignent les centres végétatifs sur l'état des organes grâce à des capteurs périphériques.",
+              "explication": "Vrai : cela permet une réponse adaptée de l'organisme."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "Les centres végétatifs du système sympathique sont situés dans le cortex cérébral.",
+              "explication": "Faux : ils sont sous-corticaux."
+            },
+            {
+              "id": "f",
+              "reponse": "Les centres végétatifs du système sympathique sont indépendants du cortex.",
+              "explication": "Faux : ils sont étroitement reliés au cortex."
+            },
+            {
+              "id": "g",
+              "reponse": "Les centres végétatifs du système sympathique n'ont aucune connexion avec le système endocrinien.",
+              "explication": "Faux : ils y sont reliés par l'hypothalamus et l'hypophyse."
+            },
+            {
+              "id": "h",
+              "reponse": "Des nerfs centrifuges renseignent les centres végétatifs sur l'état des organes.",
+              "explication": "Faux : ce sont des nerfs centripètes."
+            },
+            {
+              "id": "i",
+              "reponse": "Les centres végétatifs du système sympathique sont isolés du système nerveux cérébro-spinal.",
+              "explication": "Faux : ils y sont étroitement reliés."
+            }
+          ]
+        },
+        {
+          "id": "q-hjb6ggfe",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les médiateurs des systèmes sympathique et parasympathique, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 2,
+            "surligner": "qui est le principal médiateur de ce système"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le système sympathique possède 3 médiateurs : la dopamine, l'adrénaline et la noradrénaline.",
+              "explication": "Vrai : ce sont les 3 médiateurs du système sympathique."
+            },
+            {
+              "id": "b",
+              "reponse": "La noradrénaline est le principal médiateur du système sympathique.",
+              "explication": "Vrai : c'est le médiateur principal."
+            },
+            {
+              "id": "c",
+              "reponse": "L'acétylcholine est le médiateur à retenir pour le système parasympathique.",
+              "explication": "Vrai : un seul médiateur à retenir pour le parasympathique."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "d",
+              "reponse": "L'adrénaline est le principal médiateur du système sympathique.",
+              "explication": "Faux : c'est la noradrénaline."
+            },
+            {
+              "id": "e",
+              "reponse": "La dopamine est le principal médiateur du système sympathique.",
+              "explication": "Faux : la dopamine est un médiateur sympathique, mais le principal est la noradrénaline."
+            },
+            {
+              "id": "f",
+              "reponse": "La noradrénaline est le médiateur du système parasympathique.",
+              "explication": "Faux : c'est le principal médiateur du système sympathique ; le parasympathique utilise l'acétylcholine."
+            },
+            {
+              "id": "g",
+              "reponse": "Le système parasympathique possède 3 médiateurs à retenir.",
+              "explication": "Faux : un seul, l'acétylcholine ; ce sont les médiateurs du sympathique qui sont au nombre de 3."
+            },
+            {
+              "id": "h",
+              "reponse": "Le système sympathique ne possède qu'un seul médiateur.",
+              "explication": "Faux : il en possède 3 (dopamine, adrénaline, noradrénaline)."
+            },
+            {
+              "id": "i",
+              "reponse": "La dopamine est le médiateur du système parasympathique.",
+              "explication": "Faux : la dopamine est un médiateur du système sympathique."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Biosynthèse et stockage des médiateurs"
+      },
+      "questions": [
+        {
+          "id": "q-aaoj6j4y",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la synthèse et le stockage des médiateurs du système sympathique, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 2,
+            "surligner": "à partir de la tyrosine, qui est principalement apportée par"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les médiateurs du système sympathique sont formés dans les neurones adrénergiques à partir de la tyrosine.",
+              "explication": "Vrai : la tyrosine est le point de départ de la synthèse."
+            },
+            {
+              "id": "b",
+              "reponse": "La tyrosine est principalement apportée par l'alimentation.",
+              "explication": "Vrai : description du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "La tyrosine est transformée en DOPA par la tyrosine hydroxylase.",
+              "explication": "Vrai : première étape de la synthèse."
+            },
+            {
+              "id": "d",
+              "reponse": "La DOPA est transformée en dopamine par la dopadécarboxylase.",
+              "explication": "Vrai : deuxième étape de la synthèse."
+            },
+            {
+              "id": "e",
+              "reponse": "La dopamine est transformée en noradrénaline par oxydation dans les vésicules synaptiques.",
+              "explication": "Vrai : la dopamine est captée dans les vésicules puis oxydée en noradrénaline."
+            },
+            {
+              "id": "f",
+              "reponse": "La noradrénaline est stockée dans des granules.",
+              "explication": "Vrai : description du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La tyrosine est transformée en DOPA par la dopadécarboxylase.",
+              "explication": "Faux : c'est la tyrosine hydroxylase ; la dopadécarboxylase transforme la DOPA en dopamine."
+            },
+            {
+              "id": "h",
+              "reponse": "La DOPA est transformée en dopamine par la tyrosine hydroxylase.",
+              "explication": "Faux : c'est la dopadécarboxylase ; la tyrosine hydroxylase forme la DOPA."
+            },
+            {
+              "id": "i",
+              "reponse": "Les médiateurs du système sympathique sont synthétisés à partir de la choline.",
+              "explication": "Faux : la choline sert à la synthèse de l'acétylcholine ; les catécholamines dérivent de la tyrosine."
+            },
+            {
+              "id": "j",
+              "reponse": "La dopamine est transformée en noradrénaline par réduction.",
+              "explication": "Faux : c'est une oxydation."
+            },
+            {
+              "id": "k",
+              "reponse": "La noradrénaline est le précurseur de la dopamine.",
+              "explication": "Faux : c'est l'inverse, la dopamine est transformée en noradrénaline."
+            },
+            {
+              "id": "l",
+              "reponse": "La dopamine est synthétisée par la choline acétyltransférase.",
+              "explication": "Faux : la choline acétyltransférase synthétise l'acétylcholine."
+            }
+          ]
+        },
+        {
+          "id": "q-mo4mjixo",
+          "type": "qroc",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Dans quelle structure l'adrénaline est-elle principalement synthétisée en réponse à un stress ?",
+          "cours": {
+            "page": 2,
+            "surligner": "principalement synthétisée dans la médullosurrénale"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Médullosurrénale",
+              "synonymes": [
+                "Médullosurrénales",
+                "Médulla surrénale",
+                "Médullaire surrénale",
+                "Glande médullosurrénale"
+              ],
+              "explication": "L'adrénaline est principalement synthétisée dans la médullosurrénale en réponse à un stress."
+            }
+          ]
+        },
+        {
+          "id": "q-yvaomyrm",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'inactivation de la noradrénaline, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 3,
+            "surligner": "par recaptage, principalement présynaptique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La noradrénaline est inactivée par recaptage, principalement présynaptique.",
+              "explication": "Vrai : premier mode d'inactivation."
+            },
+            {
+              "id": "b",
+              "reponse": "Le recaptage de la noradrénaline permet un recyclage du médiateur.",
+              "explication": "Vrai : le médiateur recapté est réutilisé."
+            },
+            {
+              "id": "c",
+              "reponse": "La noradrénaline est dégradée par la monoamine oxydase.",
+              "explication": "Vrai : une des 2 enzymes de son catabolisme."
+            },
+            {
+              "id": "d",
+              "reponse": "La noradrénaline est dégradée par la catéchol-O-méthyltransférase.",
+              "explication": "Vrai : une des 2 enzymes de son catabolisme."
+            },
+            {
+              "id": "e",
+              "reponse": "La noradrénaline a une demi-vie très courte.",
+              "explication": "Vrai : les catécholamines sont dégradées très rapidement."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "La noradrénaline est dégradée par l'acétylcholinestérase.",
+              "explication": "Faux : l'acétylcholinestérase détruit l'acétylcholine ; la noradrénaline est dégradée par la MAO et la COMT."
+            },
+            {
+              "id": "g",
+              "reponse": "Le recaptage de la noradrénaline est principalement post-synaptique.",
+              "explication": "Faux : il est principalement présynaptique."
+            },
+            {
+              "id": "h",
+              "reponse": "Le recaptage aboutit à la destruction définitive de la noradrénaline.",
+              "explication": "Faux : il permet un recyclage du médiateur."
+            },
+            {
+              "id": "i",
+              "reponse": "La noradrénaline est dégradée par la tyrosine hydroxylase.",
+              "explication": "Faux : la tyrosine hydroxylase intervient dans la synthèse (tyrosine → DOPA)."
+            },
+            {
+              "id": "j",
+              "reponse": "La noradrénaline est dégradée par la choline acétyltransférase.",
+              "explication": "Faux : la choline acétyltransférase synthétise l'acétylcholine."
+            },
+            {
+              "id": "k",
+              "reponse": "Les catécholamines sont des molécules à demi-vie longue.",
+              "explication": "Faux : leur dégradation est très rapide, leur demi-vie très courte."
+            }
+          ]
+        },
+        {
+          "id": "q-zc3x0yul",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on la famille chimique formée par la noradrénaline, l'adrénaline et leur précurseur direct, la dopamine ?",
+          "cours": {
+            "page": 3,
+            "surligner": "forment la famille chimique des catécholamines"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Catécholamines",
+              "synonymes": [
+                "Catécholamine"
+              ],
+              "explication": "Ces 3 médiateurs forment la famille chimique des catécholamines."
+            }
+          ]
+        },
+        {
+          "id": "q-3kdntna2",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la synthèse de l'acétylcholine, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 3,
+            "surligner": "la choline et de l'acétyl-coenzyme A"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'acétylcholine est synthétisée à partir de la choline et de l'acétyl-coenzyme A.",
+              "explication": "Vrai : ce sont ses 2 précurseurs."
+            },
+            {
+              "id": "b",
+              "reponse": "La synthèse de l'acétylcholine se fait sous l'influence de la choline acétyltransférase.",
+              "explication": "Vrai : c'est l'enzyme de synthèse."
+            },
+            {
+              "id": "c",
+              "reponse": "L'acétylcholine est stockée dans des vésicules synaptiques.",
+              "explication": "Vrai : description du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "L'acétylcholine est libérée dans la fente synaptique pour agir sur ses récepteurs.",
+              "explication": "Vrai : description du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "L'acétylcholine est synthétisée à partir de la tyrosine.",
+              "explication": "Faux : la tyrosine est le précurseur des catécholamines."
+            },
+            {
+              "id": "f",
+              "reponse": "L'acétylcholine est synthétisée par la dopadécarboxylase.",
+              "explication": "Faux : la dopadécarboxylase transforme la DOPA en dopamine."
+            },
+            {
+              "id": "g",
+              "reponse": "L'acétylcholine est synthétisée à partir de la choline et de la DOPA.",
+              "explication": "Faux : la DOPA est un intermédiaire de la synthèse des catécholamines ; l'autre précurseur est l'acétyl-coenzyme A."
+            },
+            {
+              "id": "h",
+              "reponse": "L'acétylcholine est principalement synthétisée dans la médullosurrénale.",
+              "explication": "Faux : c'est l'adrénaline qui y est principalement synthétisée."
+            },
+            {
+              "id": "i",
+              "reponse": "L'acétylcholine est dégradée par la catéchol-O-méthyltransférase.",
+              "explication": "Faux : la COMT dégrade la noradrénaline."
+            },
+            {
+              "id": "j",
+              "reponse": "L'acétylcholine est synthétisée par la tyrosine hydroxylase.",
+              "explication": "Faux : la tyrosine hydroxylase transforme la tyrosine en DOPA."
+            }
+          ]
+        },
+        {
+          "id": "q-hpg3t7fc",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la noradrénaline, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 3,
+            "surligner": "forment la famille chimique des catécholamines"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La noradrénaline est le principal médiateur du système sympathique.",
+              "explication": "Vrai : chapitre Introduction."
+            },
+            {
+              "id": "b",
+              "reponse": "La noradrénaline est une catécholamine.",
+              "explication": "Vrai : avec l'adrénaline et la dopamine."
+            },
+            {
+              "id": "c",
+              "reponse": "La noradrénaline est formée à partir de la dopamine dans les vésicules synaptiques.",
+              "explication": "Vrai : par oxydation de la dopamine."
+            },
+            {
+              "id": "d",
+              "reponse": "La noradrénaline est dégradée par la monoamine oxydase et la catéchol-O-méthyltransférase.",
+              "explication": "Vrai : ce sont les 2 enzymes de son catabolisme."
+            },
+            {
+              "id": "e",
+              "reponse": "La stimulation des récepteurs α2 diminue la libération de noradrénaline.",
+              "explication": "Vrai : neuromodulation négative par les α2 présynaptiques."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "La noradrénaline est le principal médiateur du système parasympathique.",
+              "explication": "Faux : c'est l'acétylcholine pour le parasympathique."
+            },
+            {
+              "id": "g",
+              "reponse": "La noradrénaline est le précurseur de la dopamine.",
+              "explication": "Faux : c'est la dopamine qui est transformée en noradrénaline."
+            },
+            {
+              "id": "h",
+              "reponse": "La stimulation des récepteurs α2 augmente la libération de noradrénaline.",
+              "explication": "Faux : elle la diminue (neuromodulation négative)."
+            },
+            {
+              "id": "i",
+              "reponse": "La noradrénaline a une demi-vie longue.",
+              "explication": "Faux : les catécholamines ont une demi-vie très courte."
+            },
+            {
+              "id": "j",
+              "reponse": "La noradrénaline est dégradée par l'acétylcholinestérase.",
+              "explication": "Faux : l'acétylcholinestérase détruit l'acétylcholine."
+            },
+            {
+              "id": "k",
+              "reponse": "La noradrénaline est principalement synthétisée dans la médullosurrénale en réponse à un stress.",
+              "explication": "Faux : c'est l'adrénaline ; la noradrénaline est formée dans les neurones adrénergiques."
+            }
+          ]
+        },
+        {
+          "id": "q-jgk5e8s1",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant l'acétylcholine et ses récepteurs, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 3,
+            "surligner": "sous l'influence d'une enzyme, la choline"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'acétylcholine est le médiateur à retenir du système parasympathique.",
+              "explication": "Vrai : chapitre Introduction."
+            },
+            {
+              "id": "b",
+              "reponse": "L'acétylcholine est synthétisée par la choline acétyltransférase.",
+              "explication": "Vrai : à partir de la choline et de l'acétyl-coenzyme A."
+            },
+            {
+              "id": "c",
+              "reponse": "L'acétylcholine agit sur des récepteurs muscariniques et nicotiniques.",
+              "explication": "Vrai : ce sont les 2 types de récepteurs cholinergiques."
+            },
+            {
+              "id": "d",
+              "reponse": "Les récepteurs muscariniques de l'acétylcholine sont couplés à une protéine G.",
+              "explication": "Vrai : protéine Gq ou Gi."
+            },
+            {
+              "id": "e",
+              "reponse": "Au niveau du cœur, l'acétylcholine diminue la fréquence cardiaque par les récepteurs M2.",
+              "explication": "Vrai : effet chronotrope négatif des M2."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'acétylcholine est une catécholamine.",
+              "explication": "Faux : les catécholamines sont la noradrénaline, l'adrénaline et la dopamine."
+            },
+            {
+              "id": "g",
+              "reponse": "L'acétylcholine est synthétisée à partir de la tyrosine.",
+              "explication": "Faux : la tyrosine est le précurseur des catécholamines."
+            },
+            {
+              "id": "h",
+              "reponse": "L'acétylcholine est dégradée par la monoamine oxydase.",
+              "explication": "Faux : la MAO dégrade la noradrénaline."
+            },
+            {
+              "id": "i",
+              "reponse": "Les récepteurs nicotiniques de l'acétylcholine sont couplés à une protéine G.",
+              "explication": "Faux : ce sont les muscariniques ; les nicotiniques sont de type cationique."
+            },
+            {
+              "id": "j",
+              "reponse": "Au niveau du cœur, l'acétylcholine augmente la fréquence cardiaque par les récepteurs M2.",
+              "explication": "Faux : les M2 la diminuent ; l'augmentation est un effet β1."
+            },
+            {
+              "id": "k",
+              "reponse": "L'acétylcholine est le principal médiateur du système sympathique.",
+              "explication": "Faux : c'est la noradrénaline ; l'acétylcholine est le médiateur du parasympathique."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Récepteurs adrénergiques (sympathiques)"
+      },
+      "questions": [
+        {
+          "id": "q-1wcqt0ej",
+          "type": "liste",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Quels sont les 2 types de récepteurs adrénergiques ?",
+          "cours": {
+            "page": 4,
+            "surligner": "les récepteurs α (alpha) et les"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Alpha",
+              "synonymes": [
+                "α",
+                "Récepteurs alpha",
+                "Récepteur alpha",
+                "Récepteurs α",
+                "Alpha adrénergiques"
+              ],
+              "explication": "Récepteurs α (α1, α2)."
+            },
+            {
+              "id": "b",
+              "reponse": "Bêta",
+              "synonymes": [
+                "β",
+                "Récepteurs bêta",
+                "Récepteur bêta",
+                "Récepteurs β",
+                "Bêta adrénergiques"
+              ],
+              "explication": "Récepteurs β (β1, β2, β3)."
+            }
+          ]
+        },
+        {
+          "id": "q-ks2725vx",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les récepteurs α adrénergiques, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 4,
+            "surligner": "majoritairement présynaptiques ; ils représentent le sous-type"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les récepteurs α1 sont majoritairement post-synaptiques.",
+              "explication": "Vrai : description du cours."
+            },
+            {
+              "id": "b",
+              "reponse": "Des récepteurs α1 sont localisés dans le foie.",
+              "explication": "Vrai : localisation du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Des récepteurs α1 sont localisés dans le muscle lisse vasculaire.",
+              "explication": "Vrai : localisation du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Les récepteurs α2 sont majoritairement présynaptiques.",
+              "explication": "Vrai : description du cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Les récepteurs α2 représentent le sous-type majoritaire dans le système nerveux central.",
+              "explication": "Vrai : description du cours."
+            },
+            {
+              "id": "f",
+              "reponse": "La stimulation des récepteurs α2 diminue la libération de noradrénaline au niveau des terminaisons sympathiques.",
+              "explication": "Vrai : c'est la neuromodulation négative."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Les récepteurs α1 sont majoritairement présynaptiques.",
+              "explication": "Faux : ce sont les α2 ; les α1 sont majoritairement post-synaptiques."
+            },
+            {
+              "id": "h",
+              "reponse": "Les récepteurs α2 sont majoritairement post-synaptiques.",
+              "explication": "Faux : ils sont majoritairement présynaptiques."
+            },
+            {
+              "id": "i",
+              "reponse": "La stimulation des récepteurs α2 augmente la libération de noradrénaline.",
+              "explication": "Faux : elle la diminue."
+            },
+            {
+              "id": "j",
+              "reponse": "Les récepteurs α1 sont responsables de la neuromodulation négative.",
+              "explication": "Faux : ce sont les α2."
+            },
+            {
+              "id": "k",
+              "reponse": "Les récepteurs α1 représentent le sous-type majoritaire dans le système nerveux central.",
+              "explication": "Faux : ce sont les α2."
+            },
+            {
+              "id": "l",
+              "reponse": "Les récepteurs α2 sont principalement localisés dans le cœur.",
+              "explication": "Faux : ce sont les β1 qui sont principalement dans le cœur."
+            }
+          ]
+        },
+        {
+          "id": "q-pajfw9cl",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les récepteurs β adrénergiques, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 5,
+            "surligner": "Les récepteurs β sont de 3 types et sont post-synaptiques"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Il existe 3 types de récepteurs β.",
+              "explication": "Vrai : β1, β2 et β3."
+            },
+            {
+              "id": "b",
+              "reponse": "Les récepteurs β sont post-synaptiques.",
+              "explication": "Vrai : description du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Les récepteurs β1 sont principalement localisés dans le cœur.",
+              "explication": "Vrai : localisation du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Les récepteurs β2 sont localisés au niveau des muscles viscéraux.",
+              "explication": "Vrai : localisation du cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Les récepteurs β3 sont localisés dans le tissu adipeux, où ils ont un rôle essentiellement métabolique.",
+              "explication": "Vrai : description du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Il existe 2 types de récepteurs β.",
+              "explication": "Faux : il y en a 3 ; ce sont les récepteurs α qui sont de 2 types."
+            },
+            {
+              "id": "g",
+              "reponse": "Les récepteurs β sont majoritairement présynaptiques.",
+              "explication": "Faux : ils sont post-synaptiques ; ce sont les α2 qui sont majoritairement présynaptiques."
+            },
+            {
+              "id": "h",
+              "reponse": "Les récepteurs β3 sont principalement localisés dans le cœur.",
+              "explication": "Faux : ce sont les β1 ; les β3 sont dans le tissu adipeux."
+            },
+            {
+              "id": "i",
+              "reponse": "Les récepteurs β1 sont localisés dans le tissu adipeux, où ils ont un rôle métabolique.",
+              "explication": "Faux : ce sont les β3."
+            },
+            {
+              "id": "j",
+              "reponse": "Les récepteurs β1 sont principalement localisés au niveau des muscles viscéraux.",
+              "explication": "Faux : ce sont les β2 ; les β1 sont dans le cœur."
+            },
+            {
+              "id": "k",
+              "reponse": "Les récepteurs β2 sont responsables de la neuromodulation négative.",
+              "explication": "Faux : ce sont les α2 présynaptiques."
+            }
+          ]
+        },
+        {
+          "id": "q-50rmfw35",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le caractère excitateur ou inhibiteur des récepteurs adrénergiques, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 5,
+            "surligner": "récepteurs β sont excitateurs, alors que les récepteurs"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les récepteurs α1 sont excitateurs.",
+              "explication": "Vrai : point sur lequel l'intervenant a insisté."
+            },
+            {
+              "id": "b",
+              "reponse": "Les récepteurs β1 sont excitateurs.",
+              "explication": "Vrai : tous les récepteurs β sont excitateurs."
+            },
+            {
+              "id": "c",
+              "reponse": "Les récepteurs β2 sont excitateurs.",
+              "explication": "Vrai : tous les récepteurs β sont excitateurs."
+            },
+            {
+              "id": "d",
+              "reponse": "Les récepteurs β3 sont excitateurs.",
+              "explication": "Vrai : tous les récepteurs β sont excitateurs."
+            },
+            {
+              "id": "e",
+              "reponse": "Les récepteurs α2 sont inhibiteurs.",
+              "explication": "Vrai : ce sont les seuls récepteurs adrénergiques inhibiteurs."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Les récepteurs α2 sont excitateurs.",
+              "explication": "Faux : ils sont inhibiteurs."
+            },
+            {
+              "id": "g",
+              "reponse": "Les récepteurs α1 sont inhibiteurs.",
+              "explication": "Faux : ils sont excitateurs ; seuls les α2 sont inhibiteurs."
+            },
+            {
+              "id": "h",
+              "reponse": "Les récepteurs β1 sont inhibiteurs.",
+              "explication": "Faux : tous les β sont excitateurs."
+            },
+            {
+              "id": "i",
+              "reponse": "Les récepteurs β2 sont inhibiteurs.",
+              "explication": "Faux : tous les β sont excitateurs."
+            },
+            {
+              "id": "j",
+              "reponse": "Les récepteurs β3 sont inhibiteurs.",
+              "explication": "Faux : tous les β sont excitateurs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Récepteurs cholinergiques (parasympathiques)"
+      },
+      "questions": [
+        {
+          "id": "q-z6h9lsrk",
+          "type": "liste",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Quels sont les 2 types de récepteurs cholinergiques ?",
+          "cours": {
+            "page": 5,
+            "surligner": "les récepteurs muscariniques et"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Muscariniques",
+              "synonymes": [
+                "Muscarinique",
+                "Récepteurs muscariniques",
+                "Récepteur muscarinique"
+              ],
+              "explication": "Couplés à une protéine G."
+            },
+            {
+              "id": "b",
+              "reponse": "Nicotiniques",
+              "synonymes": [
+                "Nicotinique",
+                "Récepteurs nicotiniques",
+                "Récepteur nicotinique"
+              ],
+              "explication": "Récepteurs de type cationique."
+            }
+          ]
+        },
+        {
+          "id": "q-4lwxc61u",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les récepteurs muscariniques, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 5,
+            "surligner": "couplés à une protéine G, qui est soit excitatrice"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les récepteurs muscariniques sont couplés à une protéine G.",
+              "explication": "Vrai : protéine G excitatrice (Gq) ou inhibitrice (Gi)."
+            },
+            {
+              "id": "b",
+              "reponse": "Les récepteurs M1 et M3 stimulent le système phospholipase – inositol triphosphate.",
+              "explication": "Vrai : description du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Les récepteurs M1 et M3 sont post-synaptiques et provoquent la mise en jeu de l'effecteur.",
+              "explication": "Vrai : description du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Les récepteurs M2 inhibent l'adénylate cyclase et la formation d'AMP cyclique.",
+              "explication": "Vrai : description du cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Les récepteurs M2 diminuent le fonctionnement de l'effecteur, principalement le muscle cardiaque.",
+              "explication": "Vrai : description du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Les récepteurs M2 stimulent le système phospholipase – inositol triphosphate.",
+              "explication": "Faux : ce sont les M1 et M3 ; les M2 inhibent l'adénylate cyclase."
+            },
+            {
+              "id": "g",
+              "reponse": "Les récepteurs M1 inhibent l'adénylate cyclase et la formation d'AMP cyclique.",
+              "explication": "Faux : ce sont les M2."
+            },
+            {
+              "id": "h",
+              "reponse": "Les récepteurs M3 diminuent le fonctionnement de l'effecteur.",
+              "explication": "Faux : ils provoquent la mise en jeu de l'effecteur ; ce sont les M2 qui le diminuent."
+            },
+            {
+              "id": "i",
+              "reponse": "Les récepteurs muscariniques sont des récepteurs de type cationique.",
+              "explication": "Faux : ce sont les nicotiniques ; les muscariniques sont couplés à une protéine G."
+            },
+            {
+              "id": "j",
+              "reponse": "Les récepteurs M1 et M3 sont couplés à une protéine G inhibitrice (Gi).",
+              "explication": "Faux : ils sont couplés à Gq ; c'est M2 qui est couplé à Gi."
+            },
+            {
+              "id": "k",
+              "reponse": "Les récepteurs M2 sont couplés à une protéine G excitatrice (Gq).",
+              "explication": "Faux : ils sont couplés à Gi."
+            }
+          ]
+        },
+        {
+          "id": "q-uenf94zu",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant la localisation des récepteurs muscariniques, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 6,
+            "surligner": "M1 (Gq) : système nerveux central"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Des récepteurs M1 sont localisés dans le système nerveux central.",
+              "explication": "Vrai : localisation du cours."
+            },
+            {
+              "id": "b",
+              "reponse": "Des récepteurs M1 sont localisés dans l'estomac.",
+              "explication": "Vrai : localisation du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Des récepteurs M1 sont localisés dans les ganglions végétatifs.",
+              "explication": "Vrai : localisation du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Des récepteurs M2 sont localisés dans le cœur.",
+              "explication": "Vrai : localisation du cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Des récepteurs M2 sont localisés dans le poumon.",
+              "explication": "Vrai : localisation du cours."
+            },
+            {
+              "id": "f",
+              "reponse": "Des récepteurs M3 sont localisés dans les glandes exocrines.",
+              "explication": "Vrai : localisation du cours."
+            },
+            {
+              "id": "g",
+              "reponse": "Des récepteurs M3 sont localisés dans l'œil.",
+              "explication": "Vrai : localisation du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Les récepteurs M3 sont les récepteurs muscariniques du cœur.",
+              "explication": "Faux : ce sont les M2."
+            },
+            {
+              "id": "i",
+              "reponse": "Les récepteurs M2 sont les récepteurs muscariniques des glandes exocrines.",
+              "explication": "Faux : ce sont les M3."
+            },
+            {
+              "id": "j",
+              "reponse": "Les récepteurs M1 sont les récepteurs muscariniques du cœur.",
+              "explication": "Faux : ce sont les M2."
+            },
+            {
+              "id": "k",
+              "reponse": "Les récepteurs M2 sont les récepteurs muscariniques de l'œil.",
+              "explication": "Faux : ce sont les M3."
+            },
+            {
+              "id": "l",
+              "reponse": "Les récepteurs M3 sont les récepteurs muscariniques des ganglions végétatifs.",
+              "explication": "Faux : ce sont les M1."
+            },
+            {
+              "id": "m",
+              "reponse": "Les récepteurs M3 sont couplés à une protéine Gi.",
+              "explication": "Faux : ils sont couplés à Gq ; Gi concerne les M2."
+            }
+          ]
+        },
+        {
+          "id": "q-5at7u0u9",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les récepteurs nicotiniques, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 6,
+            "surligner": "On décrit 2 sous-types de récepteurs nicotiniques"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "On décrit 2 sous-types de récepteurs nicotiniques : ganglionnaire et musculaire.",
+              "explication": "Vrai : description du cours."
+            },
+            {
+              "id": "b",
+              "reponse": "Les récepteurs nicotiniques sont de type cationique.",
+              "explication": "Vrai : description du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "La stimulation du récepteur nicotinique ganglionnaire entraîne une entrée de sodium et une dépolarisation rapide de la membrane.",
+              "explication": "Vrai : description du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Le récepteur nicotinique ganglionnaire est localisé principalement dans le système nerveux central et les ganglions végétatifs.",
+              "explication": "Vrai : localisation du cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Le récepteur nicotinique musculaire intervient au niveau de la plaque motrice (jonction neuromusculaire).",
+              "explication": "Vrai : localisation du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Les récepteurs nicotiniques sont couplés à une protéine G.",
+              "explication": "Faux : ce sont les récepteurs muscariniques."
+            },
+            {
+              "id": "g",
+              "reponse": "Le récepteur nicotinique ganglionnaire intervient au niveau de la plaque motrice.",
+              "explication": "Faux : c'est le récepteur musculaire."
+            },
+            {
+              "id": "h",
+              "reponse": "Le récepteur nicotinique musculaire est localisé principalement dans les ganglions végétatifs.",
+              "explication": "Faux : c'est le récepteur ganglionnaire ; le musculaire est à la jonction neuromusculaire."
+            },
+            {
+              "id": "i",
+              "reponse": "La stimulation des récepteurs nicotiniques inhibe l'adénylate cyclase.",
+              "explication": "Faux : c'est l'effet des récepteurs M2."
+            },
+            {
+              "id": "j",
+              "reponse": "Les récepteurs nicotiniques stimulent le système phospholipase – inositol triphosphate.",
+              "explication": "Faux : ce sont les récepteurs M1 et M3."
+            },
+            {
+              "id": "k",
+              "reponse": "La stimulation du récepteur nicotinique ganglionnaire entraîne une hyperpolarisation lente de la membrane.",
+              "explication": "Faux : elle entraîne une dépolarisation rapide."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Effets physiologiques"
+      },
+      "questions": [
+        {
+          "id": "q-1qwk5mre",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "annale",
+            "references": [
+              {
+                "sujet": "Pharmacologie",
+                "discipline": "Pharmacologie",
+                "annee": "2021-2022",
+                "qcm": 22
+              },
+              {
+                "sujet": "Pharmacologie",
+                "discipline": "Pharmacologie",
+                "annee": "2018-2019",
+                "qcm": 22
+              }
+            ]
+          },
+          "question": "Quelles sont les conséquences de l'activation des récepteurs α1 ?",
+          "cours": {
+            "page": 7,
+            "surligner": "une mydriase, par contraction des fibres radiaires"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'activation des récepteurs α1 entraîne une mydriase.",
+              "annale": true,
+              "explication": "Par contraction des fibres radiaires de l'iris. (réponse déduite du cours)"
+            },
+            {
+              "id": "b",
+              "reponse": "L'activation des récepteurs α1 entraîne une augmentation de la contraction du sphincter de la vessie.",
+              "annale": true,
+              "explication": "Effet α1 sur les sphincters vésicaux. (réponse déduite du cours)"
+            },
+            {
+              "id": "c",
+              "reponse": "L'activation des récepteurs α1 entraîne une augmentation de la pression artérielle.",
+              "annale": true,
+              "explication": "Par vasoconstriction. (réponse déduite du cours)"
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "d",
+              "reponse": "L'activation des récepteurs α1 entraîne un myosis.",
+              "annale": true,
+              "explication": "Faux : α1 donne une mydriase ; le myosis est un effet M3. (réponse déduite du cours)"
+            },
+            {
+              "id": "e",
+              "reponse": "L'activation des récepteurs α1 entraîne une augmentation du péristaltisme du tube digestif.",
+              "annale": true,
+              "explication": "Faux : α1 diminue le péristaltisme digestif. (réponse déduite du cours)"
+            },
+            {
+              "id": "f",
+              "reponse": "L'activation des récepteurs α1 entraîne une vasodilatation.",
+              "annale": true,
+              "explication": "Faux : α1 entraîne une vasoconstriction. (réponse déduite du cours)"
+            },
+            {
+              "id": "g",
+              "reponse": "L'activation des récepteurs α1 entraîne une augmentation de la fréquence cardiaque.",
+              "annale": true,
+              "explication": "Faux : c'est un effet β1 (chronotrope positif). (réponse déduite du cours)"
+            }
+          ]
+        },
+        {
+          "id": "q-2a662cmb",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les effets de la stimulation des récepteurs α, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 7,
+            "surligner": "une augmentation de la contraction des sphincters de la vessie"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La stimulation des récepteurs α1 entraîne une mydriase par contraction des fibres radiaires de l'iris.",
+              "explication": "Vrai : effet α1 sur l'œil."
+            },
+            {
+              "id": "b",
+              "reponse": "La stimulation des récepteurs α1 entraîne une vasoconstriction, d'où une augmentation de la pression artérielle.",
+              "explication": "Vrai : effet α1 sur les vaisseaux."
+            },
+            {
+              "id": "c",
+              "reponse": "La stimulation des récepteurs α1 diminue le péristaltisme digestif.",
+              "explication": "Vrai : par relâchement du muscle lisse digestif."
+            },
+            {
+              "id": "d",
+              "reponse": "La stimulation des récepteurs α1 augmente la contraction des sphincters de la vessie, ce qui assure la rétention de l'urine.",
+              "explication": "Vrai : la contraction des sphincters ferme la sortie de la vessie (continence)."
+            },
+            {
+              "id": "e",
+              "reponse": "La stimulation des récepteurs α2 diminue le tonus sympathique vasculaire, d'où une diminution de la pression artérielle.",
+              "explication": "Vrai : les α2 sont des récepteurs présynaptiques inhibiteurs."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "La contraction des sphincters de la vessie par les récepteurs α1 permet l'évacuation de l'urine.",
+              "explication": "Faux : elle ferme la sortie de la vessie et assure la rétention de l'urine (erreur corrigée des notes)."
+            },
+            {
+              "id": "g",
+              "reponse": "La stimulation des récepteurs α1 entraîne un myosis.",
+              "explication": "Faux : α1 donne une mydriase ; le myosis est un effet M3."
+            },
+            {
+              "id": "h",
+              "reponse": "La stimulation des récepteurs α1 entraîne une mydriase par contraction du sphincter irien.",
+              "explication": "Faux : la mydriase vient de la contraction des fibres radiaires ; la contraction du sphincter irien (M3) donne un myosis."
+            },
+            {
+              "id": "i",
+              "reponse": "La stimulation des récepteurs α1 entraîne une vasodilatation.",
+              "explication": "Faux : α1 entraîne une vasoconstriction ; la vasodilatation est un effet β2."
+            },
+            {
+              "id": "j",
+              "reponse": "La stimulation des récepteurs α1 augmente le péristaltisme digestif.",
+              "explication": "Faux : α1 le diminue ; l'augmentation est un effet M3."
+            },
+            {
+              "id": "k",
+              "reponse": "La stimulation des récepteurs α2 augmente la pression artérielle.",
+              "explication": "Faux : elle diminue le tonus sympathique vasculaire, donc la pression artérielle."
+            }
+          ]
+        },
+        {
+          "id": "q-m3fo9g4m",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les effets de la stimulation des récepteurs β, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 8,
+            "surligner": "Les récepteurs β1 agissent sur le cœur"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La stimulation des récepteurs β1 augmente la fréquence cardiaque.",
+              "explication": "Vrai : effet chronotrope positif."
+            },
+            {
+              "id": "b",
+              "reponse": "La stimulation des récepteurs β1 augmente la force de contraction cardiaque.",
+              "explication": "Vrai : effet inotrope positif."
+            },
+            {
+              "id": "c",
+              "reponse": "La stimulation des récepteurs β1 augmente la vitesse de conduction cardiaque.",
+              "explication": "Vrai : effet dromotrope positif."
+            },
+            {
+              "id": "d",
+              "reponse": "La stimulation des récepteurs β1 augmente l'excitabilité cardiaque.",
+              "explication": "Vrai : effet bathmotrope positif."
+            },
+            {
+              "id": "e",
+              "reponse": "La stimulation des récepteurs β2 entraîne une bronchodilatation.",
+              "explication": "Vrai : effet β2."
+            },
+            {
+              "id": "f",
+              "reponse": "La stimulation des récepteurs β2 entraîne une vasodilatation.",
+              "explication": "Vrai : effet β2."
+            },
+            {
+              "id": "g",
+              "reponse": "La stimulation des récepteurs β2 diminue la contraction du muscle lisse de l'utérus.",
+              "explication": "Vrai : effet β2."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "La stimulation des récepteurs β2 entraîne une bronchoconstriction.",
+              "explication": "Faux : β2 entraîne une bronchodilatation ; la bronchoconstriction est un effet M3."
+            },
+            {
+              "id": "i",
+              "reponse": "La stimulation des récepteurs β1 entraîne une bronchodilatation.",
+              "explication": "Faux : c'est un effet β2 ; les β1 agissent sur le cœur."
+            },
+            {
+              "id": "j",
+              "reponse": "La stimulation des récepteurs β2 entraîne une vasoconstriction.",
+              "explication": "Faux : β2 entraîne une vasodilatation ; la vasoconstriction est un effet α1."
+            },
+            {
+              "id": "k",
+              "reponse": "La stimulation des récepteurs β1 diminue la fréquence cardiaque.",
+              "explication": "Faux : elle l'augmente ; la diminution est un effet M2."
+            },
+            {
+              "id": "l",
+              "reponse": "La stimulation des récepteurs β1 diminue l'excitabilité cardiaque.",
+              "explication": "Faux : effet bathmotrope positif."
+            },
+            {
+              "id": "m",
+              "reponse": "La stimulation des récepteurs β2 augmente la contraction du muscle lisse de l'utérus.",
+              "explication": "Faux : elle la diminue."
+            }
+          ]
+        },
+        {
+          "id": "q-j2ttyige",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on l'effet d'une augmentation de la fréquence cardiaque ?",
+          "cours": {
+            "page": 8,
+            "surligner": "effet chronotrope positif"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Chronotrope positif",
+              "synonymes": [
+                "Effet chronotrope positif",
+                "Chronotrope +"
+              ],
+              "explication": "Effet des récepteurs β1."
+            }
+          ]
+        },
+        {
+          "id": "q-5m1gc1c3",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on l'effet d'une augmentation de la force de contraction du cœur ?",
+          "cours": {
+            "page": 8,
+            "surligner": "effet inotrope positif"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Inotrope positif",
+              "synonymes": [
+                "Effet inotrope positif",
+                "Inotrope +"
+              ],
+              "explication": "Effet des récepteurs β1."
+            }
+          ]
+        },
+        {
+          "id": "q-w2p54292",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on l'effet d'une augmentation de la vitesse de conduction cardiaque ?",
+          "cours": {
+            "page": 8,
+            "surligner": "effet dromotrope positif"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Dromotrope positif",
+              "synonymes": [
+                "Effet dromotrope positif",
+                "Dromotrope +"
+              ],
+              "explication": "Effet des récepteurs β1."
+            }
+          ]
+        },
+        {
+          "id": "q-297jpsis",
+          "type": "qroc",
+          "mode": "revision",
+          "definition": true,
+          "source": {
+            "type": "generee"
+          },
+          "question": "Comment appelle-t-on l'effet d'une augmentation de l'excitabilité cardiaque ?",
+          "cours": {
+            "page": 8,
+            "surligner": "effet bathmotrope positif"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Bathmotrope positif",
+              "synonymes": [
+                "Effet bathmotrope positif",
+                "Bathmotrope +"
+              ],
+              "explication": "Effet des récepteurs β1."
+            }
+          ]
+        },
+        {
+          "id": "q-9kf1j5x9",
+          "type": "qcm",
+          "mode": "revision",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant les effets de la stimulation des récepteurs muscariniques, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 9,
+            "surligner": "myosis par contraction du sphincter irien"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La stimulation des récepteurs M3 de l'œil entraîne un myosis par contraction du sphincter irien.",
+              "explication": "Vrai : effet M3 sur l'œil."
+            },
+            {
+              "id": "b",
+              "reponse": "La stimulation des récepteurs M3 de l'œil diminue la tension intra-oculaire par dilatation du canal de Schlemm.",
+              "explication": "Vrai : effet M3 sur l'œil."
+            },
+            {
+              "id": "c",
+              "reponse": "La stimulation des récepteurs M3 des bronches entraîne une bronchoconstriction.",
+              "explication": "Vrai : effet M3."
+            },
+            {
+              "id": "d",
+              "reponse": "La stimulation des récepteurs M3 du tube digestif augmente le péristaltisme digestif.",
+              "explication": "Vrai : effet M3."
+            },
+            {
+              "id": "e",
+              "reponse": "La stimulation des récepteurs M3 de la vessie entraîne un relâchement des sphincters.",
+              "explication": "Vrai : effet M3."
+            },
+            {
+              "id": "f",
+              "reponse": "La stimulation des récepteurs M2 du cœur diminue la fréquence cardiaque, la force de contraction et la vitesse de conduction.",
+              "explication": "Vrai : effets chronotrope, inotrope et dromotrope négatifs."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La stimulation des récepteurs M3 de l'œil entraîne une mydriase.",
+              "explication": "Faux : elle entraîne un myosis ; la mydriase est un effet α1."
+            },
+            {
+              "id": "h",
+              "reponse": "La stimulation des récepteurs M3 de l'œil augmente la tension intra-oculaire.",
+              "explication": "Faux : elle la diminue par dilatation du canal de Schlemm."
+            },
+            {
+              "id": "i",
+              "reponse": "La stimulation des récepteurs M3 des bronches entraîne une bronchodilatation.",
+              "explication": "Faux : elle entraîne une bronchoconstriction ; la bronchodilatation est un effet β2."
+            },
+            {
+              "id": "j",
+              "reponse": "La stimulation des récepteurs M3 de la vessie augmente la contraction des sphincters.",
+              "explication": "Faux : elle les relâche ; la contraction des sphincters est un effet α1."
+            },
+            {
+              "id": "k",
+              "reponse": "La stimulation des récepteurs M3 du tube digestif diminue le péristaltisme digestif.",
+              "explication": "Faux : elle l'augmente ; la diminution est un effet α1."
+            },
+            {
+              "id": "l",
+              "reponse": "La stimulation des récepteurs M2 du cœur augmente la fréquence cardiaque.",
+              "explication": "Faux : elle la diminue ; l'augmentation est un effet β1."
+            }
+          ]
+        },
+        {
+          "id": "q-vrhxs4dk",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le contrôle autonome du cœur, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 8,
+            "surligner": "Les récepteurs β1 agissent sur le cœur"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les récepteurs β1 sont principalement localisés dans le cœur.",
+              "explication": "Vrai : chapitre Récepteurs adrénergiques."
+            },
+            {
+              "id": "b",
+              "reponse": "La stimulation des récepteurs β1 a un effet chronotrope positif.",
+              "explication": "Vrai : elle augmente la fréquence cardiaque."
+            },
+            {
+              "id": "c",
+              "reponse": "La stimulation des récepteurs β1 a un effet bathmotrope positif.",
+              "explication": "Vrai : elle augmente l'excitabilité."
+            },
+            {
+              "id": "d",
+              "reponse": "Les récepteurs M2 inhibent l'adénylate cyclase et la formation d'AMP cyclique.",
+              "explication": "Vrai : chapitre Récepteurs cholinergiques."
+            },
+            {
+              "id": "e",
+              "reponse": "La stimulation des récepteurs M2 du cœur a un effet dromotrope négatif.",
+              "explication": "Vrai : elle diminue la vitesse de conduction."
+            },
+            {
+              "id": "f",
+              "reponse": "La stimulation des récepteurs M2 du cœur a un effet inotrope négatif.",
+              "explication": "Vrai : elle diminue la force de contraction."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Les récepteurs β3 sont principalement localisés dans le cœur.",
+              "explication": "Faux : ce sont les β1 ; les β3 sont dans le tissu adipeux."
+            },
+            {
+              "id": "h",
+              "reponse": "Les récepteurs M3 sont les récepteurs muscariniques du cœur.",
+              "explication": "Faux : ce sont les M2."
+            },
+            {
+              "id": "i",
+              "reponse": "Les récepteurs M2 stimulent le système phospholipase – inositol triphosphate.",
+              "explication": "Faux : ce sont les M1 et M3."
+            },
+            {
+              "id": "j",
+              "reponse": "Les récepteurs β1 sont des récepteurs inhibiteurs.",
+              "explication": "Faux : tous les récepteurs β sont excitateurs."
+            },
+            {
+              "id": "k",
+              "reponse": "La stimulation des récepteurs M2 du cœur augmente la force de contraction.",
+              "explication": "Faux : effet inotrope négatif ; l'effet inotrope positif est β1."
+            },
+            {
+              "id": "l",
+              "reponse": "La stimulation des récepteurs β1 diminue la vitesse de conduction cardiaque.",
+              "explication": "Faux : effet dromotrope positif ; la diminution est un effet M2."
+            }
+          ]
+        },
+        {
+          "id": "q-v4dnkr7y",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le contrôle autonome de l'œil, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 9,
+            "surligner": "et diminution de la tension intra-oculaire par dilatation"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La stimulation des récepteurs α1 entraîne une mydriase par contraction des fibres radiaires de l'iris.",
+              "explication": "Vrai : effet α1."
+            },
+            {
+              "id": "b",
+              "reponse": "La stimulation des récepteurs M3 entraîne un myosis par contraction du sphincter irien.",
+              "explication": "Vrai : effet M3."
+            },
+            {
+              "id": "c",
+              "reponse": "La stimulation des récepteurs M3 diminue la tension intra-oculaire par dilatation du canal de Schlemm.",
+              "explication": "Vrai : effet M3."
+            },
+            {
+              "id": "d",
+              "reponse": "Des récepteurs M3 sont localisés dans l'œil.",
+              "explication": "Vrai : chapitre Récepteurs cholinergiques."
+            },
+            {
+              "id": "e",
+              "reponse": "Le système sympathique permet la fuite, ce qui suppose de bien voir.",
+              "explication": "Vrai : d'où la mydriase sympathique."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "La stimulation des récepteurs α1 entraîne un myosis.",
+              "explication": "Faux : α1 donne une mydriase."
+            },
+            {
+              "id": "g",
+              "reponse": "La stimulation des récepteurs M3 entraîne une mydriase.",
+              "explication": "Faux : M3 donne un myosis."
+            },
+            {
+              "id": "h",
+              "reponse": "La stimulation des récepteurs M3 augmente la tension intra-oculaire.",
+              "explication": "Faux : elle la diminue."
+            },
+            {
+              "id": "i",
+              "reponse": "La mydriase sympathique est un effet des récepteurs α2.",
+              "explication": "Faux : c'est un effet α1 ; l'effet α2 décrit concerne le tonus sympathique vasculaire."
+            },
+            {
+              "id": "j",
+              "reponse": "Les récepteurs muscariniques de l'œil sont des récepteurs M2.",
+              "explication": "Faux : ce sont des M3."
+            },
+            {
+              "id": "k",
+              "reponse": "La mydriase est due à la contraction du sphincter irien.",
+              "explication": "Faux : elle est due à la contraction des fibres radiaires ; le sphincter irien donne le myosis."
+            }
+          ]
+        },
+        {
+          "id": "q-x7jioyqe",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le contrôle autonome du tube digestif et de la vessie, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 7,
+            "surligner": "augmentation de la contraction des sphincters de la vessie"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La stimulation des récepteurs α1 diminue le péristaltisme digestif.",
+              "explication": "Vrai : par relâchement du muscle lisse digestif."
+            },
+            {
+              "id": "b",
+              "reponse": "La stimulation des récepteurs M3 augmente le péristaltisme digestif.",
+              "explication": "Vrai : effet M3."
+            },
+            {
+              "id": "c",
+              "reponse": "La stimulation des récepteurs α1 augmente la contraction des sphincters de la vessie.",
+              "explication": "Vrai : ce qui assure la rétention de l'urine."
+            },
+            {
+              "id": "d",
+              "reponse": "La stimulation des récepteurs M3 de la vessie entraîne un relâchement des sphincters.",
+              "explication": "Vrai : effet M3."
+            },
+            {
+              "id": "e",
+              "reponse": "Des récepteurs M1 sont localisés dans l'estomac.",
+              "explication": "Vrai : chapitre Récepteurs cholinergiques."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "La stimulation des récepteurs α1 augmente le péristaltisme digestif.",
+              "explication": "Faux : α1 le diminue ; l'augmentation est un effet M3."
+            },
+            {
+              "id": "g",
+              "reponse": "La stimulation des récepteurs M3 diminue le péristaltisme digestif.",
+              "explication": "Faux : M3 l'augmente."
+            },
+            {
+              "id": "h",
+              "reponse": "La stimulation des récepteurs α1 relâche les sphincters de la vessie.",
+              "explication": "Faux : α1 les contracte ; le relâchement est un effet M3."
+            },
+            {
+              "id": "i",
+              "reponse": "La stimulation des récepteurs M3 de la vessie augmente la contraction des sphincters.",
+              "explication": "Faux : M3 les relâche."
+            },
+            {
+              "id": "j",
+              "reponse": "La contraction des sphincters de la vessie par les récepteurs α1 permet l'évacuation de l'urine.",
+              "explication": "Faux : elle assure la rétention de l'urine (erreur corrigée des notes)."
+            },
+            {
+              "id": "k",
+              "reponse": "Les récepteurs muscariniques de l'estomac sont des récepteurs M2.",
+              "explication": "Faux : ce sont des M1."
+            }
+          ]
+        },
+        {
+          "id": "q-sb4tpvgs",
+          "type": "qcm",
+          "mode": "annale",
+          "source": {
+            "type": "generee"
+          },
+          "question": "Concernant le contrôle autonome de la pression artérielle et des vaisseaux, quelles propositions sont exactes ?",
+          "cours": {
+            "page": 7,
+            "surligner": "une vasoconstriction, ce qui entraîne une augmentation"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Des récepteurs α1 sont localisés dans le muscle lisse vasculaire.",
+              "explication": "Vrai : chapitre Récepteurs adrénergiques."
+            },
+            {
+              "id": "b",
+              "reponse": "La stimulation des récepteurs α1 entraîne une vasoconstriction et une augmentation de la pression artérielle.",
+              "explication": "Vrai : effet α1."
+            },
+            {
+              "id": "c",
+              "reponse": "La stimulation des récepteurs α2 présynaptiques diminue la libération de noradrénaline.",
+              "explication": "Vrai : neuromodulation négative."
+            },
+            {
+              "id": "d",
+              "reponse": "La stimulation des récepteurs α2 diminue le tonus sympathique vasculaire et la pression artérielle.",
+              "explication": "Vrai : effet α2."
+            },
+            {
+              "id": "e",
+              "reponse": "La stimulation des récepteurs β2 entraîne une vasodilatation.",
+              "explication": "Vrai : effet β2."
+            },
+            {
+              "id": "f",
+              "reponse": "Le système sympathique permet la fuite, ce qui suppose une bonne pression artérielle.",
+              "explication": "Vrai : description du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La stimulation des récepteurs α1 entraîne une vasodilatation.",
+              "explication": "Faux : α1 entraîne une vasoconstriction."
+            },
+            {
+              "id": "h",
+              "reponse": "La stimulation des récepteurs α2 augmente la pression artérielle.",
+              "explication": "Faux : elle la diminue."
+            },
+            {
+              "id": "i",
+              "reponse": "La stimulation des récepteurs β2 entraîne une vasoconstriction.",
+              "explication": "Faux : β2 entraîne une vasodilatation ; la vasoconstriction est un effet α1."
+            },
+            {
+              "id": "j",
+              "reponse": "Les récepteurs α2 sont majoritairement post-synaptiques.",
+              "explication": "Faux : ils sont majoritairement présynaptiques."
+            },
+            {
+              "id": "k",
+              "reponse": "La stimulation des récepteurs α2 augmente la libération de noradrénaline.",
+              "explication": "Faux : elle la diminue."
+            },
+            {
+              "id": "l",
+              "reponse": "Les récepteurs α1 sont des récepteurs inhibiteurs.",
+              "explication": "Faux : ils sont excitateurs ; seuls les α2 sont inhibiteurs."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
