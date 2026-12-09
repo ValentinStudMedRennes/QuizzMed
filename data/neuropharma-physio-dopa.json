@@ -18,50 +18,56 @@
         {
           "id": "neuropharma-physio-dopa-001",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les neurones dopaminergiques centraux, quelles propositions sont exactes ?",
           "cours": {
-            "page": 2,
             "surligner": "dont les axones forment le faisceau nigro-strié"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les axones des neurones de la substance noire forment le faisceau nigro-strié.",
               "explication": "Description du cours."
             },
             {
+              "id": "b",
               "reponse": "Les neurones de l'aire tegmentale ventrale du mésencéphale sont à l'origine du faisceau méso-limbique.",
               "explication": "L'aire tegmentale ventrale donne les faisceaux méso-limbique et méso-cortical."
             },
             {
+              "id": "c",
               "reponse": "Les neurones de l'aire tegmentale ventrale sont à l'origine du faisceau méso-cortical.",
               "explication": "L'aire tegmentale ventrale donne les faisceaux méso-limbique et méso-cortical."
             },
             {
+              "id": "d",
               "reponse": "Les axones des neurones dopaminergiques de l'hypothalamus forment le faisceau tubéro-infundibulaire.",
               "explication": "Description du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Les axones des neurones de la substance noire forment le faisceau méso-limbique.",
               "explication": "La substance noire donne le faisceau nigro-strié ; le méso-limbique vient de l'aire tegmentale ventrale."
             },
             {
+              "id": "f",
               "reponse": "Le faisceau tubéro-infundibulaire naît de l'aire tegmentale ventrale.",
               "explication": "Il naît des neurones de l'hypothalamus."
             },
             {
+              "id": "g",
               "reponse": "Le faisceau nigro-strié naît des neurones de l'hypothalamus.",
               "explication": "Il naît de la substance noire."
             },
             {
+              "id": "h",
               "reponse": "Le faisceau méso-cortical naît de la substance noire.",
               "explication": "Il naît de l'aire tegmentale ventrale du mésencéphale."
             },
             {
+              "id": "i",
               "reponse": "Le domaine dopaminergique ne comprend que des neurones centraux.",
               "explication": "Il comprend des neurones centraux et périphériques."
             }
@@ -71,42 +77,46 @@
           "id": "neuropharma-physio-dopa-002",
           "type": "qrp",
           "nb_bonnes": 2,
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Où le faisceau tubéro-infundibulaire fait-il synapse ? (2 réponses attendues)",
           "cours": {
-            "page": 2,
             "surligner": "qui fait synapse dans l'éminence médiane"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le faisceau tubéro-infundibulaire fait synapse dans l'éminence médiane.",
               "explication": "Description du cours."
             },
             {
+              "id": "b",
               "reponse": "Le faisceau tubéro-infundibulaire fait synapse dans l'hypophyse.",
               "explication": "Description du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "c",
               "reponse": "Le faisceau tubéro-infundibulaire fait synapse dans le striatum.",
               "explication": "Le striatum est la cible de la voie nigro-striée."
             },
             {
+              "id": "d",
               "reponse": "Le faisceau tubéro-infundibulaire fait synapse dans le noyau accumbens.",
               "explication": "Le noyau accumbens relève du système limbique (voie méso-limbique)."
             },
             {
+              "id": "e",
               "reponse": "Le faisceau tubéro-infundibulaire fait synapse dans le cortex frontal.",
               "explication": "Le cortex est la cible de la voie méso-corticale."
             },
             {
+              "id": "f",
               "reponse": "Le faisceau tubéro-infundibulaire fait synapse dans la rétine.",
               "explication": "La rétine est une autre localisation dopaminergique, sans lien avec ce faisceau."
             },
             {
+              "id": "g",
               "reponse": "Le faisceau tubéro-infundibulaire fait synapse dans la médullosurrénale.",
               "explication": "La médullosurrénale est une localisation périphérique (cellules chromaffines)."
             }
@@ -115,46 +125,51 @@
         {
           "id": "neuropharma-physio-dopa-003",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Concernant les autres localisations centrales des neurones à dopamine, quelles propositions sont exactes ?",
           "cours": {
-            "page": 2,
             "surligner": "notamment le bulbe olfactif, le centre du vomissement"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "On trouve des neurones à dopamine dans le bulbe olfactif.",
               "explication": "Localisation citée par le cours."
             },
             {
+              "id": "b",
               "reponse": "On trouve des neurones à dopamine au niveau du centre du vomissement (Chemo Trigger Zone).",
               "explication": "Localisation citée par le cours."
             },
             {
+              "id": "c",
               "reponse": "On trouve des neurones à dopamine dans la rétine.",
               "explication": "Localisation citée par le cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "Les neurones à dopamine sont exclusivement localisés dans la substance noire.",
               "explication": "Il existe de nombreuses autres localisations (aire tegmentale ventrale, hypothalamus, bulbe olfactif…)."
             },
             {
+              "id": "e",
               "reponse": "La Chemo Trigger Zone est dépourvue de structures dopaminergiques.",
               "explication": "Le centre du vomissement fait partie des localisations dopaminergiques."
             },
             {
+              "id": "f",
               "reponse": "La rétine ne contient pas de neurones à dopamine.",
               "explication": "La rétine est une localisation citée par le cours."
             },
             {
+              "id": "g",
               "reponse": "Les neurones à dopamine sont absents de l'hypothalamus.",
               "explication": "L'hypothalamus est à l'origine du faisceau tubéro-infundibulaire."
             },
             {
+              "id": "h",
               "reponse": "Le domaine dopaminergique central se limite au mésencéphale.",
               "explication": "L'hypothalamus, le bulbe olfactif et la rétine en font aussi partie."
             }
@@ -163,50 +178,56 @@
         {
           "id": "neuropharma-physio-dopa-004",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les neurones dopaminergiques périphériques, quelles propositions sont exactes ?",
           "cours": {
-            "page": 2,
             "surligner": "Au niveau des vaisseaux rénaux"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "On trouve des neurones à dopamine parmi les neurones post-ganglionnaires du système sympathique.",
               "explication": "Localisation périphérique citée par le cours."
             },
             {
+              "id": "b",
               "reponse": "On trouve des structures dopaminergiques au niveau des vaisseaux rénaux.",
               "explication": "Localisation sur laquelle un intervenant a insisté."
             },
             {
+              "id": "c",
               "reponse": "On trouve des structures dopaminergiques au niveau des vaisseaux cardiaques.",
               "explication": "Localisation citée par le cours."
             },
             {
+              "id": "d",
               "reponse": "Les cellules chromaffines de la médullosurrénale font partie du domaine dopaminergique périphérique.",
               "explication": "Localisation citée par le cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Les neurones dopaminergiques périphériques sont des neurones pré-ganglionnaires sympathiques.",
               "explication": "Le cours cite les neurones post-ganglionnaires."
             },
             {
+              "id": "f",
               "reponse": "Les cellules dopaminergiques surrénaliennes sont situées dans la corticosurrénale.",
               "explication": "Il s'agit des cellules chromaffines de la médullosurrénale."
             },
             {
+              "id": "g",
               "reponse": "Il n'existe pas de neurones dopaminergiques en périphérie.",
               "explication": "Le domaine comprend des neurones centraux et périphériques."
             },
             {
+              "id": "h",
               "reponse": "Les vaisseaux rénaux sont dépourvus de structures dopaminergiques.",
               "explication": "Les vaisseaux rénaux sont une localisation périphérique majeure."
             },
             {
+              "id": "i",
               "reponse": "Les cellules chromaffines appartiennent au domaine dopaminergique central.",
               "explication": "Elles font partie des localisations périphériques."
             }
@@ -215,50 +236,56 @@
         {
           "id": "neuropharma-physio-dopa-005",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la répartition centrale ou périphérique du domaine dopaminergique, quelles propositions sont exactes ?",
           "cours": {
-            "page": 1,
             "surligner": "Il comprend des neurones centraux et des neurones périphériques"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La substance noire appartient au domaine dopaminergique central.",
               "explication": "Neurones centraux à l'origine du faisceau nigro-strié."
             },
             {
+              "id": "b",
               "reponse": "La médullosurrénale appartient au domaine dopaminergique périphérique.",
               "explication": "Cellules chromaffines de la médullosurrénale."
             },
             {
+              "id": "c",
               "reponse": "Le bulbe olfactif contient des neurones dopaminergiques centraux.",
               "explication": "Localisation centrale citée par le cours."
             },
             {
+              "id": "d",
               "reponse": "L'hypothalamus contient des neurones dopaminergiques centraux.",
               "explication": "À l'origine du faisceau tubéro-infundibulaire."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "La médullosurrénale appartient au domaine dopaminergique central.",
               "explication": "C'est une localisation périphérique."
             },
             {
+              "id": "f",
               "reponse": "Les neurones post-ganglionnaires sympathiques font partie des neurones dopaminergiques centraux.",
               "explication": "Ce sont des neurones périphériques."
             },
             {
+              "id": "g",
               "reponse": "L'aire tegmentale ventrale est une localisation dopaminergique périphérique.",
               "explication": "Elle est située dans le mésencéphale (central)."
             },
             {
+              "id": "h",
               "reponse": "La rétine est une localisation dopaminergique périphérique.",
               "explication": "Le cours la range parmi les localisations des neurones centraux."
             },
             {
+              "id": "i",
               "reponse": "Les vaisseaux cardiaques font partie du domaine dopaminergique central.",
               "explication": "C'est une localisation périphérique."
             }
@@ -272,160 +299,68 @@
       },
       "questions": [
         {
-          "id": "neuropharma-physio-dopa-006",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Pharmacologie",
-                "discipline": "Physiologie",
-                "annee": "2025-2026",
-                "session": 1,
-                "qcm": 1
-              }
-            ]
-          },
-          "question": "Concernant le système dopaminergique, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 3,
-            "surligner": "est ensuite transformée en dopamine par la DOPA-décarboxylase"
-          },
-          "bonnes": [
-            {
-              "reponse": "La dopamine est formée par intervention de la DOPA-décarboxylase.",
-              "annale": true,
-              "explication": "Vrai : la tyrosine est transformée en DOPA puis en dopamine par la DOPA-décarboxylase."
-            },
-            {
-              "reponse": "La monoamine oxydase (MAO) synaptique dégrade la dopamine.",
-              "annale": true,
-              "explication": "Vrai : la dopamine est dégradée dans la synapse par les MAO-A et MAO-B (et la COMT)."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Le tryptophane est un précurseur de la dopamine.",
-              "annale": true,
-              "explication": "Faux : le précurseur de la dopamine est la tyrosine (le tryptophane est celui de la sérotonine)."
-            },
-            {
-              "reponse": "L'activation dopaminergique tubéro-infundibulaire entraîne une sécrétion de prolactine.",
-              "annale": true,
-              "explication": "Faux : elle entraîne une inhibition de la sécrétion de prolactine."
-            },
-            {
-              "reponse": "On trouve 3 familles de récepteurs dopaminergiques (DA, DB et DC).",
-              "annale": true,
-              "explication": "Faux : il y a 2 familles, D1 et D2."
-            }
-          ]
-        },
-        {
-          "id": "neuropharma-physio-dopa-007",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Pharmacologie",
-                "discipline": "Physiologie",
-                "annee": "2021-2022",
-                "qcm": 7
-              }
-            ]
-          },
-          "question": "Concernant le système dopaminergique, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 9,
-            "surligner": "La maladie de Parkinson correspond à un déficit et à une dégénérescence des neurones de cette voie"
-          },
-          "bonnes": [
-            {
-              "reponse": "La dopamine est un précurseur de l'adrénaline.",
-              "annale": true,
-              "explication": "Dans les neurones noradrénergiques, la dopamine est transformée en noradrénaline puis en adrénaline. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La dopamine est dégradée par la monoamine oxydase (MAO).",
-              "annale": true,
-              "explication": "Les catécholamines sont métabolisées par les MAO et la COMT. (réponse déduite du cours)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Les récepteurs dopaminergiques de la famille D2 se trouvent essentiellement au niveau périphérique.",
-              "annale": true,
-              "explication": "Les récepteurs D1 et D2 sont largement répartis dans le SNC ; ils ont aussi des localisations périphériques, mais pas de façon prédominante. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La dopamine joue un rôle dans la sécrétion d'insuline.",
-              "annale": true,
-              "a_verifier": true,
-              "explication": "Le cours ne cite que la prolactine comme sécrétion hormonale contrôlée par la dopamine ; un effet de la dopamine sur la cellule bêta pancréatique est décrit en recherche mais ne figure dans aucune source du cours, réponse probablement attendue : faux. (à vérifier : réponse non trouvée dans le cours ni confirmée par une source fiable)"
-            },
-            {
-              "reponse": "L'hyperactivité dopaminergique est impliquée dans la maladie de Parkinson.",
-              "annale": true,
-              "explication": "La maladie de Parkinson correspond à un déficit et à une dégénérescence des neurones nigro-striés. (réponse déduite du cours)"
-            }
-          ]
-        },
-        {
           "id": "neuropharma-physio-dopa-008",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la biosynthèse de la dopamine, quelles propositions sont exactes ?",
           "cours": {
-            "page": 3,
             "surligner": "La dopamine est fabriquée à partir de la tyrosine"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La dopamine est synthétisée à partir de la tyrosine.",
               "explication": "Description du cours."
             },
             {
+              "id": "b",
               "reponse": "La tyrosine est transformée en DOPA (dihydroxyphénylalanine).",
               "explication": "Première étape de la synthèse."
             },
             {
+              "id": "c",
               "reponse": "La DOPA est transformée en dopamine par la DOPA-décarboxylase.",
               "explication": "Deuxième étape de la synthèse."
             },
             {
+              "id": "d",
               "reponse": "La dopamine est synthétisée dans le neurone.",
               "explication": "La dopamine est fabriquée à partir de la tyrosine dans le neurone."
             },
             {
+              "id": "e",
               "reponse": "La dopamine est une petite molécule du groupe des catécholamines.",
               "explication": "Description du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La dopamine est synthétisée à partir du tryptophane.",
               "explication": "Son précurseur est la tyrosine."
             },
             {
+              "id": "g",
               "reponse": "La DOPA est transformée en dopamine par la dopamine β-hydroxylase.",
               "explication": "C'est la DOPA-décarboxylase ; la dopamine β-hydroxylase transforme la dopamine en noradrénaline."
             },
             {
+              "id": "h",
               "reponse": "La dopamine est synthétisée par la COMT.",
               "explication": "La COMT est une enzyme de dégradation."
             },
             {
+              "id": "i",
               "reponse": "La DOPA-décarboxylase transforme la dopamine en noradrénaline.",
               "explication": "Elle transforme la DOPA en dopamine."
             },
             {
+              "id": "j",
               "reponse": "La DOPA est le précurseur de la tyrosine.",
               "explication": "C'est l'inverse : la tyrosine est transformée en DOPA."
             },
             {
+              "id": "k",
               "reponse": "La dopamine est un neuropeptide de grande taille.",
               "explication": "C'est une petite molécule, une catécholamine."
             }
@@ -434,50 +369,56 @@
         {
           "id": "neuropharma-physio-dopa-009",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le devenir de la dopamine synthétisée selon le type de neurone, quelles propositions sont exactes ?",
           "cours": {
-            "page": 3,
             "surligner": "la synthèse s'arrête à la dopamine"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Dans les neurones dopaminergiques, la synthèse s'arrête à la dopamine.",
               "explication": "Description du cours."
             },
             {
+              "id": "b",
               "reponse": "Dans les neurones noradrénergiques, la dopamine est transformée en noradrénaline.",
               "explication": "En présence de dopamine β-hydroxylase."
             },
             {
+              "id": "c",
               "reponse": "La dopamine β-hydroxylase transforme la dopamine en noradrénaline.",
               "explication": "Nom exact de l'enzyme retenu après correction des notes."
             },
             {
+              "id": "d",
               "reponse": "La dopamine est un précurseur de la noradrénaline.",
               "explication": "Chaîne tyrosine → DOPA → dopamine → noradrénaline → adrénaline."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Dans les neurones dopaminergiques, la dopamine est systématiquement transformée en noradrénaline.",
               "explication": "Dans ces neurones, la synthèse s'arrête à la dopamine."
             },
             {
+              "id": "f",
               "reponse": "Dans les neurones noradrénergiques, la synthèse s'arrête à la dopamine.",
               "explication": "La dopamine y est transformée en noradrénaline puis en adrénaline."
             },
             {
+              "id": "g",
               "reponse": "La dopamine β-hydroxylase transforme la DOPA en dopamine.",
               "explication": "C'est le rôle de la DOPA-décarboxylase."
             },
             {
+              "id": "h",
               "reponse": "La noradrénaline est le précurseur de la dopamine.",
               "explication": "C'est l'inverse : la dopamine est le précurseur de la noradrénaline."
             },
             {
+              "id": "i",
               "reponse": "L'adrénaline est synthétisée directement à partir de la DOPA.",
               "explication": "Elle dérive de la noradrénaline, elle-même issue de la dopamine."
             }
@@ -486,38 +427,41 @@
         {
           "id": "neuropharma-physio-dopa-010",
           "type": "qcu",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Quelle enzyme transforme la DOPA en dopamine ? (une seule réponse attendue)",
           "cours": {
-            "page": 3,
             "surligner": "est ensuite transformée en dopamine par la DOPA-décarboxylase"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La DOPA-décarboxylase.",
               "explication": "Elle retire le groupement carboxyle de la DOPA pour donner la dopamine."
             }
           ],
           "mauvaises": [
             {
+              "id": "b",
               "reponse": "La dopamine β-hydroxylase.",
               "explication": "Elle transforme la dopamine en noradrénaline."
             },
             {
+              "id": "c",
               "reponse": "La catéchol-O-méthyltransférase (COMT).",
               "explication": "Enzyme de dégradation des catécholamines."
             },
             {
+              "id": "d",
               "reponse": "La monoamine oxydase A (MAO-A).",
               "explication": "Enzyme de dégradation (en DOPAC en présynaptique)."
             },
             {
+              "id": "e",
               "reponse": "La monoamine oxydase B (MAO-B).",
               "explication": "Enzyme de dégradation synaptique."
             },
             {
+              "id": "f",
               "reponse": "L'aldéhyde déshydrogénase.",
               "explication": "Enzyme citée parmi celles de la dégradation synaptique."
             }
@@ -526,38 +470,41 @@
         {
           "id": "neuropharma-physio-dopa-011",
           "type": "qcu",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Quel acide aminé est le précurseur de la dopamine ? (une seule réponse attendue)",
           "cours": {
-            "page": 3,
             "surligner": "La dopamine est fabriquée à partir de la tyrosine"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La tyrosine.",
               "explication": "La dopamine est fabriquée à partir de la tyrosine dans le neurone."
             }
           ],
           "mauvaises": [
             {
+              "id": "b",
               "reponse": "Le tryptophane.",
               "explication": "Précurseur de la sérotonine, pas de la dopamine."
             },
             {
+              "id": "c",
               "reponse": "L'histidine.",
               "explication": "Précurseur de l'histamine, pas de la dopamine."
             },
             {
+              "id": "d",
               "reponse": "Le glutamate.",
               "explication": "Ce n'est pas le précurseur des catécholamines."
             },
             {
+              "id": "e",
               "reponse": "La glycine.",
               "explication": "Ce n'est pas le précurseur des catécholamines."
             },
             {
+              "id": "f",
               "reponse": "La lysine.",
               "explication": "Ce n'est pas le précurseur des catécholamines."
             }
@@ -567,46 +514,51 @@
           "id": "neuropharma-physio-dopa-012",
           "type": "qrp",
           "nb_bonnes": 3,
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Quelles molécules forment les catécholamines ? (3 réponses attendues)",
           "cours": {
-            "page": 3,
             "surligner": "Dopamine, noradrénaline et adrénaline forment les catécholamines"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La dopamine.",
               "explication": "Catécholamine citée par le cours."
             },
             {
+              "id": "b",
               "reponse": "La noradrénaline.",
               "explication": "Catécholamine citée par le cours."
             },
             {
+              "id": "c",
               "reponse": "L'adrénaline.",
               "explication": "Catécholamine citée par le cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "La sérotonine.",
               "explication": "Elle n'appartient pas aux catécholamines (pas de noyau catéchol, précurseur différent)."
             },
             {
+              "id": "e",
               "reponse": "L'histamine.",
               "explication": "Elle n'appartient pas aux catécholamines."
             },
             {
+              "id": "f",
               "reponse": "L'acétylcholine.",
               "explication": "Elle n'appartient pas aux catécholamines."
             },
             {
+              "id": "g",
               "reponse": "La tyrosine.",
               "explication": "C'est le précurseur des catécholamines, pas une catécholamine."
             },
             {
+              "id": "h",
               "reponse": "L'acide homovanillique (HVA).",
               "explication": "C'est un produit de dégradation de la dopamine."
             }
@@ -615,50 +567,56 @@
         {
           "id": "neuropharma-physio-dopa-013",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les catécholamines, quelles propositions sont exactes ?",
           "cours": {
-            "page": 3,
             "surligner": "dériver d'une molécule commune, la tyrosine"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les catécholamines dérivent toutes de la tyrosine.",
               "explication": "Elles dérivent d'une molécule commune, la tyrosine."
             },
             {
+              "id": "b",
               "reponse": "Les catécholamines sont métabolisées par les monoamine oxydases (MAO).",
               "explication": "Mêmes enzymes de dégradation : MAO et COMT."
             },
             {
+              "id": "c",
               "reponse": "Les catécholamines sont métabolisées par la catéchol-O-méthyltransférase (COMT).",
               "explication": "Mêmes enzymes de dégradation : MAO et COMT."
             },
             {
+              "id": "d",
               "reponse": "Les catécholamines peuvent aussi être appelées les amines.",
               "explication": "Terme cité par le cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Les catécholamines dérivent du tryptophane.",
               "explication": "Elles dérivent de la tyrosine."
             },
             {
+              "id": "f",
               "reponse": "Les catécholamines sont dégradées par la DOPA-décarboxylase.",
               "explication": "C'est une enzyme de synthèse."
             },
             {
+              "id": "g",
               "reponse": "Chaque catécholamine est dégradée par une enzyme qui lui est propre.",
               "explication": "Elles sont métabolisées par les mêmes enzymes (MAO, COMT)."
             },
             {
+              "id": "h",
               "reponse": "La COMT est une enzyme de synthèse des catécholamines.",
               "explication": "C'est une enzyme de dégradation."
             },
             {
+              "id": "i",
               "reponse": "La dopamine est la seule catécholamine métabolisée par la COMT.",
               "explication": "Toutes les catécholamines sont métabolisées par la MAO et la COMT."
             }
@@ -672,126 +630,68 @@
       },
       "questions": [
         {
-          "id": "neuropharma-physio-dopa-014",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Pharmacologie",
-                "discipline": "Physiologie",
-                "annee": "2024-2025",
-                "session": 1,
-                "qcm": 1
-              },
-              {
-                "sujet": "Pharmacologie",
-                "discipline": "Physiologie",
-                "annee": "2022-2023",
-                "qcm": 4
-              }
-            ]
-          },
-          "question": "Concernant le système dopaminergique, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 5,
-            "surligner": "La dopamine est également dégradée dans la synapse"
-          },
-          "bonnes": [
-            {
-              "reponse": "La dopamine est un précurseur de la noradrénaline.",
-              "annale": true,
-              "explication": "Vrai : dans les neurones noradrénergiques, la dopamine est transformée en noradrénaline puis en adrénaline."
-            },
-            {
-              "reponse": "On trouve des récepteurs dopaminergiques de la famille D2 au niveau de la Chemo Trigger Zone (area postrema).",
-              "annale": true,
-              "explication": "Vrai : la stimulation des récepteurs D2 de l'area postrema commande le centre du vomissement."
-            },
-            {
-              "reponse": "La dopamine est impliquée dans le contrôle moteur.",
-              "annale": true,
-              "explication": "Vrai : la voie nigro-striée (80 % des neurones dopaminergiques) intervient dans le contrôle de la motricité."
-            },
-            {
-              "reponse": "Une hypoactivité dopaminergique est à l'origine des symptômes de la maladie de Parkinson.",
-              "annale": true,
-              "explication": "Vrai : la maladie de Parkinson est un déficit et une dégénérescence des neurones nigro-striés."
-            },
-            {
-              "reponse": "La dopamine est dégradée par les monoamine oxydases.",
-              "annale": true,
-              "explication": "Vrai : dégradation en DOPAC par la MAO-A en présynaptique, et par les MAO-A et MAO-B dans la synapse."
-            },
-            {
-              "reponse": "La dopamine joue un rôle dans la sécrétion de prolactine.",
-              "annale": true,
-              "explication": "Vrai : la voie tubéro-infundibulaire inhibe la sécrétion de prolactine par les cellules lactotropes de l'antéhypophyse."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "La dopamine est synthétisée par la COMT.",
-              "annale": true,
-              "explication": "Faux : la COMT participe à la dégradation de la dopamine ; la dopamine est synthétisée à partir de la tyrosine (DOPA-décarboxylase)."
-            }
-          ]
-        },
-        {
           "id": "neuropharma-physio-dopa-015",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le stockage et la dégradation présynaptique de la dopamine, quelles propositions sont exactes ?",
           "cours": {
-            "page": 4,
             "surligner": "où elle entre grâce aux transporteurs VMAT"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La dopamine est stockée en présynaptique dans des vésicules.",
               "explication": "Description du cours."
             },
             {
+              "id": "b",
               "reponse": "La dopamine entre dans les vésicules grâce aux transporteurs VMAT.",
               "explication": "Description du cours."
             },
             {
+              "id": "c",
               "reponse": "VMAT désigne le transporteur vésiculaire des monoamines.",
               "explication": "Vesicular monoamine transporter (signification corrigée)."
             },
             {
+              "id": "d",
               "reponse": "En présynaptique, la dopamine peut être dégradée en DOPAC par la MAO-A.",
               "explication": "Description du cours."
             },
             {
+              "id": "e",
               "reponse": "La MAO-A est une enzyme mitochondriale.",
               "explication": "Description du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "VMAT est le transporteur qui assure la recapture de la dopamine depuis la fente synaptique.",
               "explication": "La recapture est assurée par le DAT ; VMAT fait entrer la dopamine dans les vésicules."
             },
             {
+              "id": "g",
               "reponse": "La dopamine entre dans les vésicules grâce au DAT.",
               "explication": "Elle y entre grâce au VMAT."
             },
             {
+              "id": "h",
               "reponse": "En présynaptique, la dopamine est dégradée en acide homovanillique par la MAO-A.",
               "explication": "La MAO-A présynaptique produit le DOPAC ; l'HVA résulte de la dégradation synaptique."
             },
             {
+              "id": "i",
               "reponse": "La MAO-A est une enzyme du réticulum endoplasmique.",
               "explication": "C'est une enzyme mitochondriale."
             },
             {
+              "id": "j",
               "reponse": "La dopamine est stockée dans des vésicules du neurone postsynaptique.",
               "explication": "Elle est stockée en présynaptique."
             },
             {
+              "id": "k",
               "reponse": "VMAT signifie « vesiculum mono amine transporteur ».",
               "explication": "Formulation erronée des notes : VMAT signifie vesicular monoamine transporter."
             }
@@ -800,54 +700,61 @@
         {
           "id": "neuropharma-physio-dopa-016",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la libération de la dopamine et son rétrocontrôle, quelles propositions sont exactes ?",
           "cours": {
-            "page": 5,
             "surligner": "conduit à un rétrocontrôle négatif qui inhibe la libération"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le potentiel d'action présynaptique libère la dopamine dans la synapse.",
               "explication": "Description du cours."
             },
             {
+              "id": "b",
               "reponse": "La fixation de la dopamine sur ses autorécepteurs présynaptiques entraîne un rétrocontrôle négatif.",
               "explication": "Description du cours."
             },
             {
+              "id": "c",
               "reponse": "Le rétrocontrôle négatif inhibe la libération de la dopamine à partir de ses vésicules.",
               "explication": "Description du cours."
             },
             {
+              "id": "d",
               "reponse": "Le rétrocontrôle négatif agit également sur la synthèse et le stockage de la dopamine.",
               "explication": "Description du cours."
             },
             {
+              "id": "e",
               "reponse": "La dopamine se fixe sur des récepteurs pré- et post-synaptiques des familles D1 et D2.",
               "explication": "Description du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La fixation de la dopamine sur ses autorécepteurs présynaptiques augmente sa libération.",
               "explication": "Elle conduit à un rétrocontrôle négatif qui inhibe la libération."
             },
             {
+              "id": "g",
               "reponse": "Le rétrocontrôle négatif n'agit que sur la libération, sans effet sur la synthèse.",
               "explication": "Il agit aussi sur la synthèse et le stockage."
             },
             {
+              "id": "h",
               "reponse": "Les récepteurs de la dopamine sont exclusivement postsynaptiques.",
               "explication": "Il existe des récepteurs (autorécepteurs) présynaptiques."
             },
             {
+              "id": "i",
               "reponse": "Sur le schéma récapitulatif, les autorécepteurs présynaptiques sont de type D1-D5.",
               "explication": "Ce sont des autorécepteurs D2-D3."
             },
             {
+              "id": "j",
               "reponse": "La libération de dopamine dans la synapse est indépendante du potentiel d'action.",
               "explication": "C'est le potentiel d'action présynaptique qui la libère."
             }
@@ -856,58 +763,66 @@
         {
           "id": "neuropharma-physio-dopa-017",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la dégradation synaptique de la dopamine, quelles propositions sont exactes ?",
           "cours": {
-            "page": 5,
             "surligner": "production d'acide homovanillique (HVA), qui est un marqueur urinaire"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Dans la synapse, la dopamine est dégradée par la MAO-A.",
               "explication": "Enzyme citée par le cours."
             },
             {
+              "id": "b",
               "reponse": "Dans la synapse, la dopamine est dégradée par la MAO-B.",
               "explication": "Enzyme citée par le cours."
             },
             {
+              "id": "c",
               "reponse": "Dans la synapse, la dopamine est dégradée par la COMT.",
               "explication": "Enzyme citée par le cours."
             },
             {
+              "id": "d",
               "reponse": "La dégradation synaptique de la dopamine aboutit à l'acide homovanillique (HVA).",
               "explication": "Description du cours."
             },
             {
+              "id": "e",
               "reponse": "L'acide homovanillique est un marqueur urinaire de la production périphérique de dopamine.",
               "explication": "Description du cours."
             },
             {
+              "id": "f",
               "reponse": "Le dosage urinaire de l'acide homovanillique est utilisé dans le diagnostic du phéochromocytome.",
               "explication": "Tumeur des surrénales."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "L'acide homovanillique est un marqueur sanguin de la production centrale de dopamine.",
               "explication": "C'est un marqueur urinaire de la production périphérique."
             },
             {
+              "id": "h",
               "reponse": "Le DOPAC est le produit final de la dégradation synaptique par la COMT.",
               "explication": "Le DOPAC est produit en présynaptique par la MAO-A ; la dégradation synaptique aboutit à l'HVA."
             },
             {
+              "id": "i",
               "reponse": "Le phéochromocytome est une tumeur de l'hypophyse.",
               "explication": "C'est une tumeur des surrénales."
             },
             {
+              "id": "j",
               "reponse": "Dans la synapse, la dopamine est dégradée par la DOPA-décarboxylase.",
               "explication": "C'est une enzyme de synthèse."
             },
             {
+              "id": "k",
               "reponse": "Le dosage de l'acide homovanillique sert au diagnostic de la maladie de Parkinson.",
               "explication": "Le cours le cite pour le diagnostic du phéochromocytome."
             }
@@ -916,38 +831,41 @@
         {
           "id": "neuropharma-physio-dopa-018",
           "type": "qcu",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Quelle est la voie principale de disparition de la dopamine de la synapse ? (une seule réponse attendue)",
           "cours": {
-            "page": 5,
             "surligner": "C'est la voie principale de sa disparition de la synapse"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La recapture par les transporteurs à dopamine (DAT).",
               "explication": "La recapture par le DAT, qui réinternalise la dopamine dans les vésicules, est la voie principale."
             }
           ],
           "mauvaises": [
             {
+              "id": "b",
               "reponse": "La dégradation par la COMT synaptique.",
               "explication": "Voie de dégradation, mais pas la voie principale de disparition."
             },
             {
+              "id": "c",
               "reponse": "La dégradation par la MAO-B synaptique.",
               "explication": "Voie de dégradation, mais pas la voie principale de disparition."
             },
             {
+              "id": "d",
               "reponse": "La dégradation présynaptique par la MAO-A.",
               "explication": "Elle concerne la dopamine avant sa libération."
             },
             {
+              "id": "e",
               "reponse": "La fixation sur les récepteurs postsynaptiques D1.",
               "explication": "La fixation aux récepteurs ne fait pas disparaître la dopamine de la synapse."
             },
             {
+              "id": "f",
               "reponse": "La transformation en noradrénaline par la dopamine β-hydroxylase.",
               "explication": "Elle a lieu dans les neurones noradrénergiques, pas dans la synapse dopaminergique."
             }
@@ -956,38 +874,41 @@
         {
           "id": "neuropharma-physio-dopa-019",
           "type": "qcu",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Quel métabolite résulte de la dégradation présynaptique de la dopamine par la MAO-A ? (une seule réponse attendue)",
           "cours": {
-            "page": 4,
             "surligner": "Elle peut également être dégradée en présynaptique en DOPAC"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le DOPAC.",
               "explication": "La dopamine peut être dégradée en présynaptique en DOPAC par la MAO-A."
             }
           ],
           "mauvaises": [
             {
+              "id": "b",
               "reponse": "L'acide homovanillique (HVA).",
               "explication": "Produit de la dégradation synaptique (MAO-A, MAO-B, COMT)."
             },
             {
+              "id": "c",
               "reponse": "La DOPA.",
               "explication": "C'est le précurseur de la dopamine."
             },
             {
+              "id": "d",
               "reponse": "La noradrénaline.",
               "explication": "Produite par la dopamine β-hydroxylase dans les neurones noradrénergiques."
             },
             {
+              "id": "e",
               "reponse": "La tyrosine.",
               "explication": "C'est le précurseur de la DOPA."
             },
             {
+              "id": "f",
               "reponse": "L'adrénaline.",
               "explication": "Dérive de la noradrénaline, pas de la dégradation de la dopamine."
             }
@@ -996,50 +917,56 @@
         {
           "id": "neuropharma-physio-dopa-020",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "D'après le schéma récapitulatif du devenir de la dopamine, quelles propositions sont exactes ?",
           "cours": {
-            "page": 6,
             "surligner": "ramène la dopamine dans le neurone présynaptique"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le transporteur DAT ramène la dopamine de la fente synaptique vers le neurone présynaptique.",
               "explication": "C'est la recapture."
             },
             {
+              "id": "b",
               "reponse": "Sur le neurone postsynaptique figurent des récepteurs D1-D5 et des récepteurs D2-D3-D4.",
               "explication": "Description du schéma."
             },
             {
+              "id": "c",
               "reponse": "Des autorécepteurs D2-D3 présynaptiques exercent un rétrocontrôle négatif sur la libération.",
               "explication": "Description du schéma."
             },
             {
+              "id": "d",
               "reponse": "La MAO présynaptique est représentée sur une mitochondrie.",
               "explication": "La MAO-A est une enzyme mitochondriale."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Le transporteur DAT est situé sur le neurone postsynaptique.",
               "explication": "Il est présynaptique : il ramène la dopamine dans le neurone présynaptique."
             },
             {
+              "id": "f",
               "reponse": "La DOPA-décarboxylase agit dans la fente synaptique.",
               "explication": "Elle agit dans le neurone présynaptique (synthèse)."
             },
             {
+              "id": "g",
               "reponse": "Les autorécepteurs présynaptiques exercent un rétrocontrôle positif sur la libération.",
               "explication": "Le rétrocontrôle est négatif."
             },
             {
+              "id": "h",
               "reponse": "Sur le schéma, la dégradation synaptique par la MAO et la COMT aboutit au DOPAC.",
               "explication": "Elle aboutit à l'HVA ; le DOPAC est produit en présynaptique."
             },
             {
+              "id": "i",
               "reponse": "Les récepteurs D2 sont exclusivement présynaptiques.",
               "explication": "Ils sont pré- et post-synaptiques."
             }
@@ -1053,105 +980,58 @@
       },
       "questions": [
         {
-          "id": "neuropharma-physio-dopa-021",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Pharmacologie",
-                "discipline": "Physiologie",
-                "annee": "2017-2018",
-                "qcm": 6
-              }
-            ]
-          },
-          "question": "Concernant les effets dopaminergiques, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 8,
-            "surligner": "La stimulation des récepteurs D2 de l'area postrema"
-          },
-          "bonnes": [
-            {
-              "reponse": "La stimulation des récepteurs D2 entraîne un effet émétisant.",
-              "annale": true,
-              "explication": "La stimulation des récepteurs D2 de l'area postrema commande le centre du vomissement. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les agonistes dopaminergiques sont utilisés en thérapeutique dans le traitement de la maladie de Parkinson.",
-              "annale": true,
-              "hors_cours": true,
-              "explication": "La maladie de Parkinson est un déficit dopaminergique nigro-strié, que les agonistes dopaminergiques compensent ; leur usage thérapeutique relève du cours de pharmacologie du système dopaminergique. (hors cours : notion non abordée dans ce cours, réponse issue des connaissances générales)"
-            },
-            {
-              "reponse": "Les antagonistes D2 sont utilisés en thérapeutique.",
-              "annale": true,
-              "hors_cours": true,
-              "explication": "Antiémétiques et antipsychotiques sont des antagonistes D2 ; le cours signale d'ailleurs les récepteurs D2 de l'area postrema comme cible pharmacologique. (hors cours : notion non abordée dans ce cours, réponse issue des connaissances générales)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "La dopamine entraîne de nombreux effets centraux en raison d'une forte diffusion au travers de la barrière hémato-méningée.",
-              "annale": true,
-              "hors_cours": true,
-              "explication": "La dopamine ne franchit pas la barrière hémato-encéphalique (c'est pourquoi on administre son précurseur, la L-DOPA). (hors cours : notion non abordée dans ce cours, réponse issue des connaissances générales)"
-            },
-            {
-              "reponse": "L'effet antagoniste D3 est utilisé dans le traitement de la migraine.",
-              "annale": true,
-              "hors_cours": true,
-              "explication": "Les traitements de la migraine relèvent surtout de la pharmacologie du système sérotoninergique (correction de l'annale 2022-2023, QCM 6). (hors cours : notion non abordée dans ce cours, réponse issue des connaissances générales)"
-            }
-          ]
-        },
-        {
           "id": "neuropharma-physio-dopa-022",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la nature des récepteurs de la dopamine, quelles propositions sont exactes ?",
           "cours": {
-            "page": 6,
             "surligner": "Les récepteurs de la dopamine sont des RCPG"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les récepteurs de la dopamine sont des récepteurs couplés aux protéines G (RCPG).",
               "explication": "Description du cours."
             },
             {
+              "id": "b",
               "reponse": "Les récepteurs de la dopamine peuvent avoir l'AMPc pour second messager.",
               "explication": "Seconds messagers : AMPc, phospholipase A ou C, canaux ioniques."
             },
             {
+              "id": "c",
               "reponse": "Les récepteurs de la dopamine peuvent agir via la phospholipase A ou C.",
               "explication": "Seconds messagers : AMPc, phospholipase A ou C, canaux ioniques."
             },
             {
+              "id": "d",
               "reponse": "Les récepteurs de la dopamine sont classés en 2 familles selon leur effet sur la production d'AMPc.",
               "explication": "Familles D1 et D2."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Les récepteurs de la dopamine sont des récepteurs-canaux ionotropiques.",
               "explication": "Ce sont des RCPG."
             },
             {
+              "id": "f",
               "reponse": "Les récepteurs de la dopamine sont des récepteurs nucléaires.",
               "explication": "Ce sont des RCPG membranaires."
             },
             {
+              "id": "g",
               "reponse": "Les récepteurs de la dopamine sont classés en 3 familles (DA, DB, DC).",
               "explication": "Il y a 2 familles, D1 et D2."
             },
             {
+              "id": "h",
               "reponse": "Les récepteurs de la dopamine sont classés selon leur localisation centrale ou périphérique.",
               "explication": "Ils sont classés selon leur effet sur la production d'AMPc."
             },
             {
+              "id": "i",
               "reponse": "Les récepteurs de la dopamine sont des récepteurs à activité tyrosine kinase.",
               "explication": "Ce sont des RCPG."
             }
@@ -1161,46 +1041,51 @@
           "id": "neuropharma-physio-dopa-023",
           "type": "qrp",
           "nb_bonnes": 3,
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Quels récepteurs appartiennent à la famille D2 ? (3 réponses attendues)",
           "cours": {
-            "page": 7,
             "surligner": "Les récepteurs de la famille D2 sont dits inhibiteurs"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le récepteur D2.",
               "explication": "La famille D2 comprend D2, D3 et D4."
             },
             {
+              "id": "b",
               "reponse": "Le récepteur D3.",
               "explication": "La famille D2 comprend D2, D3 et D4."
             },
             {
+              "id": "c",
               "reponse": "Le récepteur D4.",
               "explication": "La famille D2 comprend D2, D3 et D4."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "Le récepteur D1.",
               "explication": "Il appartient à la famille D1."
             },
             {
+              "id": "e",
               "reponse": "Le récepteur D5.",
               "explication": "Il appartient à la famille D1."
             },
             {
+              "id": "f",
               "reponse": "Le récepteur bêta-1 adrénergique.",
               "explication": "Récepteur adrénergique, pas dopaminergique."
             },
             {
+              "id": "g",
               "reponse": "Le récepteur alpha-adrénergique.",
               "explication": "Récepteur adrénergique, pas dopaminergique."
             },
             {
+              "id": "h",
               "reponse": "Le transporteur DAT.",
               "explication": "C'est le transporteur de recapture, pas un récepteur."
             }
@@ -1210,42 +1095,46 @@
           "id": "neuropharma-physio-dopa-024",
           "type": "qrp",
           "nb_bonnes": 2,
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Quels récepteurs appartiennent à la famille D1 ? (2 réponses attendues)",
           "cours": {
-            "page": 6,
             "surligner": "D5 (périphérique : vaisseaux rénaux"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le récepteur D1.",
               "explication": "La famille D1 comprend D1 et D5."
             },
             {
+              "id": "b",
               "reponse": "Le récepteur D5.",
               "explication": "La famille D1 comprend D1 et D5."
             }
           ],
           "mauvaises": [
             {
+              "id": "c",
               "reponse": "Le récepteur D2.",
               "explication": "Il appartient à la famille D2."
             },
             {
+              "id": "d",
               "reponse": "Le récepteur D3.",
               "explication": "Il appartient à la famille D2."
             },
             {
+              "id": "e",
               "reponse": "Le récepteur D4.",
               "explication": "Il appartient à la famille D2."
             },
             {
+              "id": "f",
               "reponse": "Le récepteur bêta-1 adrénergique.",
               "explication": "Récepteur adrénergique, pas dopaminergique."
             },
             {
+              "id": "g",
               "reponse": "Le transporteur VMAT.",
               "explication": "C'est le transporteur vésiculaire, pas un récepteur."
             }
@@ -1254,58 +1143,66 @@
         {
           "id": "neuropharma-physio-dopa-025",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les mécanismes des familles de récepteurs dopaminergiques, quelles propositions sont exactes ?",
           "cours": {
-            "page": 7,
             "surligner": "ils augmentent la production d'AMPc"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les récepteurs de la famille D1 augmentent la production d'AMPc.",
               "explication": "Ils sont activateurs."
             },
             {
+              "id": "b",
               "reponse": "Les récepteurs de la famille D1 augmentent l'excitabilité neuronale.",
               "explication": "Description du cours."
             },
             {
+              "id": "c",
               "reponse": "La stimulation des récepteurs de la famille D2 diminue la production d'AMPc.",
               "explication": "Ils sont dits inhibiteurs."
             },
             {
+              "id": "d",
               "reponse": "La stimulation des récepteurs de la famille D2 diminue l'excitabilité neuronale.",
               "explication": "Description du cours."
             },
             {
+              "id": "e",
               "reponse": "Les récepteurs D2 sont à la fois pré- et post-synaptiques.",
               "explication": "D'après le tableau des sous-types."
             },
             {
+              "id": "f",
               "reponse": "Les récepteurs D1 et D5 sont post-synaptiques.",
               "explication": "D'après le tableau des sous-types."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "Les récepteurs de la famille D1 diminuent la production d'AMPc.",
               "explication": "Ils l'augmentent."
             },
             {
+              "id": "h",
               "reponse": "Les récepteurs de la famille D2 sont dits activateurs.",
               "explication": "Ils sont dits inhibiteurs."
             },
             {
+              "id": "i",
               "reponse": "La stimulation des récepteurs de la famille D2 augmente l'excitabilité neuronale.",
               "explication": "Elle la diminue."
             },
             {
+              "id": "j",
               "reponse": "Les récepteurs D1 sont exclusivement présynaptiques.",
               "explication": "Ils sont post-synaptiques."
             },
             {
+              "id": "k",
               "reponse": "Le récepteur D4 appartient à la famille activatrice des récepteurs dopaminergiques.",
               "explication": "Il appartient à la famille D2, inhibitrice."
             }
@@ -1314,62 +1211,71 @@
         {
           "id": "neuropharma-physio-dopa-026",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "D'après le tableau des sous-types de récepteurs dopaminergiques, quelles propositions sont exactes ?",
           "cours": {
-            "page": 8,
             "surligner": "récepteurs D1 et D2 sont largement répartis dans le SNC"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les récepteurs D1 et D2 sont largement répartis dans le SNC.",
               "explication": "Description du cours."
             },
             {
+              "id": "b",
               "reponse": "Le récepteur D1 est présent dans le cortex et le striatum.",
               "explication": "Localisations du tableau."
             },
             {
+              "id": "c",
               "reponse": "Le récepteur D2 est présent sur les cellules lactotropes de l'antéhypophyse.",
               "explication": "Localisation du tableau."
             },
             {
+              "id": "d",
               "reponse": "Le récepteur D2 est présent au niveau de l'area postrema.",
               "explication": "Localisation du tableau."
             },
             {
+              "id": "e",
               "reponse": "Le récepteur D3 est présent dans le noyau accumbens.",
               "explication": "Localisation du tableau."
             },
             {
+              "id": "f",
               "reponse": "Le récepteur D3 est présent en périphérie sur les cellules tubulaires rénales.",
               "explication": "Localisation du tableau."
             },
             {
+              "id": "g",
               "reponse": "Le récepteur D4 est présent dans le cortex frontal et l'hippocampe.",
               "explication": "Localisation du tableau."
             }
           ],
           "mauvaises": [
             {
+              "id": "h",
               "reponse": "Les récepteurs D3 et D4 sont largement répartis dans tout le SNC.",
               "explication": "Ils ne sont présents qu'au niveau de structures spécifiques liées au système limbique."
             },
             {
+              "id": "i",
               "reponse": "Les récepteurs dopaminergiques sont exclusivement centraux.",
               "explication": "Tous ont aussi des localisations périphériques."
             },
             {
+              "id": "j",
               "reponse": "Le récepteur D1 est le sous-type présent sur les cellules lactotropes de l'antéhypophyse.",
               "explication": "C'est le récepteur D2."
             },
             {
+              "id": "k",
               "reponse": "Le récepteur D2 est exclusivement périphérique.",
               "explication": "Il est largement réparti dans le SNC."
             },
             {
+              "id": "l",
               "reponse": "Le récepteur D3 est le sous-type présent au niveau de l'area postrema.",
               "explication": "C'est le récepteur D2."
             }
@@ -1378,38 +1284,41 @@
         {
           "id": "neuropharma-physio-dopa-027",
           "type": "qcu",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "La stimulation de quels récepteurs de l'area postrema commande le centre du vomissement ? (une seule réponse attendue)",
           "cours": {
-            "page": 8,
             "surligner": "commande le centre du vomissement"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Les récepteurs D2.",
               "explication": "La stimulation des récepteurs D2 de l'area postrema commande le centre du vomissement."
             }
           ],
           "mauvaises": [
             {
+              "id": "b",
               "reponse": "Les récepteurs D1.",
               "explication": "Ce ne sont pas les récepteurs de l'area postrema impliqués dans le vomissement."
             },
             {
+              "id": "c",
               "reponse": "Les récepteurs D5.",
               "explication": "Localisation périphérique (vaisseaux rénaux, cœur) d'après le tableau."
             },
             {
+              "id": "d",
               "reponse": "Les récepteurs bêta-1 adrénergiques.",
               "explication": "Récepteurs adrénergiques, surtout cardiaques."
             },
             {
+              "id": "e",
               "reponse": "Les récepteurs alpha-adrénergiques.",
               "explication": "Récepteurs adrénergiques vasculaires."
             },
             {
+              "id": "f",
               "reponse": "Les transporteurs VMAT.",
               "explication": "Ce sont des transporteurs vésiculaires, pas des récepteurs."
             }
@@ -1418,46 +1327,51 @@
         {
           "id": "neuropharma-physio-dopa-028",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'area postrema, quelles propositions sont exactes ?",
           "cours": {
-            "page": 8,
             "surligner": "il est à la fois source d'effets indésirables"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'area postrema est située au niveau de la Chemo Trigger Zone.",
               "explication": "Description du cours."
             },
             {
+              "id": "b",
               "reponse": "Les récepteurs D2 de l'area postrema sont une source d'effets indésirables des traitements agissant sur le système dopaminergique.",
               "explication": "Point sur lequel un intervenant a insisté."
             },
             {
+              "id": "c",
               "reponse": "Les récepteurs D2 de l'area postrema sont une cible pharmacologique pour certains traitements.",
               "explication": "Point sur lequel un intervenant a insisté."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "La stimulation des récepteurs D2 de l'area postrema inhibe le centre du vomissement.",
               "explication": "Elle le commande (effet émétisant)."
             },
             {
+              "id": "e",
               "reponse": "L'area postrema est située dans l'antéhypophyse.",
               "explication": "Elle est située au niveau de la Chemo Trigger Zone."
             },
             {
+              "id": "f",
               "reponse": "Le vomissement est commandé par la stimulation des récepteurs D1 de l'area postrema.",
               "explication": "Ce sont les récepteurs D2."
             },
             {
+              "id": "g",
               "reponse": "Les récepteurs de l'area postrema n'ont aucun intérêt pharmacologique.",
               "explication": "Ils sont à la fois source d'effets indésirables et cible pharmacologique."
             },
             {
+              "id": "h",
               "reponse": "Le vomissement d'origine dopaminergique est lié aux récepteurs D5 cardiaques.",
               "explication": "Il est lié aux récepteurs D2 de l'area postrema."
             }
@@ -1471,85 +1385,43 @@
       },
       "questions": [
         {
-          "id": "neuropharma-physio-dopa-029",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Pharmacologie",
-                "discipline": "Physiologie",
-                "annee": "2019-2020",
-                "qcm": 8
-              }
-            ]
-          },
-          "question": "Concernant le système dopaminergique, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 9,
-            "surligner": "associée à la vie émotionnelle et aux fonctions cognitives"
-          },
-          "bonnes": [
-            {
-              "reponse": "La voie méso-corticale intervient dans la régulation des fonctions cognitives.",
-              "annale": true,
-              "explication": "La dopamine méso-corticale est associée à la vie émotionnelle et aux fonctions cognitives. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les antagonistes dopaminergiques sont indiqués dans le traitement de la schizophrénie.",
-              "annale": true,
-              "hors_cours": true,
-              "explication": "Les antipsychotiques sont des antagonistes des récepteurs D2 (pharmacologie du système dopaminergique). (hors cours : notion non abordée dans ce cours, réponse issue des connaissances générales)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "La voie nigro-striée intervient dans la régulation de l'humeur.",
-              "annale": true,
-              "explication": "La voie nigro-striée intervient dans le contrôle de la motricité. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "Les agonistes dopaminergiques ont des propriétés anti-émétiques.",
-              "annale": true,
-              "explication": "La stimulation des récepteurs D2 de l'area postrema provoque des nausées et vomissements : les agonistes sont émétisants. (réponse déduite du cours)"
-            }
-          ]
-        },
-        {
           "id": "neuropharma-physio-dopa-030",
           "type": "qcu",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Combien de voies dopaminergiques centrales principales décrit-on ? (une seule réponse attendue)",
           "cours": {
-            "page": 8,
             "surligner": "On décrit 4 voies principales"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "On décrit 4 voies dopaminergiques principales.",
               "explication": "Voies méso-limbique, méso-corticale, nigro-striée et tubéro-infundibulaire."
             }
           ],
           "mauvaises": [
             {
+              "id": "b",
               "reponse": "On décrit 2 voies dopaminergiques principales.",
               "explication": "On en décrit 4."
             },
             {
+              "id": "c",
               "reponse": "On décrit 3 voies dopaminergiques principales.",
               "explication": "On en décrit 4."
             },
             {
+              "id": "d",
               "reponse": "On décrit 5 voies dopaminergiques principales.",
               "explication": "On en décrit 4."
             },
             {
+              "id": "e",
               "reponse": "On décrit 6 voies dopaminergiques principales.",
               "explication": "On en décrit 4."
             },
             {
+              "id": "f",
               "reponse": "On décrit 8 voies dopaminergiques principales.",
               "explication": "On en décrit 4."
             }
@@ -1558,50 +1430,56 @@
         {
           "id": "neuropharma-physio-dopa-031",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la voie méso-limbique, quelles propositions sont exactes ?",
           "cours": {
-            "page": 8,
             "surligner": "la dopamine est associée à la notion de plaisir"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Au niveau méso-limbique, la dopamine est associée à la notion de plaisir.",
               "explication": "Description du cours."
             },
             {
+              "id": "b",
               "reponse": "La dopamine méso-limbique joue un rôle important dans la motivation.",
               "explication": "Description du cours."
             },
             {
+              "id": "c",
               "reponse": "La dopamine méso-limbique peut être impliquée dans l'addiction via le circuit de récompense.",
               "explication": "Description du cours."
             },
             {
+              "id": "d",
               "reponse": "La dopamine est surnommée « hormone du plaisir ».",
               "explication": "Description du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "La voie méso-limbique intervient principalement dans le contrôle de la motricité.",
               "explication": "C'est le rôle de la voie nigro-striée."
             },
             {
+              "id": "f",
               "reponse": "La voie méso-limbique inhibe la sécrétion de prolactine.",
               "explication": "C'est le rôle de la voie tubéro-infundibulaire."
             },
             {
+              "id": "g",
               "reponse": "La dopamine méso-limbique n'intervient pas dans les addictions.",
               "explication": "Elle peut être impliquée dans l'addiction via le circuit de récompense."
             },
             {
+              "id": "h",
               "reponse": "La voie méso-limbique regroupe 80 % des neurones dopaminergiques.",
               "explication": "C'est la voie nigro-striée."
             },
             {
+              "id": "i",
               "reponse": "Le faisceau méso-limbique naît de la substance noire.",
               "explication": "Il naît de l'aire tegmentale ventrale du mésencéphale."
             }
@@ -1610,46 +1488,51 @@
         {
           "id": "neuropharma-physio-dopa-032",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la voie méso-corticale, quelles propositions sont exactes ?",
           "cours": {
-            "page": 9,
             "surligner": "La dopamine y est associée à la vie émotionnelle"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La dopamine méso-corticale est associée à la vie émotionnelle.",
               "explication": "Description du cours."
             },
             {
+              "id": "b",
               "reponse": "La dopamine méso-corticale est associée aux fonctions cognitives.",
               "explication": "Description du cours."
             },
             {
+              "id": "c",
               "reponse": "Le faisceau méso-cortical naît de l'aire tegmentale ventrale du mésencéphale.",
               "explication": "Comme le faisceau méso-limbique."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "La voie méso-corticale regroupe la majorité des neurones dopaminergiques.",
               "explication": "C'est la voie nigro-striée (80 %)."
             },
             {
+              "id": "e",
               "reponse": "La voie méso-corticale contrôle la sécrétion de prolactine.",
               "explication": "C'est la voie tubéro-infundibulaire."
             },
             {
+              "id": "f",
               "reponse": "Le faisceau méso-cortical naît de l'hypothalamus.",
               "explication": "Il naît de l'aire tegmentale ventrale."
             },
             {
+              "id": "g",
               "reponse": "Le faisceau méso-cortical naît de la substance noire.",
               "explication": "La substance noire donne le faisceau nigro-strié."
             },
             {
+              "id": "h",
               "reponse": "La maladie de Parkinson correspond à une dégénérescence de la voie méso-corticale.",
               "explication": "Elle touche la voie nigro-striée."
             }
@@ -1658,46 +1541,51 @@
         {
           "id": "neuropharma-physio-dopa-033",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la voie nigro-striée, quelles propositions sont exactes ?",
           "cours": {
-            "page": 9,
             "surligner": "regroupe la majorité des neurones dopaminergiques"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La voie nigro-striée regroupe la majorité des neurones dopaminergiques.",
               "explication": "Environ 80 %."
             },
             {
+              "id": "b",
               "reponse": "La voie nigro-striée intervient dans le contrôle de la motricité.",
               "explication": "Description du cours."
             },
             {
+              "id": "c",
               "reponse": "La maladie de Parkinson correspond à un déficit et à une dégénérescence des neurones nigro-striés.",
               "explication": "Description du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "La maladie de Parkinson est liée à un excès de dopamine dans la voie nigro-striée.",
               "explication": "Elle correspond à un déficit dopaminergique."
             },
             {
+              "id": "e",
               "reponse": "La voie nigro-striée intervient principalement dans la motivation et le plaisir.",
               "explication": "C'est le rôle de la voie méso-limbique."
             },
             {
+              "id": "f",
               "reponse": "Le faisceau nigro-strié naît de l'aire tegmentale ventrale.",
               "explication": "Il naît de la substance noire."
             },
             {
+              "id": "g",
               "reponse": "La voie nigro-striée regroupe une minorité (environ 20 %) des neurones dopaminergiques.",
               "explication": "Elle en regroupe la majorité (80 %)."
             },
             {
+              "id": "h",
               "reponse": "La voie nigro-striée inhibe la sécrétion de prolactine.",
               "explication": "C'est le rôle de la voie tubéro-infundibulaire."
             }
@@ -1706,38 +1594,41 @@
         {
           "id": "neuropharma-physio-dopa-034",
           "type": "qcu",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Quelle proportion des neurones dopaminergiques la voie nigro-striée regroupe-t-elle ? (une seule réponse attendue)",
           "cours": {
-            "page": 9,
             "surligner": "regroupe la majorité des neurones dopaminergiques"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Environ 80 % des neurones dopaminergiques.",
               "explication": "Chiffre donné par le cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "b",
               "reponse": "Environ 20 % des neurones dopaminergiques.",
               "explication": "Elle en regroupe la majorité (80 %)."
             },
             {
+              "id": "c",
               "reponse": "Environ 40 % des neurones dopaminergiques.",
               "explication": "Elle en regroupe 80 %."
             },
             {
+              "id": "d",
               "reponse": "Environ 50 % des neurones dopaminergiques.",
               "explication": "Elle en regroupe 80 %."
             },
             {
+              "id": "e",
               "reponse": "Environ 60 % des neurones dopaminergiques.",
               "explication": "Elle en regroupe 80 %."
             },
             {
+              "id": "f",
               "reponse": "La totalité des neurones dopaminergiques.",
               "explication": "Elle en regroupe 80 %, les autres appartiennent aux autres voies."
             }
@@ -1746,46 +1637,51 @@
         {
           "id": "neuropharma-physio-dopa-035",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la voie tubéro-infundibulaire, quelles propositions sont exactes ?",
           "cours": {
-            "page": 9,
             "surligner": "la dopamine agit plutôt comme une neurohormone"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Dans la voie tubéro-infundibulaire, la dopamine agit plutôt comme une neurohormone.",
               "explication": "Description du cours."
             },
             {
+              "id": "b",
               "reponse": "La stimulation de la voie tubéro-infundibulaire inhibe la sécrétion de prolactine.",
               "explication": "Description du cours."
             },
             {
+              "id": "c",
               "reponse": "La prolactine régulée par la voie tubéro-infundibulaire est sécrétée par les cellules lactotropes de l'antéhypophyse.",
               "explication": "Description du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "d",
               "reponse": "La stimulation de la voie tubéro-infundibulaire stimule la sécrétion de prolactine.",
               "explication": "Elle l'inhibe."
             },
             {
+              "id": "e",
               "reponse": "Les cellules lactotropes sont situées dans la posthypophyse.",
               "explication": "Elles sont situées dans l'antéhypophyse."
             },
             {
+              "id": "f",
               "reponse": "La voie tubéro-infundibulaire intervient dans le contrôle de la motricité.",
               "explication": "C'est la voie nigro-striée."
             },
             {
+              "id": "g",
               "reponse": "Les neurones de la voie tubéro-infundibulaire naissent de la substance noire.",
               "explication": "Ils naissent de l'hypothalamus."
             },
             {
+              "id": "h",
               "reponse": "La voie tubéro-infundibulaire est associée au plaisir et à la motivation.",
               "explication": "C'est la voie méso-limbique."
             }
@@ -1794,38 +1690,41 @@
         {
           "id": "neuropharma-physio-dopa-036",
           "type": "qcu",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Quelle voie dopaminergique est atteinte dans la maladie de Parkinson ? (une seule réponse attendue)",
           "cours": {
-            "page": 9,
             "surligner": "La maladie de Parkinson correspond à un déficit"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La voie nigro-striée.",
               "explication": "Déficit et dégénérescence des neurones de cette voie."
             }
           ],
           "mauvaises": [
             {
+              "id": "b",
               "reponse": "La voie méso-limbique.",
               "explication": "Associée au plaisir, à la motivation et à l'addiction."
             },
             {
+              "id": "c",
               "reponse": "La voie méso-corticale.",
               "explication": "Associée à la vie émotionnelle et aux fonctions cognitives."
             },
             {
+              "id": "d",
               "reponse": "La voie tubéro-infundibulaire.",
               "explication": "Elle contrôle la sécrétion de prolactine."
             },
             {
+              "id": "e",
               "reponse": "Les neurones dopaminergiques de la rétine.",
               "explication": "Ce n'est pas la voie dont le déficit cause la maladie de Parkinson."
             },
             {
+              "id": "f",
               "reponse": "Les neurones dopaminergiques du bulbe olfactif.",
               "explication": "Ce n'est pas la voie dont le déficit cause la maladie de Parkinson."
             }
@@ -1839,110 +1738,68 @@
       },
       "questions": [
         {
-          "id": "neuropharma-physio-dopa-037",
-          "type": "qcm",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Pharmacologie",
-                "discipline": "Physiologie",
-                "annee": "2018-2019",
-                "qcm": 18
-              }
-            ]
-          },
-          "question": "Concernant le système dopaminergique, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 10,
-            "surligner": "en plus des effets alpha"
-          },
-          "bonnes": [
-            {
-              "reponse": "La dopamine est impliquée dans la sécrétion de prolactine.",
-              "annale": true,
-              "explication": "La voie tubéro-infundibulaire inhibe la sécrétion de prolactine par les cellules lactotropes. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La dopamine à forte dose peut provoquer des effets alpha et bêta-1 adrénergiques.",
-              "annale": true,
-              "explication": "À dose moyenne, effet bêta-1 ; à dose élevée s'y ajoutent des effets alpha-adrénergiques. (réponse déduite du cours)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "La dopamine passe la barrière hémato-encéphalique.",
-              "annale": true,
-              "hors_cours": true,
-              "explication": "La dopamine ne franchit pas la barrière hémato-encéphalique ; c'est son précurseur, la L-DOPA, qui la franchit. (hors cours : notion non abordée dans ce cours, réponse issue des connaissances générales)"
-            },
-            {
-              "reponse": "Les récepteurs de la famille D2 se retrouvent tous au niveau limbique.",
-              "annale": true,
-              "explication": "Le récepteur D2 est largement réparti dans le SNC ; dans la famille D2, seuls D3 et D4 sont limités à des structures liées au système limbique. (réponse déduite du cours)"
-            },
-            {
-              "reponse": "La stimulation périphérique des récepteurs D1 vasculaires provoque une vasoconstriction.",
-              "annale": true,
-              "explication": "Elle provoque une vasodilatation (dose dopaminergique). (réponse déduite du cours)"
-            }
-          ]
-        },
-        {
           "id": "neuropharma-physio-dopa-038",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets vasculaires de la dopamine à faible dose, quelles propositions sont exactes ?",
           "cours": {
-            "page": 9,
             "surligner": "À faible dose, appelée dose dopaminergique"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La faible dose de dopamine est appelée dose dopaminergique ou « dose rénale ».",
               "explication": "Description du cours."
             },
             {
+              "id": "b",
               "reponse": "Dans le système nerveux périphérique, les récepteurs D1 sont localisés au niveau des vaisseaux, en particulier au niveau du rein.",
               "explication": "Description du cours."
             },
             {
+              "id": "c",
               "reponse": "À faible dose, la dopamine provoque une vasodilatation des territoires mésentériques et coronaires.",
               "explication": "Ainsi que rénaux et cérébraux."
             },
             {
+              "id": "d",
               "reponse": "À faible dose, la dopamine provoque une vasodilatation des territoires rénaux et cérébraux.",
               "explication": "Ainsi que mésentériques et coronaires."
             },
             {
+              "id": "e",
               "reponse": "L'amplitude des effets vasculaires à faible dose est importante chez le volontaire sain mais moindre chez le sujet malade.",
               "explication": "Description du cours."
             },
             {
+              "id": "f",
               "reponse": "La relation dose-effet de la dopamine est variable d'un individu à l'autre.",
               "explication": "Point sur lequel un intervenant a insisté."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "À faible dose, la dopamine provoque une vasoconstriction rénale.",
               "explication": "Elle provoque une vasodilatation rénale."
             },
             {
+              "id": "h",
               "reponse": "L'amplitude des effets à faible dose est plus importante chez le sujet malade que chez le volontaire sain.",
               "explication": "C'est l'inverse."
             },
             {
+              "id": "i",
               "reponse": "La relation dose-effet de la dopamine est identique chez tous les individus.",
               "explication": "Elle est variable d'un individu à l'autre."
             },
             {
+              "id": "j",
               "reponse": "À faible dose, la dopamine a des effets alpha-adrénergiques vasoconstricteurs.",
               "explication": "Les effets alpha apparaissent à dose élevée."
             },
             {
+              "id": "k",
               "reponse": "La faible dose de dopamine est appelée « dose bêta ».",
               "explication": "Elle est appelée dose dopaminergique ou dose rénale."
             }
@@ -1951,54 +1808,61 @@
         {
           "id": "neuropharma-physio-dopa-039",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets rénaux et intestinaux de la dopamine, quelles propositions sont exactes ?",
           "cours": {
-            "page": 10,
             "surligner": "effet natriurétique, qui correspond à l'inhibition"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La dopamine produite par les cellules tubulaires rénales participe à la régulation physiologique de l'excrétion sodée.",
               "explication": "Description du cours."
             },
             {
+              "id": "b",
               "reponse": "La dopamine rénale a un effet natriurétique.",
               "explication": "Description du cours."
             },
             {
+              "id": "c",
               "reponse": "L'effet natriurétique de la dopamine correspond à l'inhibition de la réabsorption tubulaire du sodium.",
               "explication": "Description du cours."
             },
             {
+              "id": "d",
               "reponse": "Au niveau des cellules épithéliales intestinales, la dopamine diminue l'absorption sodique.",
               "explication": "Description du cours."
             },
             {
+              "id": "e",
               "reponse": "À faible dose, les effets rénaux de la dopamine seraient essentiellement diurétiques.",
               "explication": "Description du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La dopamine rénale augmente la réabsorption tubulaire du sodium.",
               "explication": "Elle l'inhibe (effet natriurétique)."
             },
             {
+              "id": "g",
               "reponse": "Au niveau intestinal, la dopamine augmente l'absorption sodique.",
               "explication": "Elle la diminue."
             },
             {
+              "id": "h",
               "reponse": "L'effet natriurétique correspond à une rétention de sodium.",
               "explication": "Il correspond à une augmentation de l'excrétion de sodium."
             },
             {
+              "id": "i",
               "reponse": "La dopamine rénale n'intervient pas dans l'excrétion sodée.",
               "explication": "Elle joue un rôle dans sa régulation physiologique."
             },
             {
+              "id": "j",
               "reponse": "À faible dose, les effets rénaux de la dopamine sont essentiellement antidiurétiques.",
               "explication": "Ils seraient essentiellement diurétiques."
             }
@@ -2007,58 +1871,66 @@
         {
           "id": "neuropharma-physio-dopa-040",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets de la dopamine à dose moyenne et à dose élevée, quelles propositions sont exactes ?",
           "cours": {
-            "page": 10,
             "surligner": "la dopamine a un effet bêta-1 positif"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "À dose moyenne, la dopamine a un effet bêta-1 positif.",
               "explication": "Description du cours."
             },
             {
+              "id": "b",
               "reponse": "À dose moyenne, la dopamine a une action inotrope positive.",
               "explication": "Description du cours."
             },
             {
+              "id": "c",
               "reponse": "À dose moyenne, la dopamine a une action vasodilatatrice artériolaire.",
               "explication": "Description du cours."
             },
             {
+              "id": "d",
               "reponse": "À dose élevée, la dopamine a en plus des effets alpha-adrénergiques.",
               "explication": "Description du cours."
             },
             {
+              "id": "e",
               "reponse": "À dose élevée, la dopamine a un effet vasoconstricteur.",
               "explication": "Lié aux effets alpha-adrénergiques."
             },
             {
+              "id": "f",
               "reponse": "La relation entre la dose de dopamine et ses effets est extrêmement variable d'un patient à l'autre.",
               "explication": "Description du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "À dose moyenne, la dopamine a une action inotrope négative.",
               "explication": "Elle a une action inotrope positive (bêta-1)."
             },
             {
+              "id": "h",
               "reponse": "À dose élevée, la dopamine a un effet vasodilatateur pur.",
               "explication": "Elle a un effet vasoconstricteur (alpha)."
             },
             {
+              "id": "i",
               "reponse": "À dose élevée, les effets bêta-1 de la dopamine disparaissent au profit des effets alpha.",
               "explication": "Les effets alpha s'ajoutent (« en plus ») aux effets bêta-1."
             },
             {
+              "id": "j",
               "reponse": "À dose moyenne, la dopamine a des effets exclusivement alpha-adrénergiques.",
               "explication": "Elle a un effet bêta-1."
             },
             {
+              "id": "k",
               "reponse": "L'effet vasoconstricteur de la dopamine apparaît dès la dose dopaminergique.",
               "explication": "Il apparaît à dose élevée."
             }
@@ -2067,38 +1939,41 @@
         {
           "id": "neuropharma-physio-dopa-041",
           "type": "qcu",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "À partir de quel débit de perfusion la dopamine est-elle considérée à dose élevée ? (une seule réponse attendue)",
           "cours": {
-            "page": 10,
             "surligner": "le seuil s'exprime en débit"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "10 µg/kg/min.",
               "explication": "Seuil de la dose élevée, exprimé en débit de perfusion."
             }
           ],
           "mauvaises": [
             {
+              "id": "b",
               "reponse": "10 µg/kg en dose totale.",
               "explication": "Formulation erronée des notes : la dopamine s'administre en perfusion continue, le seuil s'exprime en débit."
             },
             {
+              "id": "c",
               "reponse": "10 mg/kg/min.",
               "explication": "Mauvaise unité : le seuil est de 10 µg/kg/min."
             },
             {
+              "id": "d",
               "reponse": "1 µg/kg/min.",
               "explication": "Le seuil de la dose élevée est de 10 µg/kg/min."
             },
             {
+              "id": "e",
               "reponse": "50 µg/kg/min.",
               "explication": "Le seuil de la dose élevée est de 10 µg/kg/min."
             },
             {
+              "id": "f",
               "reponse": "100 µg/kg/min.",
               "explication": "Le seuil de la dose élevée est de 10 µg/kg/min."
             }
@@ -2107,50 +1982,56 @@
         {
           "id": "neuropharma-physio-dopa-042",
           "type": "qcm",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les effets périphériques de la stimulation des récepteurs D2, quelles propositions sont exactes ?",
           "cours": {
-            "page": 10,
             "surligner": "Ils se situent dans la zone chémoréceptrice"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La stimulation des récepteurs D2 de la zone chémoréceptrice provoque des nausées et vomissements.",
               "explication": "Description du cours."
             },
             {
+              "id": "b",
               "reponse": "Les nausées et vomissements sont des effets indésirables des médicaments qui stimulent les récepteurs D2.",
               "explication": "Description du cours."
             },
             {
+              "id": "c",
               "reponse": "La stimulation des récepteurs D2 des neurones cholinergiques entériques diminue la libération d'acétylcholine.",
               "explication": "Description du cours."
             },
             {
+              "id": "d",
               "reponse": "La stimulation des récepteurs D2 intestinaux peut provoquer une constipation.",
               "explication": "Par baisse de l'acétylcholine et de la motiline."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "La stimulation des récepteurs D2 entériques provoque une diarrhée.",
               "explication": "Elle provoque une constipation."
             },
             {
+              "id": "f",
               "reponse": "La stimulation des récepteurs D2 entériques augmente la libération d'acétylcholine.",
               "explication": "Elle la diminue."
             },
             {
+              "id": "g",
               "reponse": "La stimulation des récepteurs D2 augmente la synthèse de motiline.",
               "explication": "Elle la diminue."
             },
             {
+              "id": "h",
               "reponse": "Les nausées d'origine dopaminergique sont liées à la stimulation des récepteurs D1 de la paroi gastrique.",
               "explication": "Elles sont liées aux récepteurs D2 de la zone chémoréceptrice."
             },
             {
+              "id": "i",
               "reponse": "La motiline diminue la motilité intestinale.",
               "explication": "Elle contribue à la motilité intestinale."
             }
@@ -2160,42 +2041,46 @@
           "id": "neuropharma-physio-dopa-043",
           "type": "qrp",
           "nb_bonnes": 2,
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Quels mécanismes expliquent la constipation induite par la stimulation des récepteurs D2 ? (2 réponses attendues)",
           "cours": {
-            "page": 10,
             "surligner": "Cette constipation est aussi provoquée par la diminution"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La diminution de la libération d'acétylcholine par les neurones cholinergiques du système nerveux entérique.",
               "explication": "Mécanisme cité par le cours."
             },
             {
+              "id": "b",
               "reponse": "La diminution de la synthèse de motiline.",
               "explication": "La motiline contribue à la motilité intestinale."
             }
           ],
           "mauvaises": [
             {
+              "id": "c",
               "reponse": "L'augmentation de la libération d'acétylcholine par les neurones entériques.",
               "explication": "La libération d'acétylcholine diminue."
             },
             {
+              "id": "d",
               "reponse": "L'augmentation de la synthèse de motiline.",
               "explication": "La synthèse de motiline diminue."
             },
             {
+              "id": "e",
               "reponse": "La vasodilatation mésentérique liée aux récepteurs D1.",
               "explication": "Effet vasculaire sans lien avec la constipation."
             },
             {
+              "id": "f",
               "reponse": "La stimulation des récepteurs bêta-1 adrénergiques.",
               "explication": "Effet cardiaque (inotrope positif), sans lien avec la constipation."
             },
             {
+              "id": "g",
               "reponse": "L'inhibition de la réabsorption tubulaire du sodium.",
               "explication": "Effet rénal natriurétique, sans lien avec la constipation."
             }

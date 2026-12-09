@@ -1,0 +1,1176 @@
+{
+  "meta": {
+    "theme": "Pharmacologie",
+    "section": "Pharmacologie des systèmes",
+    "titre": "Pharmacologie du système sympathique",
+    "description": "Mécanismes d'action, récepteurs, effets et indications des sympathomimétiques et des sympatholytiques.",
+    "version": "6.2",
+    "cours": {
+      "fichier": "sna-pharmaco-sympa.pdf"
+    }
+  },
+  "chapitres": [
+    {
+      "meta": {
+        "titre": "Mécanisme général d'action"
+      },
+      "questions": [
+        {
+          "id": "q-g10kmnbr",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant la classification des médicaments agissant sur le système sympathique, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Les molécules qui agissent directement sur les récepteurs adrénergiques"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les sympathomimétiques directs sont des agonistes des récepteurs adrénergiques.",
+              "explication": "Vrai : ils se fixent directement sur les récepteurs adrénergiques comme agonistes."
+            },
+            {
+              "id": "b",
+              "reponse": "Les sympatholytiques directs sont des antagonistes des récepteurs adrénergiques.",
+              "explication": "Vrai : ils agissent directement sur ces mêmes récepteurs comme antagonistes."
+            },
+            {
+              "id": "c",
+              "reponse": "Les médicaments sympathiques indirects agissent sur la disponibilité de la noradrénaline et non sur le récepteur.",
+              "explication": "Vrai : ils modifient la quantité de médiateur disponible dans la fente synaptique."
+            },
+            {
+              "id": "d",
+              "reponse": "Au niveau des récepteurs adrénergiques, le médiateur du système sympathique est principalement la noradrénaline.",
+              "explication": "Vrai : la noradrénaline se fixe sur les récepteurs adrénergiques et déclenche la réponse biologique."
+            },
+            {
+              "id": "e",
+              "reponse": "Les sympatholytiques indirects sont peu ou pas utilisés en pratique.",
+              "explication": "Vrai : on s'intéresse donc essentiellement aux sympatholytiques directs."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Les sympathomimétiques directs agissent en augmentant la libération de noradrénaline.",
+              "explication": "Faux : augmenter la libération de noradrénaline est un mécanisme des sympathomimétiques indirects (amphétamines, éphédrine)."
+            },
+            {
+              "id": "g",
+              "reponse": "Les sympatholytiques directs sont des agonistes des récepteurs adrénergiques.",
+              "explication": "Faux : les agonistes sont les sympathomimétiques directs ; les sympatholytiques directs sont des antagonistes."
+            },
+            {
+              "id": "h",
+              "reponse": "Les sympathomimétiques indirects se fixent sur les récepteurs adrénergiques pour les activer.",
+              "explication": "Faux : c'est la définition des sympathomimétiques directs ; les indirects agissent sur le médiateur."
+            },
+            {
+              "id": "i",
+              "reponse": "L'acétylcholine est le médiateur des récepteurs adrénergiques.",
+              "explication": "Faux : c'est la noradrénaline ; l'acétylcholine est le médiateur de la transmission ganglionnaire."
+            },
+            {
+              "id": "j",
+              "reponse": "Les sympatholytiques indirects augmentent la quantité de médiateur disponible.",
+              "explication": "Faux : ce sont les sympathomimétiques indirects qui l'augmentent."
+            },
+            {
+              "id": "k",
+              "reponse": "Les sympatholytiques indirects sont la principale classe de sympatholytiques utilisée en pratique.",
+              "explication": "Faux : ils sont peu ou pas utilisés ; ce sont les sympatholytiques directs qui sont utilisés."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Sympathomimétiques"
+      },
+      "questions": [
+        {
+          "id": "q-r8dwxwo7",
+          "type": "qroc",
+          "niveau": "facile",
+          "definition": true,
+          "question": "Comment appelle-t-on les médicaments capables de reproduire ou de renforcer les effets du système sympathique ?",
+          "cours": {
+            "surligner": "sont capables de reproduire ou de renforcer les effets"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Sympathomimétiques",
+              "synonymes": [
+                "Sympathicomimétiques"
+              ],
+              "explication": "Les sympathomimétiques, ou sympathicomimétiques, reproduisent ou renforcent les effets du système sympathique ; les sympatholytiques les bloquent."
+            }
+          ]
+        },
+        {
+          "id": "q-ctwy4t0e",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les récepteurs sur lesquels agissent les catécholamines de réanimation, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Le tableau suivant récapitule les récepteurs de chacune"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La dobutamine agit sur les récepteurs β1 et β2.",
+              "explication": "Vrai : activité β1 cardiaque et β2 vasodilatatrice."
+            },
+            {
+              "id": "b",
+              "reponse": "La dopamine agit sur les récepteurs α1 et β1.",
+              "explication": "Vrai : activité α1 vasoconstrictrice et β1 cardiaque."
+            },
+            {
+              "id": "c",
+              "reponse": "La noradrénaline agit sur les récepteurs α1 et β1.",
+              "explication": "Vrai : vasoconstrictrice par α1, elle améliore la fonction cardiaque par β1."
+            },
+            {
+              "id": "d",
+              "reponse": "L'adrénaline agit sur les récepteurs α1, β1 et β2.",
+              "explication": "Vrai : elle possède l'ensemble des activités."
+            },
+            {
+              "id": "e",
+              "reponse": "La dopexamine est un analogue de la dopamine à dominante β2, avec une faible activité β1.",
+              "explication": "Vrai : elle a en plus des propriétés dopaminergiques rénales et hépatiques."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "La dobutamine possède une activité α1 vasoconstrictrice.",
+              "explication": "Faux : l'activité α1 appartient à la dopamine, à la noradrénaline et à l'adrénaline ; la dobutamine est β1 et β2."
+            },
+            {
+              "id": "g",
+              "reponse": "La noradrénaline possède une activité β2 vasodilatatrice.",
+              "explication": "Faux : l'activité β2 appartient à la dobutamine, à la dopexamine et à l'adrénaline."
+            },
+            {
+              "id": "h",
+              "reponse": "La dopexamine possède une activité β1 prédominante.",
+              "explication": "Faux : son activité β1 est faible ; elle est à dominante β2."
+            },
+            {
+              "id": "i",
+              "reponse": "L'adrénaline est dépourvue d'activité β2.",
+              "explication": "Faux : l'adrénaline possède les activités α1, β1 et β2."
+            },
+            {
+              "id": "j",
+              "reponse": "La dopamine agit sur les récepteurs β2.",
+              "explication": "Faux : la dopamine agit sur α1 et β1 ; le β2 concerne la dobutamine, la dopexamine et l'adrénaline."
+            },
+            {
+              "id": "k",
+              "reponse": "La dobutamine est un vasoconstricteur pur.",
+              "explication": "Faux : c'est la phényléphrine qui est un vasoconstricteur pur ; la dobutamine est vasodilatatrice par β2."
+            }
+          ]
+        },
+        {
+          "id": "q-6f0cuek0",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets et le mode d'administration des catécholamines de réanimation, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "administrées en perfusion continue, d'où des doses exprimées"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La dobutamine augmente la fréquence et le débit cardiaques par son activité β1.",
+              "explication": "Vrai : c'est son activité β1 cardiaque."
+            },
+            {
+              "id": "b",
+              "reponse": "Par son activité β2, la dobutamine est vasodilatatrice, principalement au niveau rénal.",
+              "explication": "Vrai : ce qui permet d'améliorer la fonction rénale."
+            },
+            {
+              "id": "c",
+              "reponse": "La dopexamine améliore la perfusion rénale et hépatique par ses propriétés dopaminergiques.",
+              "explication": "Vrai : propriétés dopaminergiques vasodilatatrices rénales et hépatiques."
+            },
+            {
+              "id": "d",
+              "reponse": "Les catécholamines sont administrées en perfusion continue du fait de leur demi-vie très courte.",
+              "explication": "Vrai : d'où des doses exprimées en µg/kg/min."
+            },
+            {
+              "id": "e",
+              "reponse": "Les doses de catécholamines sont exprimées en microgrammes par kilogramme et par minute.",
+              "explication": "Vrai : conséquence de la perfusion continue."
+            },
+            {
+              "id": "f",
+              "reponse": "Une même catécholamine peut avoir un profil d'action différent selon la dose administrée.",
+              "explication": "Vrai : l'intensité des effets sur les différents récepteurs varie avec la dose."
+            },
+            {
+              "id": "g",
+              "reponse": "La dopamine augmente la pression artérielle par son activité α1 vasoconstrictrice.",
+              "explication": "Vrai : activité α1 donc vasoconstrictrice."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Les catécholamines sont administrées en injection unique du fait de leur demi-vie longue.",
+              "explication": "Faux : leur demi-vie est très courte, d'où la perfusion continue."
+            },
+            {
+              "id": "i",
+              "reponse": "Les doses de catécholamines sont exprimées en milligrammes par kilogramme et par jour.",
+              "explication": "Faux : elles sont exprimées en microgrammes par kilogramme et par minute."
+            },
+            {
+              "id": "j",
+              "reponse": "Le profil d'action d'une catécholamine est indépendant de la dose.",
+              "explication": "Faux : l'intensité des effets sur chaque récepteur varie avec la dose."
+            },
+            {
+              "id": "k",
+              "reponse": "La noradrénaline est vasoconstrictrice par stimulation β1.",
+              "explication": "Faux : elle est vasoconstrictrice par α1 ; le β1 améliore la fonction cardiaque."
+            },
+            {
+              "id": "l",
+              "reponse": "L'activité β2 de la dopexamine est vasodilatatrice principalement au niveau cérébral.",
+              "explication": "Faux : elle est vasodilatatrice principalement au niveau digestif."
+            },
+            {
+              "id": "m",
+              "reponse": "Les catécholamines sont utilisées principalement en médecine de ville.",
+              "explication": "Faux : elles sont utilisées principalement en soins intensifs et en réanimation."
+            },
+            {
+              "id": "n",
+              "reponse": "La dobutamine augmente la pression artérielle par vasoconstriction α1.",
+              "explication": "Faux : c'est l'effet de la dopamine et de la noradrénaline ; la dobutamine n'a pas d'activité α1."
+            }
+          ]
+        },
+        {
+          "id": "q-fnpf5sna",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "D'après la figure des effets des catécholamines en fonction de la dose, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "effets des principales catécholamines en fonction de la dose"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Pour la noradrénaline, les effets β1 dominent aux doses basses et les effets α1 aux doses plus élevées.",
+              "explication": "Vrai : l'ordre β1 puis α1 est très lisible sur la figure."
+            },
+            {
+              "id": "b",
+              "reponse": "Aux doses basses, la dopamine a des effets dopaminergiques favorisant la diurèse et la natriurèse.",
+              "explication": "Vrai : perfusion rénale et hépatique aux doses basses."
+            },
+            {
+              "id": "c",
+              "reponse": "Aux doses élevées, la dopamine expose à un risque de vasoconstriction excessive.",
+              "explication": "Vrai : avec un risque de tachyphylaxie, dans la zone des effets α1 croissants."
+            },
+            {
+              "id": "d",
+              "reponse": "Aux doses les plus élevées, la noradrénaline expose à un risque d'ischémie splanchnique.",
+              "explication": "Vrai : zone rouge en haut de l'échelle."
+            },
+            {
+              "id": "e",
+              "reponse": "L'adrénaline s'utilise à des doses bien plus faibles que les autres catécholamines, ce qui traduit sa puissance.",
+              "explication": "Vrai : son échelle va de 0,02 à 1 µg/kg/min."
+            },
+            {
+              "id": "f",
+              "reponse": "L'adrénaline a des effets arythmogènes dans 10 à 20 % des cas.",
+              "explication": "Vrai : mention portée sous sa barre, avec une acidose."
+            },
+            {
+              "id": "g",
+              "reponse": "Pour la dopexamine, l'existence d'un effet-dose est difficilement appréciable.",
+              "explication": "Vrai : c'est la seule pour laquelle aucun effet-dose n'est clairement établi."
+            },
+            {
+              "id": "h",
+              "reponse": "Aux doses basses, la dobutamine améliore la fonction rénale.",
+              "explication": "Vrai : bénéfice de perfusion (clairance de la créatinine) aux doses basses."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "Pour la noradrénaline, les effets α1 dominent aux doses basses et les effets β1 aux doses élevées.",
+              "explication": "Faux : c'est l'inverse, β1 aux doses basses puis α1."
+            },
+            {
+              "id": "j",
+              "reponse": "Pour la dopamine, les effets α1 dominent aux doses les plus basses.",
+              "explication": "Faux : aux doses basses ce sont les effets dopaminergiques ; les effets α1 apparaissent aux doses élevées."
+            },
+            {
+              "id": "k",
+              "reponse": "Pour la dopexamine, l'effet-dose est clairement établi.",
+              "explication": "Faux : son existence est difficilement appréciable dans la littérature."
+            },
+            {
+              "id": "l",
+              "reponse": "Le passage des effets β aux effets α se fait selon un seuil net.",
+              "explication": "Faux : la transition est progressive."
+            },
+            {
+              "id": "m",
+              "reponse": "Les risques des catécholamines apparaissent surtout aux doses basses.",
+              "explication": "Faux : tachyphylaxie, vasoconstriction excessive et ischémie splanchnique apparaissent dans la partie haute des échelles."
+            },
+            {
+              "id": "n",
+              "reponse": "Aux doses hautes, la dobutamine a des effets α1 croissants.",
+              "explication": "Faux : aux doses hautes, la dobutamine a des effets β1 et β2 combinés ; les effets α1 croissants concernent la dopamine."
+            },
+            {
+              "id": "o",
+              "reponse": "L'adrénaline s'utilise aux mêmes doses que la dobutamine.",
+              "explication": "Faux : l'échelle de l'adrénaline (0,02 à 1) est bien plus basse que celle de la dobutamine (2,5 à 20)."
+            }
+          ]
+        },
+        {
+          "id": "q-9zvvie6i",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les agonistes β utilisés en dehors des catécholamines de réanimation, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "le même principe actif, le salbutamol, figure"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'isoprénaline est un agoniste β1 et β2.",
+              "explication": "Vrai : activité β1 cardiaque et β2 périphérique."
+            },
+            {
+              "id": "b",
+              "reponse": "L'isoprénaline est indiquée dans les blocs auriculo-ventriculaires et les bradycardies extrêmes.",
+              "explication": "Vrai : ainsi que dans le bas débit cardiaque."
+            },
+            {
+              "id": "c",
+              "reponse": "Par son activité β2, l'isoprénaline entraîne une vasodilatation artérielle qui diminue la post-charge.",
+              "explication": "Vrai : ainsi qu'une bronchodilatation."
+            },
+            {
+              "id": "d",
+              "reponse": "Le salbutamol par voie générale est utilisé comme tocolytique dans la menace d'accouchement prématurée.",
+              "explication": "Vrai : il diminue les contractions utérines."
+            },
+            {
+              "id": "e",
+              "reponse": "Le salmétérol est un bronchodilatateur indiqué dans l'asthme et la BPCO.",
+              "explication": "Vrai : agoniste β2 bronchodilatateur."
+            },
+            {
+              "id": "f",
+              "reponse": "La terbutaline est un agoniste β2.",
+              "explication": "Vrai : bronchodilatateur."
+            },
+            {
+              "id": "g",
+              "reponse": "Le salbutamol inhalé est un bronchodilatateur.",
+              "explication": "Vrai : même molécule et même récepteur β2 que le salbutamol tocolytique, seules la voie et l'indication changent."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "L'isoprénaline est un agoniste α1 utilisé dans l'hypotension en anesthésie.",
+              "explication": "Faux : c'est la phényléphrine ; l'isoprénaline est β1 et β2."
+            },
+            {
+              "id": "i",
+              "reponse": "Le salbutamol augmente les contractions utérines.",
+              "explication": "Faux : il les diminue ; c'est la méthylergométrine qui contracte l'utérus."
+            },
+            {
+              "id": "j",
+              "reponse": "Le salbutamol tocolytique et le salbutamol bronchodilatateur agissent sur deux récepteurs différents.",
+              "explication": "Faux : la molécule et le récepteur β2 sont les mêmes ; seules la voie et l'indication changent."
+            },
+            {
+              "id": "k",
+              "reponse": "La terbutaline est un décongestionnant nasal.",
+              "explication": "Faux : les décongestionnants nasaux sont l'oxymétazoline et la naphazoline (α1)."
+            },
+            {
+              "id": "l",
+              "reponse": "L'isoprénaline entraîne une bronchoconstriction.",
+              "explication": "Faux : son activité β2 entraîne une bronchodilatation ; la bronchoconstriction est un effet des bêta-bloquants non cardio-sélectifs."
+            },
+            {
+              "id": "m",
+              "reponse": "Le formotérol est indiqué dans l'hémorragie de la délivrance.",
+              "explication": "Faux : c'est la méthylergométrine ; le formotérol est un bronchodilatateur."
+            }
+          ]
+        },
+        {
+          "id": "q-u4p3g1e2",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les agonistes α1, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "D'autres molécules vasoconstrictrices, comme l'oxymétazoline et la naphazoline"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La phényléphrine est utilisée dans le traitement de l'hypotension en anesthésie.",
+              "explication": "Vrai : elle augmente la pression artérielle."
+            },
+            {
+              "id": "b",
+              "reponse": "La phényléphrine est un vasoconstricteur pur.",
+              "explication": "Vrai : à la différence de la noradrénaline qui a aussi un effet β1."
+            },
+            {
+              "id": "c",
+              "reponse": "L'oxymétazoline est utilisée comme décongestionnant nasal.",
+              "explication": "Vrai : vasoconstriction qui diminue la congestion des muqueuses."
+            },
+            {
+              "id": "d",
+              "reponse": "La naphazoline diminue la congestion des muqueuses par vasoconstriction.",
+              "explication": "Vrai : décongestionnant nasal."
+            },
+            {
+              "id": "e",
+              "reponse": "La méthylergométrine est utilisée dans le traitement médical des hémorragies de la délivrance.",
+              "explication": "Vrai : par son effet vasoconstricteur et utérotonique."
+            },
+            {
+              "id": "f",
+              "reponse": "La méthylergométrine a un effet utérotonique puissant.",
+              "explication": "Vrai : elle contracte l'utérus."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La phényléphrine possède, comme la noradrénaline, un effet β1.",
+              "explication": "Faux : la phényléphrine est un vasoconstricteur pur ; c'est la noradrénaline qui a en plus un effet β1."
+            },
+            {
+              "id": "h",
+              "reponse": "L'oxymétazoline est un bronchodilatateur.",
+              "explication": "Faux : les bronchodilatateurs sont des agonistes β2 (salbutamol, terbutaline, formotérol, salmétérol)."
+            },
+            {
+              "id": "i",
+              "reponse": "La méthylergométrine est utilisée comme tocolytique.",
+              "explication": "Faux : le tocolytique est le salbutamol ; la méthylergométrine contracte l'utérus."
+            },
+            {
+              "id": "j",
+              "reponse": "La naphazoline est un agoniste β2.",
+              "explication": "Faux : c'est un agoniste α1 vasoconstricteur."
+            },
+            {
+              "id": "k",
+              "reponse": "La phényléphrine est indiquée dans les blocs auriculo-ventriculaires.",
+              "explication": "Faux : c'est l'indication de l'isoprénaline."
+            },
+            {
+              "id": "l",
+              "reponse": "La méthylergométrine diminue les contractions utérines.",
+              "explication": "Faux : c'est l'effet du salbutamol ; la méthylergométrine est utérotonique."
+            }
+          ]
+        },
+        {
+          "id": "q-qcl3imbt",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant le mécanisme des sympathomimétiques indirects, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "selon trois mécanismes : l'augmentation de sa libération"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les amphétamines augmentent la libération de noradrénaline.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "L'éphédrine augmente la libération de noradrénaline.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "La cocaïne inhibe la recapture de la noradrénaline.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La clomipramine inhibe la recapture de la noradrénaline.",
+              "explication": "Vrai : c'est un antidépresseur tricyclique."
+            },
+            {
+              "id": "e",
+              "reponse": "L'iproniazide inhibe la dégradation de la noradrénaline.",
+              "explication": "Vrai : c'est un inhibiteur de la mono-amine oxydase (IMAO)."
+            },
+            {
+              "id": "f",
+              "reponse": "La clomipramine est un antidépresseur tricyclique.",
+              "explication": "Vrai : commercialisée sous le nom d'ANAFRANIL®."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La cocaïne augmente la libération de noradrénaline.",
+              "explication": "Faux : la cocaïne inhibe sa recapture ; ce sont les amphétamines et l'éphédrine qui augmentent sa libération."
+            },
+            {
+              "id": "h",
+              "reponse": "L'iproniazide inhibe la recapture de la noradrénaline.",
+              "explication": "Faux : il inhibe sa dégradation (IMAO) ; la recapture est inhibée par la cocaïne et la clomipramine."
+            },
+            {
+              "id": "i",
+              "reponse": "La clomipramine inhibe la mono-amine oxydase.",
+              "explication": "Faux : c'est l'iproniazide ; la clomipramine inhibe la recapture."
+            },
+            {
+              "id": "j",
+              "reponse": "Les amphétamines inhibent la dégradation de la noradrénaline.",
+              "explication": "Faux : elles augmentent sa libération."
+            },
+            {
+              "id": "k",
+              "reponse": "L'éphédrine inhibe la recapture de la noradrénaline.",
+              "explication": "Faux : elle augmente sa libération."
+            },
+            {
+              "id": "l",
+              "reponse": "L'iproniazide est un antidépresseur tricyclique.",
+              "explication": "Faux : c'est un IMAO ; le tricyclique est la clomipramine."
+            }
+          ]
+        },
+        {
+          "id": "q-p9ok2cug",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets et les indications des sympathomimétiques indirects, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "L'éphédrine a un effet transitoire"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les amphétamines sont indiquées dans la narcolepsie (maladie de Gélineau).",
+              "explication": "Vrai : ainsi que chez l'enfant hyperkinétique."
+            },
+            {
+              "id": "b",
+              "reponse": "Les amphétamines ont des effets anorexigènes et stimulants centraux.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Les amphétamines et dérivés sont indiqués chez l'enfant hyperkinétique.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "L'éphédrine est utilisée dans l'hypotension artérielle en anesthésie.",
+              "explication": "Vrai : elle augmente la pression artérielle."
+            },
+            {
+              "id": "e",
+              "reponse": "L'effet de l'éphédrine s'arrête une fois le stock de noradrénaline épuisé.",
+              "explication": "Vrai : son effet est transitoire."
+            },
+            {
+              "id": "f",
+              "reponse": "La cocaïne est un vasoconstricteur et un anesthésique local puissant.",
+              "explication": "Vrai : vasoconstriction α1, avec des effets centraux très marqués."
+            },
+            {
+              "id": "g",
+              "reponse": "Les IMAO sont indiqués dans la dépression.",
+              "explication": "Vrai : comme l'iproniazide."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Lorsque l'effet de l'éphédrine s'épuise, il faut augmenter les doses administrées.",
+              "explication": "Faux : une fois le stock de noradrénaline épuisé, il est inutile d'administrer des doses supplémentaires."
+            },
+            {
+              "id": "i",
+              "reponse": "L'éphédrine est indiquée dans la narcolepsie.",
+              "explication": "Faux : c'est l'indication des amphétamines ; l'éphédrine est utilisée dans l'hypotension en anesthésie."
+            },
+            {
+              "id": "j",
+              "reponse": "La cocaïne est indiquée dans la dépression.",
+              "explication": "Faux : la dépression est l'indication de la clomipramine et de l'iproniazide ; la cocaïne est un stupéfiant."
+            },
+            {
+              "id": "k",
+              "reponse": "La cocaïne a des effets centraux peu marqués.",
+              "explication": "Faux : ses effets centraux sont très marqués (euphorisant, excitant)."
+            },
+            {
+              "id": "l",
+              "reponse": "Les amphétamines stimulent l'appétit.",
+              "explication": "Faux : elles sont anorexigènes, c'est-à-dire qu'elles coupent l'appétit."
+            },
+            {
+              "id": "m",
+              "reponse": "La cocaïne est un vasodilatateur.",
+              "explication": "Faux : c'est un vasoconstricteur (α1)."
+            },
+            {
+              "id": "n",
+              "reponse": "La clomipramine est indiquée dans la narcolepsie.",
+              "explication": "Faux : c'est un antidépresseur indiqué dans la dépression ; la narcolepsie relève des amphétamines."
+            }
+          ]
+        },
+        {
+          "id": "q-41uu2l40",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un patient présente une hypotension artérielle au cours d'une anesthésie. Concernant les molécules évoquées dans cette situation, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "La phényléphrine est un vasoconstricteur pur, à la différence"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La phényléphrine est un sympathomimétique direct agissant sur les récepteurs α1.",
+              "explication": "Vrai : agoniste α1 qui augmente la pression artérielle."
+            },
+            {
+              "id": "b",
+              "reponse": "L'éphédrine est un sympathomimétique indirect qui augmente la libération de noradrénaline.",
+              "explication": "Vrai : elle agit sur la disponibilité du médiateur et non sur le récepteur."
+            },
+            {
+              "id": "c",
+              "reponse": "L'efficacité de l'éphédrine dépend du stock de noradrénaline disponible.",
+              "explication": "Vrai : une fois ce stock épuisé, son effet s'arrête."
+            },
+            {
+              "id": "d",
+              "reponse": "Contrairement à la noradrénaline, la phényléphrine n'a pas d'effet β1.",
+              "explication": "Vrai : la phényléphrine est un vasoconstricteur pur."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "La phényléphrine agit en augmentant la libération de noradrénaline.",
+              "explication": "Faux : c'est le mécanisme de l'éphédrine ; la phényléphrine agit directement sur le récepteur α1."
+            },
+            {
+              "id": "f",
+              "reponse": "Des injections répétées d'éphédrine maintiennent un effet constant.",
+              "explication": "Faux : l'effet s'arrête une fois le stock de noradrénaline épuisé."
+            },
+            {
+              "id": "g",
+              "reponse": "L'effet de la phényléphrine s'arrête une fois le stock de noradrénaline épuisé.",
+              "explication": "Faux : c'est l'éphédrine, qui est indirecte ; la phényléphrine agit directement sur le récepteur."
+            },
+            {
+              "id": "h",
+              "reponse": "La phényléphrine est un sympatholytique direct.",
+              "explication": "Faux : c'est un sympathomimétique direct (agoniste α1)."
+            },
+            {
+              "id": "i",
+              "reponse": "La clonidine peut être utilisée pour corriger cette hypotension.",
+              "explication": "Faux : la clonidine est un antihypertenseur central, qui diminue la pression artérielle."
+            },
+            {
+              "id": "j",
+              "reponse": "La prazosine peut être utilisée pour corriger cette hypotension.",
+              "explication": "Faux : la prazosine est un antagoniste α1 qui diminue la pression artérielle."
+            },
+            {
+              "id": "k",
+              "reponse": "L'isoprénaline est l'agoniste de choix dans cette situation.",
+              "explication": "Faux : l'isoprénaline est indiquée dans les blocs auriculo-ventriculaires, les bradycardies extrêmes et le bas débit cardiaque ; elle est vasodilatatrice par β2."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Sympatholytiques"
+      },
+      "questions": [
+        {
+          "id": "q-fc9el8gn",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les agonistes des récepteurs α2 centraux, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Les agonistes des récepteurs α2 centraux, dits pré-synaptiques"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La clonidine est un agoniste des récepteurs α2 pré-synaptiques.",
+              "explication": "Vrai : comme la rilménidine et la moxonidine."
+            },
+            {
+              "id": "b",
+              "reponse": "Les agonistes α2 centraux sont aussi appelés antihypertenseurs centraux.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Les agonistes α2 centraux diminuent la libération de noradrénaline dans la fente synaptique.",
+              "explication": "Vrai : c'est leur effet inhibiteur."
+            },
+            {
+              "id": "d",
+              "reponse": "La rilménidine est indiquée dans l'hypertension artérielle.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "La moxonidine diminue la pression artérielle par action centrale.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "Les agonistes α2 centraux sont classés parmi les sympatholytiques.",
+              "explication": "Vrai : bien qu'agonistes, ils bloquent les effets sympathiques en réduisant la libération de noradrénaline."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La clonidine est un antagoniste des récepteurs α2.",
+              "explication": "Faux : c'est un agoniste α2 pré-synaptique."
+            },
+            {
+              "id": "h",
+              "reponse": "La clonidine est un antagoniste α1.",
+              "explication": "Faux : les antagonistes α1 sont la prazosine et l'alfuzosine."
+            },
+            {
+              "id": "i",
+              "reponse": "Les agonistes α2 centraux augmentent la libération de noradrénaline.",
+              "explication": "Faux : ils la diminuent ; l'augmentation de la libération est le mécanisme des amphétamines et de l'éphédrine."
+            },
+            {
+              "id": "j",
+              "reponse": "La rilménidine est indiquée dans les dysuries d'origine prostatique.",
+              "explication": "Faux : c'est l'indication de l'alfuzosine."
+            },
+            {
+              "id": "k",
+              "reponse": "Les agonistes α2 centraux agissent sur des récepteurs post-synaptiques.",
+              "explication": "Faux : ils agissent sur des récepteurs α2 pré-synaptiques."
+            },
+            {
+              "id": "l",
+              "reponse": "La moxonidine augmente la pression artérielle.",
+              "explication": "Faux : elle la diminue ; l'augmentation de la pression artérielle est l'effet des agonistes α1 comme la phényléphrine."
+            }
+          ]
+        },
+        {
+          "id": "q-x9ig00pb",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les antagonistes α1, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "L'alfuzosine est aussi utilisée lors d'un adénome de la prostate"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La prazosine est un antagoniste α1 indiqué dans l'hypertension artérielle.",
+              "explication": "Vrai : elle diminue la pression artérielle."
+            },
+            {
+              "id": "b",
+              "reponse": "L'alfuzosine relâche les muscles lisses de la prostate et de l'urètre.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "L'alfuzosine est utilisée dans le traitement symptomatique des dysuries d'origine prostatique.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "L'alfuzosine est utilisée en cas d'adénome de la prostate.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "La prazosine est un agoniste α1.",
+              "explication": "Faux : c'est un antagoniste α1 ; la phényléphrine est un agoniste α1."
+            },
+            {
+              "id": "f",
+              "reponse": "L'alfuzosine est un agoniste α2 central.",
+              "explication": "Faux : les agonistes α2 centraux sont la clonidine, la rilménidine et la moxonidine."
+            },
+            {
+              "id": "g",
+              "reponse": "L'alfuzosine contracte les muscles lisses de la prostate et de l'urètre.",
+              "explication": "Faux : elle les relâche."
+            },
+            {
+              "id": "h",
+              "reponse": "La prazosine augmente la pression artérielle.",
+              "explication": "Faux : elle la diminue."
+            },
+            {
+              "id": "i",
+              "reponse": "L'alfuzosine est utilisée comme décongestionnant nasal.",
+              "explication": "Faux : ce sont l'oxymétazoline et la naphazoline, des agonistes α1."
+            },
+            {
+              "id": "j",
+              "reponse": "La prazosine agit en diminuant la libération de noradrénaline par action centrale.",
+              "explication": "Faux : c'est le mécanisme des agonistes α2 centraux ; la prazosine bloque les récepteurs α1."
+            }
+          ]
+        },
+        {
+          "id": "q-7f53pkdm",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la pharmacologie des bêta-bloquants, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "tous les bêta-bloquants sont des antagonistes compétitifs des récepteurs"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les bêta-bloquants sont des antagonistes compétitifs des récepteurs β.",
+              "explication": "Vrai : c'est le cas de tous les bêta-bloquants."
+            },
+            {
+              "id": "b",
+              "reponse": "Le nom des bêta-bloquants se reconnaît au suffixe -ol.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "L'aténolol est un bêta-bloquant cardio-sélectif.",
+              "explication": "Vrai : comme le bisoprolol."
+            },
+            {
+              "id": "d",
+              "reponse": "Un bêta-bloquant cardio-sélectif est sélectif du récepteur β1.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Le propranolol est un bêta-bloquant non cardio-sélectif.",
+              "explication": "Vrai : il entraîne des effets pulmonaires et vasculaires par blocage β2."
+            },
+            {
+              "id": "f",
+              "reponse": "Les bêta-bloquants cardio-sélectifs conservent relativement la relaxation bronchique.",
+              "explication": "Vrai : ainsi que la vasorelaxation périphérique et les actions métaboliques β2."
+            },
+            {
+              "id": "g",
+              "reponse": "Les bêta-bloquants ayant une activité sympathomimétique intrinsèque sont des agonistes partiels des récepteurs β.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Le propranolol est un bêta-bloquant cardio-sélectif.",
+              "explication": "Faux : il n'est pas cardio-sélectif ; l'aténolol et le bisoprolol le sont."
+            },
+            {
+              "id": "i",
+              "reponse": "Un bêta-bloquant cardio-sélectif est sélectif du récepteur β2.",
+              "explication": "Faux : la cardio-sélectivité est une sélectivité β1."
+            },
+            {
+              "id": "j",
+              "reponse": "L'activité sympathomimétique intrinsèque a un grand intérêt en pratique.",
+              "explication": "Faux : elle a peu d'intérêt et permet juste une vasorelaxation périphérique."
+            },
+            {
+              "id": "k",
+              "reponse": "Tous les bêta-bloquants ont une activité sympathomimétique intrinsèque.",
+              "explication": "Faux : elle n'est décrite que pour certaines molécules."
+            },
+            {
+              "id": "l",
+              "reponse": "Les bêta-bloquants sont des agonistes des récepteurs β.",
+              "explication": "Faux : ce sont des antagonistes compétitifs ; les agonistes β sont par exemple l'isoprénaline ou le salbutamol."
+            },
+            {
+              "id": "m",
+              "reponse": "Le nom des bêta-bloquants se reconnaît au suffixe -zosine.",
+              "explication": "Faux : le suffixe -zosine se retrouve chez les antagonistes α1 (prazosine, alfuzosine)."
+            },
+            {
+              "id": "n",
+              "reponse": "Le bisoprolol entraîne des effets pulmonaires par blocage β2.",
+              "explication": "Faux : le bisoprolol est cardio-sélectif ; ces effets sont ceux du propranolol."
+            }
+          ]
+        },
+        {
+          "id": "q-i25nwy7s",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets et les effets indésirables des bêta-bloquants, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Les effets des bêta-bloquants et leurs effets indésirables sont résumés"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'effet antihypertenseur des bêta-bloquants dépend uniquement du blocage β1.",
+              "explication": "Vrai : le blocage β2 n'y participe pas."
+            },
+            {
+              "id": "b",
+              "reponse": "Les bêta-bloquants diminuent le débit cardiaque, la contractilité myocardique et la production de rénine.",
+              "explication": "Vrai : ce sont les mécanismes de l'effet antihypertenseur."
+            },
+            {
+              "id": "c",
+              "reponse": "En diminuant la glycogénolyse hépatique, les bêta-bloquants exposent le diabétique à des hypoglycémies.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Les bêta-bloquants diminuent la pression intra-oculaire, en particulier en cas de glaucome.",
+              "explication": "Vrai : par diminution de la production de l'humeur aqueuse."
+            },
+            {
+              "id": "e",
+              "reponse": "La bradycardie et le bloc auriculo-ventriculaire sont des effets indésirables cardiaques des bêta-bloquants.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "Un arrêt brutal des bêta-bloquants expose à un effet rebond.",
+              "explication": "Vrai : par augmentation de l'expression des récepteurs β-adrénergiques."
+            },
+            {
+              "id": "g",
+              "reponse": "Les bêta-bloquants peuvent entraîner sédation, dépression et troubles du sommeil.",
+              "explication": "Vrai : effets centraux."
+            },
+            {
+              "id": "h",
+              "reponse": "Les bêta-bloquants peuvent entraîner une prise de poids.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "L'effet antihypertenseur des bêta-bloquants dépend du blocage β2.",
+              "explication": "Faux : il dépend uniquement du blocage β1."
+            },
+            {
+              "id": "j",
+              "reponse": "Les bêta-bloquants augmentent la production de rénine.",
+              "explication": "Faux : ils la diminuent."
+            },
+            {
+              "id": "k",
+              "reponse": "Les bêta-bloquants augmentent la pression intra-oculaire.",
+              "explication": "Faux : ils la diminuent."
+            },
+            {
+              "id": "l",
+              "reponse": "L'effet rebond est dû à une diminution de l'expression des récepteurs β.",
+              "explication": "Faux : il est dû à une augmentation de leur expression."
+            },
+            {
+              "id": "m",
+              "reponse": "Les bêta-bloquants exposent le diabétique à des hyperglycémies par augmentation de la glycogénolyse.",
+              "explication": "Faux : ils diminuent la glycogénolyse et exposent à des hypoglycémies."
+            },
+            {
+              "id": "n",
+              "reponse": "La tachycardie est un effet indésirable cardiaque des bêta-bloquants.",
+              "explication": "Faux : c'est la bradycardie."
+            },
+            {
+              "id": "o",
+              "reponse": "Les bêta-bloquants entraînent une perte de poids.",
+              "explication": "Faux : ils peuvent entraîner une prise de poids."
+            }
+          ]
+        },
+        {
+          "id": "q-6utakoze",
+          "type": "qrp",
+          "nb_bonnes": 2,
+          "niveau": "facile",
+          "question": "Quelles sont des indications des bêta-bloquants ? (2 réponses attendues)",
+          "cours": {
+            "surligner": "Insuffisance cardiaque systolique chronique stable"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Hypertension artérielle.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Insuffisance coronaire.",
+              "explication": "Vrai : par diminution du travail cardiaque."
+            },
+            {
+              "id": "c",
+              "reponse": "Insuffisance cardiaque systolique chronique stable.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "d",
+              "reponse": "Asthme.",
+              "explication": "Faux : c'est une indication des agonistes β2 ; les bêta-bloquants non cardio-sélectifs peuvent au contraire déclencher une crise d'asthme."
+            },
+            {
+              "id": "e",
+              "reponse": "Bloc auriculo-ventriculaire.",
+              "explication": "Faux : c'est une indication de l'isoprénaline ; le BAV est un effet indésirable des bêta-bloquants."
+            },
+            {
+              "id": "f",
+              "reponse": "Dysurie d'origine prostatique.",
+              "explication": "Faux : c'est l'indication de l'alfuzosine."
+            },
+            {
+              "id": "g",
+              "reponse": "Hypotension en anesthésie.",
+              "explication": "Faux : elle relève de la phényléphrine ou de l'éphédrine."
+            },
+            {
+              "id": "h",
+              "reponse": "Menace d'accouchement prématurée.",
+              "explication": "Faux : c'est l'indication du salbutamol tocolytique."
+            },
+            {
+              "id": "i",
+              "reponse": "Narcolepsie.",
+              "explication": "Faux : c'est une indication des amphétamines."
+            }
+          ]
+        },
+        {
+          "id": "q-it1wrgc4",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un patient asthmatique et diabétique doit recevoir un bêta-bloquant pour une hypertension artérielle. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "la cardio-sélectivité conserve l'efficacité antihypertensive"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Un bêta-bloquant cardio-sélectif comme le bisoprolol est préférable au propranolol.",
+              "explication": "Vrai : il limite les effets bronchiques et métaboliques liés au blocage β2."
+            },
+            {
+              "id": "b",
+              "reponse": "La cardio-sélectivité conserve l'efficacité antihypertensive, qui ne dépend que du blocage β1.",
+              "explication": "Vrai : le blocage β2 n'apporte rien au bénéfice recherché."
+            },
+            {
+              "id": "c",
+              "reponse": "Un bêta-bloquant non cardio-sélectif expose ce patient à une crise d'asthme par blocage β2.",
+              "explication": "Vrai : bronchoconstriction et hyperréactivité bronchique."
+            },
+            {
+              "id": "d",
+              "reponse": "Le blocage β2 expose ce patient à des hypoglycémies.",
+              "explication": "Vrai : par diminution de la glycogénolyse hépatique."
+            },
+            {
+              "id": "e",
+              "reponse": "Le blocage des récepteurs β2 s'oppose à la bronchodilatation produite par les agonistes β2 comme le salbutamol.",
+              "explication": "Vrai : la bronchodilatation est un effet β2 ; un antagoniste β2 la bloque."
+            },
+            {
+              "id": "f",
+              "reponse": "L'arrêt du traitement ne devra pas être brutal.",
+              "explication": "Vrai : risque d'effet rebond."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Le propranolol est le bêta-bloquant de choix chez ce patient.",
+              "explication": "Faux : le propranolol n'est pas cardio-sélectif et expose aux effets du blocage β2."
+            },
+            {
+              "id": "h",
+              "reponse": "Le blocage β2 renforce l'effet antihypertenseur.",
+              "explication": "Faux : l'effet antihypertenseur ne dépend que du blocage β1."
+            },
+            {
+              "id": "i",
+              "reponse": "La cardio-sélectivité correspond à une sélectivité pour le récepteur β2.",
+              "explication": "Faux : c'est une sélectivité β1."
+            },
+            {
+              "id": "j",
+              "reponse": "Les bêta-bloquants non cardio-sélectifs sont bronchodilatateurs.",
+              "explication": "Faux : ils entraînent une bronchoconstriction ; la bronchodilatation est un effet des agonistes β2."
+            },
+            {
+              "id": "k",
+              "reponse": "L'arrêt brutal du bêta-bloquant est sans risque.",
+              "explication": "Faux : il expose à un effet rebond par augmentation de l'expression des récepteurs β."
+            },
+            {
+              "id": "l",
+              "reponse": "Les bêta-bloquants augmentent la glycogénolyse hépatique et protègent ce patient des hypoglycémies.",
+              "explication": "Faux : ils diminuent la glycogénolyse hépatique et exposent aux hypoglycémies."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
