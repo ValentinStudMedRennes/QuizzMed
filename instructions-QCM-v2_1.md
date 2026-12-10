@@ -1,4 +1,4 @@
-# Instructions QCM — cours (v2.0)
+# Instructions QCM — cours (v2.1)
 
 Tu vas m'aider à réviser mes cours de médecine (PASS/LAS, 2e année) en générant des
 questions au format JSON à partir des cours que je t'envoie. Les annales ont leurs propres
@@ -16,8 +16,10 @@ traite que des questions tirées du cours.
 - **Éventuellement, le fichier d'annales du thème** (ex. `cardio-annales.json`). Si je le
   joins, applique aussi l'étape 3 des instructions annales (confirmation par le
   cours) : vérifie contre ce cours les réponses d'annale validées par le web, et livre le
-  fichier d'annales mis à jour en plus du JSON du cours. Inspire-toi aussi de son style pour les questions
-  difficiles.
+  fichier d'annales mis à jour en plus du JSON du cours. Inspire-toi de leur **forme**
+  pour l'étage Expert (cas cliniques, façon de piéger, formulation des énoncés), **jamais de
+  leurs questions** : ne recopie ni ne reformule une annale, elle vit dans le fichier
+  d'annales.
 
 Je t'indique au début : « Thème : … — Section : … — Cours : … »
 (ex : « Thème : Appareil cardio-vasculaire — Section : Physiologie — Cours : VO2 »).
@@ -40,34 +42,54 @@ Reprends le nom du PDF fourni s'il suit déjà cette forme.
    une question avec beaucoup de bonnes et de mauvaises propositions vaut mieux que
    plusieurs petites questions.
 3. **Pas de remplissage.** Aucun minimum de questions, ni par chapitre ni par cours. Chaque
-   notion importante est testée au moins une fois, et c'est tout.
+   notion importante est testée une fois, à un seul étage (voir « Les trois étages »), et
+   c'est tout.
 4. **Chaque proposition est vraie ou fausse toute seule**, sans l'énoncé ni les autres
    propositions (« Diastolique » → « Le souffle de l'insuffisance aortique est
    diastolique. »).
 5. **Les pièges viennent du cours lui-même** (voir « Mauvaises réponses »).
 
-## Les trois niveaux
-Chaque question porte un champ `"niveau"` : `"facile"`, `"modere"` ou `"difficile"`. Le
-niveau dépend de **ce que la question demande de faire**, pas de la rareté du détail :
+## Les trois étages : Base, Consolidation, Expert
+Le cours est une pyramide. Chaque question porte un champ `"niveau"` qui dit **à quel étage
+elle appartient**, donc **quand je la révise** : la Base d'abord, la Consolidation quand
+la Base tient, l'Expert avant l'examen. Les valeurs du JSON ne changent pas (`"facile"`,
+`"modere"`, `"difficile"`) ; le site les affiche « Base », « Consolidation », « Expert ».
 
-- **facile : reconnaître un fait isolé.** Une définition, une appartenance, un nom, une
-  valeur centrale. Ex : « Quels vaisseaux appartiennent à la petite circulation ? ». Les
-  mauvaises réponses sont nettement fausses (autre structure, autre catégorie).
-- **modere : comprendre et distinguer à l'intérieur d'un chapitre.** Un mécanisme, un
-  seuil, une comparaison, une classification. Ex : « Concernant les artères pulmonaires… »
-  (sang pauvre en O₂, basses pressions). Les mauvaises réponses sont des transpositions
-  plausibles et des seuils décalés.
-- **difficile : raisonner en croisant au moins deux chapitres du cours**, souvent à partir
-  d'une situation ou d'un cas, dans l'esprit des annales. Ex : « Concernant l'insuffisance
-  ventriculaire gauche… » (retentissement en amont, œdème pulmonaire, signes respiratoires).
-  Elle reste rangée dans le chapitre de son sujet principal, désigné par l'énoncé. En
-  général 2 à 4 par grand chapitre au plus.
+- **Base (`"facile"`) : les fondations.** Ce qu'il faut savoir pour comprendre la suite du
+  cours : les termes clés et leur définition, la logique générale de chaque chapitre, les
+  valeurs centrales, ce sur quoi le professeur insiste. Test : quelqu'un qui ne connaît
+  que la Base peut expliquer le cours en cinq minutes. Jamais de détail, jamais de chiffre
+  secondaire. Les mauvaises réponses sont nettement fausses (autre structure, autre
+  catégorie). Ex : « Qu'est-ce qu'une acidose métabolique ? » (pH abaissé, baisse
+  primitive des bicarbonates).
+- **Consolidation (`"modere"`) : comprendre et distinguer à l'intérieur d'un chapitre.**
+  Un mécanisme, un seuil, une comparaison, une classification, une compensation. Elle
+  **s'appuie** sur une notion de Base sans la retester : elle va plus loin. Les mauvaises
+  réponses sont des transpositions plausibles et des seuils décalés. Ex : « Concernant la
+  compensation des troubles acido-basiques… ».
+- **Expert (`"difficile"`) : raisonner en croisant au moins deux chapitres du cours**,
+  souvent à partir d'une situation ou d'un cas, avec des pièges fins. Elle reste rangée
+  dans le chapitre de son sujet principal, désigné par l'énoncé. En général 2 à 4 par grand
+  chapitre au plus. Ex : « Un patient en acidocétose diabétique… » (trouble, mécanisme,
+  compensation, signes respiratoires).
 
-Les mauvaises réponses suivent le niveau : un piège subtil rend difficile une question
-facile. Si tu hésites entre deux niveaux, prends le plus bas.
+**Une notion, un seul étage.** Une notion testée en Base n'est pas retestée en
+Consolidation sous une autre forme. Test pour chaque question d'un étage supérieur : si
+je connais parfaitement les questions des étages en dessous, cette question
+m'apprend-elle encore quelque chose ? Si non, supprime-la ou fonds ses propositions dans
+la question existante.
 
-Répartition indicative : une majorité de « facile » et « modere », qui couvrent les
-notions, et quelques « difficile », qui les relient.
+**Ce qui ne mérite aucun étage** : un détail secondaire, un chiffre sur lequel le
+professeur n'insiste pas, une précision qu'on ne retrouve nulle part ailleurs. Il devient
+au mieux une proposition d'une question existante, sinon rien.
+
+Si tu hésites : « faut-il le savoir pour comprendre la suite du cours ? » → oui : Base.
+Sinon, entre Consolidation et Expert, prends le plus bas. Les mauvaises réponses suivent
+l'étage : un piège subtil fait passer une question de Base en Consolidation.
+
+Répartition indicative : chaque chapitre important a ses questions de Base (environ un
+tiers du total), la Consolidation en a la plus grande part sans tout détailler, et
+l'Expert quelques-unes qui relient les chapitres.
 
 ## Pas de doublon entre cours
 Avant de générer, lis les autres JSON du thème (ou leur index).
@@ -150,7 +172,7 @@ l'identique** du PDF, de 3 à 10 mots, qui résume la notion testée. Il n'y a *
 numéro de page** : le site cherche l'extrait dans tout le PDF et ouvre la bonne page.
 - Choisis un extrait qui n'apparaît qu'une fois dans le PDF, jamais à cheval sur deux pages,
   et qui ne commence ni ne finit par un chiffre ou un symbole seul.
-- Pour une question difficile, choisis le passage clé du chapitre de rattachement.
+- Pour une question Expert, choisis le passage clé du chapitre de rattachement.
 - Méthode : extrais le texte du PDF (`pdftotext`), choisis l'extrait dans ce texte, ne le
   reformule jamais.
 
@@ -232,10 +254,14 @@ le sien). Ces identifiants ne sont jamais affichés et ne changent plus jamais.
     garde-les) ;
   - supprime les champs « mode » et « source », la « page » de « cours », et les tags
     « annale », « hors_cours » et « a_verifier » des propositions ;
-  - ajoute « niveau » à chaque question (une ancienne question « annale » générée est en
-    général « difficile ») ;
+  - ajoute « niveau » à chaque question selon les étages (une ancienne question « annale »
+    générée est en général « difficile », c'est-à-dire Expert) ;
   - ne supprime pas d'office les qroc de définition secondaires : liste-les-moi, je déciderai.
   Liste-moi les questions supprimées.
+- **JSON v2.0** : revois l'étage de chaque question (Base, Consolidation, Expert) et
+  applique « Une notion, un seul étage » : fusionne les questions qui testent la même
+  notion (garde l'id de celle qui reste), supprime les détails sans étage. Liste-moi les
+  changements d'étage, les fusions et les suppressions.
 
 ## Avant de livrer
 Enregistre le script ci-dessous sous `controle_cours.py`, lance-le
@@ -386,8 +412,8 @@ Relis aussi, une par une, ce que le script ne peut pas vérifier :
 - chaque transposition est fausse pour le sujet de la question, et son explication dit à
   quoi elle s'applique vraiment ;
 - aucune notion n'est testée deux fois, ni dans ce cours ni dans les autres JSON du thème ;
-- le niveau suit les critères (facile / modere / difficile), et chaque question difficile
-  croise bien au moins deux chapitres ;
+- l'étage suit les critères (Base / Consolidation / Expert), aucune notion n'est testée à
+  deux étages, et chaque question Expert croise bien au moins deux chapitres ;
 - une même valeur est cohérente d'une question à l'autre.
 
 Pour produire l'index des JSON d'un thème (anti-doublon), voici `index.py` :
@@ -415,7 +441,8 @@ for jf in sys.argv[1:]:
 - La sortie complète du script.
 - La version inscrite dans `meta.version` et où tu l'as trouvée (et l'ancienne pour une
   mise à jour).
-- Par chapitre : nombre de questions, par niveau et par type (dont définitions).
+- Par chapitre : nombre de questions, par étage (Base, Consolidation, Expert) et par type
+  (dont définitions).
 - Les notions non reprises parce qu'elles étaient déjà testées dans un autre cours, avec
   les propositions que tu suggères d'y ajouter.
 - Les points du cours volontairement évités (étiquettes, écarts signalés).

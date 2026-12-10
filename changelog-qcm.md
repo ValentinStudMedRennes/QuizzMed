@@ -5,6 +5,19 @@ change sa structure (ajout de figures, nouvelle section) ; MINEUR (+0.1) pour le
 ajustements de forme ou de contenu et les reformulations. Le JSON d'un cours reprend la
 version de son fichier 2 dans `meta.version`.
 
+## 2.1 (10/12/2026) : les trois étages (Base, Consolidation, Expert)
+`instructions-QCM-v2_0.md` devient `instructions-QCM-v2_1.md`.
+- Les niveaux deviennent les étages d'une pyramide : Base (`facile`, les fondations),
+  Consolidation (`modere`), Expert (`difficile`). Valeurs du JSON inchangées, libellés du
+  site renommés (`script.js`, `?v=36`).
+- Règle « Une notion, un seul étage » : pas de notion retestée à un étage supérieur ;
+  « Ce qui ne mérite aucun étage » : détails secondaires réduits à une proposition ou
+  supprimés.
+- Répartition indicative : environ un tiers de Base.
+- Annales : s'inspirer de leur forme pour l'Expert, jamais de leurs questions.
+- Mise à jour d'un JSON v2.0 : revoir les étages, fusionner, supprimer ; compte rendu par
+  étage.
+
 ## 2.0 (08/12/2026) : séparation cours / annales
 Deux jeux d'instructions remplacent `instructions-qcm-v1_15.md` :
 `instructions-cours-v2_0.md` et `instructions-annales-v2_0.md`.

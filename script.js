@@ -116,7 +116,8 @@ function parseMode(v,src,where,warns){
   return k||"revision";
 }
 // Niveau de la question (depuis qcm v2.0) : "facile", "modere" ou "difficile" ; absent : "" (non précisé, ancien JSON)
-const NIVS=[["all","Tous niveaux"],["facile","Facile"],["modere","Modéré"],["difficile","Difficile"]];
+// Affichés depuis qcm v2.1 comme les étages d'une pyramide : Base (fondations), Consolidation (mécanismes, distinctions), Expert (pièges, croisements) ; les valeurs du JSON ne changent pas
+const NIVS=[["all","Tous niveaux"],["facile","Base"],["modere","Consolidation"],["difficile","Expert"]];
 function parseNiv(v,where,warns){
   if(v===undefined||v===null)return"";
   const n=typeof v==="string"?v.normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim().toLowerCase():"";
@@ -543,7 +544,7 @@ function renderSrc(cs){   // filtres : chaque choix affiche le nombre de QCM obt
   btnGroup(mb,MODES,v=>modeFilter===v,v=>v==="all"?pm.length:pm.filter(q=>q.mode===v).length,v=>{modeFilter=v;renderTree()});   // un bouton par type d’entraînement, avec le nombre de QCM obtenu
   const pn=base.filter(q=>passBy(q,"niv"));
   $("nivrow").classList.toggle("hidden",!all.some(q=>q.niv)&&!nivOn.size);   // seulement si des questions ont un niveau
-  btnGroup($("nivrow"),NIVS,v=>v==="all"?!nivOn.size:nivOn.has(v),v=>v==="all"?pn.length:pn.filter(q=>q.niv===v).length,v=>{if(v==="all")nivOn.clear();else{nivOn.has(v)?nivOn.delete(v):nivOn.add(v);if(nivOn.size===3)nivOn.clear()}renderTree()});   // niveaux : plusieurs à la fois (facile + modéré…) ; « Tous niveaux » les décoche ; les 3 cochés = tous
+  btnGroup($("nivrow"),NIVS,v=>v==="all"?!nivOn.size:nivOn.has(v),v=>v==="all"?pn.length:pn.filter(q=>q.niv===v).length,v=>{if(v==="all")nivOn.clear();else{nivOn.has(v)?nivOn.delete(v):nivOn.add(v);if(nivOn.size===3)nivOn.clear()}renderTree()});   // niveaux : plusieurs à la fois (base + consolidation…) ; « Tous niveaux » les décoche ; les 3 cochés = tous
   $("defrow").classList.toggle("hidden",!all.some(q=>q.def)&&!defOnly);   // seulement si des questions sont marquées "definition"
   $("defonly").checked=defOnly;$("defcnt").textContent=" · "+base.filter(q=>q.def&&passBy(q,"def")).length+" QCM";
   const py=base.filter(q=>passBy(q,"year")),box=$("yrlist"),fo=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.yr:undefined;
