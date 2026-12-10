@@ -5,6 +5,23 @@ change sa structure (ajout de figures, nouvelle section) ; MINEUR (+0.1) pour le
 ajustements de forme ou de contenu et les reformulations. Le JSON d'un cours reprend la
 version de son fichier 2 dans `meta.version`.
 
+## 2.3 (10/12/2026) : cours v7
+`instructions-QCM-v2_2.md` devient `instructions-QCM-v2_3.md`.
+- Cours v7 : les encadrés « ★ L'essentiel » définissent la Base (un point = une question de
+  Base) ; les encadrés « → Liens » inspirent l'Expert.
+- Les extraits à surligner se prennent dans le corps du cours, jamais dans les encadrés,
+  la carte ou le plan.
+
+## 2.2 (10/12/2026) : questions ouvertes
+`instructions-QCM-v2_1.md` devient `instructions-QCM-v2_2.md`.
+- Nouveau type `ouverte` : je réponds de tête (zone de texte facultative, non corrigée),
+  le site affiche les points clés (« bonnes », 2 à 7) et je coche ceux que j'avais ; juste
+  si tous sont cochés, un point non coché compte comme « oublié » dans le suivi. Site :
+  `isOpen`, `showOpen`, `?v=37` ; `controle_cours.py` accepte le type.
+- « Le type suit l'étage » : la Base en rappel (ouvertes, qroc, listes), la Consolidation
+  et l'Expert en discrimination (qcm, qcu, qrp).
+- Mise à jour d'un JSON v2.0 ou v2.1 : transformer les qcm de Base qui s'y prêtent.
+
 ## 2.1 (10/12/2026) : les trois étages (Base, Consolidation, Expert)
 `instructions-QCM-v2_0.md` devient `instructions-QCM-v2_1.md`.
 - Les niveaux deviennent les étages d'une pyramide : Base (`facile`, les fondations),

@@ -1,4 +1,4 @@
-# Prompt de génération de cours — Version v6.3 (02/12/2026)
+# Prompt de génération de cours — Version v7.0 (10/12/2026)
 # Rappel : incrémenter la version à chaque modification de ce prompt (voir "Journal des versions").
 
 Tu vas m'aider à retravailler des notes de cours en générant 2 fichiers PDF.
@@ -7,6 +7,8 @@ Tu vas m'aider à retravailler des notes de cours en générant 2 fichiers PDF.
 Je te joins toujours deux fichiers :
 1. Les diapositives du professeur (PDF) = le "cours".
 2. Une prise de notes réalisée par un élève.
+3. Éventuellement, la liste des cours déjà présents (noms des PDF de `cours/`), pour les
+   renvois vers les autres cours (encadrés « → Liens », carte du résumé).
 Je t'indique au début de mon message le thème, la section et le nom court du cours
 (ex : « Thème : Appareil cardio-vasculaire — Section : Physiologie — Cours : VO2 »).
 Si je ne l'indique pas, choisis-les toi-même et précise-les dans ta réponse.
@@ -46,8 +48,13 @@ Le fichier JSON de QCM généré ensuite portera le même nom de base.
   propriétés du PDF. Corrige aussi la même erreur dans le fichier 1.
 
 ## Fichier 1 : Résumé
+But : voir d'un coup d'œil tout ce que contient le cours, en particulier tous les seuils.
 - Format A4 paysage, texte réparti sur 3 colonnes.
-- Commence par les métadonnées, puis le plan complet du cours (parties, sous-parties).
+- **Page 1 : « Carte du cours »**, sur une seule page : une carte par chapitre (titre du
+  chapitre en bandeau coloré, puis 3 à 5 repères télégraphiques : seuils, valeurs,
+  classements, ce qui distingue) ; une couleur par partie ; un encadré « Autres cours liés »
+  (3 à 6 cours, chacun avec le nom de son PDF entre parenthèses).
+- Puis les métadonnées et le plan complet du cours (parties, sous-parties).
 - Au début de chaque chapitre, un encadré "Mots-clés" liste tous les mots-clés
   du chapitre, séparés par des points-virgules.
 - Reprend ensuite les notions clés de chaque chapitre, de façon concise, organisées
@@ -107,10 +114,36 @@ les différents types de diurétiques, des pathologies voisines, des hormones pr
   de colonnes, et ne coupe jamais une ligne (un élément) entre deux pages.
 
 ## Fichier 2 : Version complète
-C'est la version de référence : le site l'affiche avec pdf.js, et les QCM y renvoient
-par numéro de page et par passage surligné.
+C'est le cours dans lequel j'apprends, et la référence des QCM (ils y renvoient par
+passage surligné).
 - Format A4 portrait, une colonne, prose rédigée, dans l'ordre des diapositives.
-- Commence par les métadonnées, puis la légende des couleurs.
+- Commence par les métadonnées et la légende des couleurs (page 1), puis un **plan
+  cliquable** (chaque titre renvoie à sa page, page 2), puis le cours.
+- Chaque partie commence par un bandeau coloré ; chaque titre (chapitre, sous-chapitre)
+  est un signet du PDF (panneau latéral du lecteur) et reste sur la même page que le
+  contenu qui le suit. Le numéro de page du pied de page renvoie au plan.
+
+### La pyramide dans chaque chapitre
+- **« ★ L'essentiel »**, juste sous le titre du chapitre : encadré bleu clair, 3 à 6
+  points, ce qu'il faut savoir du chapitre (l'étage Base des QCM) : les définitions et
+  notions sans lesquelles la suite ne se comprend pas, les valeurs centrales, ce sur quoi
+  l'enseignant insiste. Chaque point est une phrase autonome, courte, qui pourrait servir
+  de point clé à une question ouverte. Jamais de détail.
+  - **Reformule toujours** : aucun point ne recopie une phrase ou un passage de 3 mots ou
+    plus du cours tel quel (le site surligne la 1re occurrence d'un passage : il
+    tomberait sur l'encadré au lieu du cours).
+  - Rien de nouveau : chaque point résume ce que le chapitre dit plus loin.
+- Le corps du chapitre, comme avant (Consolidation).
+- **« → Liens »**, à la fin du chapitre : encadré gris, 2 à 4 lignes, ce qui relie le
+  chapitre au reste du cours (lien interne cliquable vers le titre visé, suivi de « (ce
+  cours) ») et aux autres cours (simple renvoi, suivi de « (voir <nom du PDF sans .pdf>) »,
+  sans lien). Ces liens nourrissent les questions Expert.
+
+### Alléger sans rien perdre
+- Les passages [Non abordé cette année] et [Non évalué : culture générale] sont écrits en
+  **gris clair**, de l'étiquette jusqu'à l'étiquette suivante ou la fin du paragraphe : ils
+  restent pour mémoire mais ne coupent plus la lecture.
+- Le tableau récapitulatif des arbitrages et le glossaire sont en **annexe**, à la fin.
 - Toutes les notions expliquées en toutes lettres, sans abréviation.
 - Garde tous les chiffres du cours, même ceux à ne pas apprendre (signale-les).
 - Schémas, graphiques et images (dont les images d'imagerie médicale) :
@@ -250,7 +283,10 @@ par numéro de page et par passage surligné.
   la localisation retenue (pour que je les vérifie), points à vérifier avec
   l'enseignant, version du prompt utilisée, et si le résumé contient des tableaux
   comparatifs (sinon, pourquoi).
-- Rappelle que le fichier 2 ne doit plus être régénéré une fois les QCM créés.
+- Vérifie que chaque point de « L'essentiel » ne recopie aucun passage du cours (cherche
+  chaque groupe de 4 mots dans l'extraction pdftotext).
+- Rappelle que le fichier 2 ne doit plus être régénéré une fois les QCM créés (s'il l'est,
+  passe à une version majeure : la conversation QCM met alors le JSON à jour).
 
 ## Journal des versions
 Règle :
@@ -261,6 +297,10 @@ Règle :
 - MINEUR (passage à X.Y, ex. 4.3 → 4.4) : la modification ne change pas radicalement
   la structure (ajustement de forme ou de contenu, reformulation, ajout ou
   modification d'une partie du résumé).
+- v7.0 (10/12/2026) : pyramide dans chaque chapitre du fichier 2 (« ★ L'essentiel » en
+  tête, reformulé ; « → Liens » en fin) ; plan cliquable, signets, titres collés à leur
+  contenu ; passages non abordés en gris clair ; carte du cours en page 1 du résumé ;
+  renvois vers les autres cours écrits, sans lien (pilote : cardio-biochim-marqueurs).
 - v6.3 (02/12/2026) : poids des images : JPEG qualité 85, 2000 px au plus,
   moins de 10 Mo par fichier, vérification du poids à la livraison (les cours
   générés jusqu'ici, en PNG pleine résolution, pesaient jusqu'à 56 Mo).

@@ -70,6 +70,7 @@ function coursOf(c,def){
 // ----- Réponses écrites : "qroc" (un mot ou une expression) et "liste" (plusieurs réponses séparées par des virgules, dans n’importe quel ordre) -----
 // Comparaison : majuscules, espaces, tirets, apostrophes et ponctuation finale ignorés ; juste aux accents près = acceptée avec un avertissement.
 const WRITTEN=["qroc","liste"],written=t=>WRITTEN.includes(t);
+const isOpen=t=>t==="ouverte";   // question ouverte (qcm v2.2) : réponse de tête (ou écrite, non corrigée), puis on coche soi-même les points clés qu’on avait
 const wStrict=s=>String(s).normalize("NFC").toLowerCase().replace(/œ/g,"oe").replace(/æ/g,"ae").replace(/[.!?;:…]+\s*$/,"").replace(/[\s'’‘ʼ´`\-‐‑–—_]+/g,"");
 const wLoose=s=>wStrict(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 const wSplit=(t,liste)=>(liste?String(t).split(/[,;\n]/):[String(t)]).map(x=>x.trim()).filter(x=>wLoose(x));   // liste : virgules (ou points-virgules) entre les réponses
@@ -131,8 +132,8 @@ function clean(list,where,warns,def,ann){   // ann : { sujet, annee, session } p
   const out=[];
   list.forEach((x,n)=>{
     const type=x&&x.type!==undefined?String(x.type).toLowerCase():"qcm";
-    if(!["qcm","qcu","qrp",...WRITTEN].includes(type)){warns.push(where+" : question n°"+(n+1)+" ignorée (type « "+type+" » pas encore pris en charge)");return}   // qcm : choix multiple · qcu : choix unique · qrp : nombre de réponses précisé (champ nb_bonnes) · qroc, liste : réponse écrite
-    const W=written(type);   // réponse écrite : seulement "bonnes" (les réponses attendues), pas de "mauvaises"
+    if(!["qcm","qcu","qrp",...WRITTEN,"ouverte"].includes(type)){warns.push(where+" : question n°"+(n+1)+" ignorée (type « "+type+" » pas encore pris en charge)");return}   // qcm : choix multiple · qcu : choix unique · qrp : nombre de réponses précisé (champ nb_bonnes) · qroc, liste : réponse écrite · ouverte : points clés auto-évalués
+    const W=written(type)||isOpen(type);   // réponse écrite ou ouverte : seulement "bonnes" (réponses attendues, points clés), pas de "mauvaises"
     const ok=x&&typeof x.question==="string"&&Array.isArray(x.bonnes)&&(Array.isArray(x.mauvaises)||W&&x.mauvaises===undefined);
     const b=ok?x.bonnes.map(ans):[],m=ok&&!W?x.mauvaises.map(ans):[];   // réponse écrite : "mauvaises" ignoré
     if(!ok||b.includes(null)||m.includes(null)||b.length+m.length===0){warns.push(where+" : question n°"+(n+1)+" ignorée (attendu : question, bonnes et mauvaises, avec « reponse » dans chaque réponse)");return}
@@ -141,11 +142,11 @@ function clean(list,where,warns,def,ann){   // ann : { sujet, annee, session } p
     if(type==="liste"&&uniq(b).length<2){warns.push(where+" : question n°"+(n+1)+" ignorée (liste : au moins 2 réponses attendues dans « bonnes »)");return}
     const nb=x.nb_bonnes;   // QRP : nombre de bonnes réponses affichées, de 2 à 4, au plus le nombre de bonnes du fichier
     if(type==="qrp"&&!(Number.isInteger(nb)&&nb>=2&&nb<PROPS&&nb<=uniq(b).length)){warns.push(where+" : question n°"+(n+1)+" ignorée (QRP : « nb_bonnes » doit être un entier de 2 à "+(PROPS-1)+", sans dépasser le nombre de bonnes réponses)");return}
-    if(x.definition!==undefined&&!(W&&typeof x.definition==="boolean"))warns.push(where+" : question n°"+(n+1)+" : « definition » ignoré (true ou false, seulement pour qroc et liste)");
+    if(x.definition!==undefined&&!(written(type)&&typeof x.definition==="boolean"))warns.push(where+" : question n°"+(n+1)+" : « definition » ignoré (true ou false, seulement pour qroc et liste)");
     const disc=ann&&typeof x.discipline==="string"?x.discipline.trim():"";if(disc)discs.add(disc);
     const source=ann?parseSource({type:"annale",references:[{sujet:ann.sujet,annee:ann.annee,session:ann.session,discipline:disc,numero:x.numero}]}):parseSource(x.source);   // "source", "mode" et les tags "annale" peuvent manquer (qcm v2.0) ; encore lus dans les anciens JSON
     const telQuel=ann?x.ouverte!==true:source.key==="annale"&&[...b,...m].every(a=>a.annale);   // QCM d’annale repris tel quel : tous ses items restent affichés (pas une question ouverte, dont les mauvaises réponses sont "ajoutee")
-    out.push({id:x.id!==undefined?String(x.id):null,type,...(type==="qrp"?{n:nb}:{}),question:x.question,bonnes:uniq(b),mauvaises:uniq(m),cours:ann?null:coursOf(x.cours,def),def:W&&x.definition===true,source,telQuel,disc,niv:parseNiv(x.niveau,where+" : question n°"+(n+1),warns),mode:parseMode(x.mode,source,where+" : question n°"+(n+1),warns)});
+    out.push({id:x.id!==undefined?String(x.id):null,type,...(type==="qrp"?{n:nb}:{}),question:x.question,bonnes:uniq(b),mauvaises:uniq(m),cours:ann?null:coursOf(x.cours,def),def:written(type)&&x.definition===true,source,telQuel,disc,niv:parseNiv(x.niveau,where+" : question n°"+(n+1),warns),mode:parseMode(x.mode,source,where+" : question n°"+(n+1),warns)});
   });
   return out;
 }
@@ -329,7 +330,7 @@ const LV_NAMES=["jamais vue","à revoir après 1 jour","après 3 jours","après 
 const RANK=[1,0,2,3,4,5];   // priorité du tirage par niveau : J1 (ratées) d’abord, puis J0 (jamais vues), puis J3, J7…
 const REEVAL=0.2;           // part du QCM (à partir de 4 questions) prise dans des niveaux plus hauts, pour les réévaluer
 let stats=null;             // null : pas de suivi (site en ligne ou fichier illisible)
-const openSt=new Set();     // thèmes dépliés dans le volet de suivi
+const openSt=new Set();     // thèmes, sections et cours dépliés dans le volet de suivi (tout est replié au départ)
 const dayStr=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const today=()=>dayStr(new Date());
 const frDate=s=>{const[y,m,d]=String(s).split("-").map(Number);return d&&m?d+" "+["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"][m-1]:s};   // "2026-12-08" → « 8 décembre »
@@ -363,11 +364,13 @@ function record(q){   // question du quiz qui vient d’être validée : niveau,
   });
   stats.questions[id]=s;q.lv=[n,s.niveau,early&&q.perfect?s.prochaine:""];saveStats(id,s);
 }
-function know(){   // « Je la connais » : sans y répondre, la question monte d’un niveau (J0 → J3, comme une réussite), même révisée en avance ; puis question suivante
-  const q=quiz[i],id=q.src.id;if(!stats||!id||q.answered||q.known)return;
+function know(){   // « Je la connais » : la question monte d’un niveau (J0 → J3, comme une réussite), même révisée en avance ; avant réponse : question suivante ; après réponse : depuis le niveau obtenu, on reste sur la question
+  const q=quiz[i],id=q.src.id;if(!stats||!id||q.known||q.pushed)return;
   const s=stats.questions[id]||{niveau:0,vue:0,ratee:0,props:{}},n=lvl(q.src);if(n>=TOP)return;
   s.niveau=Math.max(2,n+1);s.prochaine=inDays(DAYS[s.niveau]);s.derniere=today();   // vue, ratee et props ne bougent pas : pas de réponse donnée
-  stats.questions[id]=s;q.known=[n,s.niveau];saveStats(id,s);next();
+  stats.questions[id]=s;saveStats(id,s);
+  if(q.answered){q.pushed=[n,s.niveau];show();return}   // après réponse : vue, ratee et props gardent la réponse donnée ; score inchangé
+  q.known=[n,s.niveau];next();
 }
 function srsPick(qs,nq){   // tirage : d’abord les questions à faire aujourd’hui par niveau (J1, J0, J3…), puis les plus proches de leur date ; ~20 % réservés à des niveaux plus hauts
   const mix=favor?wshuffle:shuffle,rank=q=>RANK[lvl(q)];
@@ -408,9 +411,10 @@ function renderStats(){   // volet : thème › section › cours › chapitre, 
     const open=openSt.has(th);
     line(th.nom,th.chapitres,0,{open,fn:()=>{open?openSt.delete(th):openSt.add(th);renderStats()}});
     if(!open)return;
+    const tog=(x,title,chs,depth)=>{const o=openSt.has(x);line(title,chs,depth,{open:o,fn:()=>{o?openSt.delete(x):openSt.add(x);renderStats()}});return o};   // ligne repliable
     th.sections.forEach(sec=>{
-      const d=sec.show?2:1;if(sec.show)line(sec.nom,sec.chapitres,1);
-      sec.files.forEach(f=>{const e=sec.showFiles?d+1:d;if(sec.showFiles)line(f.titre,f.chapitres,d);f.chapitres.forEach(c=>line(c.titre,[c],e))});
+      const d=sec.show?2:1;if(sec.show&&!tog(sec,sec.nom,sec.chapitres,1))return;
+      sec.files.forEach(f=>{const e=sec.showFiles?d+1:d;if(sec.showFiles&&!tog(f,f.titre,f.chapitres,d))return;f.chapitres.forEach(c=>line(c.titre,[c],e))});
     });
   });
   t.append(tb);$("statbody").innerHTML="";$("statbody").append(t);
@@ -625,6 +629,7 @@ function build(q,ordre){   // ordre : sujet refait en entier, les items d’un Q
   const k=qrp?q.n:!multi?1:lo<=hi?rnd(lo,hi):hi;   // nombre de bonnes réponses : nb_bonnes tirées au hasard (qrp), une (qcu), nombre tiré au hasard (qcm)
   const m=Math.min(M,total-k);              // le reste : mauvaises réponses
   const mk=v=>a=>({t:a.reponse,why:a.explication,ok:v,annale:a.annale,key:a.id||"t:"+a.reponse,forms:[a.reponse,...(a.syn||[])]});   // key : clé de suivi (lettre, sinon le texte) · forms : formes acceptées d’une réponse écrite
+  if(isOpen(q.type))return{src:q,type:q.type,n:G,question:q.question,path:q.path,cours:q.cours,source:q.source,opts:q.bonnes.map(mk(true)),typed:"",revealed:false,answered:false,skipped:false,sel:[],perfect:false};   // ouverte : tous les points clés, dans l’ordre du fichier
   if(written(q.type))return{src:q,type:q.type,n:G,question:q.question,path:q.path,cours:q.cours,source:q.source,opts:q.bonnes.map(mk(true)),typed:"",answered:false,skipped:false,sel:[],perfect:false};   // réponse écrite : toutes les réponses attendues
   const good=shuffle(q.bonnes).slice(0,k).map(mk(true));
   let opts;
@@ -692,10 +697,11 @@ function show(){
   if(q.type==="qrp"){const t=document.createElement("span");t.className="badge qrp";t.textContent="QRP";t.title=q.n+" réponses attendues";$("qsrc").prepend(t);$("qsrc").classList.remove("hidden")}
   if(q.src.niv){const t=document.createElement("span");t.className="badge niv "+q.src.niv;t.textContent=nivName(q.src.niv);t.title="Niveau de la question";$("qsrc").append(t);$("qsrc").classList.remove("hidden")}
   if(stats&&q.src.id){const t=document.createElement("span"),l=q.lv?q.lv[0]:q.known?q.known[0]:lvl(q.src);t.className="badge lvb l"+l;t.textContent=LEVELS[l];t.title="Niveau de suivi : "+LV_NAMES[l];$("qsrc").append(t);$("qsrc").classList.remove("hidden")}
-  $("qhint").textContent=q.type==="qroc"?"Écris ta réponse.":q.type==="liste"?"Écris les "+q.n+" réponses, séparées par des virgules, dans n’importe quel ordre.":"Coche toutes les bonnes réponses.";
+  $("qhint").textContent=isOpen(q.type)?(q.answered?"Points clés de la réponse.":q.revealed?"Coche les points clés que tu avais, puis valide.":"Réponds de tête ou écris ta réponse (elle n’est pas corrigée), puis affiche les points clés."):q.type==="qroc"?"Écris ta réponse.":q.type==="liste"?"Écris les "+q.n+" réponses, séparées par des virgules, dans n’importe quel ordre.":"Coche toutes les bonnes réponses.";
   $("seecourse").classList.toggle("hidden",!q.cours);   // annales : jamais de renvoi au cours
   if(q.cours&&!$("course").classList.contains("hidden"))openCourse(q.cours);   // volet déjà ouvert : il suit la question
-  if(written(q.type))showWritten(q);
+  if(isOpen(q.type))showOpen(q);
+  else if(written(q.type))showWritten(q);
   else q.opts.forEach((o,n)=>{
     const l=document.createElement("label");l.className="opt";
     const c=document.createElement("input");c.type="checkbox";
@@ -716,13 +722,14 @@ function show(){
   if(q.answered){
     const nb=q.opts.filter(o=>o.ok).length,f=q.sel.filter(Boolean).length;
     $("fb").style.color=q.perfect?"var(--ok)":"var(--ko)";
-    $("fb").textContent=(q.perfect?"✓ Correct !":"✗ Incorrect.")+(written(q.type)?(q.type==="liste"?" "+f+" / "+nb+" trouvée"+(f>1?"s":"")+(q.extra.length?", "+q.extra.length+" en trop":"")+".":"")+(q.acc.some(Boolean)?" ⚠ Attention aux accents.":""):" "+(nb===0?"Il n’y avait aucune bonne réponse.":nb+" bonne(s) réponse(s) attendue(s)."));
+    $("fb").textContent=isOpen(q.type)?(q.perfect?"✓ Tous les points clés.":"✗ "+f+" / "+nb+" point"+(nb>1?"s":"")+" clé"+(nb>1?"s":"")+"."):(q.perfect?"✓ Correct !":"✗ Incorrect.")+(written(q.type)?(q.type==="liste"?" "+f+" / "+nb+" trouvée"+(f>1?"s":"")+(q.extra.length?", "+q.extra.length+" en trop":"")+".":"")+(q.acc.some(Boolean)?" ⚠ Attention aux accents.":""):" "+(nb===0?"Il n’y avait aucune bonne réponse.":nb+" bonne(s) réponse(s) attendue(s)."));
     if(q.lv){const d=document.createElement("div");d.className="lvnote";const[a,b,keep]=q.lv;d.textContent=keep?"Révisée en avance : niveau "+LEVELS[a]+" inchangé, retour prévu le "+frDate(keep)+".":"Niveau "+LEVELS[a]+" → "+LEVELS[b]+" : la question revient dans "+DAYS[b]+" jour"+(DAYS[b]>1?"s":"")+".";$("fb").append(d)}
   }
+  if(q.pushed){const[a,b]=q.pushed,d=document.createElement("div");d.className="lvnote";d.textContent="⏫ Poussée au niveau suivant : "+LEVELS[a]+" → "+LEVELS[b]+", la question revient dans "+DAYS[b]+" jours.";$("fb").append(d)}
   if(q.known){const[a,b]=q.known;$("fb").style.color="var(--muted)";$("fb").textContent="⏫ Marquée connue : niveau "+LEVELS[a]+" → "+LEVELS[b]+", la question revient dans "+DAYS[b]+" jours."}
-  $("valid").classList.toggle("hidden",q.answered||!!q.known);
-  const kb=$("known"),top=lvl(q.src)>=TOP;kb.classList.toggle("hidden",!stats||!q.src.id||q.answered||!!q.known);kb.disabled=top;
-  kb.title=top?"Déjà au niveau maximal (J30)":"Je la connais bien : monter d’un niveau sans répondre ("+LEVELS[lvl(q.src)]+" → "+LEVELS[Math.max(2,lvl(q.src)+1)]+"), puis question suivante";
+  $("valid").classList.toggle("hidden",q.answered||!!q.known);$("valid").textContent=isOpen(q.type)&&!q.revealed?"Voir la réponse":"Valider";
+  const kb=$("known"),top=lvl(q.src)>=TOP;kb.classList.toggle("hidden",!stats||!q.src.id||!!q.known||!!q.pushed);kb.disabled=top;   // aussi après réponse, une seule fois
+  kb.title=top?"Déjà au niveau maximal (J30)":(q.answered?"Je la connais bien : pousser au niveau suivant (":"Je la connais bien : monter d’un niveau sans répondre (")+LEVELS[lvl(q.src)]+" → "+LEVELS[Math.max(2,lvl(q.src)+1)]+")"+(q.answered?"":", puis question suivante");
   $("next").textContent=q.answered||q.known?"Suivante →":"Passer →";
   $("prev").disabled=i===0;
   renderNav();
@@ -746,6 +753,20 @@ function showWritten(q){   // qroc / liste : champ de saisie ; après validation
     line(h>=0?"good":"missed",o.t,(h>=0?"✓ Trouvée":q.type==="qroc"?"✗ Réponse attendue":"✗ Oubliée")+(o.why?" : "+o.why:""),q.acc[n]?"⚠ Acceptée, mais attention aux accents : tu as écrit « "+q.items[h]+" », on écrit « "+o.t+" ».":"")});
   q.extra.forEach(t=>line("bad","« "+t+" »","✗ "+(q.type==="qroc"?"Ta réponse ne correspond pas à la réponse attendue.":"Ne fait pas partie des réponses attendues.")));
 }
+function showOpen(q){   // ouverte : zone de texte libre (non corrigée) ; puis les points clés à cocher soi-même ; après validation, chaque point avec son explication
+  const ta=document.createElement("textarea");ta.id="wopen";ta.className="win wopen";ta.value=q.typed||"";ta.rows=3;
+  ta.placeholder="Ta réponse (facultatif)";ta.setAttribute("aria-label","Ta réponse, facultative et non corrigée");ta.disabled=q.revealed||!!q.known;ta.oninput=()=>q.typed=ta.value;
+  if(!q.revealed&&!q.known||q.typed)$("opts").append(ta);   // après la révélation : gardée seulement si tu as écrit quelque chose, pour comparer
+  if(!q.revealed)return;
+  q.opts.forEach((o,n)=>{
+    const l=document.createElement("label");l.className="opt";
+    const c=document.createElement("input");c.type="checkbox";
+    const d=document.createElement("div");const s=document.createElement("span");s.textContent=o.t;d.append(s);
+    if(q.answered){c.checked=q.sel[n];c.disabled=true;l.classList.add("locked",q.sel[n]?"good":"missed");
+      const w=document.createElement("div");w.className="why";w.textContent=(q.sel[n]?"✓ Je l’avais":"✗ Oublié")+(o.why?" : "+o.why:"");d.append(w)}
+    l.append(c,d);$("opts").append(l);
+  });
+}
 function qrpLimit(n){   // QRP : une fois n cases cochées, les autres sont grisées (décocher les libère)
   const cs=[...$("opts").querySelectorAll("input")],full=cs.filter(c=>c.checked).length>=n;
   cs.forEach(c=>{c.disabled=full&&!c.checked;c.closest("label").classList.toggle("full",c.disabled)});
@@ -762,7 +783,10 @@ function renderSource(s){   // pastille d’origine + références d’annales
 }
 function validate(){
   const q=quiz[i];if(q.answered||q.known)return;
-  if(written(q.type)){   // réponse écrite : juste si toutes les réponses attendues sont trouvées, sans saisie en trop
+  if(isOpen(q.type)&&!q.revealed){q.typed=$("wopen").value;q.revealed=true;show();return}   // 1er clic : affiche les points clés à cocher
+  if(isOpen(q.type)){   // juste si tous les points clés sont cochés ; un point non coché compte comme « oublié » dans le suivi
+    q.sel=[...$("opts").querySelectorAll("input")].map(c=>c.checked);q.perfect=q.sel.every(Boolean);
+  }else if(written(q.type)){   // réponse écrite : juste si toutes les réponses attendues sont trouvées, sans saisie en trop
     q.typed=$("win").value;Object.assign(q,wMatch(wSplit(q.typed,q.type==="liste"),q.opts));
     q.sel=q.hit.map(h=>h>=0);q.perfect=q.sel.every(Boolean)&&!q.extra.length;   // sel : sert au suivi (réponse oubliée = « oubliée »)
   }else{
@@ -796,7 +820,7 @@ function finish(){
     [...g.keys()].sort(srcSort).forEach(k=>{const x=g.get(k),d=document.createElement("div");
       d.textContent=(srcLabels.get(k)||k)+" : "+x.ok+" / "+x.n+" juste(s)"+(x.n-x.un?" ("+Math.round(x.ok/(x.n-x.un)*100)+" % des questions répondues)":"")+(x.un?" · "+x.un+" sans réponse":"");bs.append(d)});
   }
-  const lv=quiz.map(q=>q.lv||q.known).filter(Boolean),up=lv.filter(x=>x[1]>x[0]).length,down=lv.filter(x=>x[1]<x[0]).length;   // marquées connues comprises
+  const lv=quiz.map(q=>q.pushed?[q.lv?q.lv[0]:q.pushed[0],q.pushed[1]]:q.lv||q.known).filter(Boolean),up=lv.filter(x=>x[1]>x[0]).length,down=lv.filter(x=>x[1]<x[0]).length;   // marquées connues comprises
   if(lv.length){const d=document.createElement("div");d.textContent="Suivi : "+up+" question(s) montée(s) d’un niveau, "+down+" redescendue(s)"+(lv.length-up-down?", "+(lv.length-up-down)+" inchangée(s)":"")+".";bs.append(d)}
   const ko=quiz.map((q,n)=>q.answered&&!q.perfect?"n°"+(n+1)+" "+q.question:null).filter(Boolean);
   $("miss").textContent=ko.length?"À revoir : "+ko.join(" · "):(un?"":"Sans faute, bravo !");

@@ -1,4 +1,4 @@
-# Instructions QCM — cours (v2.1)
+# Instructions QCM — cours (v2.3)
 
 Tu vas m'aider à réviser mes cours de médecine (PASS/LAS, 2e année) en générant des
 questions au format JSON à partir des cours que je t'envoie. Les annales ont leurs propres
@@ -83,6 +83,11 @@ la question existante.
 professeur n'insiste pas, une précision qu'on ne retrouve nulle part ailleurs. Il devient
 au mieux une proposition d'une question existante, sinon rien.
 
+**Cours v7 (encadrés « ★ L'essentiel »)** : chaque encadré donne la Base du chapitre.
+Chaque point y est testé à l'étage Base (de préférence en question ouverte, qroc ou liste),
+et une notion absente de l'encadré n'est pas de la Base. Les encadrés « → Liens » donnent
+des idées de questions Expert.
+
 Si tu hésites : « faut-il le savoir pour comprendre la suite du cours ? » → oui : Base.
 Sinon, entre Consolidation et Expert, prends le plus bas. Les mauvaises réponses suivent
 l'étage : un piège subtil fait passer une question de Base en Consolidation.
@@ -90,6 +95,13 @@ l'étage : un piège subtil fait passer une question de Base en Consolidation.
 Répartition indicative : chaque chapitre important a ses questions de Base (environ un
 tiers du total), la Consolidation en a la plus grande part sans tout détailler, et
 l'Expert quelques-unes qui relient les chapitres.
+
+**Le type suit l'étage.** La Base fait travailler le **rappel** : une ou deux questions
+**ouvertes** par chapitre pour la logique (« Comment reconnaît-on un rythme sinusal ? »),
+des **qroc** et des **listes** pour les faits nets (un terme, une valeur, une liste
+fermée), et des qcm seulement quand la réponse ne s'écrit pas en quelques mots. La
+Consolidation et l'Expert font travailler la **discrimination** : qcm, qcu et qrp, avec
+des pièges. Une notion posée en question ouverte n'est pas reprise en qcm à la Base.
 
 ## Pas de doublon entre cours
 Avant de générer, lis les autres JSON du thème (ou leur index).
@@ -121,6 +133,11 @@ Avant de générer, lis les autres JSON du thème (ou leur index).
 - **liste** : une liste fermée que le cours donne en entier (2 à 8 éléments), à écrire
   séparée par des virgules. Toutes les réponses dans « bonnes », pas de « mauvaises »,
   aucune mention à la fin de l'énoncé.
+- **ouverte** : une question qui demande d'expliquer (« Comment reconnaît-on… ? », « À
+  quoi correspondent… ? », « Dans quel ordre… ? »). Je réponds de tête, puis le site
+  affiche les **points clés** et je coche ceux que j'avais : juste si je les avais tous.
+  « bonnes » contient 2 à 7 points clés, pas de « mauvaises », aucune mention à la fin de
+  l'énoncé, pas de « synonymes » ni de « definition ».
 
 Règles des types contraints (qcu, qrp) :
 - Les bonnes réponses sont interchangeables : tout tirage de N d'entre elles donne une
@@ -131,6 +148,13 @@ Règles des types contraints (qcu, qrp) :
   de trancher, et l'explication le dit.
 - Un énoncé négatif n'est pas retourné : « Quelle proposition est fausse ? (une seule
   réponse attendue) » met la proposition fausse dans « bonnes ».
+
+Règles des questions ouvertes :
+- Chaque point clé est **une idée vérifiable seule**, courte, que je peux cocher sans
+  hésiter (« Une onde P précède chaque QRS. ») ; jamais deux idées dans un point.
+- Les points couvrent toute la réponse attendue, et rien de plus : pas de détail.
+- Si l'ordre compte, numérote les points (« 1. La fréquence cardiaque. »).
+- L'explication de chaque point dit pourquoi (« Elle se propage du haut vers le bas… »).
 
 Règles des réponses écrites (qroc, liste) :
 - « reponse » : la forme correcte, bien orthographiée, la plus courte possible (« Pancréas »).
@@ -170,6 +194,8 @@ présence de sang dans les urines. »). N'écris jamais `"definition": false`.
 Chaque question a un champ `"cours": { "surligner": "…" }` : un extrait **copié à
 l'identique** du PDF, de 3 à 10 mots, qui résume la notion testée. Il n'y a **plus de
 numéro de page** : le site cherche l'extrait dans tout le PDF et ouvre la bonne page.
+- Prends l'extrait dans le corps du cours, jamais dans un encadré « L'essentiel » ou
+  « Liens », ni dans la carte ou le plan.
 - Choisis un extrait qui n'apparaît qu'une fois dans le PDF, jamais à cheval sur deux pages,
   et qui ne commence ni ne finit par un chiffre ou un symbole seul.
 - Pour une question Expert, choisis le passage clé du chapitre de rattachement.
@@ -230,6 +256,17 @@ le sien). Ces identifiants ne sont jamais affichés et ne changent plus jamais.
           "question": "Comment appelle-t-on … ?",
           "cours": { "surligner": "…" },
           "bonnes": [ { "id": "", "reponse": "Hématurie", "explication": "…" } ]
+        },
+        {
+          "id": "",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment reconnaît-on un rythme sinusal ?",
+          "cours": { "surligner": "…" },
+          "bonnes": [
+            { "id": "", "reponse": "Une onde P précède chaque QRS.", "explication": "…" },
+            { "id": "", "reponse": "L'onde P est positive en DII, DIII et aVF.", "explication": "…" }
+          ]
         }
       ]
     }
@@ -242,7 +279,7 @@ le sien). Ces identifiants ne sont jamais affichés et ne changent plus jamais.
   PDF ou dans mon message ; si tu ne la trouves pas, demande-la-moi, ne l'invente jamais.
 - Un chapitre par grande partie du cours, dans l'ordre du cours, avec son titre court.
 - Ordre des champs d'une question : id, type, nb_bonnes (qrp seulement), niveau,
-  definition (si true), question, cours, bonnes, mauvaises (absent pour qroc et liste).
+  definition (si true), question, cours, bonnes, mauvaises (absent pour qroc, liste et ouverte).
 - Une proposition : id, reponse, synonymes (qroc/liste seulement), explication. Pas de tag.
 
 ## Mise à jour d'un JSON
@@ -258,7 +295,9 @@ le sien). Ces identifiants ne sont jamais affichés et ne changent plus jamais.
     générée est en général « difficile », c'est-à-dire Expert) ;
   - ne supprime pas d'office les qroc de définition secondaires : liste-les-moi, je déciderai.
   Liste-moi les questions supprimées.
-- **JSON v2.0** : revois l'étage de chaque question (Base, Consolidation, Expert) et
+- **JSON v2.0 ou v2.1** : revois l'étage de chaque question (Base, Consolidation, Expert),
+  transforme en questions ouvertes ou en réponses courtes les qcm de Base qui s'y
+  prêtent (garde l'id de la question et ceux des propositions devenues points clés), et
   applique « Une notion, un seul étage » : fusionne les questions qui testent la même
   notion (garde l'id de celle qui reste), supprime les détails sans étage. Liste-moi les
   changements d'étage, les fusions et les suppressions.
@@ -344,14 +383,14 @@ for c in d.get("chapitres", []):
         i, t, nv = q.get("id"), q.get("type"), q.get("niveau")
         cpt[nv] = cpt.get(nv, 0) + 1; cpt[t] = cpt.get(t, 0) + 1
         nb, enon = len(q.get("bonnes") or []), str(q.get("question") or "").strip()
-        if t not in ("qcm", "qcu", "qrp", "qroc", "liste"):
+        if t not in ("qcm", "qcu", "qrp", "qroc", "liste", "ouverte"):
             err.append(str(i) + " : type inconnu (" + repr(t) + ")"); continue
-        ecrit = t in ("qroc", "liste")
+        ecrit = t in ("qroc", "liste", "ouverte")   # ouverte : points clés dans « bonnes », pas de « mauvaises »
         ordre = ["id", "type"] + (["nb_bonnes"] if t == "qrp" else []) + ["niveau"] + (["definition"] if "definition" in q else []) + ["question", "cours", "bonnes"] + ([] if ecrit else ["mauvaises"])
         if list(q) != ordre: err.append(str(i) + " : champs absents ou dans le désordre : " + ", ".join(q) + " (attendu : " + ", ".join(ordre) + ")")
         if nv not in NIV: err.append(str(i) + " : niveau absent ou inconnu (" + repr(nv) + ")")
         if "definition" in q:
-            if not (ecrit and q["definition"] is True): err.append(str(i) + ' : "definition" permis seulement pour une qroc ou une liste, et seulement à true')
+            if not (t in ("qroc", "liste") and q["definition"] is True): err.append(str(i) + ' : "definition" permis seulement pour une qroc ou une liste, et seulement à true')
             else: cpt["dont définitions"] = cpt.get("dont définitions", 0) + 1
         # renvoi au cours : un extrait à surligner, présent dans le PDF (page trouvée par le site)
         co = q.get("cours")
@@ -371,8 +410,11 @@ for c in d.get("chapitres", []):
         if any(k in p for p in B + M for k in ("annale", "hors_cours", "a_verifier", "ajoutee")): err.append(str(i) + " : tag d'annale dans une question de cours (les annales vont dans le fichier d'annales)")
         if any(not str(p.get("explication") or "").strip() for p in B + M): err.append(str(i) + " : proposition sans explication")
         if not ecrit and len(M) < 5: err.append(str(i) + " : moins de 5 mauvaises réponses")
-        if any("synonymes" in p for p in M) or not ecrit and any("synonymes" in p for p in B): err.append(str(i) + ' : "synonymes" permis seulement dans les bonnes réponses d\'une qroc ou d\'une liste')
-        if ecrit:
+        if any("synonymes" in p for p in M) or t not in ("qroc", "liste") and any("synonymes" in p for p in B): err.append(str(i) + ' : "synonymes" permis seulement dans les bonnes réponses d\'une qroc ou d\'une liste')
+        if t == "ouverte":
+            if nb < 2: err.append(str(i) + " : question ouverte avec moins de 2 points clés")
+            if "attendue" in enon: err.append(str(i) + " : question ouverte dont l'énoncé annonce un nombre de réponses")
+        elif ecrit:
             S = [p.get("synonymes", []) for p in B]
             if any(not isinstance(x, list) or not all(isinstance(y, str) and y.strip() for y in x) for x in S): err.append(str(i) + ' : "synonymes" doit être une liste de textes non vides')
             elif any(list(p)[2:3] not in (["synonymes"], ["explication"]) for p in B): err.append(str(i) + ' : "synonymes" doit suivre "reponse"')
@@ -414,6 +456,7 @@ Relis aussi, une par une, ce que le script ne peut pas vérifier :
 - aucune notion n'est testée deux fois, ni dans ce cours ni dans les autres JSON du thème ;
 - l'étage suit les critères (Base / Consolidation / Expert), aucune notion n'est testée à
   deux étages, et chaque question Expert croise bien au moins deux chapitres ;
+- chaque point clé d'une question ouverte est une seule idée, cochable sans hésiter ;
 - une même valeur est cohérente d'une question à l'autre.
 
 Pour produire l'index des JSON d'un thème (anti-doublon), voici `index.py` :

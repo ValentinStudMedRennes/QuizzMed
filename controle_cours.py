@@ -68,14 +68,14 @@ for c in d.get("chapitres", []):
         i, t, nv = q.get("id"), q.get("type"), q.get("niveau")
         cpt[nv] = cpt.get(nv, 0) + 1; cpt[t] = cpt.get(t, 0) + 1
         nb, enon = len(q.get("bonnes") or []), str(q.get("question") or "").strip()
-        if t not in ("qcm", "qcu", "qrp", "qroc", "liste"):
+        if t not in ("qcm", "qcu", "qrp", "qroc", "liste", "ouverte"):
             err.append(str(i) + " : type inconnu (" + repr(t) + ")"); continue
-        ecrit = t in ("qroc", "liste")
+        ecrit = t in ("qroc", "liste", "ouverte")   # ouverte : points clés dans « bonnes », pas de « mauvaises »
         ordre = ["id", "type"] + (["nb_bonnes"] if t == "qrp" else []) + ["niveau"] + (["definition"] if "definition" in q else []) + ["question", "cours", "bonnes"] + ([] if ecrit else ["mauvaises"])
         if list(q) != ordre: err.append(str(i) + " : champs absents ou dans le désordre : " + ", ".join(q) + " (attendu : " + ", ".join(ordre) + ")")
         if nv not in NIV: err.append(str(i) + " : niveau absent ou inconnu (" + repr(nv) + ")")
         if "definition" in q:
-            if not (ecrit and q["definition"] is True): err.append(str(i) + ' : "definition" permis seulement pour une qroc ou une liste, et seulement à true')
+            if not (t in ("qroc", "liste") and q["definition"] is True): err.append(str(i) + ' : "definition" permis seulement pour une qroc ou une liste, et seulement à true')
             else: cpt["dont définitions"] = cpt.get("dont définitions", 0) + 1
         # renvoi au cours : un extrait à surligner, présent dans le PDF (page trouvée par le site)
         co = q.get("cours")
@@ -95,8 +95,11 @@ for c in d.get("chapitres", []):
         if any(k in p for p in B + M for k in ("annale", "hors_cours", "a_verifier", "ajoutee")): err.append(str(i) + " : tag d'annale dans une question de cours (les annales vont dans le fichier d'annales)")
         if any(not str(p.get("explication") or "").strip() for p in B + M): err.append(str(i) + " : proposition sans explication")
         if not ecrit and len(M) < 5: err.append(str(i) + " : moins de 5 mauvaises réponses")
-        if any("synonymes" in p for p in M) or not ecrit and any("synonymes" in p for p in B): err.append(str(i) + ' : "synonymes" permis seulement dans les bonnes réponses d\'une qroc ou d\'une liste')
-        if ecrit:
+        if any("synonymes" in p for p in M) or t not in ("qroc", "liste") and any("synonymes" in p for p in B): err.append(str(i) + ' : "synonymes" permis seulement dans les bonnes réponses d\'une qroc ou d\'une liste')
+        if t == "ouverte":
+            if nb < 2: err.append(str(i) + " : question ouverte avec moins de 2 points clés")
+            if "attendue" in enon: err.append(str(i) + " : question ouverte dont l'énoncé annonce un nombre de réponses")
+        elif ecrit:
             S = [p.get("synonymes", []) for p in B]
             if any(not isinstance(x, list) or not all(isinstance(y, str) and y.strip() for y in x) for x in S): err.append(str(i) + ' : "synonymes" doit être une liste de textes non vides')
             elif any(list(p)[2:3] not in (["synonymes"], ["explication"]) for p in B): err.append(str(i) + ' : "synonymes" doit suivre "reponse"')

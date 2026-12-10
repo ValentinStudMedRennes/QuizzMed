@@ -18,10 +18,10 @@
         {
           "id": "cardio-physio-ecg-006",
           "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant l'activité électrique cardiaque enregistrée par l'électrocardiogramme, quelles propositions sont exactes ?",
+          "niveau": "facile",
+          "question": "Concernant le trajet de l'activité électrique du cœur, quelles propositions sont exactes ?",
           "cours": {
-            "surligner": "Le cœur entier peut être assimilé à un dipôle unique"
+            "surligner": "L'impulsion naît dans le nœud sinusal"
           },
           "bonnes": [
             {
@@ -40,12 +40,17 @@
               "explication": "Définition du cours."
             },
             {
-              "id": "d",
+              "id": "j",
+              "reponse": "Après le faisceau de His, l'impulsion parcourt ses branches droite et gauche puis le réseau de Purkinje, avant d'activer le muscle ventriculaire.",
+              "explication": "Vrai : c'est la fin du trajet normal de l'impulsion."
+            },
+            {
+              "id": "l",
               "reponse": "Une fibre qui se dépolarise se comporte comme un dipôle.",
               "explication": "Le cœur entier peut être assimilé à un dipôle unique."
             },
             {
-              "id": "e",
+              "id": "m",
               "reponse": "Une onde de dépolarisation qui s'avance vers l'électrode positive donne une déflexion positive.",
               "explication": "Règle de base du dipôle."
             }
@@ -72,82 +77,75 @@
               "explication": "Il enregistre la somme des activités de tout le cœur."
             },
             {
-              "id": "j",
+              "id": "k",
+              "reponse": "L'impulsion passe directement des atriums au faisceau de His, sans traverser le nœud atrio-ventriculaire.",
+              "explication": "Faux : après les atriums, l'impulsion traverse le nœud atrio-ventriculaire, puis le faisceau de His."
+            },
+            {
+              "id": "n",
               "reponse": "Une onde de dépolarisation qui s'éloigne de l'électrode positive donne une déflexion positive.",
               "explication": "Elle donne une déflexion négative."
             }
           ]
         },
         {
-          "id": "cardio-physio-ecg-007",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les dérivations DI, DII et DIII, quelles propositions sont exactes ?",
+          "id": "cardio-physio-ecg-016",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment la direction de l'activation électrique détermine-t-elle le sens d'une onde sur une dérivation ?",
           "cours": {
-            "surligner": "DI, DII et DIII sont des dérivations bipolaires"
+            "surligner": "une onde qui s'approche de l'électrode est positive"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "DI, DII et DIII sont des dérivations bipolaires.",
-              "explication": "L'activité est enregistrée entre 2 pôles."
+              "reponse": "Une onde qui s'approche de l'électrode donne une déflexion positive.",
+              "explication": "Règle fondamentale."
             },
             {
               "id": "b",
-              "reponse": "DI est enregistrée entre le bras gauche et le bras droit.",
-              "explication": "Elle regarde la partie latérale du cœur."
+              "reponse": "Une onde qui s'éloigne de l'électrode donne une déflexion négative.",
+              "explication": "Règle fondamentale."
             },
             {
               "id": "c",
-              "reponse": "DII est enregistrée entre la jambe gauche et le bras droit.",
-              "explication": "Elle regarde le cœur par en bas."
-            },
-            {
-              "id": "d",
-              "reponse": "DIII est enregistrée entre le bras gauche et la jambe gauche.",
-              "explication": "Elle regarde le bas du cœur."
-            },
-            {
-              "id": "e",
-              "reponse": "DI regarde la partie latérale du cœur.",
-              "explication": "Comme si l'on regardait depuis le bras gauche."
-            },
-            {
-              "id": "f",
-              "reponse": "DII et DIII regardent le bas du cœur.",
-              "explication": "Elles appartiennent au territoire inférieur."
+              "reponse": "Une onde perpendiculaire à la dérivation donne un complexe isoélectrique.",
+              "explication": "Autant positif que négatif."
             }
-          ],
-          "mauvaises": [
+          ]
+        },
+        {
+          "id": "cardio-physio-ecg-010",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles sont les dérivations unipolaires des membres ?",
+          "cours": {
+            "surligner": "Chaque membre est assimilé à un pôle positif"
+          },
+          "bonnes": [
             {
-              "id": "g",
-              "reponse": "DIII est une dérivation unipolaire.",
-              "explication": "DI, DII et DIII sont bipolaires."
+              "id": "a",
+              "reponse": "aVR",
+              "synonymes": [
+                "VR"
+              ],
+              "explication": "aVR : bras droit (+), pôle négatif au milieu du segment bras gauche–jambe gauche."
             },
             {
-              "id": "h",
-              "reponse": "DI est enregistrée entre le bras droit et la jambe gauche.",
-              "explication": "C'est DII ; DI est entre les 2 bras."
+              "id": "b",
+              "reponse": "aVL",
+              "synonymes": [
+                "VL"
+              ],
+              "explication": "aVL : bras gauche (+), pôle négatif au milieu du segment bras droit–jambe gauche."
             },
             {
-              "id": "i",
-              "reponse": "DIII est enregistrée entre le bras droit et la jambe gauche.",
-              "explication": "DIII est entre le bras gauche et la jambe gauche."
-            },
-            {
-              "id": "j",
-              "reponse": "DII regarde la paroi latérale haute du cœur.",
-              "explication": "DII regarde le cœur par en bas."
-            },
-            {
-              "id": "k",
-              "reponse": "DI regarde le cœur par en bas.",
-              "explication": "DI regarde la partie latérale du cœur."
-            },
-            {
-              "id": "l",
-              "reponse": "DII est enregistrée entre les 2 bras.",
-              "explication": "C'est DI ; DII est entre la jambe gauche et le bras droit."
+              "id": "c",
+              "reponse": "aVF",
+              "synonymes": [
+                "VF"
+              ],
+              "explication": "aVF : jambe gauche (+), pôle négatif au milieu du segment bras gauche–bras droit."
             }
           ]
         },
@@ -155,7 +153,7 @@
           "id": "cardio-physio-ecg-008",
           "type": "qrp",
           "nb_bonnes": 3,
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Quelles associations entre couleur du fil et membre sont correctes pour les électrodes des membres ? (3 réponses attendues)",
           "cours": {
             "surligner": "rouge au bras droit"
@@ -216,301 +214,9 @@
           ]
         },
         {
-          "id": "cardio-physio-ecg-009",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les dérivations aVR, aVL et aVF, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "Viennent ensuite 3 dérivations unipolaires"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "aVR, aVL et aVF sont des dérivations unipolaires.",
-              "explication": "Chaque membre est assimilé à un pôle positif."
-            },
-            {
-              "id": "b",
-              "reponse": "Pour ces dérivations, le pôle négatif est le milieu du segment reliant les 2 autres membres.",
-              "explication": "On crée ainsi un dipôle."
-            },
-            {
-              "id": "c",
-              "reponse": "Le pôle positif de aVL est le bras gauche.",
-              "explication": "aVL regarde la paroi latérale, un peu plus haut que DI."
-            },
-            {
-              "id": "d",
-              "reponse": "aVR regarde le cœur par en haut à droite.",
-              "explication": "Son pôle positif est le bras droit."
-            },
-            {
-              "id": "e",
-              "reponse": "aVF regarde le cœur par en bas.",
-              "explication": "Son pôle positif est la jambe gauche."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "aVL est une dérivation bipolaire enregistrée entre les 2 bras.",
-              "explication": "aVL est unipolaire ; la dérivation entre les 2 bras est DI."
-            },
-            {
-              "id": "g",
-              "reponse": "Le pôle positif de aVR est le bras gauche.",
-              "explication": "C'est le bras droit."
-            },
-            {
-              "id": "h",
-              "reponse": "aVF regarde la paroi latérale haute du cœur.",
-              "explication": "aVF regarde le cœur par en bas."
-            },
-            {
-              "id": "i",
-              "reponse": "Le pôle négatif des dérivations aVR, aVL et aVF est l'électrode de la jambe droite.",
-              "explication": "C'est la moyenne des 2 autres membres ; le fil noir sert de référence."
-            },
-            {
-              "id": "j",
-              "reponse": "aVR regarde le cœur par en bas.",
-              "explication": "aVR regarde le cœur par en haut à droite."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-010",
-          "type": "qrp",
-          "nb_bonnes": 3,
-          "niveau": "facile",
-          "question": "Quelles dérivations sont des dérivations unipolaires des membres ? (3 réponses attendues)",
-          "cours": {
-            "surligner": "Chaque membre est assimilé à un pôle positif"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "aVR est une dérivation unipolaire des membres.",
-              "explication": "Pôle positif au bras droit."
-            },
-            {
-              "id": "b",
-              "reponse": "aVL est une dérivation unipolaire des membres.",
-              "explication": "Pôle positif au bras gauche."
-            },
-            {
-              "id": "c",
-              "reponse": "aVF est une dérivation unipolaire des membres.",
-              "explication": "Pôle positif à la jambe gauche."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "d",
-              "reponse": "DI est une dérivation unipolaire des membres.",
-              "explication": "DI est bipolaire."
-            },
-            {
-              "id": "e",
-              "reponse": "DII est une dérivation unipolaire des membres.",
-              "explication": "DII est bipolaire."
-            },
-            {
-              "id": "f",
-              "reponse": "DIII est une dérivation unipolaire des membres.",
-              "explication": "DIII est bipolaire."
-            },
-            {
-              "id": "g",
-              "reponse": "V1 est une dérivation unipolaire des membres.",
-              "explication": "V1 est une dérivation précordiale, placée sur le thorax."
-            },
-            {
-              "id": "h",
-              "reponse": "V6 est une dérivation unipolaire des membres.",
-              "explication": "V6 est une dérivation précordiale, placée sur le thorax."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-011",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la position des électrodes précordiales, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "V1 : 4e espace intercostal, bord droit du sternum"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "V1 se place au 4e espace intercostal, au bord droit du sternum.",
-              "explication": "Position du cours."
-            },
-            {
-              "id": "b",
-              "reponse": "V2 se place au 4e espace intercostal, au bord gauche du sternum.",
-              "explication": "Symétrique de V1."
-            },
-            {
-              "id": "c",
-              "reponse": "V3 se place à mi-distance entre V2 et V4.",
-              "explication": "Et non sur la ligne médiane du thorax."
-            },
-            {
-              "id": "d",
-              "reponse": "V4 se place au 5e espace intercostal, sur la ligne médio-claviculaire gauche.",
-              "explication": "Sous le mamelon."
-            },
-            {
-              "id": "e",
-              "reponse": "V5 se place au même niveau horizontal que V4, sur la ligne axillaire antérieure.",
-              "explication": "Position du cours."
-            },
-            {
-              "id": "f",
-              "reponse": "V6 se place au même niveau que V4, sur la ligne axillaire moyenne.",
-              "explication": "Position du cours."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "V1 se place au 4e espace intercostal, au bord gauche du sternum.",
-              "explication": "C'est la position de V2 ; V1 est au bord droit."
-            },
-            {
-              "id": "h",
-              "reponse": "V3 se place sur la ligne médiane du thorax.",
-              "explication": "Erreur de la prise de notes corrigée : V3 est à mi-distance entre V2 et V4."
-            },
-            {
-              "id": "i",
-              "reponse": "V4 se place au 4e espace intercostal, sur la ligne médio-claviculaire gauche.",
-              "explication": "V4 est au 5e espace intercostal."
-            },
-            {
-              "id": "j",
-              "reponse": "V6 se place sur la ligne axillaire antérieure.",
-              "explication": "C'est V5 ; V6 est sur la ligne axillaire moyenne."
-            },
-            {
-              "id": "k",
-              "reponse": "V5 se place sur la ligne axillaire moyenne.",
-              "explication": "C'est V6 ; V5 est sur la ligne axillaire antérieure."
-            },
-            {
-              "id": "l",
-              "reponse": "V2 se place au 5e espace intercostal, au bord gauche du sternum.",
-              "explication": "V2 est au 4e espace intercostal."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-012",
-          "type": "qcu",
-          "niveau": "facile",
-          "question": "Quel est le pôle négatif des dérivations précordiales ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "forment un pseudo-pôle négatif, le Wilson Central Terminal"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Le Wilson Central Terminal, construit à partir des électrodes des membres.",
-              "explication": "Pseudo-pôle négatif des précordiales."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "L'électrode de la jambe droite seule.",
-              "explication": "Le fil noir sert de référence, pas de pôle négatif des précordiales."
-            },
-            {
-              "id": "c",
-              "reponse": "L'électrode V1.",
-              "explication": "V1 est elle-même une électrode positive précordiale."
-            },
-            {
-              "id": "d",
-              "reponse": "L'électrode du bras droit seule.",
-              "explication": "Le pôle négatif combine les électrodes des membres."
-            },
-            {
-              "id": "e",
-              "reponse": "L'électrode de la jambe gauche seule.",
-              "explication": "Le pôle négatif combine les électrodes des membres."
-            },
-            {
-              "id": "f",
-              "reponse": "L'électrode V6.",
-              "explication": "V6 est elle-même une électrode positive précordiale."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-013",
-          "type": "qrp",
-          "nb_bonnes": 3,
-          "niveau": "facile",
-          "question": "Quelles dérivations appartiennent au territoire inférieur ? (3 réponses attendues)",
-          "cours": {
-            "surligner": "DII, DIII et aVF, inférieur"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "DII appartient au territoire inférieur.",
-              "explication": "Territoire inférieur : DII, DIII, aVF."
-            },
-            {
-              "id": "b",
-              "reponse": "DIII appartient au territoire inférieur.",
-              "explication": "Territoire inférieur : DII, DIII, aVF."
-            },
-            {
-              "id": "c",
-              "reponse": "aVF appartient au territoire inférieur.",
-              "explication": "Territoire inférieur : DII, DIII, aVF."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "d",
-              "reponse": "DI appartient au territoire inférieur.",
-              "explication": "DI est latérale haute."
-            },
-            {
-              "id": "e",
-              "reponse": "aVL appartient au territoire inférieur.",
-              "explication": "aVL est latérale haute."
-            },
-            {
-              "id": "f",
-              "reponse": "V1 appartient au territoire inférieur.",
-              "explication": "V1 est antérieure."
-            },
-            {
-              "id": "g",
-              "reponse": "V4 appartient au territoire inférieur.",
-              "explication": "V4 est apicale."
-            },
-            {
-              "id": "h",
-              "reponse": "V6 appartient au territoire inférieur.",
-              "explication": "V6 est latérale basse."
-            },
-            {
-              "id": "i",
-              "reponse": "aVR appartient au territoire inférieur.",
-              "explication": "aVR regarde le cœur par en haut à droite."
-            }
-          ]
-        },
-        {
           "id": "cardio-physio-ecg-014",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant la valeur localisatrice des dérivations et les territoires, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Les territoires sont donc : DI et aVL, latéral haut"
@@ -550,6 +256,11 @@
               "id": "g",
               "reponse": "V5 et V6 explorent le territoire latéral bas.",
               "explication": "Territoires du cours."
+            },
+            {
+              "id": "n",
+              "reponse": "DII, DIII et aVF explorent le territoire inférieur.",
+              "explication": "Vrai : c'est le territoire inférieur."
             }
           ],
           "mauvaises": [
@@ -586,9 +297,411 @@
           ]
         },
         {
-          "id": "cardio-physio-ecg-015",
+          "id": "cardio-physio-ecg-017",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant le papier et les paramètres d'enregistrement de l'électrocardiogramme, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "La vitesse de défilement est de 25 mm par seconde"
+          },
+          "bonnes": [
+            {
+              "id": "b",
+              "reponse": "À 25 mm par seconde, un grand carreau de 5 mm vaut 200 millisecondes.",
+              "explication": "5 mm × 40 ms."
+            },
+            {
+              "id": "c",
+              "reponse": "À 25 mm par seconde, un petit carreau de 1 mm vaut 40 millisecondes.",
+              "explication": "1 seconde = 25 mm."
+            },
+            {
+              "id": "d",
+              "reponse": "L'amplitude standard est de 10 mm par millivolt.",
+              "explication": "1 cm pour 1 mV."
+            },
+            {
+              "id": "e",
+              "reponse": "Sur l'électrocardiogramme, le temps est en abscisse et le voltage en ordonnée.",
+              "explication": "Axes du tracé."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "À 25 mm par seconde, un grand carreau vaut 40 millisecondes.",
+              "explication": "Il vaut 200 ms ; 40 ms est la valeur du petit carreau."
+            },
+            {
+              "id": "i",
+              "reponse": "À 25 mm par seconde, un petit carreau vaut 200 millisecondes.",
+              "explication": "Il vaut 40 ms ; 200 ms est la valeur du grand carreau."
+            },
+            {
+              "id": "j",
+              "reponse": "L'amplitude standard est de 5 mm par millivolt.",
+              "explication": "Elle est de 10 mm par millivolt."
+            },
+            {
+              "id": "k",
+              "reponse": "Sur l'électrocardiogramme, le voltage est en abscisse et le temps en ordonnée.",
+              "explication": "C'est l'inverse."
+            },
+            {
+              "id": "l",
+              "reponse": "À 25 mm par seconde, un grand carreau vaut 1 seconde.",
+              "explication": "Faux : un grand carreau (5 mm) vaut 200 millisecondes ; il en faut 5 pour faire 1 seconde."
+            }
+          ]
+        },
+        {
+          "id": "q-5ncitfx3",
+          "type": "qroc",
+          "niveau": "facile",
+          "question": "Quelle est la vitesse de défilement standard du papier de l'électrocardiogramme ?",
+          "cours": {
+            "surligner": "La vitesse de défilement est de 25 mm par seconde"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "25 mm par seconde",
+              "synonymes": [
+                "25 mm/s",
+                "25 millimètres par seconde",
+                "25 mm.s-1"
+              ],
+              "explication": "À 25 mm par seconde, un grand carreau (5 mm) vaut 200 millisecondes et un petit carreau (1 mm) 40 millisecondes."
+            }
+          ]
+        },
+        {
+          "id": "cardio-physio-ecg-007",
           "type": "qcm",
           "niveau": "modere",
+          "question": "Concernant la construction des dérivations des membres, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "DI, DII et DIII sont des dérivations bipolaires"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "DI, DII et DIII sont des dérivations bipolaires.",
+              "explication": "L'activité est enregistrée entre 2 pôles."
+            },
+            {
+              "id": "b",
+              "reponse": "DI est enregistrée entre le bras gauche et le bras droit.",
+              "explication": "Elle regarde la partie latérale du cœur."
+            },
+            {
+              "id": "c",
+              "reponse": "DII est enregistrée entre la jambe gauche et le bras droit.",
+              "explication": "Elle regarde le cœur par en bas."
+            },
+            {
+              "id": "d",
+              "reponse": "DIII est enregistrée entre le bras gauche et la jambe gauche.",
+              "explication": "Elle regarde le bas du cœur."
+            },
+            {
+              "id": "m",
+              "reponse": "aVR, aVL et aVF sont des dérivations unipolaires.",
+              "explication": "Chaque membre est assimilé à un pôle positif."
+            },
+            {
+              "id": "n",
+              "reponse": "Pour aVR, aVL et aVF, le pôle négatif est le milieu du segment reliant les 2 autres membres.",
+              "explication": "On crée ainsi un dipôle."
+            },
+            {
+              "id": "o",
+              "reponse": "Le pôle positif de aVL est le bras gauche.",
+              "explication": "aVL regarde la paroi latérale, un peu plus haut que DI."
+            },
+            {
+              "id": "p",
+              "reponse": "aVR regarde le cœur par en haut à droite.",
+              "explication": "Son pôle positif est le bras droit."
+            },
+            {
+              "id": "t",
+              "reponse": "aVR est normalement toujours négative.",
+              "explication": "La dépolarisation part du haut et de la droite et s'en éloigne."
+            },
+            {
+              "id": "u",
+              "reponse": "aVR sert de contrôle pour vérifier que les électrodes ne sont pas inversées.",
+              "explication": "Rôle de « contrôle » cité par le cours."
+            },
+            {
+              "id": "v",
+              "reponse": "Il existe de rares cas où aVR est positive, comme certaines cardiopathies congénitales.",
+              "explication": "Exception citée par le cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "DIII est une dérivation unipolaire.",
+              "explication": "DI, DII et DIII sont bipolaires."
+            },
+            {
+              "id": "h",
+              "reponse": "DI est enregistrée entre le bras droit et la jambe gauche.",
+              "explication": "C'est DII ; DI est entre les 2 bras."
+            },
+            {
+              "id": "i",
+              "reponse": "DIII est enregistrée entre le bras droit et la jambe gauche.",
+              "explication": "DIII est entre le bras gauche et la jambe gauche."
+            },
+            {
+              "id": "l",
+              "reponse": "DII est enregistrée entre les 2 bras.",
+              "explication": "C'est DI ; DII est entre la jambe gauche et le bras droit."
+            },
+            {
+              "id": "q",
+              "reponse": "aVL est une dérivation bipolaire enregistrée entre les 2 bras.",
+              "explication": "aVL est unipolaire ; la dérivation entre les 2 bras est DI."
+            },
+            {
+              "id": "r",
+              "reponse": "Le pôle positif de aVR est le bras gauche.",
+              "explication": "C'est le bras droit."
+            },
+            {
+              "id": "s",
+              "reponse": "Le pôle négatif des dérivations aVR, aVL et aVF est l'électrode de la jambe droite.",
+              "explication": "C'est la moyenne des 2 autres membres ; le fil noir sert de référence."
+            },
+            {
+              "id": "w",
+              "reponse": "aVR est normalement positive.",
+              "explication": "Elle est normalement négative."
+            },
+            {
+              "id": "x",
+              "reponse": "aVR est positive chez tous les patients porteurs d'une cardiopathie congénitale.",
+              "explication": "Seulement dans de rares cas."
+            }
+          ]
+        },
+        {
+          "id": "cardio-physio-ecg-011",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les dérivations précordiales, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "V1 : 4e espace intercostal, bord droit du sternum"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "V1 se place au 4e espace intercostal, au bord droit du sternum.",
+              "explication": "Position du cours."
+            },
+            {
+              "id": "b",
+              "reponse": "V2 se place au 4e espace intercostal, au bord gauche du sternum.",
+              "explication": "Symétrique de V1."
+            },
+            {
+              "id": "c",
+              "reponse": "V3 se place à mi-distance entre V2 et V4.",
+              "explication": "Et non sur la ligne médiane du thorax."
+            },
+            {
+              "id": "d",
+              "reponse": "V4 se place au 5e espace intercostal, sur la ligne médio-claviculaire gauche.",
+              "explication": "Sous le mamelon."
+            },
+            {
+              "id": "e",
+              "reponse": "V5 se place au même niveau horizontal que V4, sur la ligne axillaire antérieure.",
+              "explication": "Position du cours."
+            },
+            {
+              "id": "f",
+              "reponse": "V6 se place au même niveau que V4, sur la ligne axillaire moyenne.",
+              "explication": "Position du cours."
+            },
+            {
+              "id": "n",
+              "reponse": "En plus de V1 à V6, il existe des dérivations droites (V3R, V4R…) et postérieures (V7, V8, V9).",
+              "explication": "Vrai : elles sont utiles dans certaines situations."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "V1 se place au 4e espace intercostal, au bord gauche du sternum.",
+              "explication": "C'est la position de V2 ; V1 est au bord droit."
+            },
+            {
+              "id": "h",
+              "reponse": "V3 se place sur la ligne médiane du thorax.",
+              "explication": "Erreur de la prise de notes corrigée : V3 est à mi-distance entre V2 et V4."
+            },
+            {
+              "id": "i",
+              "reponse": "V4 se place au 4e espace intercostal, sur la ligne médio-claviculaire gauche.",
+              "explication": "V4 est au 5e espace intercostal."
+            },
+            {
+              "id": "j",
+              "reponse": "V6 se place sur la ligne axillaire antérieure.",
+              "explication": "C'est V5 ; V6 est sur la ligne axillaire moyenne."
+            },
+            {
+              "id": "k",
+              "reponse": "V5 se place sur la ligne axillaire moyenne.",
+              "explication": "C'est V6 ; V5 est sur la ligne axillaire antérieure."
+            },
+            {
+              "id": "l",
+              "reponse": "V2 se place au 5e espace intercostal, au bord gauche du sternum.",
+              "explication": "V2 est au 4e espace intercostal."
+            },
+            {
+              "id": "o",
+              "reponse": "Le pôle négatif des dérivations précordiales est l'électrode de la jambe droite.",
+              "explication": "Faux : c'est le Wilson Central Terminal, construit à partir des électrodes des membres ; le fil de la jambe droite sert de référence."
+            }
+          ]
+        },
+        {
+          "id": "q-lae2cdtc",
+          "type": "qroc",
+          "niveau": "modere",
+          "definition": true,
+          "question": "Comment appelle-t-on le pseudo-pôle négatif des dérivations précordiales, construit à partir des électrodes des membres ?",
+          "cours": {
+            "surligner": "forment un pseudo-pôle négatif, le Wilson Central Terminal"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Wilson Central Terminal",
+              "synonymes": [
+                "WCT",
+                "borne centrale de Wilson",
+                "terminal central de Wilson"
+              ],
+              "explication": "Les électrodes des membres, reliées par des résistances, forment un point de potentiel proche de zéro qui sert de référence aux précordiales."
+            }
+          ]
+        },
+        {
+          "id": "cardio-physio-ecg-019",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant l'amplitude du tracé (créneau d'étalonnage et microvoltage), quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "le créneau d'étalonnage mesure parfois 0,5 cm"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Un créneau d'étalonnage de 0,5 cm correspond à une amplitude de 5 mm par millivolt.",
+              "explication": "L'amplitude est alors divisée par 2."
+            },
+            {
+              "id": "b",
+              "reponse": "Avec un créneau de 0,5 cm, toutes les dérivations semblent écrasées.",
+              "explication": "La machine a simplement été mal programmée."
+            },
+            {
+              "id": "c",
+              "reponse": "Une partie seulement de l'électrocardiogramme peut être mal programmée.",
+              "explication": "Par exemple 5 mm/mV à gauche et 10 mm/mV à droite."
+            },
+            {
+              "id": "d",
+              "reponse": "Quand l'enregistrement est bien programmé, toutes les dérivations sont à 10 mm par millivolt.",
+              "explication": "Réglage standard."
+            },
+            {
+              "id": "e",
+              "reponse": "Le créneau d'étalonnage figure à la fin de chaque ligne du tracé.",
+              "explication": "Il permet de vérifier l'amplitude."
+            },
+            {
+              "id": "l",
+              "reponse": "Un microvoltage peut être dû à de la graisse entre le cœur et l'électrode.",
+              "explication": "Elle augmente la distance."
+            },
+            {
+              "id": "m",
+              "reponse": "Un microvoltage peut être dû à un épanchement péricardique.",
+              "explication": "Liquide autour du cœur, pouvant aller jusqu'à la tamponnade."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Un créneau d'étalonnage de 0,5 cm double l'amplitude des complexes.",
+              "explication": "Il la divise par 2."
+            },
+            {
+              "id": "g",
+              "reponse": "Un créneau d'étalonnage de 0,5 cm correspond au réglage standard.",
+              "explication": "Le standard est 1 cm pour 1 mV."
+            },
+            {
+              "id": "h",
+              "reponse": "Des complexes écrasés avec un créneau de 0,5 cm signent toujours un microvoltage.",
+              "explication": "C'est un défaut de programmation ; le microvoltage se juge à 10 mm/mV."
+            },
+            {
+              "id": "i",
+              "reponse": "Le réglage d'amplitude est forcément identique sur toutes les dérivations d'un même tracé.",
+              "explication": "Une partie seulement peut être mal programmée."
+            },
+            {
+              "id": "j",
+              "reponse": "Le créneau d'étalonnage renseigne sur la vitesse de défilement du papier.",
+              "explication": "Il renseigne sur l'amplitude (mm par mV)."
+            },
+            {
+              "id": "n",
+              "reponse": "Un microvoltage est dû à un enregistrement réglé à 5 mm par millivolt.",
+              "explication": "C'est un défaut de réglage ; le microvoltage se juge à 10 mm/mV."
+            },
+            {
+              "id": "o",
+              "reponse": "Un épanchement péricardique augmente l'amplitude des complexes.",
+              "explication": "Il la diminue (microvoltage)."
+            },
+            {
+              "id": "p",
+              "reponse": "Le microvoltage ne concerne qu'une seule dérivation.",
+              "explication": "Il concerne l'amplitude de tout l'électrocardiogramme."
+            }
+          ]
+        },
+        {
+          "id": "q-n3zlp72f",
+          "type": "qroc",
+          "niveau": "modere",
+          "definition": true,
+          "question": "Comment appelle-t-on une amplitude diminuée de tout l'électrocardiogramme malgré un enregistrement à 10 mm par millivolt ?",
+          "cours": {
+            "surligner": "on parle de microvoltage"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Microvoltage",
+              "explication": "Il y a quelque chose entre le cœur et l'électrode : de la graisse, ou un épanchement péricardique."
+            }
+          ]
+        },
+        {
+          "id": "cardio-physio-ecg-015",
+          "type": "qcm",
+          "niveau": "difficile",
           "question": "Concernant la correspondance entre territoires électriques et artères coronaires, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "c'est l'artère interventriculaire antérieure qui est bouchée"
@@ -647,253 +760,6 @@
               "explication": "De V1 à V6, le tracé reste normal."
             }
           ]
-        },
-        {
-          "id": "cardio-physio-ecg-016",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les règles de lecture de l'électrocardiogramme, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "une onde qui s'approche de l'électrode est positive"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Une onde qui s'approche de l'électrode donne une déflexion positive.",
-              "explication": "Règle fondamentale."
-            },
-            {
-              "id": "b",
-              "reponse": "Une onde qui s'éloigne de l'électrode donne une déflexion négative.",
-              "explication": "Règle fondamentale."
-            },
-            {
-              "id": "c",
-              "reponse": "Une onde perpendiculaire à la dérivation donne un complexe isoélectrique.",
-              "explication": "Autant positif que négatif."
-            },
-            {
-              "id": "d",
-              "reponse": "aVR est normalement toujours négative.",
-              "explication": "La dépolarisation part du haut et de la droite et s'en éloigne."
-            },
-            {
-              "id": "e",
-              "reponse": "aVR sert de contrôle pour vérifier que les électrodes ne sont pas inversées.",
-              "explication": "Rôle de « contrôle » cité par le cours."
-            },
-            {
-              "id": "f",
-              "reponse": "Il existe de rares cas où aVR est positive, comme certaines cardiopathies congénitales.",
-              "explication": "Exception citée par le cours."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "Une onde qui s'approche de l'électrode donne une déflexion négative.",
-              "explication": "Elle donne une déflexion positive."
-            },
-            {
-              "id": "h",
-              "reponse": "Une onde perpendiculaire à la dérivation donne un complexe de hauteur maximale.",
-              "explication": "Elle donne un complexe isoélectrique."
-            },
-            {
-              "id": "i",
-              "reponse": "aVR est normalement positive.",
-              "explication": "Elle est normalement négative."
-            },
-            {
-              "id": "j",
-              "reponse": "Un complexe isoélectrique correspond à une absence totale de signal.",
-              "explication": "Il n'est pas vraiment nul : autant positif que négatif."
-            },
-            {
-              "id": "k",
-              "reponse": "aVR est positive chez tous les patients porteurs d'une cardiopathie congénitale.",
-              "explication": "Seulement dans de rares cas."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-017",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant le papier et les paramètres d'enregistrement de l'électrocardiogramme, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "La vitesse de défilement est de 25 mm par seconde"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "La vitesse de défilement standard est de 25 mm par seconde.",
-              "explication": "Valeur standard."
-            },
-            {
-              "id": "b",
-              "reponse": "À 25 mm par seconde, un grand carreau de 5 mm vaut 200 millisecondes.",
-              "explication": "5 mm × 40 ms."
-            },
-            {
-              "id": "c",
-              "reponse": "À 25 mm par seconde, un petit carreau de 1 mm vaut 40 millisecondes.",
-              "explication": "1 seconde = 25 mm."
-            },
-            {
-              "id": "d",
-              "reponse": "L'amplitude standard est de 10 mm par millivolt.",
-              "explication": "1 cm pour 1 mV."
-            },
-            {
-              "id": "e",
-              "reponse": "Sur l'électrocardiogramme, le temps est en abscisse et le voltage en ordonnée.",
-              "explication": "Axes du tracé."
-            },
-            {
-              "id": "f",
-              "reponse": "Sur un tracé enregistré à 50 mm par seconde, les complexes paraissent 2 fois plus larges qu'à 25 mm par seconde.",
-              "explication": "Piège signalé sur un schéma des blocs de branche."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "La vitesse de défilement standard est de 50 mm par seconde.",
-              "explication": "Elle est de 25 mm par seconde."
-            },
-            {
-              "id": "h",
-              "reponse": "À 25 mm par seconde, un grand carreau vaut 40 millisecondes.",
-              "explication": "Il vaut 200 ms ; 40 ms est la valeur du petit carreau."
-            },
-            {
-              "id": "i",
-              "reponse": "À 25 mm par seconde, un petit carreau vaut 200 millisecondes.",
-              "explication": "Il vaut 40 ms ; 200 ms est la valeur du grand carreau."
-            },
-            {
-              "id": "j",
-              "reponse": "L'amplitude standard est de 5 mm par millivolt.",
-              "explication": "Elle est de 10 mm par millivolt."
-            },
-            {
-              "id": "k",
-              "reponse": "Sur l'électrocardiogramme, le voltage est en abscisse et le temps en ordonnée.",
-              "explication": "C'est l'inverse."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-018",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "À la vitesse standard de 25 mm par seconde, quelle durée représente un petit carreau de 1 mm ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "un petit carreau (1 mm) 40 millisecondes"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "40 millisecondes.",
-              "explication": "1 seconde = 25 mm, donc 1 mm = 40 ms."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "20 millisecondes.",
-              "explication": "Ce serait le cas à 50 mm par seconde."
-            },
-            {
-              "id": "c",
-              "reponse": "100 millisecondes.",
-              "explication": "Valeur fausse : 1 mm = 40 ms."
-            },
-            {
-              "id": "d",
-              "reponse": "200 millisecondes.",
-              "explication": "C'est la durée d'un grand carreau (5 mm)."
-            },
-            {
-              "id": "e",
-              "reponse": "4 millisecondes.",
-              "explication": "Valeur fausse : 1 mm = 40 ms."
-            },
-            {
-              "id": "f",
-              "reponse": "400 millisecondes.",
-              "explication": "Valeur fausse : 1 mm = 40 ms."
-            },
-            {
-              "id": "g",
-              "reponse": "1 seconde.",
-              "explication": "1 seconde correspond à 25 mm, soit 5 grands carreaux."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-019",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant le créneau d'étalonnage de l'électrocardiogramme, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "le créneau d'étalonnage mesure parfois 0,5 cm"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Un créneau d'étalonnage de 0,5 cm correspond à une amplitude de 5 mm par millivolt.",
-              "explication": "L'amplitude est alors divisée par 2."
-            },
-            {
-              "id": "b",
-              "reponse": "Avec un créneau de 0,5 cm, toutes les dérivations semblent écrasées.",
-              "explication": "La machine a simplement été mal programmée."
-            },
-            {
-              "id": "c",
-              "reponse": "Une partie seulement de l'électrocardiogramme peut être mal programmée.",
-              "explication": "Par exemple 5 mm/mV à gauche et 10 mm/mV à droite."
-            },
-            {
-              "id": "d",
-              "reponse": "Quand l'enregistrement est bien programmé, toutes les dérivations sont à 10 mm par millivolt.",
-              "explication": "Réglage standard."
-            },
-            {
-              "id": "e",
-              "reponse": "Le créneau d'étalonnage figure à la fin de chaque ligne du tracé.",
-              "explication": "Il permet de vérifier l'amplitude."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "Un créneau d'étalonnage de 0,5 cm double l'amplitude des complexes.",
-              "explication": "Il la divise par 2."
-            },
-            {
-              "id": "g",
-              "reponse": "Un créneau d'étalonnage de 0,5 cm correspond au réglage standard.",
-              "explication": "Le standard est 1 cm pour 1 mV."
-            },
-            {
-              "id": "h",
-              "reponse": "Des complexes écrasés avec un créneau de 0,5 cm signent toujours un microvoltage.",
-              "explication": "C'est un défaut de programmation ; le microvoltage se juge à 10 mm/mV."
-            },
-            {
-              "id": "i",
-              "reponse": "Le réglage d'amplitude est forcément identique sur toutes les dérivations d'un même tracé.",
-              "explication": "Une partie seulement peut être mal programmée."
-            },
-            {
-              "id": "j",
-              "reponse": "Le créneau d'étalonnage renseigne sur la vitesse de défilement du papier.",
-              "explication": "Il renseigne sur l'amplitude (mm par mV)."
-            }
-          ]
         }
       ]
     },
@@ -904,9 +770,9 @@
       "questions": [
         {
           "id": "cardio-physio-ecg-026",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant le complexe P-QRS-T, quelles propositions sont exactes ?",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "À quoi correspondent l'onde P, le complexe QRS et l'onde T ?",
           "cours": {
             "surligner": "l'onde P correspond à la dépolarisation des atriums"
           },
@@ -929,155 +795,308 @@
             {
               "id": "d",
               "reponse": "La repolarisation des atriums est masquée par le QRS.",
-              "explication": "Elle n'est donc pas visible."
+              "explication": "La repolarisation des atriums n'a pas d'onde propre : elle est masquée par le QRS."
+            }
+          ]
+        },
+        {
+          "id": "cardio-physio-ecg-031",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant les valeurs normales et le cycle cardiaque, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "PR = 120 à 200 millisecondes"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'intervalle PR normal est compris entre 120 et 200 millisecondes.",
+              "explication": "Valeurs du cours."
+            },
+            {
+              "id": "b",
+              "reponse": "Le QRS normal dure 80 millisecondes.",
+              "explication": "Valeur du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "L'intervalle QT dépend de la fréquence cardiaque, d'où le calcul d'un QT corrigé.",
+              "explication": "QTc."
+            },
+            {
+              "id": "d",
+              "reponse": "L'intervalle PR correspond au délai entre l'activation des atriums et celle des ventricules.",
+              "explication": "L'activation transite par la voie nodo-hissienne."
             },
             {
               "id": "e",
+              "reponse": "L'intervalle PR correspond au remplissage du ventricule.",
+              "explication": "Point sur lequel l'enseignant a insisté."
+            },
+            {
+              "id": "k",
+              "reponse": "Un intervalle PR supérieur à 200 millisecondes traduit un trouble de la conduction entre oreillette et ventricule.",
+              "explication": "Le PR normal est inférieur à 200 ms."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Le QRS normal dure 120 millisecondes.",
+              "explication": "Il dure 80 ms ; au-delà de 120 ms, il s'agit d'un bloc de branche complet."
+            },
+            {
+              "id": "g",
+              "reponse": "Un intervalle PR de 250 millisecondes est normal.",
+              "explication": "Le PR normal est inférieur à 200 ms."
+            },
+            {
+              "id": "h",
+              "reponse": "L'intervalle PR normal est inférieur à 120 millisecondes.",
+              "explication": "Il est compris entre 120 et 200 ms."
+            },
+            {
+              "id": "i",
+              "reponse": "L'intervalle QT est fixe et ne dépend pas de la fréquence cardiaque.",
+              "explication": "Il dépend de la fréquence."
+            },
+            {
+              "id": "j",
+              "reponse": "L'intervalle PR correspond à la contraction du ventricule.",
+              "explication": "Il correspond au remplissage du ventricule."
+            },
+            {
+              "id": "l",
+              "reponse": "Un intervalle PR supérieur à 200 millisecondes est normal.",
+              "explication": "Il traduit un trouble de la conduction atrio-ventriculaire."
+            }
+          ]
+        },
+        {
+          "id": "cardio-physio-ecg-034",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment reconnaît-on un rythme sinusal sur l'électrocardiogramme ?",
+          "cours": {
+            "surligner": "On parle de rythme sinusal"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une onde P précède chaque QRS.",
+              "explication": "Le rythme vient du nœud sinusal : chaque QRS est précédé d'une onde P."
+            },
+            {
+              "id": "b",
+              "reponse": "L'onde P est positive en DII, DIII et aVF.",
+              "explication": "Elle se propage du haut vers le bas (le nœud sinusal est en haut de l'atrium droit), donc s'approche des électrodes inférieures."
+            },
+            {
+              "id": "c",
+              "reponse": "L'onde P est positive en DI et aVL.",
+              "explication": "Elle se propage de la droite vers la gauche, donc s'approche des électrodes gauches."
+            }
+          ]
+        },
+        {
+          "id": "cardio-physio-ecg-039",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant la mesure de la fréquence cardiaque sur l'électrocardiogramme, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "la fréquence est égale à 300 divisé par le nombre"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une seule dérivation suffit pour mesurer la fréquence cardiaque.",
+              "explication": "Rappel du cours."
+            },
+            {
+              "id": "b",
+              "reponse": "La fréquence cardiaque est égale à 300 divisé par le nombre de grands carreaux séparant 2 QRS.",
+              "explication": "Méthode de l'ouvrage recommandé."
+            },
+            {
+              "id": "c",
+              "reponse": "Un QRS par seconde, soit tous les 5 grands carreaux, correspond à 60 battements par minute.",
+              "explication": "5 grands carreaux = 1 seconde."
+            },
+            {
+              "id": "d",
+              "reponse": "2 QRS séparés de 2 grands carreaux correspondent à une fréquence de 150 battements par minute.",
+              "explication": "300 / 2 = 150."
+            },
+            {
+              "id": "l",
+              "reponse": "2 QRS séparés de 4 grands carreaux correspondent à une fréquence de 75 battements par minute.",
+              "explication": "Vrai : 300 / 4 = 75 battements par minute."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La fréquence cardiaque est égale à 300 multiplié par le nombre de grands carreaux séparant 2 QRS.",
+              "explication": "Il faut diviser 300 par ce nombre."
+            },
+            {
+              "id": "h",
+              "reponse": "2 QRS séparés de 3 grands carreaux correspondent à une fréquence de 75 battements par minute.",
+              "explication": "300 / 3 = 100 ; 75 correspond à 4 carreaux."
+            },
+            {
+              "id": "k",
+              "reponse": "Il faut au moins 3 dérivations pour mesurer la fréquence cardiaque.",
+              "explication": "Une seule suffit."
+            },
+            {
+              "id": "m",
+              "reponse": "2 QRS séparés de 5 grands carreaux correspondent à une fréquence de 50 battements par minute.",
+              "explication": "Faux : 300 / 5 = 60 battements par minute (un QRS par seconde) ; 50 correspond à 6 grands carreaux."
+            },
+            {
+              "id": "n",
+              "reponse": "La fréquence cardiaque est égale à 300 divisé par le nombre de petits carreaux séparant 2 QRS.",
+              "explication": "Faux : on compte les grands carreaux (5 mm, 200 millisecondes), pas les petits."
+            }
+          ]
+        },
+        {
+          "id": "cardio-physio-ecg-041",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Dans quel ordre lit-on un électrocardiogramme ?",
+          "cours": {
+            "surligner": "Lors de la lecture d'un électrocardiogramme, on regarde"
+          },
+          "bonnes": [
+            {
+              "id": "e",
+              "reponse": "1. La fréquence cardiaque.",
+              "explication": "On commence par la fréquence, que les graduations du papier permettent de mesurer."
+            },
+            {
+              "id": "f",
+              "reponse": "2. L'onde P (positive ou négative).",
+              "explication": "Elle dit si le rythme est sinusal."
+            },
+            {
+              "id": "g",
+              "reponse": "3. L'intervalle PR (normal ou allongé).",
+              "explication": "Au-delà de 200 millisecondes, il existe un trouble de la conduction entre oreillette et ventricule."
+            },
+            {
+              "id": "h",
+              "reponse": "4. Le QRS : largeur, axe, transition de V1 à V6, ondes Q, hypertrophie ventriculaire gauche.",
+              "explication": "C'est l'étape la plus riche de la lecture."
+            },
+            {
+              "id": "i",
+              "reponse": "5. Le segment ST (sus- ou sous-décalé).",
+              "explication": "Un décalage oriente vers une occlusion coronaire."
+            },
+            {
+              "id": "j",
+              "reponse": "6. Les ondes T.",
+              "explication": "Négatives en dehors des exceptions normales, elles signalent un problème coronaire."
+            },
+            {
+              "id": "k",
+              "reponse": "7. L'intervalle QT.",
+              "explication": "Il dépend de la fréquence : on le corrige (QTc)."
+            }
+          ]
+        },
+        {
+          "id": "cardio-physio-ecg-030",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant l'activation et la repolarisation des ventricules, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "la repolarisation se fait en sens inverse"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La repolarisation ventriculaire se fait de l'épicarde vers l'endocarde.",
+              "explication": "En sens inverse de la dépolarisation."
+            },
+            {
+              "id": "b",
+              "reponse": "Les cellules de l'épicarde ont un potentiel d'action plus court que celles de l'endocarde.",
+              "explication": "Elles se repolarisent les premières."
+            },
+            {
+              "id": "c",
+              "reponse": "Dans la plupart des dérivations, l'onde T est de même sens que le QRS.",
+              "explication": "Car les charges positives réapparaissent d'abord côté épicarde, côté électrode."
+            },
+            {
+              "id": "d",
+              "reponse": "Dans une fibre isolée, la repolarisation donne une déflexion de sens opposé à la dépolarisation.",
+              "explication": "La repolarisation y progresse dans le même sens que la dépolarisation."
+            },
+            {
+              "id": "j",
+              "reponse": "L'activation ventriculaire se fait de l'endocarde vers l'épicarde.",
+              "explication": "De l'intérieur vers l'extérieur de la paroi."
+            },
+            {
+              "id": "k",
+              "reponse": "Le septum est activé en premier, de gauche à droite.",
+              "explication": "Vecteur 1 de l'activation ventriculaire."
+            },
+            {
+              "id": "o",
               "reponse": "L'onde Q correspond à l'activation septale.",
               "explication": "Elle est petite et non visible dans toutes les dérivations."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
+              "reponse": "La repolarisation ventriculaire se fait de l'endocarde vers l'épicarde.",
+              "explication": "Elle se fait de l'épicarde vers l'endocarde."
+            },
+            {
               "id": "f",
-              "reponse": "L'onde P correspond à la repolarisation des atriums.",
-              "explication": "Elle correspond à leur dépolarisation."
+              "reponse": "Les cellules de l'épicarde ont un potentiel d'action plus long que celles de l'endocarde.",
+              "explication": "Il est plus court."
             },
             {
               "id": "g",
-              "reponse": "L'onde T correspond à la dépolarisation des ventricules.",
-              "explication": "Elle correspond à leur repolarisation."
+              "reponse": "L'endocarde se repolarise avant l'épicarde.",
+              "explication": "L'épicarde se repolarise en premier."
             },
             {
               "id": "h",
-              "reponse": "La repolarisation des atriums correspond à l'onde U.",
-              "explication": "Elle est masquée par le QRS."
+              "reponse": "Normalement, l'onde T est de sens opposé au QRS dans la plupart des dérivations.",
+              "explication": "Elle est de même sens que le QRS."
             },
             {
               "id": "i",
-              "reponse": "L'onde Q est visible dans toutes les dérivations.",
-              "explication": "Elle n'est pas visible partout (pas vraiment en V1)."
+              "reponse": "Dans une fibre isolée, dépolarisation et repolarisation donnent 2 déflexions de même sens.",
+              "explication": "Elles donnent des déflexions de sens opposé."
             },
             {
-              "id": "j",
-              "reponse": "Le QRS correspond à l'activation du nœud atrio-ventriculaire.",
-              "explication": "Le nœud est activé pendant le segment PR, tracé plat."
-            },
-            {
-              "id": "k",
-              "reponse": "Les cellules nodales du nœud atrio-ventriculaire se contractent pendant le segment PR.",
-              "explication": "Elles ne se contractent pas : elles transmettent l'onde."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-027",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Pourquoi la repolarisation des atriums n'est-elle pas visible sur l'électrocardiogramme ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "La repolarisation des atriums n'est pas visible"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Elle est masquée par le QRS.",
-              "explication": "Elle survient pendant la dépolarisation ventriculaire."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Elle est masquée par l'onde T.",
-              "explication": "C'est le QRS qui la masque."
-            },
-            {
-              "id": "c",
-              "reponse": "Elle est masquée par l'onde P.",
-              "explication": "L'onde P est la dépolarisation atriale ; la repolarisation est masquée par le QRS."
-            },
-            {
-              "id": "d",
-              "reponse": "Les atriums ne se repolarisent pas.",
-              "explication": "Ils se repolarisent, mais pendant le QRS."
-            },
-            {
-              "id": "e",
-              "reponse": "Elle correspond à l'onde U.",
-              "explication": "Elle est masquée par le QRS."
-            },
-            {
-              "id": "f",
-              "reponse": "Elle a lieu pendant le segment ST.",
-              "explication": "Le segment ST appartient à la repolarisation ventriculaire."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-028",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la séquence d'activation du cœur, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "L'activation se fait de l'atrium droit vers l'atrium gauche"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Le nœud sinusal est situé dans la partie supérieure de l'atrium droit, à côté de la veine cave supérieure.",
-              "explication": "Point de départ de l'activation."
-            },
-            {
-              "id": "b",
-              "reponse": "L'activation atriale se fait de l'atrium droit vers l'atrium gauche et du haut vers le bas.",
-              "explication": "D'où une onde P positive en inférieur et en latéral."
-            },
-            {
-              "id": "c",
-              "reponse": "Les 2 atriums sont activés avant les 2 ventricules.",
-              "explication": "Séquence du cours."
-            },
-            {
-              "id": "d",
-              "reponse": "L'activation ventriculaire se fait de l'endocarde vers l'épicarde.",
-              "explication": "De l'intérieur vers l'extérieur de la paroi."
-            },
-            {
-              "id": "e",
-              "reponse": "Le septum est activé en premier, de gauche à droite.",
-              "explication": "Vecteur 1 de l'activation ventriculaire."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "Le nœud sinusal est situé dans l'atrium gauche.",
-              "explication": "Il est dans l'atrium droit."
-            },
-            {
-              "id": "g",
-              "reponse": "L'activation atriale se fait de l'atrium gauche vers l'atrium droit.",
-              "explication": "Elle va de droite à gauche."
-            },
-            {
-              "id": "h",
+              "id": "l",
               "reponse": "L'activation ventriculaire se fait de l'épicarde vers l'endocarde.",
               "explication": "C'est le sens de la repolarisation, pas de la dépolarisation."
             },
             {
-              "id": "i",
-              "reponse": "Les ventricules sont activés avant les atriums.",
-              "explication": "Les atriums sont activés en premier."
-            },
-            {
-              "id": "j",
+              "id": "m",
               "reponse": "Normalement, le septum est activé de droite à gauche.",
               "explication": "Il est activé de gauche à droite (vecteur 1)."
             },
             {
-              "id": "k",
+              "id": "n",
               "reponse": "Les bases ventriculaires sont activées en premier.",
               "explication": "Elles sont activées en dernier (vecteur 3)."
+            },
+            {
+              "id": "p",
+              "reponse": "L'onde Q est visible dans toutes les dérivations.",
+              "explication": "Elle n'est pas visible partout (pas vraiment en V1)."
             }
           ]
         },
@@ -1145,131 +1164,10 @@
           ]
         },
         {
-          "id": "cardio-physio-ecg-030",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la repolarisation ventriculaire, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "la repolarisation se fait en sens inverse"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "La repolarisation ventriculaire se fait de l'épicarde vers l'endocarde.",
-              "explication": "En sens inverse de la dépolarisation."
-            },
-            {
-              "id": "b",
-              "reponse": "Les cellules de l'épicarde ont un potentiel d'action plus court que celles de l'endocarde.",
-              "explication": "Elles se repolarisent les premières."
-            },
-            {
-              "id": "c",
-              "reponse": "Dans la plupart des dérivations, l'onde T est de même sens que le QRS.",
-              "explication": "Car les charges positives réapparaissent d'abord côté épicarde, côté électrode."
-            },
-            {
-              "id": "d",
-              "reponse": "Dans une fibre isolée, la repolarisation donne une déflexion de sens opposé à la dépolarisation.",
-              "explication": "La repolarisation y progresse dans le même sens que la dépolarisation."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
-              "reponse": "La repolarisation ventriculaire se fait de l'endocarde vers l'épicarde.",
-              "explication": "Elle se fait de l'épicarde vers l'endocarde."
-            },
-            {
-              "id": "f",
-              "reponse": "Les cellules de l'épicarde ont un potentiel d'action plus long que celles de l'endocarde.",
-              "explication": "Il est plus court."
-            },
-            {
-              "id": "g",
-              "reponse": "L'endocarde se repolarise avant l'épicarde.",
-              "explication": "L'épicarde se repolarise en premier."
-            },
-            {
-              "id": "h",
-              "reponse": "Normalement, l'onde T est de sens opposé au QRS dans la plupart des dérivations.",
-              "explication": "Elle est de même sens que le QRS."
-            },
-            {
-              "id": "i",
-              "reponse": "Dans une fibre isolée, dépolarisation et repolarisation donnent 2 déflexions de même sens.",
-              "explication": "Elles donnent des déflexions de sens opposé."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-031",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les valeurs normales et le cycle cardiaque, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "PR = 120 à 200 millisecondes"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "L'intervalle PR normal est compris entre 120 et 200 millisecondes.",
-              "explication": "Valeurs du cours."
-            },
-            {
-              "id": "b",
-              "reponse": "Le QRS normal dure 80 millisecondes.",
-              "explication": "Valeur du cours."
-            },
-            {
-              "id": "c",
-              "reponse": "L'intervalle QT dépend de la fréquence cardiaque, d'où le calcul d'un QT corrigé.",
-              "explication": "QTc."
-            },
-            {
-              "id": "d",
-              "reponse": "L'intervalle PR correspond au délai entre l'activation des atriums et celle des ventricules.",
-              "explication": "L'activation transite par la voie nodo-hissienne."
-            },
-            {
-              "id": "e",
-              "reponse": "L'intervalle PR correspond au remplissage du ventricule.",
-              "explication": "Point sur lequel l'enseignant a insisté."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "Le QRS normal dure 120 millisecondes.",
-              "explication": "Il dure 80 ms ; au-delà de 120 ms, il s'agit d'un bloc de branche complet."
-            },
-            {
-              "id": "g",
-              "reponse": "Un intervalle PR de 250 millisecondes est normal.",
-              "explication": "Le PR normal est inférieur à 200 ms."
-            },
-            {
-              "id": "h",
-              "reponse": "L'intervalle PR normal est inférieur à 120 millisecondes.",
-              "explication": "Il est compris entre 120 et 200 ms."
-            },
-            {
-              "id": "i",
-              "reponse": "L'intervalle QT est fixe et ne dépend pas de la fréquence cardiaque.",
-              "explication": "Il dépend de la fréquence."
-            },
-            {
-              "id": "j",
-              "reponse": "L'intervalle PR correspond à la contraction du ventricule.",
-              "explication": "Il correspond au remplissage du ventricule."
-            }
-          ]
-        },
-        {
           "id": "cardio-physio-ecg-032",
           "type": "qcm",
           "niveau": "modere",
-          "question": "Concernant la correspondance entre l'électrocardiogramme et le cycle cardiaque, quelles propositions sont exactes ?",
+          "question": "Concernant l'électrocardiogramme, le cycle cardiaque et la tachycardie, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "La systole commence au début du QRS"
           },
@@ -1303,6 +1201,21 @@
               "id": "f",
               "reponse": "On peut vivre sans contraction atriale.",
               "explication": "L'essentiel est que le ventricule enchaîne remplissage et contraction."
+            },
+            {
+              "id": "l",
+              "reponse": "Lors d'une tachycardie, c'est surtout la diastole qui est raccourcie.",
+              "explication": "La systole garde la même durée."
+            },
+            {
+              "id": "m",
+              "reponse": "Lors d'une tachycardie très rapide, le ventricule se remplit peu, éjecte peu, et le débit sanguin cérébral peut chuter.",
+              "explication": "D'où une perte de connaissance."
+            },
+            {
+              "id": "n",
+              "reponse": "Une perte de connaissance due à une chute du débit cérébral est une syncope.",
+              "explication": "On parle de mort subite si l'arrêt circulatoire n'est pas rapidement corrigé."
             }
           ],
           "mauvaises": [
@@ -1330,112 +1243,21 @@
               "id": "k",
               "reponse": "La systole ventriculaire se termine à la fin du QRS.",
               "explication": "Elle se termine à la fin de l'onde T."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-033",
-          "type": "qcu",
-          "niveau": "facile",
-          "question": "Quelle part du débit cardiaque est perdue lorsque la contraction atriale disparaît ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "Le remplissage passif est quantitativement le plus important"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Environ 20 %.",
-              "explication": "80 % du débit est conservé grâce au remplissage passif."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Environ 5 %.",
-              "explication": "Valeur fausse : la perte est de 20 %."
             },
             {
-              "id": "c",
-              "reponse": "Environ 50 %.",
-              "explication": "Valeur fausse : la perte est de 20 %."
+              "id": "o",
+              "reponse": "Lors d'une tachycardie, c'est surtout la systole qui est raccourcie.",
+              "explication": "C'est la diastole qui est raccourcie."
             },
             {
-              "id": "d",
-              "reponse": "Environ 80 %.",
-              "explication": "C'est la part conservée, et non perdue."
+              "id": "p",
+              "reponse": "Lors d'une tachycardie, le remplissage ventriculaire augmente.",
+              "explication": "Il diminue car la diastole est raccourcie."
             },
             {
-              "id": "e",
-              "reponse": "La totalité du débit.",
-              "explication": "On peut vivre sans contraction atriale."
-            },
-            {
-              "id": "f",
-              "reponse": "Environ 35 %.",
-              "explication": "Valeur fausse : la perte est de 20 %."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-034",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant le rythme sinusal, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "On parle de rythme sinusal"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "En rythme sinusal, une onde P précède chaque QRS.",
-              "explication": "Critère du rythme sinusal."
-            },
-            {
-              "id": "b",
-              "reponse": "L'onde P sinusale est positive en DII, DIII et aVF.",
-              "explication": "Elle se propage du haut vers le bas."
-            },
-            {
-              "id": "c",
-              "reponse": "L'onde P sinusale est positive en DI et aVL.",
-              "explication": "Elle se propage de la droite vers la gauche."
-            },
-            {
-              "id": "d",
-              "reponse": "Le nœud sinusal joue le rôle de « chef d'orchestre » qui dépolarise l'ensemble de l'oreillette.",
-              "explication": "Image du cours."
-            },
-            {
-              "id": "e",
-              "reponse": "DI, DII et aVF sont les dérivations clés pour reconnaître une onde P sinusale.",
-              "explication": "Critères retenus par la synthèse du cours."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "L'onde P sinusale est négative en DII.",
-              "explication": "Elle est positive en DII, car elle s'approche des électrodes inférieures."
-            },
-            {
-              "id": "g",
-              "reponse": "L'onde P sinusale est négative en DI.",
-              "explication": "Elle est positive en DI, car elle se propage vers la gauche."
-            },
-            {
-              "id": "h",
-              "reponse": "L'onde P sinusale est positive en aVR.",
-              "explication": "En aVR, tout est négatif."
-            },
-            {
-              "id": "i",
-              "reponse": "En rythme sinusal, l'onde P suit chaque QRS.",
-              "explication": "Elle le précède."
-            },
-            {
-              "id": "j",
-              "reponse": "L'onde P sinusale se propage de la gauche vers la droite.",
-              "explication": "Elle se propage de la droite vers la gauche."
+              "id": "q",
+              "reponse": "Toute perte de connaissance au cours d'une tachycardie est une mort subite.",
+              "explication": "C'est une syncope ; la mort subite suppose un arrêt non corrigé."
             }
           ]
         },
@@ -1632,248 +1454,6 @@
               "explication": "Elle grandit de V1 à V6."
             }
           ]
-        },
-        {
-          "id": "cardio-physio-ecg-038",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Sur un tracé à 25 mm par seconde, 2 QRS successifs sont séparés de 4 grands carreaux. Quelle est la fréquence cardiaque ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "la fréquence est égale à 300 divisé par le nombre"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "75 battements par minute.",
-              "explication": "300 / 4 = 75."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "60 battements par minute.",
-              "explication": "Ce serait le cas avec 5 grands carreaux."
-            },
-            {
-              "id": "c",
-              "reponse": "100 battements par minute.",
-              "explication": "Ce serait le cas avec 3 grands carreaux."
-            },
-            {
-              "id": "d",
-              "reponse": "50 battements par minute.",
-              "explication": "Ce serait le cas avec 6 grands carreaux."
-            },
-            {
-              "id": "e",
-              "reponse": "150 battements par minute.",
-              "explication": "Ce serait le cas avec 2 grands carreaux."
-            },
-            {
-              "id": "f",
-              "reponse": "300 battements par minute.",
-              "explication": "Ce serait le cas avec 1 grand carreau."
-            },
-            {
-              "id": "g",
-              "reponse": "80 battements par minute.",
-              "explication": "300 / 4 = 75, et non 80."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-039",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la mesure de la fréquence cardiaque et la tachycardie, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "la fréquence est égale à 300 divisé par le nombre"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Une seule dérivation suffit pour mesurer la fréquence cardiaque.",
-              "explication": "Rappel du cours."
-            },
-            {
-              "id": "b",
-              "reponse": "La fréquence cardiaque est égale à 300 divisé par le nombre de grands carreaux séparant 2 QRS.",
-              "explication": "Méthode de l'ouvrage recommandé."
-            },
-            {
-              "id": "c",
-              "reponse": "Un QRS par seconde, soit tous les 5 grands carreaux, correspond à 60 battements par minute.",
-              "explication": "5 grands carreaux = 1 seconde."
-            },
-            {
-              "id": "d",
-              "reponse": "2 QRS séparés de 2 grands carreaux correspondent à une fréquence de 150 battements par minute.",
-              "explication": "300 / 2 = 150."
-            },
-            {
-              "id": "e",
-              "reponse": "Lors d'une tachycardie, c'est surtout la diastole qui est raccourcie.",
-              "explication": "La systole garde la même durée."
-            },
-            {
-              "id": "f",
-              "reponse": "Lors d'une tachycardie très rapide, le ventricule se remplit peu, éjecte peu, et le débit sanguin cérébral peut chuter.",
-              "explication": "D'où une perte de connaissance."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "La fréquence cardiaque est égale à 300 multiplié par le nombre de grands carreaux séparant 2 QRS.",
-              "explication": "Il faut diviser 300 par ce nombre."
-            },
-            {
-              "id": "h",
-              "reponse": "2 QRS séparés de 3 grands carreaux correspondent à une fréquence de 75 battements par minute.",
-              "explication": "300 / 3 = 100 ; 75 correspond à 4 carreaux."
-            },
-            {
-              "id": "i",
-              "reponse": "Lors d'une tachycardie, c'est surtout la systole qui est raccourcie.",
-              "explication": "C'est la diastole qui est raccourcie."
-            },
-            {
-              "id": "j",
-              "reponse": "Lors d'une tachycardie, le remplissage ventriculaire augmente.",
-              "explication": "Il diminue car la diastole est raccourcie."
-            },
-            {
-              "id": "k",
-              "reponse": "Il faut au moins 3 dérivations pour mesurer la fréquence cardiaque.",
-              "explication": "Une seule suffit."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-040",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant le microvoltage et les paramètres d'enregistrement, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "on parle de microvoltage"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Il est recommandé d'enregistrer l'électrocardiogramme en 10 mm par millivolt.",
-              "explication": "Et non en 5 mm par millivolt."
-            },
-            {
-              "id": "b",
-              "reponse": "Le microvoltage correspond à une amplitude diminuée de tout le tracé malgré un enregistrement en 10 mm par millivolt.",
-              "explication": "Définition du cours."
-            },
-            {
-              "id": "c",
-              "reponse": "Un microvoltage peut être dû à de la graisse entre le cœur et l'électrode.",
-              "explication": "Elle augmente la distance."
-            },
-            {
-              "id": "d",
-              "reponse": "Un microvoltage peut être dû à un épanchement péricardique.",
-              "explication": "Liquide autour du cœur, pouvant aller jusqu'à la tamponnade."
-            },
-            {
-              "id": "e",
-              "reponse": "Une perte de connaissance due à une chute du débit cérébral est une syncope.",
-              "explication": "On parle de mort subite si l'arrêt circulatoire n'est pas rapidement corrigé."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "Un microvoltage est dû à un enregistrement réglé à 5 mm par millivolt.",
-              "explication": "C'est un défaut de réglage ; le microvoltage se juge à 10 mm/mV."
-            },
-            {
-              "id": "g",
-              "reponse": "Un épanchement péricardique augmente l'amplitude des complexes.",
-              "explication": "Il la diminue (microvoltage)."
-            },
-            {
-              "id": "h",
-              "reponse": "Le microvoltage ne concerne qu'une seule dérivation.",
-              "explication": "Il concerne l'amplitude de tout l'électrocardiogramme."
-            },
-            {
-              "id": "i",
-              "reponse": "Il est recommandé d'enregistrer l'électrocardiogramme en 5 mm par millivolt.",
-              "explication": "On recommande 10 mm par millivolt."
-            },
-            {
-              "id": "j",
-              "reponse": "Toute perte de connaissance au cours d'une tachycardie est une mort subite.",
-              "explication": "C'est une syncope ; la mort subite suppose un arrêt non corrigé."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-041",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les critères d'un électrocardiogramme normal, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "le QRS normal est positif en DI et en aVF"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Un électrocardiogramme normal montre un rythme régulier et sinusal.",
-              "explication": "Premier critère."
-            },
-            {
-              "id": "b",
-              "reponse": "Sur un électrocardiogramme normal, il y a une onde P avant chaque QRS et un QRS avant chaque onde T.",
-              "explication": "Séquence P-QRS-T."
-            },
-            {
-              "id": "c",
-              "reponse": "Un intervalle PR supérieur à 200 millisecondes traduit un trouble de la conduction entre oreillette et ventricule.",
-              "explication": "Le PR normal est inférieur à 200 ms."
-            },
-            {
-              "id": "d",
-              "reponse": "Par définition, le QRS normal est positif en DI et en aVF.",
-              "explication": "Axe normal."
-            },
-            {
-              "id": "e",
-              "reponse": "La lecture systématique commence par la fréquence cardiaque.",
-              "explication": "Puis onde P, PR, QRS, ST, T et QT."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "Un intervalle PR supérieur à 200 millisecondes est normal.",
-              "explication": "Il traduit un trouble de la conduction atrio-ventriculaire."
-            },
-            {
-              "id": "g",
-              "reponse": "Par définition, le QRS normal est négatif en aVF.",
-              "explication": "Il est positif en DI et en aVF."
-            },
-            {
-              "id": "h",
-              "reponse": "Par définition, le QRS normal est positif en aVR.",
-              "explication": "aVR est normalement négative."
-            },
-            {
-              "id": "i",
-              "reponse": "Sur un électrocardiogramme normal, l'onde T précède le QRS.",
-              "explication": "Le QRS précède l'onde T."
-            },
-            {
-              "id": "j",
-              "reponse": "La lecture systématique commence par l'intervalle QT.",
-              "explication": "Le QT vient en dernier ; on commence par la fréquence."
-            }
-          ]
         }
       ]
     },
@@ -1882,6 +1462,52 @@
         "titre": "L'axe du QRS"
       },
       "questions": [
+        {
+          "id": "cardio-physio-ecg-044",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Qu'est-ce que l'axe du QRS, quelle est sa valeur normale, et comment le classer d'un coup d'œil sur DI et aVF ?",
+          "cours": {
+            "surligner": "L'axe de dépolarisation normal du cœur"
+          },
+          "bonnes": [
+            {
+              "id": "l",
+              "reponse": "C'est le vecteur global de dépolarisation des cellules cardiaques.",
+              "explication": "Il indique si le cœur se dépolarise normalement."
+            },
+            {
+              "id": "a",
+              "reponse": "Il est normalement d'environ +60°, dans le sens de DII.",
+              "explication": "Dans le même sens que DII."
+            },
+            {
+              "id": "b",
+              "reponse": "Il est considéré comme normal entre −30° et +90°.",
+              "explication": "Presque tout le monde a un axe entre 0° et +90°."
+            },
+            {
+              "id": "m",
+              "reponse": "DI positive et aVF positive : axe normal.",
+              "explication": "Quadrant 0° à +90°."
+            },
+            {
+              "id": "n",
+              "reponse": "DI positive et aVF négative : déviation axiale gauche.",
+              "explication": "Méthode rapide."
+            },
+            {
+              "id": "o",
+              "reponse": "DI négative et aVF positive : déviation axiale droite.",
+              "explication": "Méthode rapide."
+            },
+            {
+              "id": "p",
+              "reponse": "DI négative et aVF négative : axe indéterminé.",
+              "explication": "Méthode rapide."
+            }
+          ]
+        },
         {
           "id": "cardio-physio-ecg-042",
           "type": "qcm",
@@ -1920,6 +1546,26 @@
               "id": "f",
               "reponse": "aVR est orientée à −150°.",
               "explication": "Vue latérale droite."
+            },
+            {
+              "id": "m",
+              "reponse": "On parle de déviation axiale gauche quand l'axe est entre −30° et −90°.",
+              "explication": "Définition du cours."
+            },
+            {
+              "id": "n",
+              "reponse": "On parle de déviation axiale droite quand l'axe est entre +90° et 180°.",
+              "explication": "Définition du cours."
+            },
+            {
+              "id": "o",
+              "reponse": "Un axe entre −90° et 180° (quadrant supérieur droit) est un axe indéterminé.",
+              "explication": "Déviation extrême."
+            },
+            {
+              "id": "p",
+              "reponse": "Jusqu'à preuve du contraire, un axe indéterminé signifie une erreur de pose des électrodes.",
+              "explication": "Précision donnée à l'oral."
             }
           ],
           "mauvaises": [
@@ -1952,120 +1598,24 @@
               "id": "l",
               "reponse": "DI est orientée à +90°.",
               "explication": "DI est à 0°."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-043",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quelle est l'orientation de la dérivation aVL dans le plan frontal ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "selon différents angles dans le plan frontal"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "−30°.",
-              "explication": "Vue latérale gauche, légèrement inclinée."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "+30°.",
-              "explication": "Signe inversé : aVL est à −30°."
             },
             {
-              "id": "c",
-              "reponse": "0°.",
-              "explication": "C'est DI."
-            },
-            {
-              "id": "d",
-              "reponse": "+60°.",
-              "explication": "C'est DII."
-            },
-            {
-              "id": "e",
-              "reponse": "+90°.",
-              "explication": "C'est aVF."
-            },
-            {
-              "id": "f",
-              "reponse": "−150°.",
-              "explication": "C'est aVR."
-            },
-            {
-              "id": "g",
-              "reponse": "+120°.",
-              "explication": "C'est DIII."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-044",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant l'axe du QRS et ses déviations, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "On parle de déviation axiale gauche si l'axe"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "L'axe de dépolarisation normal du cœur est d'environ +60°.",
-              "explication": "Dans le même sens que DII."
-            },
-            {
-              "id": "b",
-              "reponse": "L'axe du QRS est considéré comme normal entre −30° et +90°.",
-              "explication": "Presque tout le monde a un axe entre 0° et +90°."
-            },
-            {
-              "id": "c",
-              "reponse": "On parle de déviation axiale gauche quand l'axe est entre −30° et −90°.",
-              "explication": "Définition du cours."
-            },
-            {
-              "id": "d",
-              "reponse": "On parle de déviation axiale droite quand l'axe est entre +90° et 180°.",
-              "explication": "Définition du cours."
-            },
-            {
-              "id": "e",
-              "reponse": "Un axe entre −90° et 180° (quadrant supérieur droit) est un axe indéterminé.",
-              "explication": "Déviation extrême."
-            },
-            {
-              "id": "f",
-              "reponse": "Jusqu'à preuve du contraire, un axe indéterminé signifie une erreur de pose des électrodes.",
-              "explication": "Précision donnée à l'oral."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
+              "id": "q",
               "reponse": "On parle de déviation axiale gauche quand l'axe est entre +90° et 180°.",
               "explication": "C'est la déviation axiale droite."
             },
             {
-              "id": "h",
+              "id": "r",
               "reponse": "On parle de déviation axiale droite quand l'axe est entre −30° et −90°.",
               "explication": "C'est la déviation axiale gauche."
             },
             {
-              "id": "i",
-              "reponse": "L'axe de dépolarisation normal du cœur est d'environ −60°.",
-              "explication": "Il est d'environ +60°."
-            },
-            {
-              "id": "j",
+              "id": "s",
               "reponse": "Un axe à +120° est normal.",
               "explication": "Au-delà de +90°, c'est une déviation axiale droite."
             },
             {
-              "id": "k",
+              "id": "t",
               "reponse": "Un axe indéterminé est une variante normale fréquente.",
               "explication": "Il évoque d'abord une erreur de pose des électrodes."
             }
@@ -2075,16 +1625,11 @@
           "id": "cardio-physio-ecg-045",
           "type": "qcm",
           "niveau": "modere",
-          "question": "Concernant la projection de l'axe sur les dérivations, quelles propositions sont exactes ?",
+          "question": "Concernant la projection de l'axe sur les dérivations et sa détermination sur un tracé, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "La hauteur de l'onde, positive ou négative, dépend de l'angle"
           },
           "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Quand l'activation se dirige vers une dérivation, le complexe y est positif.",
-              "explication": "L'électrode « la voit venir »."
-            },
             {
               "id": "b",
               "reponse": "La hauteur du complexe dépend de l'angle entre l'axe de dépolarisation et la dérivation.",
@@ -2109,6 +1654,46 @@
               "id": "f",
               "reponse": "Avec un axe à 0°, le QRS est isoélectrique en aVF.",
               "explication": "aVF (+90°) est perpendiculaire à 0°."
+            },
+            {
+              "id": "l",
+              "reponse": "L'axe est perpendiculaire à la dérivation où le QRS est isoélectrique ou le plus petit.",
+              "explication": "Première méthode."
+            },
+            {
+              "id": "m",
+              "reponse": "L'axe se situe entre les dérivations où la projection du QRS est maximale.",
+              "explication": "Seconde méthode."
+            },
+            {
+              "id": "n",
+              "reponse": "Si DIII est isoélectrique et que DI et DII sont positives, l'axe est à +30°.",
+              "explication": "Exemple du cours ; −150° est exclu."
+            },
+            {
+              "id": "o",
+              "reponse": "Si DI et DII ont une projection maximale identique, l'axe est à +30°.",
+              "explication": "Entre 0° et +60°."
+            },
+            {
+              "id": "p",
+              "reponse": "Avec un axe à +90°, le QRS est isoélectrique en DI.",
+              "explication": "Vrai : DI (0°) est perpendiculaire à un axe à +90°."
+            },
+            {
+              "id": "q",
+              "reponse": "Une hypertrophie ventriculaire gauche influence la hauteur et le sens du QRS.",
+              "explication": "Facteur cité par le cours."
+            },
+            {
+              "id": "r",
+              "reponse": "La taille du cœur influence la hauteur et le sens du QRS.",
+              "explication": "Facteur cité par le cours."
+            },
+            {
+              "id": "s",
+              "reponse": "Les pré-excitations ventriculaires influencent la hauteur et le sens du QRS.",
+              "explication": "Facteur cité par le cours."
             }
           ],
           "mauvaises": [
@@ -2138,239 +1723,37 @@
               "explication": "Elle en dépend."
             },
             {
-              "id": "l",
-              "reponse": "Quand l'activation s'éloigne d'une dérivation, le complexe y est positif.",
-              "explication": "Il y est négatif."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-046",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Avec un axe du QRS à +90°, dans quelle dérivation le QRS est-il isoélectrique ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "Moyen mnémotechnique : quand l'activation se dirige vers une dérivation"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "DI.",
-              "explication": "DI (0°) est perpendiculaire à +90°."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "aVF.",
-              "explication": "aVF (+90°) est dans l'axe : QRS très positif."
-            },
-            {
-              "id": "c",
-              "reponse": "DII.",
-              "explication": "DII (+60°) est proche de l'axe : QRS positif."
-            },
-            {
-              "id": "d",
-              "reponse": "DIII.",
-              "explication": "DIII (+120°) est proche de l'axe : QRS positif."
-            },
-            {
-              "id": "e",
-              "reponse": "aVR.",
-              "explication": "aVR voit l'activation fuir : QRS négatif."
-            },
-            {
-              "id": "f",
-              "reponse": "aVL.",
-              "explication": "aVL (−30°) voit l'activation fuir : QRS négatif."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-047",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la détermination de l'axe sur un tracé, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "chercher la dérivation où le QRS est isoélectrique"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "L'axe est perpendiculaire à la dérivation où le QRS est isoélectrique ou le plus petit.",
-              "explication": "Première méthode."
-            },
-            {
-              "id": "b",
-              "reponse": "L'axe se situe entre les dérivations où la projection du QRS est maximale.",
-              "explication": "Seconde méthode."
-            },
-            {
-              "id": "c",
-              "reponse": "Les 2 méthodes de détermination de l'axe doivent concorder.",
-              "explication": "Vérification croisée."
-            },
-            {
-              "id": "d",
-              "reponse": "Si DIII est isoélectrique et que DI et DII sont positives, l'axe est à +30°.",
-              "explication": "Exemple du cours ; −150° est exclu."
-            },
-            {
-              "id": "e",
-              "reponse": "Si DI et DII ont une projection maximale identique, l'axe est à +30°.",
-              "explication": "Entre 0° et +60°."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
+              "id": "t",
               "reponse": "L'axe est parallèle à la dérivation où le QRS est isoélectrique.",
               "explication": "Il lui est perpendiculaire."
             },
             {
-              "id": "g",
+              "id": "u",
               "reponse": "Si DIII est isoélectrique et que DI et DII sont positives, l'axe est à −150°.",
               "explication": "−150° est exclu car DI et DII sont positives."
             },
             {
-              "id": "h",
+              "id": "v",
               "reponse": "L'axe du QRS se détermine dans les dérivations précordiales.",
               "explication": "Il se détermine dans les dérivations périphériques (plan frontal)."
             },
             {
-              "id": "i",
+              "id": "w",
               "reponse": "L'axe se situe dans la direction de la dérivation où le QRS est le plus petit.",
               "explication": "Il est perpendiculaire à cette dérivation."
             },
             {
-              "id": "j",
+              "id": "x",
               "reponse": "Si DI et DII ont une projection maximale identique, l'axe est à +90°.",
               "explication": "Il est à +30°."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-048",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la méthode rapide de classement de l'axe à partir de DI et aVF, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "Méthode rapide et déviations axiales"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "DI positive et aVF positive correspondent à un axe normal.",
-              "explication": "Quadrant 0° à +90°."
             },
             {
-              "id": "b",
-              "reponse": "DI positive et aVF négative correspondent à une déviation axiale gauche.",
-              "explication": "Méthode rapide."
-            },
-            {
-              "id": "c",
-              "reponse": "DI négative et aVF positive correspondent à une déviation axiale droite.",
-              "explication": "Méthode rapide."
-            },
-            {
-              "id": "d",
-              "reponse": "DI négative et aVF négative correspondent à un axe indéterminé.",
-              "explication": "Méthode rapide."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
-              "reponse": "DI négative et aVF positive correspondent à une déviation axiale gauche.",
-              "explication": "C'est une déviation axiale droite."
-            },
-            {
-              "id": "f",
-              "reponse": "DI positive et aVF négative correspondent à une déviation axiale droite.",
-              "explication": "C'est une déviation axiale gauche."
-            },
-            {
-              "id": "g",
-              "reponse": "DI négative et aVF négative correspondent à un axe normal.",
-              "explication": "C'est un axe indéterminé."
-            },
-            {
-              "id": "h",
-              "reponse": "DI positive et aVF positive correspondent à un axe indéterminé.",
-              "explication": "C'est un axe normal."
-            },
-            {
-              "id": "i",
-              "reponse": "La méthode rapide de classement de l'axe utilise DII et aVR.",
-              "explication": "Elle utilise DI et aVF."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-049",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la notion d'axe du QRS, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "représente l'axe de dépolarisation global du cœur"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "L'axe du QRS représente le vecteur global de dépolarisation de toutes les cellules cardiaques.",
-              "explication": "Il indique si le cœur se dépolarise normalement."
-            },
-            {
-              "id": "b",
-              "reponse": "Un bloc de branche se traduit souvent par une déviation de l'axe.",
-              "explication": "La branche malade modifie le vecteur global."
-            },
-            {
-              "id": "c",
-              "reponse": "Un axe gauche n'est pas rare.",
-              "explication": "Il suffit qu'une des branches de conduction ne fonctionne pas."
-            },
-            {
-              "id": "d",
-              "reponse": "Une hypertrophie ventriculaire gauche influence la hauteur et le sens du QRS.",
-              "explication": "Facteur cité par le cours."
-            },
-            {
-              "id": "e",
-              "reponse": "La taille du cœur influence la hauteur et le sens du QRS.",
-              "explication": "Facteur cité par le cours."
-            },
-            {
-              "id": "f",
-              "reponse": "Les pré-excitations ventriculaires influencent la hauteur et le sens du QRS.",
-              "explication": "Facteur cité par le cours."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "L'axe du QRS représente la direction de la repolarisation atriale.",
-              "explication": "Il représente le vecteur global de dépolarisation."
-            },
-            {
-              "id": "h",
-              "reponse": "Un axe gauche est exceptionnel.",
-              "explication": "Il n'est pas rare."
-            },
-            {
-              "id": "i",
+              "id": "y",
               "reponse": "L'axe du QRS se mesure dans le plan horizontal, avec les précordiales.",
               "explication": "Il se mesure dans le plan frontal, avec les périphériques."
             },
             {
-              "id": "j",
-              "reponse": "Un bloc de branche ne modifie jamais l'axe du QRS.",
-              "explication": "Il le dévie souvent."
-            },
-            {
-              "id": "k",
+              "id": "z",
               "reponse": "Un QRS isoélectrique en DI est un QRS nul, sans aucun signal.",
               "explication": "Il est autant positif que négatif, pas vraiment nul."
             }
@@ -2383,6 +1766,32 @@
         "titre": "Les hypertrophies"
       },
       "questions": [
+        {
+          "id": "cardio-physio-ecg-053",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quels sont les signes électrocardiographiques d'une hypertrophie ventriculaire gauche ?",
+          "cours": {
+            "surligner": "On peut le quantifier par l'indice de Sokolow"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une grande onde R dans les dérivations gauches (V5, V6).",
+              "explication": "Le vecteur du ventricule gauche augmente."
+            },
+            {
+              "id": "b",
+              "reponse": "Une onde S profonde dans les dérivations droites (V1).",
+              "explication": "Le vecteur du ventricule gauche s'éloigne de V1."
+            },
+            {
+              "id": "d",
+              "reponse": "Un indice de Sokolow (S en V1 + R en V5) supérieur à 35 mm.",
+              "explication": "Normalement, la somme est inférieure à 35 mm ; au-delà, il s'agit d'une hypertrophie ventriculaire gauche."
+            }
+          ]
+        },
         {
           "id": "cardio-physio-ecg-050",
           "type": "qcm",
@@ -2452,53 +1861,10 @@
           ]
         },
         {
-          "id": "cardio-physio-ecg-051",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Une onde P bifide en DII, de durée augmentée, évoque : (une seule réponse attendue)",
-          "cours": {
-            "surligner": "elle est bifide (double bosse) en DII"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Une hypertrophie atriale gauche.",
-              "explication": "Chaque pic correspond à un atrium."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Une hypertrophie atriale droite.",
-              "explication": "Elle donne une P ample et pointue, de durée normale."
-            },
-            {
-              "id": "c",
-              "reponse": "Une hypertrophie ventriculaire gauche.",
-              "explication": "Elle modifie le QRS, pas l'onde P."
-            },
-            {
-              "id": "d",
-              "reponse": "Une hypertrophie ventriculaire droite.",
-              "explication": "Elle modifie le QRS en DI et V1."
-            },
-            {
-              "id": "e",
-              "reponse": "Un bloc de branche droit.",
-              "explication": "Il élargit le QRS, pas l'onde P."
-            },
-            {
-              "id": "f",
-              "reponse": "Un rythme du sinus coronaire.",
-              "explication": "Il donne une P négative en DII, DIII et aVF."
-            }
-          ]
-        },
-        {
           "id": "cardio-physio-ecg-052",
           "type": "qcm",
           "niveau": "modere",
-          "question": "Concernant les surcharges du ventricule gauche, quelles propositions sont exactes ?",
+          "question": "Concernant les surcharges du ventricule gauche et leur aspect à l'électrocardiogramme, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Il existe 2 types de surcharge du ventricule gauche"
           },
@@ -2532,6 +1898,16 @@
               "id": "f",
               "reponse": "Le ventricule gauche s'adapte à une surcharge diastolique par une dilatation cavitaire.",
               "explication": "Adaptation au volume."
+            },
+            {
+              "id": "l",
+              "reponse": "Un sous-décalage du segment ST avec ondes T négatives asymétriques en V4-V6 évoque une surcharge systolique.",
+              "explication": "Forme fréquente."
+            },
+            {
+              "id": "m",
+              "reponse": "Des ondes T amples, positives et symétriques en V4-V6 évoquent une surcharge diastolique.",
+              "explication": "Forme rare."
             }
           ],
           "mauvaises": [
@@ -2559,180 +1935,16 @@
               "id": "k",
               "reponse": "L'hypertension artérielle entraîne une surcharge diastolique du ventricule gauche.",
               "explication": "Elle entraîne une surcharge systolique."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-053",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les signes électrocardiographiques de l'hypertrophie ventriculaire gauche, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "On peut le quantifier par l'indice de Sokolow"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Dans l'hypertrophie ventriculaire gauche, l'onde R est plus grande en V5 et V6.",
-              "explication": "Le vecteur du ventricule gauche augmente."
             },
             {
-              "id": "b",
-              "reponse": "Dans l'hypertrophie ventriculaire gauche, l'onde S est plus profonde en V1.",
-              "explication": "Le vecteur du ventricule gauche s'éloigne de V1."
-            },
-            {
-              "id": "c",
-              "reponse": "L'indice de Sokolow est la somme de l'onde S en V1 et de l'onde R en V5.",
-              "explication": "Mesure de l'hypertrophie."
-            },
-            {
-              "id": "d",
-              "reponse": "Un indice de Sokolow supérieur à 35 mm signe une hypertrophie ventriculaire gauche.",
-              "explication": "Seuil du cours."
-            },
-            {
-              "id": "e",
-              "reponse": "Un sous-décalage du segment ST avec ondes T négatives asymétriques en V4-V6 évoque une surcharge systolique.",
-              "explication": "Forme fréquente."
-            },
-            {
-              "id": "f",
-              "reponse": "Des ondes T amples, positives et symétriques en V4-V6 évoquent une surcharge diastolique.",
-              "explication": "Forme rare."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "L'indice de Sokolow est la somme de l'onde R en V1 et de l'onde S en V5.",
-              "explication": "Ondes inversées : c'est S en V1 + R en V5."
-            },
-            {
-              "id": "h",
-              "reponse": "Un indice de Sokolow supérieur à 25 mm suffit à signer une hypertrophie ventriculaire gauche.",
-              "explication": "Le seuil est 35 mm."
-            },
-            {
-              "id": "i",
+              "id": "n",
               "reponse": "Des ondes T négatives asymétriques en V4-V6 évoquent une surcharge diastolique.",
               "explication": "Elles évoquent une surcharge systolique."
             },
             {
-              "id": "j",
+              "id": "o",
               "reponse": "La surcharge diastolique est la forme la plus fréquente d'hypertrophie ventriculaire gauche.",
               "explication": "Elle est rare ; la systolique est fréquente."
-            },
-            {
-              "id": "k",
-              "reponse": "Dans l'hypertrophie ventriculaire gauche, l'onde S est plus profonde en V6.",
-              "explication": "Elle est plus profonde en V1 ; V6 montre une grande onde R."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-054",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Sur un tracé, l'onde S mesure 18 mm en V1 et l'onde R 29 mm en V5. Quelle est la valeur de l'indice de Sokolow ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "il y a une hypertrophie ventriculaire gauche"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "47 mm.",
-              "explication": "18 + 29 = 47 mm, supérieur à 35 mm : hypertrophie ventriculaire gauche."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "11 mm.",
-              "explication": "C'est la différence, pas la somme."
-            },
-            {
-              "id": "c",
-              "reponse": "29 mm.",
-              "explication": "C'est seulement l'onde R en V5."
-            },
-            {
-              "id": "d",
-              "reponse": "35 mm.",
-              "explication": "C'est le seuil, pas la valeur mesurée."
-            },
-            {
-              "id": "e",
-              "reponse": "18 mm.",
-              "explication": "C'est seulement l'onde S en V1."
-            },
-            {
-              "id": "f",
-              "reponse": "58 mm.",
-              "explication": "Valeur fausse : 18 + 29 = 47 mm."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-055",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Un électrocardiogramme montre un PR à 0,11 seconde, un QRS positif en DI et en aVF, une onde S de 18 mm en V1, une onde R de 29 mm en V5 et des ondes T très négatives de V3 à V6. Quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "Ce patient présente une cardiomyopathie hypertrophique"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Un PR à 0,11 seconde n'est pas allongé.",
-              "explication": "Il est inférieur à un grand carreau (0,20 s)."
-            },
-            {
-              "id": "b",
-              "reponse": "Un QRS positif en DI et en aVF correspond à un axe normal.",
-              "explication": "Méthode rapide."
-            },
-            {
-              "id": "c",
-              "reponse": "Un indice de Sokolow de 47 mm signe une hypertrophie ventriculaire gauche.",
-              "explication": "Supérieur à 35 mm."
-            },
-            {
-              "id": "d",
-              "reponse": "Des ondes T négatives peuvent être un signe d'hypertrophie ventriculaire.",
-              "explication": "Exemple du cours."
-            },
-            {
-              "id": "e",
-              "reponse": "Une cardiomyopathie hypertrophique donne souvent un aspect d'hypertrophie ventriculaire gauche avec ondes T négatives.",
-              "explication": "Diagnostic de l'exemple du cours."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "Un PR à 0,11 seconde traduit un bloc de la conduction atrio-ventriculaire.",
-              "explication": "Le PR n'est pas allongé (< 200 ms)."
-            },
-            {
-              "id": "g",
-              "reponse": "Un QRS positif en DI et en aVF correspond à une déviation axiale gauche.",
-              "explication": "C'est un axe normal."
-            },
-            {
-              "id": "h",
-              "reponse": "Un indice de Sokolow de 47 mm est normal.",
-              "explication": "Il dépasse 35 mm."
-            },
-            {
-              "id": "i",
-              "reponse": "Des ondes T négatives de V3 à V6 excluent une hypertrophie ventriculaire gauche.",
-              "explication": "Elles peuvent en être un signe."
-            },
-            {
-              "id": "j",
-              "reponse": "Un QRS positif en DI et en aVF correspond à un axe indéterminé.",
-              "explication": "C'est un axe normal."
             }
           ]
         },
@@ -2803,6 +2015,69 @@
               "explication": "C'est un signe d'hypertrophie ventriculaire gauche ; V1 montre ici une grande onde R."
             }
           ]
+        },
+        {
+          "id": "cardio-physio-ecg-055",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un électrocardiogramme montre un PR à 0,11 seconde, un QRS positif en DI et en aVF, une onde S de 18 mm en V1, une onde R de 29 mm en V5 et des ondes T très négatives de V3 à V6. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Ce patient présente une cardiomyopathie hypertrophique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Un PR à 0,11 seconde n'est pas allongé.",
+              "explication": "Il est inférieur à un grand carreau (0,20 s)."
+            },
+            {
+              "id": "b",
+              "reponse": "Un QRS positif en DI et en aVF correspond à un axe normal.",
+              "explication": "Méthode rapide."
+            },
+            {
+              "id": "c",
+              "reponse": "Un indice de Sokolow de 47 mm signe une hypertrophie ventriculaire gauche.",
+              "explication": "Supérieur à 35 mm."
+            },
+            {
+              "id": "d",
+              "reponse": "Des ondes T négatives peuvent être un signe d'hypertrophie ventriculaire.",
+              "explication": "Exemple du cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Une cardiomyopathie hypertrophique donne souvent un aspect d'hypertrophie ventriculaire gauche avec ondes T négatives.",
+              "explication": "Diagnostic de l'exemple du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Un PR à 0,11 seconde traduit un bloc de la conduction atrio-ventriculaire.",
+              "explication": "Le PR n'est pas allongé (< 200 ms)."
+            },
+            {
+              "id": "g",
+              "reponse": "Un QRS positif en DI et en aVF correspond à une déviation axiale gauche.",
+              "explication": "C'est un axe normal."
+            },
+            {
+              "id": "h",
+              "reponse": "Un indice de Sokolow de 47 mm est normal.",
+              "explication": "Il dépasse 35 mm."
+            },
+            {
+              "id": "i",
+              "reponse": "Des ondes T négatives de V3 à V6 excluent une hypertrophie ventriculaire gauche.",
+              "explication": "Elles peuvent en être un signe."
+            },
+            {
+              "id": "j",
+              "reponse": "Un QRS positif en DI et en aVF correspond à un axe indéterminé.",
+              "explication": "C'est un axe normal."
+            }
+          ]
         }
       ]
     },
@@ -2814,7 +2089,7 @@
         {
           "id": "cardio-physio-ecg-057",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant l'anatomie du tissu de conduction ventriculaire, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Le nœud atrio-ventriculaire se prolonge par le faisceau de His"
@@ -2875,128 +2150,33 @@
           ]
         },
         {
-          "id": "cardio-physio-ecg-058",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la visualisation de l'activation ventriculaire par cartographie électro-anatomique, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "On distingue 3 foyers d'activation"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Le front d'activation passe du faisceau de His à la branche gauche, puis aux hémibranches antérieure et postérieure gauches.",
-              "explication": "Trajet vu sur la première vidéo."
-            },
-            {
-              "id": "b",
-              "reponse": "Le front d'activation progresse dans le tissu de conduction jusqu'au myocarde, puis de myocyte à myocyte.",
-              "explication": "Il s'« accroche » au myocarde en petits points."
-            },
-            {
-              "id": "c",
-              "reponse": "On distingue 3 foyers d'activation ventriculaire : branche droite, hémibranche postérieure gauche et hémibranche antérieure gauche.",
-              "explication": "Seconde vidéo."
-            },
-            {
-              "id": "d",
-              "reponse": "L'hémibranche postérieure gauche est très étendue.",
-              "explication": "Qualifiée d'« immense » à l'oral."
-            },
-            {
-              "id": "e",
-              "reponse": "Chaque activation des 2 ventricules correspond à un QRS.",
-              "explication": "Seconde vidéo."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "On distingue 2 foyers d'activation ventriculaire, un par ventricule.",
-              "explication": "On en distingue 3."
-            },
-            {
-              "id": "g",
-              "reponse": "L'hémibranche antérieure gauche est le foyer d'activation le plus étendu.",
-              "explication": "Elle apparaît comme un petit « pop-up »."
-            },
-            {
-              "id": "h",
-              "reponse": "La propagation se fait uniquement par le tissu de conduction, jamais de myocyte à myocyte.",
-              "explication": "Elle finit de myocyte à myocyte."
-            },
-            {
-              "id": "i",
-              "reponse": "Le front d'activation entre d'abord dans les fibres de Purkinje, puis dans le faisceau de His.",
-              "explication": "His précède les branches et Purkinje."
-            },
-            {
-              "id": "j",
-              "reponse": "Chaque QRS correspond à l'activation des 2 atriums.",
-              "explication": "Il correspond à l'activation des 2 ventricules."
-            }
-          ]
-        },
-        {
           "id": "cardio-physio-ecg-059",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les blocs de branche, quelles propositions sont exactes ?",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment reconnaît-on un bloc de branche, et comment savoir s'il est droit ou gauche ?",
           "cours": {
             "surligner": "Dans un bloc de branche, le QRS est large"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "Dans un bloc de branche complet, le QRS dure plus de 120 millisecondes.",
+              "reponse": "Un QRS large, de plus de 120 millisecondes : bloc de branche complet.",
               "explication": "Seuil du cours."
             },
             {
               "id": "b",
-              "reponse": "Un QRS entre 80 et 120 millisecondes avec un aspect de bloc définit un bloc de branche incomplet.",
+              "reponse": "Un QRS entre 80 et 120 millisecondes avec un aspect de bloc : bloc incomplet.",
               "explication": "La branche fonctionne mais est ralentie."
             },
             {
-              "id": "c",
-              "reponse": "Dans un bloc de branche, le ventricule dont la branche est bloquée est activé avec retard et lentement.",
-              "explication": "À partir de la branche qui fonctionne."
+              "id": "k",
+              "reponse": "V1 (et V2) à prédominance positive : bloc de branche droit.",
+              "explication": "Étape 2 de la démarche."
             },
             {
-              "id": "d",
-              "reponse": "Dans un bloc de branche, le ventricule bloqué est activé de myocyte à myocyte.",
-              "explication": "Conduction lente."
-            },
-            {
-              "id": "e",
-              "reponse": "Dans un bloc de branche, les 2 ventricules ne s'activent pas de façon synchrone.",
-              "explication": "L'un après l'autre."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "Dans un bloc de branche complet, le QRS dure moins de 80 millisecondes.",
-              "explication": "Il dure plus de 120 ms."
-            },
-            {
-              "id": "g",
-              "reponse": "Un bloc de branche incomplet se définit par un QRS de plus de 120 millisecondes.",
-              "explication": "Au-delà de 120 ms, le bloc est complet."
-            },
-            {
-              "id": "h",
-              "reponse": "Dans un bloc de branche, le ventricule bloqué est activé plus rapidement que normalement.",
-              "explication": "Il est activé avec retard et lentement."
-            },
-            {
-              "id": "i",
-              "reponse": "Dans un bloc de branche, les 2 ventricules se contractent ensemble.",
-              "explication": "Ils s'activent l'un après l'autre."
-            },
-            {
-              "id": "j",
-              "reponse": "Un bloc de branche se traduit par des QRS fins.",
-              "explication": "Les QRS sont élargis."
+              "id": "l",
+              "reponse": "V1 (et V2) à prédominance négative : bloc de branche gauche.",
+              "explication": "Étape 2 de la démarche."
             }
           ]
         },
@@ -3004,7 +2184,7 @@
           "id": "cardio-physio-ecg-060",
           "type": "qcm",
           "niveau": "modere",
-          "question": "Concernant les hémiblocs, quelles propositions sont exactes ?",
+          "question": "Concernant les hémibranches gauches, les hémiblocs et l'axe du QRS, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "l'hémibranche antérieure gauche ne sert pas à grand-chose"
           },
@@ -3038,6 +2218,26 @@
               "id": "f",
               "reponse": "Des QRS fins avec un axe normal indiquent l'absence de trouble conductif.",
               "explication": "État normal des branches gauches."
+            },
+            {
+              "id": "l",
+              "reponse": "On distingue 3 foyers d'activation ventriculaire : branche droite, hémibranche postérieure gauche et hémibranche antérieure gauche.",
+              "explication": "Seconde vidéo."
+            },
+            {
+              "id": "m",
+              "reponse": "L'hémibranche postérieure gauche est très étendue.",
+              "explication": "Qualifiée d'« immense » à l'oral."
+            },
+            {
+              "id": "n",
+              "reponse": "Un bloc de branche se traduit souvent par une déviation de l'axe.",
+              "explication": "La branche malade modifie le vecteur global."
+            },
+            {
+              "id": "o",
+              "reponse": "Un axe gauche n'est pas rare.",
+              "explication": "Il suffit qu'une des branches de conduction ne fonctionne pas."
             }
           ],
           "mauvaises": [
@@ -3065,49 +2265,26 @@
               "id": "k",
               "reponse": "Un hémibloc antérieur gauche est toujours grave.",
               "explication": "Il peut exister sans gravité."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-ecg-061",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Des QRS fins associés à une déviation axiale droite évoquent : (une seule réponse attendue)",
-          "cours": {
-            "surligner": "Un hémibloc postérieur gauche donne, à l'inverse"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Un hémibloc postérieur gauche.",
-              "explication": "QRS fins et axe droit = hémibloc postérieur gauche."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Un hémibloc antérieur gauche.",
-              "explication": "Il donne une déviation axiale gauche."
             },
             {
-              "id": "c",
-              "reponse": "Un bloc de branche gauche complet.",
-              "explication": "Il élargit le QRS au-delà de 120 ms."
+              "id": "p",
+              "reponse": "On distingue 2 foyers d'activation ventriculaire, un par ventricule.",
+              "explication": "On en distingue 3."
             },
             {
-              "id": "d",
-              "reponse": "Un bloc de branche droit complet.",
-              "explication": "Il élargit le QRS au-delà de 120 ms."
+              "id": "q",
+              "reponse": "L'hémibranche antérieure gauche est le foyer d'activation le plus étendu.",
+              "explication": "Elle apparaît comme un petit « pop-up »."
             },
             {
-              "id": "e",
-              "reponse": "Un tracé normal sans trouble conductif.",
-              "explication": "QRS fins et axe normal = pas de trouble conductif."
+              "id": "r",
+              "reponse": "Un axe gauche est exceptionnel.",
+              "explication": "Il n'est pas rare."
             },
             {
-              "id": "f",
-              "reponse": "Une hypertrophie atriale gauche.",
-              "explication": "Elle modifie l'onde P, pas l'axe du QRS."
+              "id": "s",
+              "reponse": "Un bloc de branche ne modifie jamais l'axe du QRS.",
+              "explication": "Il le dévie souvent."
             }
           ]
         },
@@ -3257,16 +2434,6 @@
           },
           "bonnes": [
             {
-              "id": "a",
-              "reponse": "Un QRS à prédominance positive en V1 et V2 oriente vers un bloc de branche droit.",
-              "explication": "Étape 2 de la démarche."
-            },
-            {
-              "id": "b",
-              "reponse": "Un QRS à prédominance négative en V1 et V2 oriente vers un bloc de branche gauche.",
-              "explication": "Étape 2 de la démarche."
-            },
-            {
               "id": "c",
               "reponse": "V6 est le « miroir » de V1.",
               "explication": "Étape 3 de la démarche."
@@ -3285,19 +2452,19 @@
               "id": "f",
               "reponse": "La première étape consiste à vérifier si le QRS est large.",
               "explication": "Plus de 120 ms : bloc complet."
+            },
+            {
+              "id": "n",
+              "reponse": "Dans un bloc de branche, le ventricule dont la branche est bloquée est activé avec retard et lentement.",
+              "explication": "À partir de la branche qui fonctionne."
+            },
+            {
+              "id": "o",
+              "reponse": "Dans un bloc de branche, les 2 ventricules ne s'activent pas de façon synchrone.",
+              "explication": "L'un après l'autre."
             }
           ],
           "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "Un QRS à prédominance négative en V1 oriente vers un bloc de branche droit.",
-              "explication": "Il oriente vers un bloc de branche gauche."
-            },
-            {
-              "id": "h",
-              "reponse": "Un QRS à prédominance positive en V1 oriente vers un bloc de branche gauche.",
-              "explication": "Il oriente vers un bloc de branche droit."
-            },
             {
               "id": "i",
               "reponse": "DI « ressemble » à V1.",
@@ -3312,13 +2479,33 @@
               "id": "k",
               "reponse": "Pour distinguer un bloc gauche d'un bloc droit, on regarde d'abord aVR.",
               "explication": "On regarde V1 et V2."
+            },
+            {
+              "id": "l",
+              "reponse": "Si l'aspect ne correspond ni à un bloc droit ni à un bloc gauche, le tracé est normal.",
+              "explication": "Faux : on parle alors de trouble conductif intraventriculaire indéterminé."
+            },
+            {
+              "id": "m",
+              "reponse": "La démarche devant un QRS large commence par l'analyse de V6.",
+              "explication": "Faux : on vérifie d'abord que le QRS est large, puis on regarde V1 ; V6 vient ensuite, comme « miroir » de V1."
+            },
+            {
+              "id": "p",
+              "reponse": "Dans un bloc de branche, le ventricule bloqué est activé plus rapidement que normalement.",
+              "explication": "Il est activé avec retard et lentement."
+            },
+            {
+              "id": "q",
+              "reponse": "Dans un bloc de branche, les 2 ventricules se contractent ensemble.",
+              "explication": "Ils s'activent l'un après l'autre."
             }
           ]
         },
         {
           "id": "cardio-physio-ecg-065",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "difficile",
           "question": "Concernant l'état des branches gauches en cas de bloc de branche, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "on regarde donc l'axe pour connaître l'état des branches"
@@ -3379,45 +2566,70 @@
           ]
         },
         {
-          "id": "cardio-physio-ecg-066",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Un bloc de branche droit associé à une déviation axiale gauche correspond à : (une seule réponse attendue)",
+          "id": "q-5a0n35pp",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un électrocardiogramme enregistré à 25 mm par seconde montre des QRS espacés de 5 grands carreaux, chacun précédé d'une onde P positive en DI, DII et aVF, un intervalle PR de 4 petits carreaux et des QRS de 2 petits carreaux, positifs en DI et négatifs en aVF. Quelles propositions sont exactes ?",
           "cours": {
-            "surligner": "bloc de branche droit et hémibloc antérieur gauche"
+            "surligner": "QRS fins et axe gauche = hémibloc"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "Un bloc de branche droit associé à un hémibloc antérieur gauche.",
-              "explication": "Axe gauche = hémibloc antérieur gauche."
+              "reponse": "La fréquence cardiaque est de 60 battements par minute.",
+              "explication": "Vrai : 300 / 5 grands carreaux = 60 battements par minute."
+            },
+            {
+              "id": "b",
+              "reponse": "Le rythme est sinusal.",
+              "explication": "Vrai : une onde P précède chaque QRS et elle est positive en DI, DII et aVF."
+            },
+            {
+              "id": "c",
+              "reponse": "L'intervalle PR, de 160 millisecondes, est normal.",
+              "explication": "Vrai : 4 petits carreaux × 40 millisecondes = 160 millisecondes, entre 120 et 200."
+            },
+            {
+              "id": "d",
+              "reponse": "Il existe une déviation axiale gauche.",
+              "explication": "Vrai : QRS positif en DI et négatif en aVF."
+            },
+            {
+              "id": "e",
+              "reponse": "Ce tracé évoque un hémibloc antérieur gauche.",
+              "explication": "Vrai : QRS fins et axe gauche = hémibloc antérieur gauche."
             }
           ],
           "mauvaises": [
             {
-              "id": "b",
-              "reponse": "Un bloc de branche droit isolé.",
-              "explication": "Il s'accompagne d'un axe normal."
-            },
-            {
-              "id": "c",
-              "reponse": "Un bloc de branche droit associé à un hémibloc postérieur gauche.",
-              "explication": "Il s'accompagne d'un axe droit."
-            },
-            {
-              "id": "d",
-              "reponse": "Un bloc de branche gauche complet.",
-              "explication": "Le QRS serait négatif en V1."
-            },
-            {
-              "id": "e",
-              "reponse": "Une hypertrophie ventriculaire droite isolée.",
-              "explication": "Elle donne une déviation axiale droite."
-            },
-            {
               "id": "f",
-              "reponse": "Un trouble conductif intraventriculaire indéterminé.",
-              "explication": "L'association est ici bien caractérisée."
+              "reponse": "La fréquence cardiaque est de 75 battements par minute.",
+              "explication": "Faux : 75 correspondrait à 4 grands carreaux ; ici, 5 grands carreaux donnent 60."
+            },
+            {
+              "id": "g",
+              "reponse": "L'intervalle PR est allongé.",
+              "explication": "Faux : 160 millisecondes est inférieur à 200 millisecondes."
+            },
+            {
+              "id": "h",
+              "reponse": "Ce tracé montre un bloc de branche complet.",
+              "explication": "Faux : le QRS dure 80 millisecondes (2 petits carreaux) ; un bloc complet donne un QRS de plus de 120 millisecondes."
+            },
+            {
+              "id": "i",
+              "reponse": "Il existe une déviation axiale droite.",
+              "explication": "Faux : DI négative et aVF positive donneraient une déviation axiale droite ; ici, c'est l'inverse."
+            },
+            {
+              "id": "j",
+              "reponse": "Ce tracé évoque un hémibloc postérieur gauche.",
+              "explication": "Faux : l'hémibloc postérieur gauche donne une déviation axiale droite."
+            },
+            {
+              "id": "k",
+              "reponse": "L'axe est indéterminé, ce qui fait suspecter une erreur de pose des électrodes.",
+              "explication": "Faux : l'axe indéterminé correspond à DI et aVF tous deux négatifs."
             }
           ]
         }

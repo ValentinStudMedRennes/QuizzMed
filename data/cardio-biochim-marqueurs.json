@@ -4,7 +4,7 @@
     "section": "Biochimie",
     "titre": "Marqueurs biochimiques de la maladie athéromateuse et des urgences cardiovasculaires",
     "description": "Lipoprotéines, bilan lipidique et dyslipidémies, puis marqueurs biologiques des troubles du rythme, de l'infarctus du myocarde et de l'insuffisance cardiaque.",
-    "version": "5.1",
+    "version": "7.0",
     "cours": {
       "fichier": "cardio-biochim-marqueurs.pdf"
     }
@@ -18,7 +18,7 @@
         {
           "id": "cardio-biochim-marqueurs-001",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant la sémiologie biologique, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Le diagnostic médical repose sur un faisceau d'arguments"
@@ -75,210 +75,103 @@
         },
         {
           "id": "cardio-biochim-marqueurs-002",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les modes d'investigation au laboratoire, quelles propositions sont exactes ?",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles sont les phases d'un examen de laboratoire ?",
           "cours": {
             "surligner": "modes d'investigation au laboratoire, divisés en phase préanalytique"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "La phase préanalytique comprend le prélèvement et le transport de l'échantillon.",
-              "explication": "Définition du cours."
+              "reponse": "Phase préanalytique",
+              "synonymes": [
+                "Préanalytique"
+              ],
+              "explication": "Prélèvement et transport de l'échantillon."
             },
             {
               "id": "b",
-              "reponse": "La phase analytique correspond au dosage lui-même.",
-              "explication": "Définition du cours."
+              "reponse": "Phase analytique",
+              "synonymes": [
+                "Analytique"
+              ],
+              "explication": "Le dosage lui-même."
             },
             {
               "id": "c",
-              "reponse": "La phase post-analytique comprend la validation et l'interprétation du résultat.",
-              "explication": "Définition du cours."
-            },
-            {
-              "id": "d",
-              "reponse": "La sémiologie biochimique tient compte des contraintes réglementaires liées à la biologie.",
-              "explication": "Elles font partie de la sémiologie biochimique."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
-              "reponse": "Le transport de l'échantillon appartient à la phase analytique.",
-              "explication": "Il appartient à la phase préanalytique."
-            },
-            {
-              "id": "f",
-              "reponse": "La validation du résultat appartient à la phase préanalytique.",
-              "explication": "Elle appartient à la phase post-analytique."
-            },
-            {
-              "id": "g",
-              "reponse": "Le prélèvement appartient à la phase post-analytique.",
-              "explication": "Il appartient à la phase préanalytique."
-            },
-            {
-              "id": "h",
-              "reponse": "L'interprétation du résultat appartient à la phase analytique.",
-              "explication": "Elle appartient à la phase post-analytique."
-            },
-            {
-              "id": "i",
-              "reponse": "Le dosage lui-même appartient à la phase préanalytique.",
-              "explication": "C'est la phase analytique."
-            },
-            {
-              "id": "j",
-              "reponse": "Les investigations au laboratoire se divisent en 2 phases seulement.",
-              "explication": "Il y a 3 phases : préanalytique, analytique et post-analytique."
+              "reponse": "Phase post-analytique",
+              "synonymes": [
+                "Post-analytique"
+              ],
+              "explication": "Validation et interprétation du résultat."
             }
           ]
         },
         {
           "id": "cardio-biochim-marqueurs-003",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les complications de la maladie athéromateuse, quelles propositions sont exactes ?",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quelles sont les complications de la maladie athéromateuse, et quelle est leur place dans la mortalité ?",
           "cours": {
             "surligner": "première cause de décès dans les sociétés occidentales"
           },
           "bonnes": [
             {
-              "id": "a",
-              "reponse": "Les complications cardiovasculaires sont la première cause de décès dans les sociétés occidentales.",
-              "explication": "Donnée du cours."
+              "id": "f",
+              "reponse": "Accidents vasculaires cérébraux et ruptures d'anévrisme.",
+              "explication": "Souvent en cause lors des décès soudains."
             },
             {
               "id": "b",
-              "reponse": "L'angor est une douleur thoracique liée à un manque d'oxygène du muscle cardiaque.",
-              "explication": "Définition du cours."
-            },
-            {
-              "id": "c",
-              "reponse": "L'infarctus du myocarde correspond à une nécrose du muscle cardiaque.",
+              "reponse": "Angor (manque d'oxygène du muscle cardiaque) et infarctus du myocarde (nécrose).",
               "explication": "Définition du cours."
             },
             {
               "id": "d",
-              "reponse": "La claudication peut aller jusqu'à l'amputation.",
+              "reponse": "Claudication des membres inférieurs, pouvant aller jusqu'à l'amputation.",
               "explication": "Si les artères se bouchent complètement, la nécrose peut mener à l'amputation."
             },
             {
-              "id": "e",
-              "reponse": "La maladie athéromateuse est de plus en plus fréquente, notamment en raison d'une épidémie d'obésité.",
+              "id": "a",
+              "reponse": "Les complications cardiovasculaires sont la 1re cause de décès dans les sociétés occidentales.",
               "explication": "Donnée du cours."
-            },
-            {
-              "id": "f",
-              "reponse": "Les accidents vasculaires cérébraux et les ruptures d'anévrisme sont des complications de l'athérome.",
-              "explication": "Souvent en cause lors des décès soudains."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "L'angor correspond à une nécrose du muscle cardiaque.",
-              "explication": "C'est l'infarctus ; l'angor est une douleur liée au manque d'oxygène."
-            },
-            {
-              "id": "h",
-              "reponse": "La maladie athéromateuse est de moins en moins fréquente.",
-              "explication": "Elle est de plus en plus fréquente."
-            },
-            {
-              "id": "i",
-              "reponse": "La claudication est due à un excès d'oxygénation des muscles.",
-              "explication": "Les muscles, mal perfusés, manquent d'oxygène."
-            },
-            {
-              "id": "j",
-              "reponse": "La claudication touche surtout les membres supérieurs.",
-              "explication": "Elle touche surtout les membres inférieurs."
-            },
-            {
-              "id": "k",
-              "reponse": "Les complications cardiovasculaires sont une cause rare de décès dans les sociétés occidentales.",
-              "explication": "Elles en sont la première cause."
-            },
-            {
-              "id": "l",
-              "reponse": "Les complications de l'athérome s'expliquent uniquement par la génétique.",
-              "explication": "Le cours cite une alimentation trop riche ou déséquilibrée et le manque d'activité physique."
             }
           ]
         },
         {
           "id": "cardio-biochim-marqueurs-004",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la formation de la plaque d'athérome, quelles propositions sont exactes ?",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment une plaque d'athérome se forme-t-elle puis se complique-t-elle ?",
           "cours": {
             "surligner": "strie lipidique et plaque fibreuse"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "La lésion la plus précoce est la strie lipidique.",
+              "reponse": "1. Elle commence par une strie lipidique.",
               "explication": "Première étape du schéma de la diapositive n°5."
             },
             {
               "id": "b",
-              "reponse": "Les macrophages spumeux sont des macrophages chargés de lipides.",
+              "reponse": "2. Elle grossit par accumulation de lipides et de macrophages spumeux (chargés de lipides).",
               "explication": "Définition du cours."
             },
             {
               "id": "c",
-              "reponse": "La chape fibreuse est formée par la prolifération de cellules musculaires lisses et la synthèse de matrice.",
+              "reponse": "3. Les cellules musculaires lisses et la matrice forment une chape fibreuse.",
               "explication": "Résumé des notes."
             },
             {
               "id": "d",
-              "reponse": "La néovascularisation de la lésion favorise l'instabilité de la plaque.",
+              "reponse": "4. La néovascularisation rend la plaque instable.",
               "explication": "Résumé des notes."
             },
             {
               "id": "e",
-              "reponse": "L'ulcération de la plaque expose le tissu conjonctif et déclenche une coagulation sur place.",
+              "reponse": "5. Son ulcération expose le tissu conjonctif et déclenche un thrombus.",
               "explication": "Les facteurs de la coagulation réagissent avec le collagène exposé."
-            },
-            {
-              "id": "f",
-              "reponse": "Quand la paroi artérielle s'épaissit, des vasa vasorum supplémentaires apparaissent.",
-              "explication": "Le vaisseau devient très épais."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "La calcification et la formation d'un thrombus sont les étapes les plus précoces.",
-              "explication": "Ce sont les étapes les plus évoluées (3 et 4)."
-            },
-            {
-              "id": "h",
-              "reponse": "La néovascularisation stabilise la plaque.",
-              "explication": "Elle favorise son instabilité."
-            },
-            {
-              "id": "i",
-              "reponse": "La lumière de l'artère s'élargit à mesure que la plaque s'épaissit.",
-              "explication": "Elle se rétrécit progressivement."
-            },
-            {
-              "id": "j",
-              "reponse": "L'ulcération de la plaque protège de la thrombose.",
-              "explication": "Elle expose le collagène et déclenche la coagulation."
-            },
-            {
-              "id": "k",
-              "reponse": "L'intima est la couche moyenne de la paroi artérielle.",
-              "explication": "L'intima est la couche interne ; la média est la couche moyenne."
-            },
-            {
-              "id": "l",
-              "reponse": "Les macrophages spumeux sont des macrophages dépourvus de lipides.",
-              "explication": "Ils sont chargés de lipides."
             }
           ]
         },
@@ -354,69 +247,104 @@
       "questions": [
         {
           "id": "cardio-biochim-marqueurs-006",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la classification des lipoprotéines selon leur densité, quelles propositions sont exactes ?",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment évoluent la densité et le contenu des lipoprotéines, du chylomicron à la HDL ?",
           "cours": {
             "surligner": "la densité augmente, alors que le contenu en triglycérides diminue"
           },
           "bonnes": [
             {
-              "id": "a",
-              "reponse": "Du chylomicron vers la HDL, la densité des lipoprotéines augmente.",
-              "explication": "Flèche de la diapositive n°10."
+              "id": "d",
+              "reponse": "Par densité croissante : chylomicrons, VLDL, IDL, LDL, HDL.",
+              "explication": "Les chylomicrons sont les plus gros et les moins denses ; les HDL, les plus denses."
             },
             {
               "id": "b",
-              "reponse": "Du chylomicron vers la HDL, le contenu en triglycérides diminue.",
+              "reponse": "La part de triglycérides diminue.",
               "explication": "Flèche de la diapositive n°10."
             },
             {
               "id": "c",
-              "reponse": "Du chylomicron vers la HDL, le contenu relatif en cholestérol augmente.",
+              "reponse": "La part relative de cholestérol augmente.",
               "explication": "Flèche de la diapositive n°10."
+            }
+          ]
+        },
+        {
+          "id": "q-iu1vilxq",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles sont les apolipoprotéines de l'encadré rouge, celles à bien retenir ?",
+          "cours": {
+            "surligner": "Bien retenir l'encadré rouge"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "ApoA-I",
+              "synonymes": [
+                "ApoA1",
+                "A-I",
+                "A1",
+                "Apolipoprotéine A-I",
+                "Apolipoprotéine A1"
+              ],
+              "explication": "Chylomicrons et HDL ; foie et intestin ; marqueur du « bon cholestérol »."
+            },
+            {
+              "id": "b",
+              "reponse": "ApoB48",
+              "synonymes": [
+                "B48",
+                "Apolipoprotéine B48"
+              ],
+              "explication": "Chylomicrons ; d'origine uniquement intestinale."
+            },
+            {
+              "id": "c",
+              "reponse": "ApoB100",
+              "synonymes": [
+                "B100",
+                "Apolipoprotéine B100"
+              ],
+              "explication": "VLDL, IDL et LDL ; d'origine uniquement hépatique ; marqueur du « mauvais cholestérol »."
+            }
+          ]
+        },
+        {
+          "id": "q-5p8mrvcg",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment les lipides circulent-ils après un repas (voie exogène) et entre les repas (voie endogène) ?",
+          "cours": {
+            "surligner": "En dehors des repas, le foie fabrique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Après un repas, l'intestin assemble les lipides en chylomicrons (apoB48).",
+              "explication": "Voie exogène : absorption dans le jéjunum, chylomicrons sécrétés dans la lymphe."
+            },
+            {
+              "id": "b",
+              "reponse": "La lipoprotéine lipase de l'endothélium les vide de leurs triglycérides ; leurs résidus (remnants) gagnent le foie.",
+              "explication": "Les acides gras vont au tissu adipeux ou aux muscles."
+            },
+            {
+              "id": "c",
+              "reponse": "Entre les repas, le foie fabrique 4/5 du cholestérol (HMG-CoA réductase) et sécrète les VLDL (apoB100).",
+              "explication": "Voie endogène d'apport."
             },
             {
               "id": "d",
-              "reponse": "Les chylomicrons sont les plus grosses lipoprotéines mais les moins denses.",
-              "explication": "Donnée du cours."
+              "reponse": "Les VLDL deviennent IDL puis LDL, qui livrent le cholestérol aux tissus par le récepteur des LDL.",
+              "explication": "Si les tissus ne l'utilisent pas, les LDL se déposent et créent l'athérome."
             },
             {
               "id": "e",
-              "reponse": "Les HDL sont les lipoprotéines les plus denses.",
-              "explication": "Elles ont la plus grande densité."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "Les chylomicrons sont les lipoprotéines les plus denses.",
-              "explication": "Ce sont les moins denses."
-            },
-            {
-              "id": "g",
-              "reponse": "Les HDL sont les plus grosses lipoprotéines.",
-              "explication": "Ce sont les plus petites ; les chylomicrons sont les plus grosses."
-            },
-            {
-              "id": "h",
-              "reponse": "Du chylomicron vers la HDL, le contenu en triglycérides augmente.",
-              "explication": "Il diminue."
-            },
-            {
-              "id": "i",
-              "reponse": "Les LDL sont moins denses que les VLDL.",
-              "explication": "VLDL 0,95 à 1,006 ; LDL 1,019 à 1,063 g/mL : les LDL sont plus denses."
-            },
-            {
-              "id": "j",
-              "reponse": "Les IDL sont plus denses que les LDL.",
-              "explication": "Les IDL sont moins denses que les LDL."
-            },
-            {
-              "id": "k",
-              "reponse": "Les grosses lipoprotéines sont très denses et tombent au fond du tube.",
-              "explication": "Elles sont peu denses et peuvent flotter à la surface du plasma."
+              "reponse": "Les HDL ramènent le cholestérol en excès des tissus vers le foie.",
+              "explication": "Voie de retour."
             }
           ]
         },
@@ -628,7 +556,7 @@
           "id": "cardio-biochim-marqueurs-010",
           "type": "qcm",
           "niveau": "modere",
-          "question": "Concernant les apolipoprotéines A-I, B48 et B100, quelles propositions sont exactes ?",
+          "question": "Concernant les apolipoprotéines et les lipoparticules, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "l'apoB100 se trouve sur les VLDL, IDL et LDL"
           },
@@ -667,6 +595,21 @@
               "id": "g",
               "reponse": "L'apoA-I est un marqueur du « bon cholestérol » et l'apoB100 du « mauvais cholestérol ».",
               "explication": "Donnée des notes."
+            },
+            {
+              "id": "n",
+              "reponse": "On différencie surtout les lipoparticules grâce aux apolipoprotéines présentes à leur surface.",
+              "explication": "Et non par leur taille."
+            },
+            {
+              "id": "o",
+              "reponse": "Les apolipoprotéines permettent l'adressage des lipoprotéines vers les différents tissus.",
+              "explication": "Donnée du cours."
+            },
+            {
+              "id": "p",
+              "reponse": "Une même catégorie de densité, par exemple les VLDL, peut correspondre à plusieurs types de lipoparticules.",
+              "explication": "Figure de la diapositive n°14."
             }
           ],
           "mauvaises": [
@@ -699,117 +642,16 @@
               "id": "m",
               "reponse": "L'apoB100 est le ligand du récepteur B48R.",
               "explication": "C'est l'apoB48 qui est ligand du B48R ; l'apoB100 est ligand du LDL-R."
-            }
-          ]
-        },
-        {
-          "id": "cardio-biochim-marqueurs-011",
-          "type": "qcu",
-          "niveau": "facile",
-          "question": "Quelle apolipoprotéine, d'origine uniquement hépatique, est présente à la fois sur les VLDL, les IDL et les LDL ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "l'apoB100 se trouve sur les VLDL, IDL et LDL"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "L'apoB100.",
-              "explication": "Elle se trouve sur les VLDL, IDL et LDL et provient uniquement du foie."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "L'apoB48.",
-              "explication": "Elle est portée par les chylomicrons et vient de l'intestin."
             },
             {
-              "id": "c",
-              "reponse": "L'apoA-I.",
-              "explication": "Elle est portée par les chylomicrons et les HDL."
-            },
-            {
-              "id": "d",
-              "reponse": "L'apoA-II.",
-              "explication": "Elle est portée par les HDL."
-            },
-            {
-              "id": "e",
-              "reponse": "L'apoC-II.",
-              "explication": "Elle est portée par les chylomicrons et les VLDL."
-            },
-            {
-              "id": "f",
-              "reponse": "L'apo(a).",
-              "explication": "Elle est spécifique de la Lp(a)."
-            },
-            {
-              "id": "g",
-              "reponse": "L'apoC-III.",
-              "explication": "Elle est portée par les chylomicrons et les VLDL."
-            }
-          ]
-        },
-        {
-          "id": "cardio-biochim-marqueurs-012",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la notion de lipoparticule, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "grâce aux apolipoprotéines présentes à leur surface"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "On différencie surtout les lipoparticules grâce aux apolipoprotéines présentes à leur surface.",
-              "explication": "Et non par leur taille."
-            },
-            {
-              "id": "b",
-              "reponse": "Les apolipoprotéines permettent l'adressage des lipoprotéines vers les différents tissus.",
-              "explication": "Donnée du cours."
-            },
-            {
-              "id": "c",
-              "reponse": "Ce sont les apolipoprotéines qui trouvent un récepteur pour se fixer et délivrer les lipides.",
-              "explication": "Donnée du cours."
-            },
-            {
-              "id": "d",
-              "reponse": "Une même catégorie de densité, par exemple les VLDL, peut correspondre à plusieurs types de lipoparticules.",
-              "explication": "Figure de la diapositive n°14."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
+              "id": "q",
               "reponse": "On différencie surtout les lipoparticules par leur taille.",
               "explication": "On les différencie surtout par leurs apolipoprotéines."
             },
             {
-              "id": "f",
-              "reponse": "Les apolipoprotéines sont fabriquées par le rein.",
-              "explication": "Elles sont fabriquées par l'intestin ou le foie."
-            },
-            {
-              "id": "g",
+              "id": "r",
               "reponse": "Chaque catégorie de densité correspond à un seul type de lipoparticule.",
               "explication": "Une même catégorie peut en contenir plusieurs."
-            },
-            {
-              "id": "h",
-              "reponse": "Les apolipoprotéines n'interviennent pas dans la fixation des particules aux récepteurs.",
-              "explication": "Ce sont elles qui se fixent aux récepteurs."
-            },
-            {
-              "id": "i",
-              "reponse": "Les lipides circulent librement dissous dans le plasma.",
-              "explication": "Ils ne sont pas solubles : ils sont transportés dans les lipoprotéines."
-            },
-            {
-              "id": "j",
-              "reponse": "Les apolipoprotéines n'ont aucun rôle dans l'adressage des lipoprotéines.",
-              "explication": "Elles permettent cet adressage."
             }
           ]
         },
@@ -955,58 +797,10 @@
           ]
         },
         {
-          "id": "cardio-biochim-marqueurs-015",
-          "type": "qcu",
-          "niveau": "facile",
-          "question": "Où la lipoprotéine lipase est-elle principalement localisée ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "la lipoprotéine lipase est localisée à la surface de l'endothélium"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "À la surface de l'endothélium des vaisseaux.",
-              "explication": "Tableau de la diapositive n°17."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "À la surface des entérocytes.",
-              "explication": "Erreur des notes, corrigée dans le cours."
-            },
-            {
-              "id": "c",
-              "reponse": "À la surface des HDL.",
-              "explication": "C'est la localisation de la LCAT, de la CETP et de la PLTP."
-            },
-            {
-              "id": "d",
-              "reponse": "Dans le lysosome des hépatocytes.",
-              "explication": "Le lysosome dégrade les LDL internalisées."
-            },
-            {
-              "id": "e",
-              "reponse": "Dans la lumière de l'estomac.",
-              "explication": "C'est la lipase gastrique qui agit dans l'estomac."
-            },
-            {
-              "id": "f",
-              "reponse": "Dans le réticulum endoplasmique de l'entérocyte.",
-              "explication": "C'est la localisation de la MTP."
-            },
-            {
-              "id": "g",
-              "reponse": "À la surface des chylomicrons.",
-              "explication": "Elle agit sur les chylomicrons mais est localisée sur l'endothélium."
-            }
-          ]
-        },
-        {
           "id": "cardio-biochim-marqueurs-016",
           "type": "qcm",
           "niveau": "modere",
-          "question": "Concernant la voie exogène des lipides, quelles propositions sont exactes ?",
+          "question": "Concernant la voie exogène des lipides et la voie de retour par les HDL, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "qui représentent 1/5 du cholestérol de l'organisme"
           },
@@ -1040,6 +834,31 @@
               "id": "f",
               "reponse": "Un régime contre l'hypercholestérolémie ne cible qu'une faible part du cholestérol de l'organisme.",
               "explication": "Il ne cible que 1/5 du cholestérol."
+            },
+            {
+              "id": "m",
+              "reponse": "Les acides gras libérés par la lipoprotéine lipase sont stockés dans le tissu adipeux ou utilisés par les muscles.",
+              "explication": "Les muscles les utilisent pour la bêta-oxydation."
+            },
+            {
+              "id": "n",
+              "reponse": "Les chylomicrons vidés de leur contenu deviennent des remnants.",
+              "explication": "Chylomicrons résiduels."
+            },
+            {
+              "id": "o",
+              "reponse": "Les remnants de chylomicrons sont captés par le foie grâce au récepteur E.",
+              "explication": "Diapositive n°21."
+            },
+            {
+              "id": "p",
+              "reponse": "Les HDL sont recaptées par le foie grâce au récepteur de l'apoA-I.",
+              "explication": "Donnée du cours."
+            },
+            {
+              "id": "q",
+              "reponse": "Les échanges entre HDL et lipoprotéines d'origine hépatique sont permis par la CETP.",
+              "explication": "Échanges à contre-courant."
             }
           ],
           "mauvaises": [
@@ -1072,243 +891,21 @@
               "id": "l",
               "reponse": "Les acides biliaires rendent les lipides alimentaires inutilisables.",
               "explication": "Ils les émulsifient pour permettre leur digestion."
-            }
-          ]
-        },
-        {
-          "id": "cardio-biochim-marqueurs-017",
-          "type": "qcu",
-          "niveau": "facile",
-          "question": "Quelle part du cholestérol de l'organisme provient de l'alimentation ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "qui représentent 1/5 du cholestérol de l'organisme"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Environ 1/5.",
-              "explication": "Les 4/5 restants viennent du foie (cholestérol endogène)."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Environ 4/5.",
-              "explication": "C'est la part d'origine hépatique."
             },
             {
-              "id": "c",
-              "reponse": "Environ 1/2.",
-              "explication": "C'est 1/5."
-            },
-            {
-              "id": "d",
-              "reponse": "Environ 2/3.",
-              "explication": "C'est 1/5."
-            },
-            {
-              "id": "e",
-              "reponse": "Environ 1/10.",
-              "explication": "C'est 1/5."
-            },
-            {
-              "id": "f",
-              "reponse": "La totalité.",
-              "explication": "Les 4/5 sont fabriqués par le foie."
-            },
-            {
-              "id": "g",
-              "reponse": "Environ 1/3.",
-              "explication": "C'est 1/5."
-            }
-          ]
-        },
-        {
-          "id": "cardio-biochim-marqueurs-018",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant le devenir des chylomicrons et la voie de retour par les HDL, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "captés par le foie grâce au récepteur E"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Les acides gras libérés par la lipoprotéine lipase sont stockés dans le tissu adipeux ou utilisés par les muscles.",
-              "explication": "Les muscles les utilisent pour la bêta-oxydation."
-            },
-            {
-              "id": "b",
-              "reponse": "Les chylomicrons vidés de leur contenu deviennent des remnants.",
-              "explication": "Chylomicrons résiduels."
-            },
-            {
-              "id": "c",
-              "reponse": "Les remnants de chylomicrons sont captés par le foie grâce au récepteur E.",
-              "explication": "Diapositive n°21."
-            },
-            {
-              "id": "d",
-              "reponse": "Les HDL sont recaptées par le foie grâce au récepteur de l'apoA-I.",
-              "explication": "Donnée du cours."
-            },
-            {
-              "id": "e",
-              "reponse": "Les échanges entre HDL et lipoprotéines d'origine hépatique sont permis par la CETP.",
-              "explication": "Échanges à contre-courant."
-            },
-            {
-              "id": "f",
-              "reponse": "Les HDL dérivent des chylomicrons vidés ou sont synthétisées directement par le foie ou l'intestin.",
-              "explication": "Les HDL ont 2 origines."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
+              "id": "r",
               "reponse": "Les remnants de chylomicrons sont captés par le tissu adipeux grâce au récepteur E.",
               "explication": "Ils sont captés par le foie."
             },
             {
-              "id": "h",
+              "id": "s",
               "reponse": "Les HDL sont recaptées par le foie grâce au récepteur de l'apoB48.",
               "explication": "Grâce au récepteur de l'apoA-I."
             },
             {
-              "id": "i",
+              "id": "t",
               "reponse": "Les acides gras libérés par la lipoprotéine lipase sont éliminés dans les urines.",
               "explication": "Ils sont stockés ou utilisés pour produire de l'énergie."
-            },
-            {
-              "id": "j",
-              "reponse": "Les HDL sont exclusivement d'origine intestinale.",
-              "explication": "Elles ont 2 origines."
-            },
-            {
-              "id": "k",
-              "reponse": "Les HDL3 se transforment en HDL2 appauvries en triglycérides.",
-              "explication": "Les HDL2 sont enrichies en triglycérides par la CETP."
-            },
-            {
-              "id": "l",
-              "reponse": "Les échanges entre HDL et lipoprotéines hépatiques sont permis par la MTP.",
-              "explication": "Ils sont permis par la CETP."
-            }
-          ]
-        },
-        {
-          "id": "cardio-biochim-marqueurs-019",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la voie endogène d'apport du cholestérol, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "L'enzyme la plus importante de la synthèse du cholestérol"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "En dehors des repas, le foie fabrique des triglycérides et les 4/5 du cholestérol total.",
-              "explication": "Donnée du cours."
-            },
-            {
-              "id": "b",
-              "reponse": "Le cholestérol d'origine hépatique est le plus dangereux pour les artères.",
-              "explication": "Donnée du cours."
-            },
-            {
-              "id": "c",
-              "reponse": "L'HMG-CoA réductase est l'enzyme la plus importante de la synthèse du cholestérol.",
-              "explication": "Diapositive n°23."
-            },
-            {
-              "id": "d",
-              "reponse": "L'HMG-CoA réductase transforme l'HMG-CoA en mévalonate.",
-              "explication": "Acétyl-CoA → HMG-CoA → mévalonate → cholestérol."
-            },
-            {
-              "id": "e",
-              "reponse": "Le cholestérol hépatique est assemblé avec les triglycérides et les phospholipides en VLDL.",
-              "explication": "Diapositive n°23."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "L'HMG-CoA réductase transforme le mévalonate en HMG-CoA.",
-              "explication": "C'est l'inverse : HMG-CoA → mévalonate."
-            },
-            {
-              "id": "g",
-              "reponse": "La synthèse endogène du cholestérol a lieu surtout dans l'intestin.",
-              "explication": "Elle est hépatique (+++)."
-            },
-            {
-              "id": "h",
-              "reponse": "Le cholestérol d'origine hépatique est le moins dangereux pour les artères.",
-              "explication": "C'est le plus dangereux."
-            },
-            {
-              "id": "i",
-              "reponse": "Le foie fabrique 1/5 du cholestérol total.",
-              "explication": "Il en fabrique les 4/5."
-            },
-            {
-              "id": "j",
-              "reponse": "Le cholestérol hépatique est assemblé en chylomicrons.",
-              "explication": "Il est assemblé en VLDL."
-            },
-            {
-              "id": "k",
-              "reponse": "La LCAT est l'enzyme clé de la synthèse du cholestérol.",
-              "explication": "C'est l'HMG-CoA réductase."
-            }
-          ]
-        },
-        {
-          "id": "cardio-biochim-marqueurs-020",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quelle est l'enzyme la plus importante de la synthèse endogène du cholestérol ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "L'enzyme la plus importante de la synthèse du cholestérol"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "L'HMG-CoA réductase.",
-              "explication": "Elle transforme l'HMG-CoA en mévalonate."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "La LCAT.",
-              "explication": "Elle estérifie le cholestérol des HDL."
-            },
-            {
-              "id": "c",
-              "reponse": "La lipoprotéine lipase.",
-              "explication": "Elle hydrolyse les triglycérides des chylomicrons et des VLDL."
-            },
-            {
-              "id": "d",
-              "reponse": "La MTP.",
-              "explication": "Elle charge les lipoprotéines en lipides lors de leur assemblage."
-            },
-            {
-              "id": "e",
-              "reponse": "La CETP.",
-              "explication": "Elle transfère les esters de cholestérol."
-            },
-            {
-              "id": "f",
-              "reponse": "La cholestérol oxydase.",
-              "explication": "C'est une enzyme du dosage du cholestérol total."
-            },
-            {
-              "id": "g",
-              "reponse": "La lipase hépatique.",
-              "explication": "Elle hydrolyse les triglycérides et phospholipides des remnants, IDL, LDL et HDL."
             }
           ]
         },
@@ -1316,7 +913,7 @@
           "id": "cardio-biochim-marqueurs-021",
           "type": "qcm",
           "niveau": "modere",
-          "question": "Concernant le passage des VLDL aux LDL et la captation des LDL, quelles propositions sont exactes ?",
+          "question": "Concernant la voie endogène, de la synthèse du cholestérol à la captation des LDL, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "La VLDL « maigrit » et devient IDL, puis LDL"
           },
@@ -1345,6 +942,31 @@
               "id": "e",
               "reponse": "Quand les cellules sont saturées en graisse, la synthèse des récepteurs des LDL diminue.",
               "explication": "Ce rétrocontrôle laisse les LDL dans la circulation."
+            },
+            {
+              "id": "l",
+              "reponse": "En dehors des repas, le foie fabrique des triglycérides et les 4/5 du cholestérol total.",
+              "explication": "Donnée du cours."
+            },
+            {
+              "id": "m",
+              "reponse": "L'HMG-CoA réductase transforme l'HMG-CoA en mévalonate.",
+              "explication": "Acétyl-CoA → HMG-CoA → mévalonate → cholestérol."
+            },
+            {
+              "id": "n",
+              "reponse": "Le cholestérol d'origine hépatique est le plus dangereux pour les artères.",
+              "explication": "Donnée du cours."
+            },
+            {
+              "id": "o",
+              "reponse": "Le cholestérol libéré par la dégradation des LDL diminue la synthèse endogène du cholestérol.",
+              "explication": "Diapositive n°25."
+            },
+            {
+              "id": "p",
+              "reponse": "Le cholestérol libéré par la dégradation des LDL augmente l'estérification du cholestérol.",
+              "explication": "Diapositive n°25."
             }
           ],
           "mauvaises": [
@@ -1377,65 +999,21 @@
               "id": "k",
               "reponse": "Le récepteur des LDL est regroupé dans des puits recouverts de collagène.",
               "explication": "Les puits sont recouverts de clathrine."
-            }
-          ]
-        },
-        {
-          "id": "cardio-biochim-marqueurs-022",
-          "type": "qrp",
-          "nb_bonnes": 3,
-          "niveau": "modere",
-          "question": "Quels sont les effets du cholestérol libre libéré par la dégradation lysosomale des LDL ? (3 réponses attendues)",
-          "cours": {
-            "surligner": "diminution de la synthèse endogène du cholestérol"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "La diminution de la synthèse endogène du cholestérol.",
-              "explication": "Diapositive n°25."
             },
             {
-              "id": "b",
-              "reponse": "L'augmentation de l'estérification du cholestérol.",
-              "explication": "Diapositive n°25."
+              "id": "q",
+              "reponse": "L'HMG-CoA réductase transforme le mévalonate en HMG-CoA.",
+              "explication": "C'est l'inverse : HMG-CoA → mévalonate."
             },
             {
-              "id": "c",
-              "reponse": "La diminution de la synthèse des récepteurs des LDL.",
-              "explication": "Diapositive n°25 (case encadrée en rouge)."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "d",
-              "reponse": "L'augmentation de la synthèse des récepteurs des LDL.",
-              "explication": "La synthèse des récepteurs diminue."
+              "id": "r",
+              "reponse": "Le foie fabrique 1/5 du cholestérol total.",
+              "explication": "Il en fabrique les 4/5."
             },
             {
-              "id": "e",
-              "reponse": "L'augmentation de la synthèse endogène du cholestérol.",
-              "explication": "Elle diminue."
-            },
-            {
-              "id": "f",
-              "reponse": "La diminution de l'estérification du cholestérol.",
-              "explication": "Elle augmente."
-            },
-            {
-              "id": "g",
-              "reponse": "La stimulation de l'HMG-CoA réductase.",
+              "id": "s",
+              "reponse": "Le cholestérol libéré par la dégradation des LDL stimule l'HMG-CoA réductase.",
               "explication": "La synthèse endogène du cholestérol diminue."
-            },
-            {
-              "id": "h",
-              "reponse": "L'augmentation de la sécrétion de chylomicrons.",
-              "explication": "Ce n'est pas un effet du cholestérol libre intracellulaire."
-            },
-            {
-              "id": "i",
-              "reponse": "La dégradation des récepteurs des LDL dans le lysosome.",
-              "explication": "Le récepteur est recyclé à la membrane."
             }
           ]
         }
@@ -1448,21 +1026,26 @@
       "questions": [
         {
           "id": "cardio-biochim-marqueurs-028",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant le prélèvement et le suivi de l'exploration d'une anomalie lipidique, quelles propositions sont exactes ?",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment réalise-t-on une EAL, et à quel rythme la refait-on ?",
           "cours": {
-            "surligner": "tous les 5 ans, sauf incident"
+            "surligner": "Le jeûne doit durer 8 à 12 heures"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "Le jeûne doit durer 8 à 12 heures chez l'adulte.",
+              "reponse": "À jeun depuis 8 à 12 heures.",
               "explication": "Depuis la dernière prise alimentaire."
             },
             {
+              "id": "e",
+              "reponse": "Sur sérum, prélevé sur tube sec.",
+              "explication": "Les protéines de la coagulation précipitent au fond."
+            },
+            {
               "id": "b",
-              "reponse": "L'EAL est répétée tous les 5 ans, sauf incident.",
+              "reponse": "Tous les 5 ans, sauf incident.",
               "explication": "Fréquence donnée par le cours."
             },
             {
@@ -1472,113 +1055,70 @@
             },
             {
               "id": "d",
-              "reponse": "Sous traitement, on contrôle l'EAL et les transaminases, avec ou sans CPK, à 3 mois.",
+              "reponse": "Sous traitement : EAL et transaminases (± CPK) à 3 mois.",
               "explication": "Donnée du cours."
-            },
-            {
-              "id": "e",
-              "reponse": "Le tube sec active la coagulation, ce qui permet de récupérer le sérum.",
-              "explication": "Les protéines de la coagulation précipitent au fond."
             }
-          ],
-          "mauvaises": [
+          ]
+        },
+        {
+          "id": "q-q513kacc",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment obtient-on le cholestérol LDL, et que faire quand le calcul n'est pas possible ?",
+          "cours": {
+            "surligner": "Il est calculé par la formule de Friedewald"
+          },
+          "bonnes": [
             {
-              "id": "f",
-              "reponse": "Un bilan normal est à répéter tous les ans.",
-              "explication": "Tous les 5 ans, sauf incident."
+              "id": "a",
+              "reponse": "Il est calculé par la formule de Friedewald.",
+              "explication": "Ce n'est pas un dosage mais un calcul, non facturé."
             },
             {
-              "id": "g",
-              "reponse": "Un bilan anormal est refait 3 mois plus tard, après mise sous régime.",
-              "explication": "3 semaines plus tard, sans changer les habitudes."
+              "id": "b",
+              "reponse": "LDL = cholestérol total − triglycérides / 2,2 − HDL (en mmol/L).",
+              "explication": "Le facteur 2,2 ne vaut que pour des valeurs en mmol/L."
             },
             {
-              "id": "h",
-              "reponse": "Sous traitement, le premier contrôle se fait à 3 semaines.",
-              "explication": "Il se fait à 3 mois."
+              "id": "c",
+              "reponse": "Seulement si les triglycérides sont inférieurs à 3,8 mmol/L.",
+              "explication": "Au-delà, le calcul n'est plus fiable."
             },
             {
-              "id": "i",
-              "reponse": "Un jeûne de 2 heures suffit avant une EAL.",
-              "explication": "Il faut 8 à 12 heures."
-            },
-            {
-              "id": "j",
-              "reponse": "Le sérum contient les protéines de la coagulation.",
-              "explication": "Il contient toutes les protéines sauf celles de la coagulation."
-            },
-            {
-              "id": "k",
-              "reponse": "Un premier bilan anormal suffit à débuter un traitement médicamenteux.",
-              "explication": "On le refait d'abord 3 semaines plus tard."
+              "id": "d",
+              "reponse": "Sinon : formule de Planella (avec l'apoB, sauf sérum lactescent) ou cholestérol non-HDL (cholestérol total − HDL).",
+              "explication": "Le non-HDL remplace le LDL dans les recommandations internationales."
             }
           ]
         },
         {
           "id": "cardio-biochim-marqueurs-029",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant l'aspect du sérum après décantation, quelles propositions sont exactes ?",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quels aspects peut avoir le sérum après décantation, et que signifient-ils ?",
           "cours": {
             "surligner": "Un sérum normal est transparent, couleur jaune d'or"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "Un sérum normal est transparent, de couleur jaune d'or.",
+              "reponse": "Transparent, jaune d'or : normal.",
               "explication": "Pas de chylomicrons et peu de VLDL."
             },
             {
               "id": "b",
-              "reponse": "Un sérum opalescent évoque un excès de VLDL.",
+              "reponse": "Opalescent : excès de VLDL.",
               "explication": "Diapositive n°30."
             },
             {
               "id": "c",
-              "reponse": "Un sérum lactescent évoque un excès de chylomicrons.",
+              "reponse": "Lactescent : excès de chylomicrons.",
               "explication": "Diapositive n°30."
             },
             {
               "id": "d",
-              "reponse": "Un sérum lactescent laissé 24 heures à 4 °C forme une couche crémeuse en surface.",
+              "reponse": "Un sérum lactescent laissé 24 heures à 4 °C se couvre d'une couche crémeuse (crémage).",
               "explication": "Les chylomicrons, peu denses, remontent (crémage)."
-            },
-            {
-              "id": "e",
-              "reponse": "L'index lipémique est une mesure semi-quantitative du trouble du sérum.",
-              "explication": "Absorbance liée au trouble."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "Un sérum lactescent évoque un excès de LDL.",
-              "explication": "Il évoque un excès de chylomicrons."
-            },
-            {
-              "id": "g",
-              "reponse": "Un sérum opalescent évoque un excès de HDL.",
-              "explication": "Il évoque un excès de VLDL."
-            },
-            {
-              "id": "h",
-              "reponse": "Le crémage s'observe après 24 heures à 37 °C.",
-              "explication": "Le tube est laissé 24 heures à 4 °C."
-            },
-            {
-              "id": "i",
-              "reponse": "Lors du crémage, les chylomicrons tombent au fond du tube.",
-              "explication": "Ils remontent en surface car ils sont peu denses."
-            },
-            {
-              "id": "j",
-              "reponse": "Un sérum normal est laiteux.",
-              "explication": "Il est transparent, jaune d'or."
-            },
-            {
-              "id": "k",
-              "reponse": "Après centrifugation, le sérum se trouve sous le culot de cellules.",
-              "explication": "Le culot est en bas, le sérum au-dessus."
             }
           ]
         },
@@ -1586,7 +1126,7 @@
           "id": "cardio-biochim-marqueurs-030",
           "type": "qcm",
           "niveau": "modere",
-          "question": "Concernant le dosage et les normes des triglycérides, quelles propositions sont exactes ?",
+          "question": "Concernant le dosage des triglycérides, du cholestérol total et du cholestérol HDL, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "On dose en fait le glycérol libéré par une lipase"
           },
@@ -1615,6 +1155,26 @@
               "id": "e",
               "reponse": "Un repas a un effet sur les triglycérides pendant 6 heures.",
               "explication": "Aucun prélèvement avant 6 heures après un repas."
+            },
+            {
+              "id": "l",
+              "reponse": "Lors du dosage du cholestérol total, on dose surtout les esters de cholestérol.",
+              "explication": "Situés à l'intérieur des lipoprotéines."
+            },
+            {
+              "id": "m",
+              "reponse": "Le dosage du cholestérol total utilise une cholestérol estérase puis une cholestérol oxydase.",
+              "explication": "Diapositive n°33."
+            },
+            {
+              "id": "n",
+              "reponse": "Le dosage du cholestérol total repose sur une révélation colorimétrique en point final.",
+              "explication": "Le peroxyde d'hydrogène est révélé par une réaction colorée."
+            },
+            {
+              "id": "o",
+              "reponse": "Le cholestérol HDL est dosé dans le surnageant après précipitation sélective des lipoprotéines de basse densité.",
+              "explication": "Diapositive n°34."
             }
           ],
           "mauvaises": [
@@ -1647,127 +1207,67 @@
               "id": "k",
               "reponse": "Les triglycérides sont dosés par précipitation sélective.",
               "explication": "Technique enzymatique en point final."
+            },
+            {
+              "id": "p",
+              "reponse": "Lors du dosage du cholestérol total, on dose surtout le cholestérol libre.",
+              "explication": "On dose surtout les esters de cholestérol."
+            },
+            {
+              "id": "q",
+              "reponse": "La cholestérol oxydase enlève l'ester du cholestérol.",
+              "explication": "C'est la cholestérol estérase."
+            },
+            {
+              "id": "r",
+              "reponse": "En routine, la fraction HDL est isolée par ultracentrifugation.",
+              "explication": "C'était la méthode historique, impossible en routine."
+            },
+            {
+              "id": "s",
+              "reponse": "Pour doser le cholestérol HDL, on précipite les HDL et on dose le culot.",
+              "explication": "On précipite les lipoprotéines de basse densité et on dose le surnageant."
+            },
+            {
+              "id": "t",
+              "reponse": "Le dosage du cholestérol HDL est facturable isolément.",
+              "explication": "Il est inclus dans la facturation de l'EAL."
             }
           ]
         },
         {
           "id": "cardio-biochim-marqueurs-031",
-          "type": "qcu",
+          "type": "ouverte",
           "niveau": "facile",
-          "question": "Quelles sont les normes des triglycérides chez l'homme ? (une seule réponse attendue)",
+          "question": "Quelles sont les normes de l'EAL ?",
           "cours": {
-            "surligner": "Normes (diapositive n°32) : homme : 0,3"
+            "surligner": "Les normales du cholestérol, des triglycérides"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "0,3 à 1,8 mmol/L.",
+              "reponse": "Triglycérides : 0,3 à 1,8 mmol/L chez l'homme.",
               "explication": "Moyenne 1 mmol/L."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "0,25 à 1,45 mmol/L.",
-              "explication": "Ce sont les normes chez la femme."
-            },
-            {
-              "id": "c",
-              "reponse": "4,1 à 5,8 mmol/L.",
-              "explication": "Ce sont les normes du cholestérol total."
-            },
-            {
-              "id": "d",
-              "reponse": "0,9 à 2 mmol/L.",
-              "explication": "Ce sont les normes du cholestérol HDL."
-            },
-            {
-              "id": "e",
-              "reponse": "2,6 à 4,2 mmol/L.",
-              "explication": "Ce sont les normes du cholestérol LDL."
-            },
-            {
-              "id": "f",
-              "reponse": "3,5 à 5 mmol/L.",
-              "explication": "C'est la kaliémie normale."
-            },
-            {
-              "id": "g",
-              "reponse": "1,8 à 3,8 mmol/L.",
-              "explication": "Ces valeurs dépassent la norme supérieure."
-            }
-          ]
-        },
-        {
-          "id": "cardio-biochim-marqueurs-032",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant le dosage du cholestérol total et du cholestérol HDL, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "On dose surtout les esters de cholestérol"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Lors du dosage du cholestérol total, on dose surtout les esters de cholestérol.",
-              "explication": "Situés à l'intérieur des lipoprotéines."
             },
             {
               "id": "b",
-              "reponse": "Le dosage du cholestérol total utilise une cholestérol estérase puis une cholestérol oxydase.",
-              "explication": "Diapositive n°33."
+              "reponse": "Triglycérides : 0,25 à 1,45 mmol/L chez la femme.",
+              "explication": "Moyenne 0,82 mmol/L."
             },
             {
               "id": "c",
-              "reponse": "Le dosage du cholestérol total repose sur une révélation colorimétrique en point final.",
-              "explication": "Le peroxyde d'hydrogène est révélé par une réaction colorée."
-            },
-            {
-              "id": "d",
-              "reponse": "Les normes du cholestérol total sont de 4,1 à 5,8 mmol/L.",
+              "reponse": "Cholestérol total : 4,1 à 5,8 mmol/L.",
               "explication": "Selon le sexe et l'âge."
             },
             {
+              "id": "d",
+              "reponse": "Cholestérol HDL : 0,9 à 2 mmol/L ou plus.",
+              "explication": "C'est le « bon cholestérol »."
+            },
+            {
               "id": "e",
-              "reponse": "Le cholestérol HDL est dosé dans le surnageant après précipitation sélective des lipoprotéines de basse densité.",
-              "explication": "Diapositive n°34."
-            },
-            {
-              "id": "f",
-              "reponse": "Les normes du cholestérol HDL sont de 0,9 à 2 mmol/L ou supérieures.",
-              "explication": "C'est le bon cholestérol."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "Lors du dosage du cholestérol total, on dose surtout le cholestérol libre.",
-              "explication": "On dose surtout les esters de cholestérol."
-            },
-            {
-              "id": "h",
-              "reponse": "La cholestérol oxydase enlève l'ester du cholestérol.",
-              "explication": "C'est la cholestérol estérase."
-            },
-            {
-              "id": "i",
-              "reponse": "En routine, la fraction HDL est isolée par ultracentrifugation.",
-              "explication": "C'était la méthode historique, impossible en routine."
-            },
-            {
-              "id": "j",
-              "reponse": "Pour doser le cholestérol HDL, on précipite les HDL et on dose le culot.",
-              "explication": "On précipite les lipoprotéines de basse densité et on dose le surnageant."
-            },
-            {
-              "id": "k",
-              "reponse": "Le dosage du cholestérol HDL est facturable isolément.",
-              "explication": "Il est inclus dans la facturation de l'EAL."
-            },
-            {
-              "id": "l",
-              "reponse": "Les normes du cholestérol HDL sont de 4,1 à 5,8 mmol/L.",
-              "explication": "Ce sont les normes du cholestérol total."
+              "reponse": "Cholestérol LDL : 2,6 à 4,2 mmol/L ou moins.",
+              "explication": "C'est le « mauvais cholestérol »."
             }
           ]
         },
@@ -1780,11 +1280,6 @@
             "surligner": "on ne sait pas faire précipiter les LDL seules"
           },
           "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Les normes du cholestérol LDL sont de 2,6 à 4,2 mmol/L ou inférieures.",
-              "explication": "C'est le mauvais cholestérol."
-            },
             {
               "id": "b",
               "reponse": "Le dosage direct du cholestérol LDL masque les VLDL, les chylomicrons et les HDL avant de doser le LDL.",
@@ -1811,11 +1306,6 @@
               "id": "f",
               "reponse": "Le dosage direct du cholestérol LDL repose sur la précipitation sélective des LDL.",
               "explication": "On ne sait pas faire précipiter les LDL seules."
-            },
-            {
-              "id": "g",
-              "reponse": "Les normes du cholestérol LDL sont de 4,1 à 5,8 mmol/L.",
-              "explication": "Ce sont les normes du cholestérol total."
             },
             {
               "id": "h",
@@ -1976,74 +1466,6 @@
           ]
         },
         {
-          "id": "cardio-biochim-marqueurs-037",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la standardisation des méthodes de dosage lipidique, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "La standardisation concerne le cholestérol total, les triglycérides"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "La standardisation concerne le cholestérol total, les triglycérides et l'apolipoprotéine A1.",
-              "explication": "Diapositive n°42."
-            },
-            {
-              "id": "b",
-              "reponse": "Des sérums de référence sont fournis aux fabricants de réactifs.",
-              "explication": "Tout le monde doit trouver le même résultat."
-            },
-            {
-              "id": "c",
-              "reponse": "L'effort international de standardisation est porté par l'IFCC.",
-              "explication": "Fédération internationale de chimie clinique."
-            },
-            {
-              "id": "d",
-              "reponse": "En France, la standardisation est portée par la NSFA et la SFBC.",
-              "explication": "Diapositive n°42."
-            },
-            {
-              "id": "e",
-              "reponse": "Une méthode qui ne retrouve pas la valeur attendue sur un échantillon de concentration connue n'est pas commercialisable.",
-              "explication": "Donnée du cours."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "La standardisation existe pour tous les paramètres médicaux.",
-              "explication": "Elle n'existe pas pour tous les paramètres."
-            },
-            {
-              "id": "g",
-              "reponse": "La standardisation concerne le cholestérol LDL calculé.",
-              "explication": "Elle concerne cholestérol total, triglycérides et apolipoprotéine A1."
-            },
-            {
-              "id": "h",
-              "reponse": "Chaque laboratoire calibre ses réactifs sur ses propres sérums, sans référence commune.",
-              "explication": "Des sérums de référence sont fournis aux fabricants."
-            },
-            {
-              "id": "i",
-              "reponse": "Les laboratoires n'ont pas à indiquer la technique utilisée.",
-              "explication": "Ils doivent l'indiquer."
-            },
-            {
-              "id": "j",
-              "reponse": "Les paramètres lipidiques sont toujours suivis dans le même laboratoire, ce qui rend la standardisation inutile.",
-              "explication": "Ils ne sont pas forcément suivis dans le même laboratoire."
-            },
-            {
-              "id": "k",
-              "reponse": "La standardisation est uniquement nationale.",
-              "explication": "Il existe un effort international."
-            }
-          ]
-        },
-        {
           "id": "cardio-biochim-marqueurs-038",
           "type": "qcm",
           "niveau": "modere",
@@ -2120,7 +1542,7 @@
           "id": "cardio-biochim-marqueurs-039",
           "type": "qrp",
           "nb_bonnes": 3,
-          "niveau": "facile",
+          "niveau": "modere",
           "question": "Quelles situations justifient un bilan lipidique en prévention primaire, chez une personne sans complication cardiovasculaire ? (3 réponses attendues)",
           "cours": {
             "surligner": "personnes sans complication mais avec des facteurs"
@@ -2313,27 +1735,12 @@
               "explication": "Diapositive n°47."
             },
             {
-              "id": "c",
-              "reponse": "L'objectif de cholestérol LDL est inférieur à 0,70 g/L pour un risque élevé.",
-              "explication": "Diapositive n°47."
-            },
-            {
-              "id": "d",
-              "reponse": "L'objectif de cholestérol LDL est inférieur à 0,55 g/L pour un risque très élevé.",
-              "explication": "Diapositive n°47."
-            },
-            {
               "id": "e",
               "reponse": "Le niveau de risque du patient est déterminé par le médecin à partir de l'examen clinique.",
               "explication": "Le biologiste ne peut pas deviner le niveau de risque."
             }
           ],
           "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "L'objectif de cholestérol LDL est inférieur à 0,70 g/L pour un risque très élevé.",
-              "explication": "Version antérieure de la diapositive : l'objectif est < 0,55 g/L."
-            },
             {
               "id": "g",
               "reponse": "On prescrit des médicaments après 3 semaines de règles hygiéno-diététiques inefficaces.",
@@ -2362,50 +1769,96 @@
           ]
         },
         {
+          "id": "q-8sdd1w2z",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "EAL à jeun chez un homme de 45 ans : cholestérol total 7,2 mmol/L, triglycérides 1,1 mmol/L, cholestérol HDL 1,2 mmol/L ; sérum clair. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "si et seulement si les triglycérides sont inférieurs"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La formule de Friedewald est applicable.",
+              "explication": "Vrai : les triglycérides sont sous 3,8 mmol/L."
+            },
+            {
+              "id": "b",
+              "reponse": "Le cholestérol LDL calculé vaut 5,5 mmol/L.",
+              "explication": "Vrai : 7,2 − 1,1 / 2,2 − 1,2 = 7,2 − 0,5 − 1,2 = 5,5 mmol/L."
+            },
+            {
+              "id": "c",
+              "reponse": "Le cholestérol non-HDL vaut 6 mmol/L.",
+              "explication": "Vrai : 7,2 − 1,2 = 6 mmol/L."
+            },
+            {
+              "id": "d",
+              "reponse": "Le cholestérol LDL dépasse la norme.",
+              "explication": "Vrai : la norme va de 2,6 à 4,2 mmol/L ou moins."
+            },
+            {
+              "id": "e",
+              "reponse": "Ce profil évoque un type IIa de Fredrickson.",
+              "explication": "Vrai : excès de LDL, sérum clair, triglycérides normaux."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Le cholestérol LDL calculé vaut 6,7 mmol/L.",
+              "explication": "Faux : c'est l'oubli du HDL ; il faut retirer aussi 1,2 mmol/L."
+            },
+            {
+              "id": "g",
+              "reponse": "La formule de Friedewald n'est pas applicable car les triglycérides sont trop élevés.",
+              "explication": "Faux : 1,1 mmol/L est bien sous 3,8 mmol/L."
+            },
+            {
+              "id": "h",
+              "reponse": "Le sérum clair oriente vers un excès de chylomicrons.",
+              "explication": "Faux : un excès de chylomicrons donne un sérum lactescent."
+            },
+            {
+              "id": "i",
+              "reponse": "Ce profil évoque un type I de Fredrickson.",
+              "explication": "Faux : le type I est un excès de chylomicrons, avec sérum trouble."
+            },
+            {
+              "id": "j",
+              "reponse": "Ce profil expose surtout à la pancréatite aiguë.",
+              "explication": "Faux : c'est le risque des types I, IV et V ; le IIa est athérogène."
+            },
+            {
+              "id": "k",
+              "reponse": "On peut débuter un traitement sur ce seul bilan, sans le contrôler.",
+              "explication": "Faux : un bilan anormal est refait 3 semaines plus tard (hors prévention secondaire)."
+            }
+          ]
+        },
+        {
           "id": "cardio-biochim-marqueurs-042",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quel est l'objectif de cholestérol LDL chez un patient à risque cardiovasculaire très élevé ? (une seule réponse attendue)",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quels sont les objectifs de cholestérol LDL selon le niveau de risque cardiovasculaire ?",
           "cours": {
             "surligner": "risque très élevé : inférieur à 0,55 g/L"
           },
           "bonnes": [
             {
-              "id": "a",
-              "reponse": "Inférieur à 0,55 g/L.",
-              "explication": "Diapositive n°47."
-            }
-          ],
-          "mauvaises": [
-            {
               "id": "b",
-              "reponse": "Inférieur à 0,70 g/L.",
-              "explication": "C'est l'objectif du risque élevé (et l'ancienne version pour le très élevé)."
+              "reponse": "Risque faible ou modéré : inférieur à 1,3 g/L.",
+              "explication": "Texte de la diapositive ; le tableau distingue faible (< 1,30) et modéré (< 1,00)."
             },
             {
               "id": "c",
-              "reponse": "Inférieur à 1,30 g/L.",
-              "explication": "Objectif du risque faible."
+              "reponse": "Risque élevé : inférieur à 0,7 g/L.",
+              "explication": "Consensus français 2026."
             },
             {
-              "id": "d",
-              "reponse": "Inférieur à 1,90 g/L.",
-              "explication": "Ancien seuil de traitement d'emblée, pas un objectif."
-            },
-            {
-              "id": "e",
-              "reponse": "Inférieur à 2,6 g/L.",
-              "explication": "Valeur sans rapport avec les objectifs (2,6 mmol/L est la borne basse de la norme du LDL)."
-            },
-            {
-              "id": "f",
-              "reponse": "Inférieur à 0,30 g/L.",
-              "explication": "C'est la norme de la Lp(a)."
-            },
-            {
-              "id": "g",
-              "reponse": "Inférieur à 1,40 g/L.",
-              "explication": "C'est l'objectif d'apolipoprotéine B du risque faible."
+              "id": "a",
+              "reponse": "Risque très élevé : inférieur à 0,55 g/L.",
+              "explication": "Consensus français 2026."
             }
           ]
         },
@@ -2469,79 +1922,6 @@
               "id": "j",
               "reponse": "Le risque de mortalité est maximal pour les valeurs intermédiaires de cholestérol HDL.",
               "explication": "Il est minimal pour les valeurs intermédiaires."
-            }
-          ]
-        },
-        {
-          "id": "cardio-biochim-marqueurs-044",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les examens spécialisés de l'exploration lipidique, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "post heparin lipolytic activity"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Ils permettent d'identifier des anomalies rares du métabolisme des lipoprotéines.",
-              "explication": "Diapositive n°50."
-            },
-            {
-              "id": "b",
-              "reponse": "Ils comprennent la séparation des lipoprotéines par ultracentrifugation.",
-              "explication": "Diapositive n°50."
-            },
-            {
-              "id": "c",
-              "reponse": "Ils comprennent l'étude des isoformes de l'apolipoprotéine E (E2, E3, E4).",
-              "explication": "Diapositive n°50."
-            },
-            {
-              "id": "d",
-              "reponse": "L'activité de la lipoprotéine lipase se mesure après injection d'héparine (PHLA).",
-              "explication": "Post heparin lipolytic activity."
-            },
-            {
-              "id": "e",
-              "reponse": "Ils comprennent le dosage de l'activité de la LCAT.",
-              "explication": "Diapositive n°50."
-            },
-            {
-              "id": "f",
-              "reponse": "Ils comprennent des études génétiques des formes familiales.",
-              "explication": "Diapositive n°50."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "La PHLA mesure l'activité de la LCAT.",
-              "explication": "Elle mesure l'activité de la lipoprotéine lipase."
-            },
-            {
-              "id": "h",
-              "reponse": "Ils comprennent l'étude des isoformes de l'apolipoprotéine B (B2, B3, B4).",
-              "explication": "Ce sont les isoformes de l'apolipoprotéine E."
-            },
-            {
-              "id": "i",
-              "reponse": "Ces examens font partie de l'EAL de routine.",
-              "explication": "Ce sont des examens spécialisés."
-            },
-            {
-              "id": "j",
-              "reponse": "Ces examens servent à dépister les dyslipidémies fréquentes.",
-              "explication": "Ils identifient des anomalies rares."
-            },
-            {
-              "id": "k",
-              "reponse": "L'activité de la lipoprotéine lipase se mesure sans injection préalable.",
-              "explication": "Elle se mesure après injection d'héparine."
-            },
-            {
-              "id": "l",
-              "reponse": "Les apolipoprotéines C et E ne peuvent pas être étudiées quantitativement.",
-              "explication": "Leur étude quantitative fait partie des examens spécialisés."
             }
           ]
         }
@@ -2658,11 +2038,6 @@
               "id": "e",
               "reponse": "Le type IV correspond à un excès de VLDL.",
               "explication": "Hypertriglycéridémie majeure."
-            },
-            {
-              "id": "f",
-              "reponse": "Les types I, IV et V exposent au risque de pancréatite aiguë.",
-              "explication": "Ils contiennent surtout des triglycérides."
             }
           ],
           "mauvaises": [
@@ -2687,67 +2062,133 @@
               "explication": "Il correspond à une hypertriglycéridémie."
             },
             {
-              "id": "k",
-              "reponse": "Les types IIa, IIb et III exposent surtout au risque de pancréatite aiguë.",
-              "explication": "Ce sont les plus athérogènes."
-            },
-            {
               "id": "l",
               "reponse": "Le type I est le plus fréquent.",
               "explication": "Le plus fréquent est le type IIa."
+            },
+            {
+              "id": "m",
+              "reponse": "Le type IIb correspond à un excès isolé de chylomicrons.",
+              "explication": "Faux : le type IIb est un excès de VLDL et de LDL ; les chylomicrons, c'est le type I."
+            }
+          ]
+        },
+        {
+          "id": "q-3mxockb7",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Le sérum d'un patient est lactescent ; laissé 24 heures à 4 °C, il se couvre d'une couche crémeuse. Les triglycérides sont très élevés. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "les chylomicrons, peu denses, remontent"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le sérum évoque un excès de chylomicrons.",
+              "explication": "Vrai : sérum lactescent avec crémage."
+            },
+            {
+              "id": "b",
+              "reponse": "Le crémage s'explique par la faible densité des chylomicrons.",
+              "explication": "Vrai : ils remontent en surface."
+            },
+            {
+              "id": "c",
+              "reponse": "Le cholestérol LDL ne peut pas être calculé par la formule de Friedewald.",
+              "explication": "Vrai : elle n'est valable que si les triglycérides sont sous 3,8 mmol/L."
+            },
+            {
+              "id": "d",
+              "reponse": "Ce profil peut correspondre à un type I de Fredrickson.",
+              "explication": "Vrai : excès de chylomicrons (ou type V)."
+            },
+            {
+              "id": "e",
+              "reponse": "Le risque principal est la pancréatite aiguë.",
+              "explication": "Vrai : types I, IV et V."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Ce profil correspond à un type IIa de Fredrickson.",
+              "explication": "Faux : le type IIa (LDL) donne un sérum clair."
+            },
+            {
+              "id": "g",
+              "reponse": "La formule de Planella permet ici de calculer le cholestérol LDL.",
+              "explication": "Faux : elle ne s'utilise pas en cas de sérum lactescent."
+            },
+            {
+              "id": "h",
+              "reponse": "Les chylomicrons, très denses, tombent au fond du tube.",
+              "explication": "Faux : ce sont les lipoprotéines les moins denses ; elles remontent."
+            },
+            {
+              "id": "i",
+              "reponse": "Un sérum lactescent évoque un excès de LDL.",
+              "explication": "Faux : il évoque des chylomicrons ; un sérum opalescent évoque des VLDL."
+            },
+            {
+              "id": "j",
+              "reponse": "Ce profil expose surtout à un athérome précoce.",
+              "explication": "Faux : ce sont les types IIa, IIb et III qui sont les plus athérogènes."
             }
           ]
         },
         {
           "id": "cardio-biochim-marqueurs-047",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quel est le type de dyslipidémie le plus fréquent dans la classification de Fredrickson ? (une seule réponse attendue)",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quelle est la classification de Fredrickson, et quels types exposent à quel risque ?",
           "cours": {
-            "surligner": "LDL (le plus fréquent)"
+            "surligner": "Classification à savoir"
           },
           "bonnes": [
             {
-              "id": "a",
-              "reponse": "Le type IIa.",
-              "explication": "Excès de LDL, sérum clair."
-            }
-          ],
-          "mauvaises": [
-            {
               "id": "b",
-              "reponse": "Le type I.",
-              "explication": "Excès de chylomicrons."
+              "reponse": "Type I : chylomicrons.",
+              "explication": "Sérum trouble, hypertriglycéridémie."
+            },
+            {
+              "id": "a",
+              "reponse": "Type IIa : LDL (le type le plus fréquent).",
+              "explication": "Sérum clair, hypercholestérolémie."
             },
             {
               "id": "c",
-              "reponse": "Le type IIb.",
-              "explication": "Excès de VLDL et de LDL."
+              "reponse": "Type IIb : VLDL et LDL.",
+              "explication": "Hyperlipidémie mixte."
             },
             {
               "id": "d",
-              "reponse": "Le type III.",
-              "explication": "Excès d'IDL."
+              "reponse": "Type III : IDL (« soudure » VLDL-LDL).",
+              "explication": "Hyperlipidémie mixte."
             },
             {
               "id": "e",
-              "reponse": "Le type IV.",
-              "explication": "Excès de VLDL."
+              "reponse": "Type IV : VLDL ; type V : type IV majoré avec chylomicrons.",
+              "explication": "Hypertriglycéridémie majeure."
             },
             {
               "id": "f",
-              "reponse": "Le type V.",
-              "explication": "Type IV majoré avec chylomicrons."
+              "reponse": "IIa, IIb et III, riches en cholestérol, sont les plus athérogènes.",
+              "explication": "« Athérome +++ »."
+            },
+            {
+              "id": "g",
+              "reponse": "I, IV et V, riches en triglycérides, exposent à la pancréatite aiguë.",
+              "explication": "Étudiée au 2e semestre."
             }
           ]
         },
         {
           "id": "cardio-biochim-marqueurs-050",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant les hyperlipidémies primaires, quelles propositions sont exactes ?",
           "cours": {
-            "surligner": "la plus fréquente"
+            "surligner": "maladie monogénique la plus fréquente"
           },
           "bonnes": [
             {
@@ -2818,7 +2259,7 @@
           "id": "cardio-biochim-marqueurs-051",
           "type": "qrp",
           "nb_bonnes": 3,
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Quelles sont des causes d'hyperlipidémie secondaire ? (3 réponses attendues)",
           "cours": {
             "surligner": "Causes : hypothyroïdie ; diabète"
@@ -2970,69 +2411,32 @@
       "questions": [
         {
           "id": "cardio-biochim-marqueurs-053",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les urgences cardiaques ciblées et leurs marqueurs, quelles propositions sont exactes ?",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quelles urgences cardiaques la biologie cible-t-elle, et avec quels marqueurs ?",
           "cours": {
             "surligner": "Insuffisance cardiaque : BNP et NT-proBNP"
           },
           "bonnes": [
             {
-              "id": "a",
-              "reponse": "Les marqueurs de l'insuffisance cardiaque sont le BNP et le NT-proBNP.",
-              "explication": "Diapositive n°61."
-            },
-            {
               "id": "b",
-              "reponse": "Devant un trouble du rythme, on recherche notamment une anomalie du potassium, du calcium ou de la thyroïde.",
+              "reponse": "Troubles du rythme : potassium, calcium, thyroïde.",
               "explication": "Diapositive n°61."
             },
             {
               "id": "c",
-              "reponse": "Les digitaliques sont en cause dans des intoxications.",
+              "reponse": "Intoxications : digitaliques.",
               "explication": "Diapositive n°61."
             },
             {
               "id": "d",
-              "reponse": "La myoglobine, la copeptine et les troponines sont des marqueurs protéiques de l'infarctus.",
+              "reponse": "Infarctus et angor : troponines (et enzymes, myoglobine).",
+              "explication": "Marqueurs de nécrose ou d'ischémie du myocarde."
+            },
+            {
+              "id": "a",
+              "reponse": "Insuffisance cardiaque : BNP et NT-proBNP.",
               "explication": "Diapositive n°61."
-            },
-            {
-              "id": "e",
-              "reponse": "L'ASAT, la CPK, la LDH et l'alpha-HBDH sont des marqueurs enzymatiques de l'infarctus.",
-              "explication": "Diapositive n°61."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "Le BNP est le marqueur des troubles du rythme.",
-              "explication": "C'est un marqueur de l'insuffisance cardiaque."
-            },
-            {
-              "id": "g",
-              "reponse": "La myoglobine est un marqueur enzymatique.",
-              "explication": "C'est une protéine non enzymatique."
-            },
-            {
-              "id": "h",
-              "reponse": "Les troponines sont des enzymes.",
-              "explication": "Ce sont des protéines du système contractile."
-            },
-            {
-              "id": "i",
-              "reponse": "Le NT-proBNP est un marqueur des intoxications digitaliques.",
-              "explication": "C'est un marqueur de l'insuffisance cardiaque."
-            },
-            {
-              "id": "j",
-              "reponse": "Les troubles du rythme ne nécessitent aucun dosage biologique.",
-              "explication": "On dose notamment le potassium et le calcium."
-            },
-            {
-              "id": "k",
-              "reponse": "L'ASAT est une protéine de structure du système contractile.",
-              "explication": "C'est une enzyme."
             }
           ]
         },
@@ -3069,6 +2473,11 @@
               "id": "e",
               "reponse": "Les modifications ECG sont d'autant plus marquées que les anomalies sont apparues rapidement.",
               "explication": "Diapositive n°62."
+            },
+            {
+              "id": "l",
+              "reponse": "Devant une hyperkaliémie, il faut s'assurer de la cohérence entre biologie, clinique et ECG.",
+              "explication": "Attention aux fausses hyperkaliémies."
             }
           ],
           "mauvaises": [
@@ -3105,123 +2514,33 @@
           ]
         },
         {
-          "id": "cardio-biochim-marqueurs-055",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant l'hyperkaliémie, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "ondes T amples, positives, pointues, à base étroite"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "L'hyperkaliémie est le trouble électrolytique le plus grave, celui qui peut dégénérer le plus rapidement.",
-              "explication": "Insistance du professeur (+++)."
-            },
-            {
-              "id": "b",
-              "reponse": "L'hyperkaliémie donne des ondes T amples, positives, pointues, à base étroite.",
-              "explication": "Diapositive n°64."
-            },
-            {
-              "id": "c",
-              "reponse": "L'hyperkaliémie peut donner un trouble de conduction intraventriculaire avec un QRS supérieur à 0,12 seconde.",
-              "explication": "Diapositive n°64."
-            },
-            {
-              "id": "d",
-              "reponse": "L'hyperkaliémie entraîne une diminution puis une disparition de l'onde P sinusale.",
-              "explication": "Diapositive n°64."
-            },
-            {
-              "id": "e",
-              "reponse": "L'hyperkaliémie peut aller jusqu'à l'arrêt cardiaque.",
-              "explication": "Arythmies et troubles de conduction auriculo-ventriculaire."
-            },
-            {
-              "id": "f",
-              "reponse": "Devant une hyperkaliémie, il faut s'assurer de la cohérence entre biologie, clinique et ECG.",
-              "explication": "Attention aux fausses hyperkaliémies."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "L'hyperkaliémie donne des ondes T aplaties.",
-              "explication": "C'est un signe d'hypokaliémie."
-            },
-            {
-              "id": "h",
-              "reponse": "L'hyperkaliémie fait apparaître des ondes U.",
-              "explication": "C'est un signe d'hypokaliémie."
-            },
-            {
-              "id": "i",
-              "reponse": "L'hyperkaliémie raccourcit l'intervalle QT aux dépens du segment ST.",
-              "explication": "C'est un signe d'hypercalcémie."
-            },
-            {
-              "id": "j",
-              "reponse": "L'hyperkaliémie augmente l'amplitude de l'onde P.",
-              "explication": "L'onde P diminue puis disparaît."
-            },
-            {
-              "id": "k",
-              "reponse": "L'hyperkaliémie rétrécit le complexe QRS.",
-              "explication": "Le QRS s'élargit."
-            },
-            {
-              "id": "l",
-              "reponse": "Une hyperkaliémie aiguë est toujours bien tolérée.",
-              "explication": "Elle peut provoquer un arrêt cardiaque."
-            }
-          ]
-        },
-        {
           "id": "cardio-biochim-marqueurs-056",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quel aspect ECG apparaît en premier, dès que la kaliémie dépasse 5,5 mEq/L ? (une seule réponse attendue)",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment l'électrocardiogramme évolue-t-il quand la kaliémie s'élève ?",
           "cours": {
             "surligner": "onde T ample et pointue"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "Des ondes T amples et pointues.",
+              "reponse": "Au-delà de 5,5 mEq/L : ondes T amples et pointues.",
               "explication": "Premier stade sur la diapositive n°65."
-            }
-          ],
-          "mauvaises": [
+            },
             {
               "id": "b",
-              "reponse": "Un tracé sinusoïdal.",
-              "explication": "Au-delà de 8,5 mEq/L, avant l'arrêt cardiaque."
+              "reponse": "Au-delà de 6,5 mEq/L : élargissement du QRS.",
+              "explication": "L'onde T devient encore plus ample."
             },
             {
               "id": "c",
-              "reponse": "Une disparition de l'onde P.",
-              "explication": "Au-delà de 7,5 mEq/L."
+              "reponse": "Au-delà de 7,5 mEq/L : QRS très large fusionnant avec l'onde T, onde P disparue.",
+              "explication": "Disparition de l'onde P sinusale."
             },
             {
               "id": "d",
-              "reponse": "Un QRS très large fusionnant avec l'onde T.",
-              "explication": "Au-delà de 7,5 mEq/L."
-            },
-            {
-              "id": "e",
-              "reponse": "L'apparition d'ondes U.",
-              "explication": "Signe d'hypokaliémie."
-            },
-            {
-              "id": "f",
-              "reponse": "Un raccourcissement de l'intervalle QT.",
-              "explication": "Signe d'hypercalcémie."
-            },
-            {
-              "id": "g",
-              "reponse": "Des ondes T aplaties.",
-              "explication": "Signe d'hypokaliémie."
+              "reponse": "Au-delà de 8,5 mEq/L : tracé sinusoïdal, puis arrêt cardiaque.",
+              "explication": "Il faut vérifier la cohérence entre biologie, clinique et ECG."
             }
           ]
         },
@@ -3300,16 +2619,16 @@
         },
         {
           "id": "cardio-biochim-marqueurs-058",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les troubles de la calcémie, quelles propositions sont exactes ?",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quels sont les effets de la calcémie sur le cœur, et quelle association est contre-indiquée ?",
           "cours": {
-            "surligner": "Digitalique + calcium = danger"
+            "surligner": "raccourcissement de l'intervalle QT aux dépens"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "L'hypercalcémie entraîne une hyperexcitabilité cardiaque dès que la calcémie dépasse 2,5 mmol/L.",
+              "reponse": "L'hypercalcémie (au-delà de 2,5 mmol/L) rend le cœur hyperexcitable.",
               "explication": "Diapositive n°67."
             },
             {
@@ -3318,99 +2637,108 @@
               "explication": "La durée de l'onde T ne se modifie pas."
             },
             {
-              "id": "c",
-              "reponse": "Au-delà de 4 mmol/L de calcémie, l'onde T s'élargit et le QT tend à se normaliser.",
-              "explication": "Diapositive n°67."
-            },
-            {
-              "id": "d",
-              "reponse": "L'injection intraveineuse de calcium est contre-indiquée chez un patient sous digitaliques.",
-              "explication": "Digitalique + calcium = danger."
-            },
-            {
               "id": "e",
-              "reponse": "L'hypocalcémie allonge l'intervalle QTc aux dépens du segment ST.",
+              "reponse": "L'hypocalcémie allonge le QTc aux dépens du segment ST (hypoexcitabilité).",
               "explication": "Diapositive n°68."
             },
             {
-              "id": "f",
-              "reponse": "L'hypocalcémie induit une hypoexcitabilité.",
-              "explication": "Elle est moins fréquente et un peu moins toxique que l'hypercalcémie."
+              "id": "d",
+              "reponse": "Digitalique et calcium : association contre-indiquée.",
+              "explication": "Digitalique + calcium = danger."
+            }
+          ]
+        },
+        {
+          "id": "q-l1b3cizn",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Une patiente traitée par digitalique a une calcémie à 3 mmol/L. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "particulièrement sensibles à l'hypercalcémie"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Elle présente une hypercalcémie.",
+              "explication": "Vrai : la normale va jusqu'à 2,5 mmol/L."
+            },
+            {
+              "id": "b",
+              "reponse": "L'électrocardiogramme peut montrer un raccourcissement du QT aux dépens du segment ST.",
+              "explication": "Vrai : effet de l'hypercalcémie, sans modification de la durée de l'onde T."
+            },
+            {
+              "id": "c",
+              "reponse": "L'association de l'hypercalcémie et du digitalique majore le risque de troubles du rythme.",
+              "explication": "Vrai : les patients sous digitaliques y sont particulièrement sensibles."
+            },
+            {
+              "id": "d",
+              "reponse": "Une injection intraveineuse de calcium serait contre-indiquée.",
+              "explication": "Vrai : digitalique + calcium = danger."
+            },
+            {
+              "id": "e",
+              "reponse": "Pour juger d'une intoxication digitalique, la clinique et l'ECG priment sur le dosage du médicament.",
+              "explication": "Vrai : c'est la règle du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
+              "reponse": "L'électrocardiogramme montrera un allongement du QT.",
+              "explication": "Faux : c'est l'effet de l'hypocalcémie."
+            },
+            {
               "id": "g",
-              "reponse": "L'hypercalcémie allonge l'intervalle QT.",
-              "explication": "Elle le raccourcit."
+              "reponse": "L'hypercalcémie rend le cœur hypoexcitable.",
+              "explication": "Faux : elle le rend hyperexcitable ; c'est l'hypocalcémie qui rend hypoexcitable."
             },
             {
               "id": "h",
-              "reponse": "L'hypocalcémie raccourcit l'intervalle QT.",
-              "explication": "Elle l'allonge."
+              "reponse": "Le digitalique protège des troubles du rythme liés à l'hypercalcémie.",
+              "explication": "Faux : il les potentialise."
             },
             {
               "id": "i",
-              "reponse": "Dans l'hypercalcémie, le QT se raccourcit aux dépens de l'onde T.",
-              "explication": "Il se raccourcit aux dépens du segment ST."
+              "reponse": "Le dosage du digitalique prime sur l'électrocardiogramme.",
+              "explication": "Faux : la clinique et l'ECG priment."
             },
             {
               "id": "j",
-              "reponse": "Une injection intraveineuse de calcium est recommandée chez un patient sous digitaliques.",
-              "explication": "C'est une contre-indication totale."
-            },
-            {
-              "id": "k",
-              "reponse": "L'hypocalcémie induit une hyperexcitabilité.",
-              "explication": "Elle induit une hypoexcitabilité."
-            },
-            {
-              "id": "l",
-              "reponse": "L'hypocalcémie est plus fréquente et plus toxique que l'hypercalcémie.",
-              "explication": "Elle est moins fréquente et un peu moins toxique."
+              "reponse": "L'hypercalcémie est le trouble électrolytique le plus grave pour le cœur.",
+              "explication": "Faux : c'est l'hyperkaliémie."
             }
           ]
         },
         {
           "id": "cardio-biochim-marqueurs-059",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quel trouble électrolytique est le plus grave sur le plan cardiaque ? (une seule réponse attendue)",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Range les troubles électrolytiques du plus grave au moins grave pour le cœur.",
           "cours": {
-            "surligner": "hyperkaliémie > hypokaliémie > hypercalcémie > hypocalcémie"
+            "surligner": "Retenir l'ordre de gravité"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "L'hyperkaliémie.",
-              "explication": "Ordre de gravité : hyperkaliémie > hypokaliémie > hypercalcémie > hypocalcémie."
-            }
-          ],
-          "mauvaises": [
+              "reponse": "1. Hyperkaliémie.",
+              "explication": "Le plus grave : peut dégénérer très vite jusqu'à l'arrêt cardiaque."
+            },
             {
               "id": "b",
-              "reponse": "L'hypokaliémie.",
-              "explication": "Deuxième dans l'ordre de gravité."
+              "reponse": "2. Hypokaliémie.",
+              "explication": "Moins critique, mais peut vite devenir dangereuse."
             },
             {
               "id": "c",
-              "reponse": "L'hypercalcémie.",
-              "explication": "Troisième dans l'ordre de gravité."
+              "reponse": "3. Hypercalcémie.",
+              "explication": "Hyperexcitabilité ; danger avec les digitaliques."
             },
             {
               "id": "d",
-              "reponse": "L'hypocalcémie.",
-              "explication": "Dernière dans l'ordre de gravité."
-            },
-            {
-              "id": "e",
-              "reponse": "L'hyponatrémie.",
-              "explication": "Le sodium a peu d'effet sur le cœur."
-            },
-            {
-              "id": "f",
-              "reponse": "Une anomalie de la magnésémie.",
-              "explication": "Le magnésium a un effet modéré."
+              "reponse": "4. Hypocalcémie.",
+              "explication": "Moins fréquente et un peu moins toxique."
             }
           ]
         },
@@ -3497,7 +2825,7 @@
         {
           "id": "cardio-biochim-marqueurs-063",
           "type": "qcm",
-          "niveau": "facile",
+          "niveau": "modere",
           "question": "Concernant la localisation des enzymes dans la cellule, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "la répartition des enzymes n'est pas homogène"
@@ -3569,122 +2897,82 @@
         },
         {
           "id": "cardio-biochim-marqueurs-064",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la détection biologique d'une souffrance cardiaque, quelles propositions sont exactes ?",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Pourquoi ne dose-t-on pas les ions pour diagnostiquer un infarctus, et que dose-t-on à la place ?",
           "cours": {
             "surligner": "On oublie donc les ions pour le diagnostic biologique"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "Lors d'une ischémie, les gradients ioniques sont touchés en premier.",
+              "reponse": "Les ions sont touchés en premier lors de l'ischémie…",
               "explication": "C'est ce qui consomme le plus d'énergie."
             },
             {
               "id": "b",
-              "reponse": "Les ions libérés sont trop dilués dans le sang pour être détectés.",
+              "reponse": "… mais trop dilués dans le sang pour être détectés (et non spécifiques).",
               "explication": "Ils sont dilués dans environ 6 litres de sang."
             },
             {
               "id": "c",
-              "reponse": "On recherche les macromolécules libérées par les cellules en train de se lyser.",
+              "reponse": "On dose les macromolécules libérées par les cellules qui se lysent.",
               "explication": "Enzymes ou protéines de structure."
             },
             {
-              "id": "d",
-              "reponse": "La diffusion des marqueurs nécessite une circulation.",
-              "explication": "Elle se fait à l'interface entre zone infarcie et zone encore vascularisée."
-            },
-            {
-              "id": "e",
-              "reponse": "Le dosage sanguin ne permet pas de localiser l'infarctus.",
-              "explication": "C'est l'ECG qui le localise."
-            },
-            {
               "id": "f",
-              "reponse": "Juste après le début de l'infarctus, le dosage n'est pas encore positif.",
+              "reponse": "Elles diffusent lentement : le dosage n'est pas positif tout de suite.",
               "explication": "La diffusion prend du temps."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "Les ions sont les meilleurs marqueurs biologiques de l'infarctus.",
-              "explication": "Ils ne sont pas détectables à distance."
-            },
-            {
-              "id": "h",
-              "reponse": "Le dosage sanguin localise l'infarctus.",
-              "explication": "C'est l'ECG qui localise l'infarctus."
-            },
-            {
-              "id": "i",
-              "reponse": "Le dosage des macromolécules est positif dès le début de l'infarctus.",
-              "explication": "La diffusion prend du temps."
-            },
-            {
-              "id": "j",
-              "reponse": "Il faut attendre le pic des marqueurs pour poser le diagnostic.",
-              "explication": "Le but est de savoir à partir de quand l'élévation est suffisante."
-            },
-            {
-              "id": "k",
-              "reponse": "Les macromolécules diffusent plus vite que les ions.",
-              "explication": "Elles diffusent lentement ; les ions forment un pic très précoce."
-            },
-            {
-              "id": "l",
-              "reponse": "La diffusion des marqueurs ne dépend pas de la circulation.",
-              "explication": "Il faut une circulation pour qu'ils diffusent."
             }
           ]
         },
         {
           "id": "cardio-biochim-marqueurs-065",
-          "type": "qcu",
+          "type": "qroc",
           "niveau": "facile",
-          "question": "Parmi les examens suivants, lequel permet de localiser un infarctus du myocarde ? (une seule réponse attendue)",
+          "question": "Quel examen permet de localiser un infarctus du myocarde ?",
           "cours": {
             "surligner": "c'est l'électrocardiogramme qui"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "L'électrocardiogramme.",
-              "explication": "Le dosage sanguin ne dit pas où est le problème."
+              "reponse": "Électrocardiogramme",
+              "synonymes": [
+                "ECG"
+              ],
+              "explication": "Le dosage sanguin ne dit pas où est le problème : c'est l'ECG qui localise l'infarctus."
             }
-          ],
-          "mauvaises": [
+          ]
+        },
+        {
+          "id": "q-lgdswy9c",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles sous-unités de la troponine sont les marqueurs de choix de l'infarctus ?",
+          "cours": {
+            "surligner": "Troponines cardiaques I et T : marqueur de choix"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Troponine I",
+              "synonymes": [
+                "I",
+                "TnI",
+                "cTnI"
+              ],
+              "explication": "Isoforme cardiaque très cardiospécifique."
+            },
             {
               "id": "b",
-              "reponse": "Le dosage de la troponine.",
-              "explication": "Il ne localise pas l'infarctus."
-            },
-            {
-              "id": "c",
-              "reponse": "Le dosage de la myoglobine.",
-              "explication": "Il ne localise pas l'infarctus."
-            },
-            {
-              "id": "d",
-              "reponse": "Le dosage de la CPK-MB.",
-              "explication": "Il ne localise pas l'infarctus."
-            },
-            {
-              "id": "e",
-              "reponse": "Le dosage du NT-proBNP.",
-              "explication": "C'est un marqueur d'insuffisance cardiaque."
-            },
-            {
-              "id": "f",
-              "reponse": "Le dosage de l'ASAT.",
-              "explication": "Il ne localise pas l'infarctus."
-            },
-            {
-              "id": "g",
-              "reponse": "Le ionogramme sanguin.",
-              "explication": "Il ne localise pas l'infarctus."
+              "reponse": "Troponine T",
+              "synonymes": [
+                "T",
+                "TnT",
+                "cTnT"
+              ],
+              "explication": "Isoformes cardiaques ; dosée en hypersensible."
             }
           ]
         },
@@ -3758,54 +3046,6 @@
               "id": "l",
               "reponse": "La troponine atteint son pic dans la première heure.",
               "explication": "Pic à 10 à 24 heures."
-            }
-          ]
-        },
-        {
-          "id": "cardio-biochim-marqueurs-067",
-          "type": "qcu",
-          "niveau": "facile",
-          "question": "Parmi les marqueurs suivants, lequel apparaît le plus précocement dans le sang après le début d'un infarctus du myocarde ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "sortie précoce mais pas cardiospécifique"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "La myoglobine.",
-              "explication": "Délai d'apparition 1 à 2 heures."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "La troponine I.",
-              "explication": "Délai d'apparition 3 à 4 heures."
-            },
-            {
-              "id": "c",
-              "reponse": "La troponine T.",
-              "explication": "Délai d'apparition 3 à 4 heures."
-            },
-            {
-              "id": "d",
-              "reponse": "La CK-MB.",
-              "explication": "Délai d'apparition 3 à 6 heures."
-            },
-            {
-              "id": "e",
-              "reponse": "La LDH.",
-              "explication": "Elle monte lentement, pic vers 4 à 5 jours."
-            },
-            {
-              "id": "f",
-              "reponse": "L'alpha-HBDH.",
-              "explication": "Elle monte lentement, pic vers 4 à 5 jours."
-            },
-            {
-              "id": "g",
-              "reponse": "L'ASAT.",
-              "explication": "Pic vers 1 à 2 jours."
             }
           ]
         },
@@ -3884,74 +3124,32 @@
         },
         {
           "id": "cardio-biochim-marqueurs-069",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les formes libre et liée de la troponine, quelles propositions sont exactes ?",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quelle différence entre troponine libre et troponine liée, et que signifie chacun de leurs pics ?",
           "cours": {
             "surligner": "La forme libre (pool cytosolique)"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "La forme liée de la troponine est intégrée dans les myofibrilles.",
+              "reponse": "La forme liée (90 à 95 %) est intégrée aux myofibrilles.",
               "explication": "Pool myofibrillaire."
             },
             {
-              "id": "b",
-              "reponse": "La forme liée représente environ 90 à 95 % de la troponine.",
-              "explication": "Tableau de la diapositive n°83."
-            },
-            {
-              "id": "c",
-              "reponse": "Un pic de troponine liée apparaît en cas de lésion irréversible, comme l'infarctus.",
-              "explication": "Gros pic progressif puis décroissance lente."
-            },
-            {
               "id": "d",
-              "reponse": "La forme libre correspond au pool cytosolique, rapidement relargué en cas de souffrance.",
+              "reponse": "La forme libre (pool cytosolique) sort vite en cas de souffrance.",
               "explication": "Diapositive n°82."
             },
             {
               "id": "e",
-              "reponse": "Un pic de troponine libre signe une souffrance cellulaire pouvant être réversible, comme dans l'angor.",
+              "reponse": "Petit pic bref de troponine libre : souffrance réversible (angor).",
               "explication": "Petit pic qui se normalise très vite."
             },
             {
-              "id": "f",
-              "reponse": "Les blebs sont des excroissances membranaires d'un myocyte en souffrance.",
-              "explication": "En éclatant, elles relarguent de la troponine libre."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "La forme libre représente la majorité de la troponine intracellulaire.",
-              "explication": "Elle représente 5 à 8 %."
-            },
-            {
-              "id": "h",
-              "reponse": "Un pic de troponine libre signe une lésion irréversible.",
-              "explication": "Il signe une souffrance pouvant être réversible."
-            },
-            {
-              "id": "i",
-              "reponse": "Les blebs libèrent la fraction liée de la troponine.",
-              "explication": "Elles libèrent la fraction libre."
-            },
-            {
-              "id": "j",
-              "reponse": "La forme liée est libérée facilement, sans destruction cellulaire.",
-              "explication": "Elle nécessite une destruction cellulaire."
-            },
-            {
-              "id": "k",
-              "reponse": "Dans l'angor, on observe un gros pic de troponine suivi d'une décroissance lente.",
-              "explication": "On observe un petit pic qui se normalise vite."
-            },
-            {
-              "id": "l",
-              "reponse": "Les formes libre et liée n'ont pas besoin d'être différenciées.",
-              "explication": "Il est important de les différencier."
+              "id": "c",
+              "reponse": "Gros pic prolongé de troponine liée : nécrose (infarctus).",
+              "explication": "Gros pic progressif puis décroissance lente."
             }
           ]
         },
@@ -4024,171 +3222,54 @@
           ]
         },
         {
-          "id": "cardio-biochim-marqueurs-072",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant l'interprétation de la troponine T hypersensible devant une douleur thoracique, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "le 99e percentile, à 14 ng/L"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Le 99e percentile, à 14 ng/L, est le seuil d'alerte de probabilité d'infarctus.",
-              "explication": "Insistance du professeur (++)."
-            },
-            {
-              "id": "b",
-              "reponse": "L'infarctus du myocarde est certain au-delà de 50 ng/L.",
-              "explication": "Diapositive n°85."
-            },
-            {
-              "id": "c",
-              "reponse": "Entre 14 et 50 ng/L, le patient est en zone d'observation.",
-              "explication": "Zone grise."
-            },
-            {
-              "id": "d",
-              "reponse": "En zone d'observation, une élévation de plus de 30 % entre H0 et H3 rend probable un syndrome coronarien aigu.",
-              "explication": "« Absolument retenir les 30 % »."
-            },
-            {
-              "id": "e",
-              "reponse": "Un doublement de la troponine entre H0 et H3 permet d'affirmer l'infarctus.",
-              "explication": "Diapositive n°86."
-            },
-            {
-              "id": "f",
-              "reponse": "C'est la cinétique entre 2 dosages qui distingue l'infarctus.",
-              "explication": "Diapositive n°85."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "Le seuil d'alerte de probabilité d'infarctus est de 50 ng/L.",
-              "explication": "Il est de 14 ng/L ; 50 ng/L est le seuil d'infarctus certain."
-            },
-            {
-              "id": "h",
-              "reponse": "L'infarctus est certain dès que la troponine dépasse 14 ng/L.",
-              "explication": "Il est certain au-delà de 50 ng/L."
-            },
-            {
-              "id": "i",
-              "reponse": "En zone d'observation, une élévation de 10 % entre H0 et H3 suffit à conclure à un syndrome coronarien aigu.",
-              "explication": "Il faut plus de 30 %."
-            },
-            {
-              "id": "j",
-              "reponse": "Le 2e dosage de troponine se fait 24 heures après le premier.",
-              "explication": "Il se fait 3 heures plus tard."
-            },
-            {
-              "id": "k",
-              "reponse": "Une troponine élevée mais stable (60 puis 60 ng/L) montre un infarctus en cours.",
-              "explication": "Elle reste pathologique mais sans cinétique évolutive."
-            },
-            {
-              "id": "l",
-              "reponse": "Un premier dosage entre 14 et 50 ng/L permet de conclure sans redosage.",
-              "explication": "La répétition des mesures améliore la sensibilité et la spécificité."
-            }
-          ]
-        },
-        {
           "id": "cardio-biochim-marqueurs-073",
-          "type": "qcu",
+          "type": "ouverte",
           "niveau": "facile",
-          "question": "Quelle est la valeur du 99e percentile de la troponine T hypersensible ? (une seule réponse attendue)",
+          "question": "Comment interpréter un premier dosage de troponine T hypersensible devant une douleur thoracique ?",
           "cours": {
-            "surligner": "le 99e percentile, à 14 ng/L"
+            "surligner": "doit être le seuil d'alerte"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "14 ng/L.",
-              "explication": "Seuil d'alerte de probabilité d'infarctus."
-            }
-          ],
-          "mauvaises": [
+              "reponse": "Sous 14 ng/L (99e percentile) : exclusion.",
+              "explication": "Redoser si la clinique est très évocatrice."
+            },
             {
               "id": "b",
-              "reponse": "50 ng/L.",
-              "explication": "Seuil au-delà duquel l'infarctus est certain."
+              "reponse": "Entre 14 et 50 ng/L : zone d'observation, nouveau dosage à H3.",
+              "explication": "Ce n'est pas normal : des cellules se cassent."
             },
             {
               "id": "c",
-              "reponse": "14 ng/mL.",
-              "explication": "Mauvaise unité : c'est 14 ng/L, soit 1 000 fois moins."
-            },
-            {
-              "id": "d",
-              "reponse": "7 ng/L.",
-              "explication": "C'est l'augmentation absolue pertinente (la moitié du 99e percentile)."
-            },
-            {
-              "id": "e",
-              "reponse": "30 ng/L.",
-              "explication": "Seuil de CV à 10 % de la troponine T de 4e génération."
-            },
-            {
-              "id": "f",
-              "reponse": "300 ng/L.",
-              "explication": "Seuil d'exclusion du NT-proBNP."
-            },
-            {
-              "id": "g",
-              "reponse": "140 ng/L.",
-              "explication": "Le 99e percentile est 14 ng/L."
+              "reponse": "Au-delà de 50 ng/L : infarctus.",
+              "explication": "Pathologique d'emblée : traitement."
             }
           ]
         },
         {
           "id": "cardio-biochim-marqueurs-074",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Pour un premier dosage de troponine en zone d'observation, quelle élévation entre H0 et H3 faut-il « absolument retenir » pour conclure à une ischémie aiguë ? (une seule réponse attendue)",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Que signifie l'évolution de la troponine entre H0 et H3 ?",
           "cours": {
             "surligner": "absolument retenir les 30 %"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "Une élévation de plus de 30 %.",
-              "explication": "Insistance du professeur."
-            }
-          ],
-          "mauvaises": [
+              "reponse": "Une hausse de plus de 30 % : syndrome coronarien aigu probable.",
+              "explication": "« Absolument retenir les 30 % »."
+            },
             {
               "id": "b",
-              "reponse": "Une élévation de plus de 5 %.",
-              "explication": "Le seuil est de 30 %."
+              "reponse": "Un doublement : infarctus affirmé.",
+              "explication": "Valeur prédictive positive de 100 %."
             },
             {
               "id": "c",
-              "reponse": "Une élévation de plus de 10 %.",
-              "explication": "Le seuil est de 30 %."
-            },
-            {
-              "id": "d",
-              "reponse": "Une élévation de plus de 15 %.",
-              "explication": "Le seuil est de 30 %."
-            },
-            {
-              "id": "e",
-              "reponse": "Une élévation de plus de 200 %.",
-              "explication": "Un doublement (100 %) suffit déjà à affirmer l'infarctus."
-            },
-            {
-              "id": "f",
-              "reponse": "Une élévation de plus de 1 %.",
-              "explication": "Le seuil est de 30 %."
-            },
-            {
-              "id": "g",
-              "reponse": "Une élévation de plus de 3 %.",
-              "explication": "Le seuil est de 30 %."
+              "reponse": "Une troponine élevée mais stable reste pathologique, sans montrer d'infarctus.",
+              "explication": "Faute de cinétique évolutive (ex. personne âgée)."
             }
           ]
         },
@@ -4257,6 +3338,84 @@
               "id": "k",
               "reponse": "La troponine hypersensible a une spécificité de 50 % chez les patients suspects d'infarctus.",
               "explication": "Sensibilité 89 %, spécificité 93 %."
+            },
+            {
+              "id": "l",
+              "reponse": "Le 2e dosage de troponine se fait 24 heures après le premier.",
+              "explication": "Il se fait 3 heures plus tard."
+            },
+            {
+              "id": "m",
+              "reponse": "Une troponine élevée mais stable (60 puis 60 ng/L) montre un infarctus en cours.",
+              "explication": "Elle reste pathologique mais sans cinétique évolutive."
+            },
+            {
+              "id": "n",
+              "reponse": "Un premier dosage entre 14 et 50 ng/L permet de conclure sans redosage.",
+              "explication": "La répétition des mesures améliore la sensibilité et la spécificité."
+            }
+          ]
+        },
+        {
+          "id": "q-cf0hx5vu",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un homme de 62 ans arrive aux urgences 1 heure après le début d'une douleur thoracique typique. Troponine T hypersensible : 20 ng/L à H0, 31 ng/L à H3. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "le taux augmente de plus de 30 % à H3"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le premier dosage est en zone d'observation.",
+              "explication": "Vrai : entre 14 et 50 ng/L."
+            },
+            {
+              "id": "b",
+              "reponse": "La hausse entre H0 et H3, d'environ 55 %, rend un syndrome coronarien aigu probable.",
+              "explication": "Vrai : plus de 30 % d'élévation."
+            },
+            {
+              "id": "c",
+              "reponse": "Un dosage aussi précoce peut sous-estimer la troponine.",
+              "explication": "Vrai : la troponine n'a pas eu le temps de diffuser (apparition en 3 à 4 heures)."
+            },
+            {
+              "id": "d",
+              "reponse": "L'électrocardiogramme permettra de localiser le territoire atteint.",
+              "explication": "Vrai : le dosage ne localise pas l'infarctus."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "Le premier dosage permet d'exclure l'infarctus.",
+              "explication": "Faux : 20 ng/L dépasse le 99e percentile (14 ng/L)."
+            },
+            {
+              "id": "f",
+              "reponse": "La troponine a doublé entre H0 et H3.",
+              "explication": "Faux : de 20 à 31 ng/L, elle augmente d'environ 55 %, sans doubler."
+            },
+            {
+              "id": "g",
+              "reponse": "La troponine permet de savoir quelle artère est bouchée.",
+              "explication": "Faux : c'est l'électrocardiogramme qui localise."
+            },
+            {
+              "id": "h",
+              "reponse": "Une hausse de 55 % entre H0 et H3 est une variation non significative.",
+              "explication": "Faux : au-delà de 30 %, la hausse est significative."
+            },
+            {
+              "id": "i",
+              "reponse": "Il faut attendre le pic de troponine, vers 24 heures, pour conclure.",
+              "explication": "Faux : on conclut sur la cinétique H0/H3, sans attendre le pic."
+            },
+            {
+              "id": "j",
+              "reponse": "La myoglobine serait ici plus spécifique du cœur que la troponine.",
+              "explication": "Faux : la myoglobine sort plus tôt mais n'est pas cardiospécifique."
             }
           ]
         },
@@ -4342,306 +3501,99 @@
       "questions": [
         {
           "id": "cardio-biochim-marqueurs-079",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la synthèse du BNP et du NT-proBNP, quelles propositions sont exactes ?",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quelles différences entre le BNP et le NT-proBNP ?",
           "cours": {
             "surligner": "plus facile à doser car plus stable"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "L'étirement et l'hyperpression stimulent la synthèse de pré-proBNP dans le cardiomyocyte.",
-              "explication": "Diapositive n°93."
-            },
-            {
-              "id": "b",
-              "reponse": "Le proBNP compte 108 acides aminés.",
-              "explication": "Après clivage du peptide signal."
-            },
-            {
-              "id": "c",
-              "reponse": "La furine coupe le proBNP en 2 fragments équimolaires.",
-              "explication": "NT-proBNP et BNP."
-            },
-            {
-              "id": "d",
-              "reponse": "Le NT-proBNP n'a pas d'activité biologique et a une demi-vie longue.",
+              "reponse": "Tous deux sont produits quand le cardiomyocyte est étiré (hyperpression).",
               "explication": "Diapositive n°93."
             },
             {
               "id": "e",
-              "reponse": "Le BNP est biologiquement actif et a une demi-vie courte.",
+              "reponse": "BNP : actif, demi-vie courte.",
+              "explication": "Diapositive n°93."
+            },
+            {
+              "id": "d",
+              "reponse": "NT-proBNP : inactif, demi-vie longue.",
               "explication": "Diapositive n°93."
             },
             {
               "id": "f",
-              "reponse": "Le NT-proBNP est plus facile à doser car plus stable dans l'échantillon.",
+              "reponse": "Le NT-proBNP, plus stable dans l'échantillon, est plus facile à doser.",
               "explication": "Conclusion de la diapositive n°93."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "Le BNP est inactif et a une demi-vie longue.",
-              "explication": "C'est le NT-proBNP."
-            },
-            {
-              "id": "h",
-              "reponse": "Le NT-proBNP compte 32 acides aminés.",
-              "explication": "Il en compte 76 ; le BNP en compte 32."
-            },
-            {
-              "id": "i",
-              "reponse": "Le clivage du proBNP donne des fragments non équimolaires.",
-              "explication": "Les 2 fragments sont équimolaires."
-            },
-            {
-              "id": "j",
-              "reponse": "Le BNP est plus stable dans l'échantillon que le NT-proBNP.",
-              "explication": "C'est le NT-proBNP qui est plus stable."
-            },
-            {
-              "id": "k",
-              "reponse": "Le pré-proBNP est synthétisé en réponse à une baisse de pression dans les cavités cardiaques.",
-              "explication": "Il est synthétisé en réponse à l'étirement et à l'hyperpression."
-            },
-            {
-              "id": "l",
-              "reponse": "Le pré-proBNP compte 108 acides aminés.",
-              "explication": "Il en compte 134 ; le proBNP en compte 108."
-            }
-          ]
-        },
-        {
-          "id": "cardio-biochim-marqueurs-080",
-          "type": "qcu",
-          "niveau": "facile",
-          "question": "Combien d'acides aminés compte le BNP biologiquement actif ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "le BNP (32 acides aminés)"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "32 acides aminés.",
-              "explication": "Diapositive n°93."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "76 acides aminés.",
-              "explication": "C'est le NT-proBNP."
-            },
-            {
-              "id": "c",
-              "reponse": "108 acides aminés.",
-              "explication": "C'est le proBNP."
-            },
-            {
-              "id": "d",
-              "reponse": "134 acides aminés.",
-              "explication": "C'est le pré-proBNP."
-            },
-            {
-              "id": "e",
-              "reponse": "26 acides aminés.",
-              "explication": "C'est le peptide signal."
-            },
-            {
-              "id": "f",
-              "reponse": "14 acides aminés.",
-              "explication": "Le BNP en compte 32."
-            },
-            {
-              "id": "g",
-              "reponse": "64 acides aminés.",
-              "explication": "Le BNP en compte 32."
             }
           ]
         },
         {
           "id": "cardio-biochim-marqueurs-083",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la démarche en cas de suspicion d'insuffisance cardiaque, quelles propositions sont exactes ?",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quelle est la démarche devant une suspicion d'insuffisance cardiaque ?",
           "cours": {
-            "surligner": "Un dosage normal des peptides natriurétiques exclut"
+            "surligner": "Arbre décisionnel : suspicion clinique"
           },
           "bonnes": [
             {
+              "id": "e",
+              "reponse": "1. Suspicion clinique.",
+              "explication": "Œdème pulmonaire, œdème des membres inférieurs…"
+            },
+            {
               "id": "a",
-              "reponse": "Devant une suspicion clinique, on réalise un ECG, un dosage des peptides natriurétiques et une radiographie.",
+              "reponse": "2. Électrocardiogramme, peptides natriurétiques et radiographie.",
               "explication": "Diapositive n°95."
             },
             {
               "id": "b",
-              "reponse": "Si ces examens sont anormaux, on évalue la fonction cardiaque par échographie.",
+              "reponse": "3. S'ils sont anormaux : échographie du cœur.",
               "explication": "Diapositive n°95."
             },
             {
-              "id": "c",
-              "reponse": "Un dosage normal des peptides natriurétiques exclut de façon assez fiable l'insuffisance cardiaque.",
-              "explication": "Donnée du cours."
+              "id": "f",
+              "reponse": "4. Puis caractériser l'insuffisance cardiaque et sa sévérité.",
+              "explication": "Avant de traiter."
             },
             {
               "id": "d",
-              "reponse": "Un résultat normal à une étape conduit à reconsidérer le diagnostic.",
+              "reponse": "Un résultat normal à une étape fait reconsidérer le diagnostic.",
               "explication": "Diapositive n°95."
-            },
-            {
-              "id": "e",
-              "reponse": "Dans l'insuffisance cardiaque, l'hyperpression active la synthèse des peptides natriurétiques.",
-              "explication": "Stase en amont du cœur gauche défaillant."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "L'échographie est réalisée avant tout dosage des peptides natriurétiques.",
-              "explication": "Elle vient après l'ECG, les peptides et la radiographie."
-            },
-            {
-              "id": "g",
-              "reponse": "Un dosage normal des peptides natriurétiques confirme l'insuffisance cardiaque.",
-              "explication": "Il l'exclut de façon assez fiable."
-            },
-            {
-              "id": "h",
-              "reponse": "Le dosage des peptides natriurétiques suffit à caractériser la sévérité de l'insuffisance cardiaque.",
-              "explication": "La caractérisation vient après l'échographie."
-            },
-            {
-              "id": "i",
-              "reponse": "Dans l'insuffisance cardiaque, la stase se situe dans les valves pulmonaires.",
-              "explication": "Erreur des notes : stase dans la circulation pulmonaire."
-            },
-            {
-              "id": "j",
-              "reponse": "La radiographie recherche un petit cœur.",
-              "explication": "Elle recherche un gros cœur."
-            },
-            {
-              "id": "k",
-              "reponse": "Dans l'insuffisance cardiaque, la baisse de pression dans l'oreillette active la synthèse de BNP.",
-              "explication": "C'est l'hyperpression qui l'active."
-            }
-          ]
-        },
-        {
-          "id": "cardio-biochim-marqueurs-084",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les seuils du NT-proBNP dans l'insuffisance cardiaque, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "inférieur à 300 ng/L"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Le seuil d'exclusion de l'insuffisance cardiaque est un NT-proBNP inférieur à 300 ng/L.",
-              "explication": "Diapositive n°97."
-            },
-            {
-              "id": "b",
-              "reponse": "Avant 50 ans, le seuil d'inclusion du NT-proBNP est de 450 ng/L.",
-              "explication": "Diapositive n°97."
-            },
-            {
-              "id": "c",
-              "reponse": "Entre 50 et 75 ans, le seuil d'inclusion du NT-proBNP est de 900 ng/L.",
-              "explication": "Diapositive n°97."
-            },
-            {
-              "id": "d",
-              "reponse": "Après 75 ans, le seuil d'inclusion du NT-proBNP est de 1800 ng/L.",
-              "explication": "Diapositive n°97."
-            },
-            {
-              "id": "e",
-              "reponse": "Les seuils d'inclusion du NT-proBNP augmentent avec l'âge.",
-              "explication": "Saut brutal après 75 ans."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "Le seuil d'exclusion de l'insuffisance cardiaque est un NT-proBNP inférieur à 450 ng/L.",
-              "explication": "Il est de 300 ng/L."
-            },
-            {
-              "id": "g",
-              "reponse": "Le seuil d'inclusion du NT-proBNP est le même à tout âge.",
-              "explication": "Il varie avec l'âge."
-            },
-            {
-              "id": "h",
-              "reponse": "Après 75 ans, le seuil d'inclusion du NT-proBNP est de 900 ng/L.",
-              "explication": "Il est de 1800 ng/L."
-            },
-            {
-              "id": "i",
-              "reponse": "Avant 50 ans, le seuil d'inclusion du NT-proBNP est de 1800 ng/L.",
-              "explication": "Il est de 450 ng/L."
-            },
-            {
-              "id": "j",
-              "reponse": "Les seuils d'inclusion du NT-proBNP diminuent avec l'âge.",
-              "explication": "Ils augmentent avec l'âge."
-            },
-            {
-              "id": "k",
-              "reponse": "Un NT-proBNP supérieur à 1800 ng/L est exceptionnel chez une personne âgée.",
-              "explication": "Ce n'est pas rare."
             }
           ]
         },
         {
           "id": "cardio-biochim-marqueurs-085",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quel est le seuil d'inclusion du NT-proBNP pour une insuffisance cardiaque chez un patient de 60 ans ? (une seule réponse attendue)",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quels sont les seuils du NT-proBNP pour l'insuffisance cardiaque ?",
           "cours": {
-            "surligner": "Les seuils d'inclusion varient avec l'âge"
+            "surligner": "Seuil d'exclusion de l'insuffisance cardiaque"
           },
           "bonnes": [
             {
-              "id": "a",
-              "reponse": "900 ng/L.",
-              "explication": "Seuil entre 50 et 75 ans."
-            }
-          ],
-          "mauvaises": [
-            {
               "id": "b",
-              "reponse": "300 ng/L.",
-              "explication": "C'est le seuil d'exclusion."
+              "reponse": "Sous 300 ng/L : insuffisance cardiaque exclue.",
+              "explication": "Valeur prédictive négative élevée."
             },
             {
               "id": "c",
-              "reponse": "450 ng/L.",
-              "explication": "C'est le seuil avant 50 ans."
+              "reponse": "Inclusion avant 50 ans : 450 ng/L.",
+              "explication": "Les seuils d'inclusion augmentent avec l'âge."
+            },
+            {
+              "id": "a",
+              "reponse": "Inclusion de 50 à 75 ans : 900 ng/L.",
+              "explication": "Seuil entre 50 et 75 ans."
             },
             {
               "id": "d",
-              "reponse": "1800 ng/L.",
-              "explication": "C'est le seuil après 75 ans."
-            },
-            {
-              "id": "e",
-              "reponse": "14 ng/L.",
-              "explication": "C'est le 99e percentile de la troponine T hypersensible."
-            },
-            {
-              "id": "f",
-              "reponse": "50 ng/L.",
-              "explication": "C'est le seuil d'infarctus certain pour la troponine."
-            },
-            {
-              "id": "g",
-              "reponse": "90 ng/L.",
-              "explication": "Le seuil est de 900 ng/L."
+              "reponse": "Inclusion après 75 ans : 1800 ng/L.",
+              "explication": "Il n'est pas rare de voir plus de 1800 ng/L chez une personne âgée."
             }
           ]
         },
