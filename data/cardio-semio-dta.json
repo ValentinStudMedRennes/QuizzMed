@@ -81,7 +81,7 @@
         {
           "id": "cardio-semio-dta-002",
           "type": "qcu",
-          "niveau": "facile",
+          "niveau": "modere",
           "question": "Parmi les structures suivantes, laquelle ne peut pas être directement à l'origine d'une douleur thoracique ? (une seule réponse attendue)",
           "cours": {
             "surligner": "le parenchyme pulmonaire n'est pas douloureux"
@@ -128,136 +128,94 @@
         },
         {
           "id": "cardio-semio-dta-003",
-          "type": "qrp",
-          "nb_bonnes": 4,
-          "niveau": "modere",
-          "question": "Quelles sont les 4 urgences cardiovasculaires à rechercher systématiquement devant une douleur thoracique aiguë (acronyme PIED) ? (4 réponses attendues)",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles sont les 4 urgences cardiovasculaires à rechercher systématiquement devant une douleur thoracique aiguë ?",
           "cours": {
             "surligner": "Les 4 urgences cardiovasculaires : acronyme PIED"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "La péricardite.",
+              "reponse": "Péricardite",
+              "synonymes": [
+                "Péricardite aiguë"
+              ],
               "explication": "P de PIED."
             },
             {
               "id": "b",
-              "reponse": "L'infarctus du myocarde (syndrome coronarien aigu).",
+              "reponse": "Syndrome coronarien aigu",
+              "synonymes": [
+                "SCA",
+                "Infarctus du myocarde",
+                "Infarctus"
+              ],
               "explication": "I de PIED."
             },
             {
               "id": "c",
-              "reponse": "L'embolie pulmonaire.",
+              "reponse": "Embolie pulmonaire",
+              "synonymes": [
+                "EP"
+              ],
               "explication": "E de PIED."
             },
             {
               "id": "d",
-              "reponse": "La dissection aortique.",
+              "reponse": "Dissection aortique",
+              "synonymes": [
+                "Dissection de l'aorte"
+              ],
               "explication": "D de PIED."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
-              "reponse": "Le pneumothorax.",
-              "explication": "Urgence non cardiaque (4P)."
-            },
-            {
-              "id": "f",
-              "reponse": "La pancréatite aiguë.",
-              "explication": "Urgence non cardiaque (4P)."
-            },
-            {
-              "id": "g",
-              "reponse": "La pneumopathie infectieuse.",
-              "explication": "Urgence non cardiaque (4P)."
-            },
-            {
-              "id": "h",
-              "reponse": "La pleurésie.",
-              "explication": "Urgence non cardiaque (4P)."
-            },
-            {
-              "id": "i",
-              "reponse": "L'ulcère gastroduodénal compliqué.",
-              "explication": "Diagnostic digestif rarement grave mais pouvant l'être."
-            },
-            {
-              "id": "j",
-              "reponse": "L'angiocholite.",
-              "explication": "Pathologie biliaire infectieuse, non cardiovasculaire."
             }
           ]
         },
         {
           "id": "cardio-semio-dta-004",
-          "type": "qrp",
-          "nb_bonnes": 4,
-          "niveau": "modere",
-          "question": "Quelles urgences non cardiaques composent les « 4P » à rechercher devant une douleur thoracique aiguë ? (4 réponses attendues)",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles urgences non cardiaques composent les « 4P » à rechercher devant une douleur thoracique aiguë ?",
           "cours": {
             "surligner": "Les urgences non cardiaques : les « 4P »"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "La pneumopathie infectieuse.",
+              "reponse": "Pneumopathie",
+              "synonymes": [
+                "Pneumopathie infectieuse",
+                "Pneumonie"
+              ],
               "explication": "1er P."
             },
             {
               "id": "b",
-              "reponse": "La pleurésie (infectieuse).",
+              "reponse": "Pleurésie",
+              "synonymes": [
+                "Pleurésie infectieuse"
+              ],
               "explication": "2e P."
             },
             {
               "id": "c",
-              "reponse": "Le pneumothorax.",
+              "reponse": "Pneumothorax",
               "explication": "3e P."
             },
             {
               "id": "d",
-              "reponse": "La pancréatite aiguë.",
+              "reponse": "Pancréatite",
+              "synonymes": [
+                "Pancréatite aiguë"
+              ],
               "explication": "4e P."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
-              "reponse": "La péricardite.",
-              "explication": "Urgence cardiovasculaire (PIED)."
-            },
-            {
-              "id": "f",
-              "reponse": "L'embolie pulmonaire.",
-              "explication": "Urgence cardiovasculaire (PIED)."
-            },
-            {
-              "id": "g",
-              "reponse": "La dissection aortique.",
-              "explication": "Urgence cardiovasculaire (PIED)."
-            },
-            {
-              "id": "h",
-              "reponse": "L'ulcère gastroduodénal compliqué.",
-              "explication": "Il s'ajoute aux 4P mais n'en fait pas partie."
-            },
-            {
-              "id": "i",
-              "reponse": "La cholécystite.",
-              "explication": "Pathologie biliaire infectieuse, hors des 4P."
-            },
-            {
-              "id": "j",
-              "reponse": "Le syndrome coronarien aigu.",
-              "explication": "Urgence cardiovasculaire (PIED)."
             }
           ]
         },
         {
           "id": "cardio-semio-dta-005",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant les objectifs de la prise en charge d'une douleur thoracique aiguë, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "identifier les signes de gravité immédiate"
@@ -517,7 +475,7 @@
         {
           "id": "cardio-semio-dta-009",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Quels signes témoignent d'une gravité sur le plan hémodynamique ?",
           "cours": {
             "surligner": "fréquence cardiaque supérieure à 120 par minute (tachycardie)"
@@ -1195,7 +1153,7 @@
         {
           "id": "cardio-semio-dta-024",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "difficile",
           "question": "À l'auscultation cardiaque d'une douleur thoracique aiguë, quelles associations sont exactes ?",
           "cours": {
             "surligner": "Souffle diastolique d'insuffisance aortique : dissection aortique"
@@ -1321,7 +1279,7 @@
         {
           "id": "cardio-semio-dta-026",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "difficile",
           "question": "Concernant le reste de l'examen physique d'une douleur thoracique aiguë, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "reproduction à l'identique de la douleur en un point précis"
@@ -1507,7 +1465,7 @@
         {
           "id": "cardio-semio-dta-029",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant l'électrocardiogramme du syndrome coronarien aigu avec sus-décalage persistant du segment ST, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "électrocardiogramme typique, sus-décalage du segment ST"
@@ -1840,49 +1798,6 @@
           ]
         },
         {
-          "id": "cardio-semio-dta-034",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Un sus-décalage diffus du segment ST, concave vers le haut, associé à un sous-décalage du segment PQ, évoque avant tout : (une seule réponse attendue)",
-          "cours": {
-            "surligner": "sus-décalage du segment ST présent dans presque toutes"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Une péricardite aiguë.",
-              "explication": "Association typique de la péricardite aiguë."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Un syndrome coronarien aigu avec sus-décalage persistant du segment ST.",
-              "explication": "Le sus-décalage y est systématisé à un territoire, souvent avec miroir."
-            },
-            {
-              "id": "c",
-              "reponse": "Une embolie pulmonaire.",
-              "explication": "Elle donne tachycardie, S1Q3, bloc de branche droite, T négatives de V1 à V4."
-            },
-            {
-              "id": "d",
-              "reponse": "Une dissection aortique.",
-              "explication": "L'électrocardiogramme y est le plus souvent normal."
-            },
-            {
-              "id": "e",
-              "reponse": "Un syndrome coronarien aigu sans sus-décalage persistant du segment ST.",
-              "explication": "Il donne sous-décalage du ST ou T négatives."
-            },
-            {
-              "id": "f",
-              "reponse": "Un pneumothorax.",
-              "explication": "Ce n'est pas une anomalie électrique décrite pour le pneumothorax."
-            }
-          ]
-        },
-        {
           "id": "cardio-semio-dta-035",
           "type": "qrp",
           "nb_bonnes": 2,
@@ -1997,7 +1912,7 @@
         {
           "id": "cardio-semio-dta-037",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "difficile",
           "question": "Concernant la radiographie thoracique devant une douleur thoracique aiguë, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "limitée en haut par une courbe concave vers le haut"
@@ -2140,7 +2055,7 @@
         {
           "id": "cardio-semio-dta-045",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant la physiopathologie du syndrome coronarien, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "la rupture d'une plaque entraîne une occlusion complète"

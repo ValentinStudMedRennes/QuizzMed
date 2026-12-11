@@ -89,49 +89,6 @@
           ]
         },
         {
-          "id": "neuro-pharmaco-dopamine-002",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quel récepteur la dopamine stimule-t-elle à faible dose (moins de 3 µg/min/kg) ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "stimule les récepteurs D1, dits vasculaires"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "À faible dose, la dopamine stimule les récepteurs D1 vasculaires.",
-              "explication": "D'où une vasodilatation coronaire, mésentérique et rénale."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "À faible dose, la dopamine stimule surtout les récepteurs bêta-1 cardiaques.",
-              "explication": "Effet bêta-1 à dose moyenne (3 à 10 µg/min/kg)."
-            },
-            {
-              "id": "c",
-              "reponse": "À faible dose, la dopamine stimule surtout les récepteurs alpha-1 vasculaires.",
-              "explication": "Effet alpha-1 à forte dose (> 10 µg/min/kg)."
-            },
-            {
-              "id": "d",
-              "reponse": "À faible dose, la dopamine stimule surtout les récepteurs D2 de l'area postrema.",
-              "explication": "La dopamine IV agit en périphérie sur les récepteurs D1 vasculaires à faible dose."
-            },
-            {
-              "id": "e",
-              "reponse": "À faible dose, la dopamine stimule surtout les récepteurs bêta-2 bronchiques.",
-              "explication": "Non décrit : faible dose = D1 vasculaires."
-            },
-            {
-              "id": "f",
-              "reponse": "À faible dose, la dopamine stimule surtout les récepteurs D2 hypophysaires.",
-              "explication": "Faible dose = D1 vasculaires."
-            }
-          ]
-        },
-        {
           "id": "neuro-pharmaco-dopamine-003",
           "type": "qcm",
           "niveau": "modere",
@@ -269,49 +226,6 @@
               "id": "l",
               "reponse": "L'apomorphine a un effet antiémétique.",
               "explication": "Elle est au contraire fortement émétisante."
-            }
-          ]
-        },
-        {
-          "id": "neuro-pharmaco-dopamine-005",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Pourquoi associe-t-on systématiquement la dompéridone à l'apomorphine ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "systématiquement associée à la dompéridone"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "La dompéridone est associée à l'apomorphine pour bloquer son effet émétisant lié à l'area postrema.",
-              "explication": "La dompéridone est un antagoniste D2 périphérique qui agit sur la CTZ."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "La dompéridone est associée à l'apomorphine pour allonger sa demi-vie.",
-              "explication": "Elle n'agit pas sur la demi-vie : l'apomorphine reste en perfusion continue."
-            },
-            {
-              "id": "c",
-              "reponse": "La dompéridone est associée à l'apomorphine pour favoriser son passage de la BHE.",
-              "explication": "Rôle des inhibiteurs de la DDC vis-à-vis de la lévodopa, pas de la dompéridone."
-            },
-            {
-              "id": "d",
-              "reponse": "La dompéridone est associée à l'apomorphine pour inhiber la dopa-décarboxylase périphérique.",
-              "explication": "C'est le rôle de la carbidopa et du bensérazide."
-            },
-            {
-              "id": "e",
-              "reponse": "La dompéridone est associée à l'apomorphine pour potentialiser son effet antiparkinsonien central.",
-              "explication": "La dompéridone reste périphérique ; elle cible les nausées."
-            },
-            {
-              "id": "f",
-              "reponse": "La dompéridone est associée à l'apomorphine pour prévenir une hypertension sévère.",
-              "explication": "Son rôle est antiémétique."
             }
           ]
         },
@@ -656,10 +570,9 @@
       "questions": [
         {
           "id": "neuro-pharmaco-dopamine-014",
-          "type": "qrp",
-          "nb_bonnes": 3,
-          "niveau": "modere",
-          "question": "Quels mécanismes relèvent des agonistes dopaminergiques indirects ? (3 réponses attendues)",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Par quels mécanismes agissent les agonistes dopaminergiques indirects ?",
           "cours": {
             "surligner": "apporter un précurseur, inhiber la recapture"
           },
@@ -684,44 +597,12 @@
               "reponse": "Favoriser la libération de la dopamine est un mécanisme d'agoniste indirect.",
               "explication": "Amantadine, amphétamines."
             }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
-              "reponse": "Stimuler directement les récepteurs D2 est un mécanisme d'agoniste indirect.",
-              "explication": "C'est un mécanisme d'agoniste direct."
-            },
-            {
-              "id": "f",
-              "reponse": "Diminuer le stockage vésiculaire de la dopamine est un mécanisme d'agoniste indirect.",
-              "explication": "Mécanisme d'antagoniste indirect (tétrabénazine, réserpine)."
-            },
-            {
-              "id": "g",
-              "reponse": "Inhiber la dopa-décarboxylase périphérique est un mécanisme d'agoniste indirect.",
-              "explication": "Le cours le range parmi les antagonistes indirects (diminution de la synthèse périphérique)."
-            },
-            {
-              "id": "h",
-              "reponse": "Diminuer la libération de la dopamine est un mécanisme d'agoniste indirect.",
-              "explication": "Mécanisme d'antagoniste indirect (GHB)."
-            },
-            {
-              "id": "i",
-              "reponse": "Bloquer les récepteurs D2 est un mécanisme d'agoniste indirect.",
-              "explication": "C'est un antagonisme direct."
-            },
-            {
-              "id": "j",
-              "reponse": "Lier directement les récepteurs D1 est un mécanisme d'agoniste indirect.",
-              "explication": "Les indirects agissent sans se lier aux récepteurs."
-            }
           ]
         },
         {
           "id": "neuro-pharmaco-dopamine-015",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant la lévodopa, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "toujours associée à un inhibiteur"
@@ -1062,84 +943,6 @@
               "explication": "Ce sont des agonistes indirects (libération)."
             }
           ]
-        },
-        {
-          "id": "neuro-pharmaco-dopamine-020",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la synapse dopaminergique, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "couplés à la protéine Gs"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "La MAO dégrade la dopamine en DOPAC.",
-              "explication": "Dans le bouton pré-synaptique."
-            },
-            {
-              "id": "b",
-              "reponse": "La COMT dégrade la dopamine en acide homovanillique (AHV).",
-              "explication": "Dans la fente synaptique."
-            },
-            {
-              "id": "c",
-              "reponse": "Le transporteur VMAT fait entrer la dopamine dans ses vésicules de stockage.",
-              "explication": "Transporteur vésiculaire."
-            },
-            {
-              "id": "d",
-              "reponse": "Le DAT est le transporteur membranaire de recapture de la dopamine.",
-              "explication": "Cible de la cocaïne."
-            },
-            {
-              "id": "e",
-              "reponse": "Les récepteurs D1 et D5 sont couplés à la protéine Gs.",
-              "explication": "Famille D1."
-            },
-            {
-              "id": "f",
-              "reponse": "Les récepteurs D2, D3 et D4 sont couplés à la protéine Gi.",
-              "explication": "Famille D2."
-            },
-            {
-              "id": "g",
-              "reponse": "Des autorécepteurs D2 et D3 sont présents sur la membrane pré-synaptique.",
-              "explication": "Représentés sur le schéma de la synapse."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "h",
-              "reponse": "La COMT dégrade la dopamine en DOPAC.",
-              "explication": "La COMT donne l'AHV ; la MAO donne le DOPAC."
-            },
-            {
-              "id": "i",
-              "reponse": "La MAO dégrade la dopamine en acide homovanillique.",
-              "explication": "La MAO donne le DOPAC."
-            },
-            {
-              "id": "j",
-              "reponse": "Les récepteurs D1 sont couplés à la protéine Gi.",
-              "explication": "Ils sont couplés à Gs."
-            },
-            {
-              "id": "k",
-              "reponse": "Le récepteur D4 appartient à la famille D1.",
-              "explication": "Famille D2 (D2, D3, D4)."
-            },
-            {
-              "id": "l",
-              "reponse": "Le récepteur D5 appartient à la famille D2.",
-              "explication": "Famille D1 (D1, D5)."
-            },
-            {
-              "id": "m",
-              "reponse": "Le VMAT est le transporteur membranaire de recapture de la dopamine.",
-              "explication": "C'est le DAT ; le VMAT est vésiculaire."
-            }
-          ]
         }
       ]
     },
@@ -1151,7 +954,7 @@
         {
           "id": "neuro-pharmaco-dopamine-022",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant les antagonistes dopaminergiques directs, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "cette seule propriété pharmacocinétique détermine leur classe thérapeutique"
@@ -1366,7 +1169,7 @@
           "id": "neuro-pharmaco-dopamine-025",
           "type": "qrp",
           "nb_bonnes": 3,
-          "niveau": "facile",
+          "niveau": "modere",
           "question": "Quelles molécules sont des antipsychotiques de première génération ? (3 réponses attendues)",
           "cours": {
             "surligner": "cyamémazine, représentant des phénothiazines"
@@ -1503,7 +1306,7 @@
           "id": "neuro-pharmaco-dopamine-027",
           "type": "qrp",
           "nb_bonnes": 3,
-          "niveau": "facile",
+          "niveau": "modere",
           "question": "Quelles molécules sont des antipsychotiques de deuxième génération ? (3 réponses attendues)",
           "cours": {
             "surligner": "n'ont pas de point commun chimique particulier"
@@ -1720,65 +1523,6 @@
           ]
         },
         {
-          "id": "neuro-pharmaco-dopamine-030",
-          "type": "qrp",
-          "nb_bonnes": 3,
-          "niveau": "modere",
-          "question": "Quels médicaments sont cités comme neuroleptiques cachés ? (3 réponses attendues)",
-          "cours": {
-            "surligner": "la flunarizine, commercialisée sous le nom de Sibelium"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "La flunarizine est un neuroleptique caché.",
-              "explication": "Antimigraineux (Sibelium)."
-            },
-            {
-              "id": "b",
-              "reponse": "L'acépromazine est un neuroleptique caché.",
-              "explication": "Phénothiazine hypnotique (Noctran)."
-            },
-            {
-              "id": "c",
-              "reponse": "La prométhazine est un neuroleptique caché.",
-              "explication": "Antihistaminique phénothiazine (Phénergan)."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "d",
-              "reponse": "L'halopéridol est un neuroleptique caché.",
-              "explication": "Antipsychotique : son action dopaminergique est principale."
-            },
-            {
-              "id": "e",
-              "reponse": "La cyamémazine est un neuroleptique caché.",
-              "explication": "Antipsychotique de première génération."
-            },
-            {
-              "id": "f",
-              "reponse": "L'amantadine est un neuroleptique caché.",
-              "explication": "Elle favorise la libération de dopamine."
-            },
-            {
-              "id": "g",
-              "reponse": "La bromocriptine est un neuroleptique caché.",
-              "explication": "Agoniste dopaminergique direct."
-            },
-            {
-              "id": "h",
-              "reponse": "La sélégiline est un neuroleptique caché.",
-              "explication": "IMAO-B, agoniste indirect."
-            },
-            {
-              "id": "i",
-              "reponse": "La carbidopa est un neuroleptique caché.",
-              "explication": "Inhibiteur de la DDC périphérique."
-            }
-          ]
-        },
-        {
           "id": "neuro-pharmaco-dopamine-031",
           "type": "qcm",
           "niveau": "modere",
@@ -1859,7 +1603,7 @@
         {
           "id": "neuro-pharmaco-dopamine-032",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "difficile",
           "question": "Concernant les associations des antiémétiques antidopaminergiques à action centrale, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "interaction pharmacodynamique par antagonisme d'action"
@@ -1928,10 +1672,9 @@
       "questions": [
         {
           "id": "neuro-pharmaco-dopamine-035",
-          "type": "qrp",
-          "nb_bonnes": 3,
-          "niveau": "modere",
-          "question": "Quels mécanismes relèvent des antagonistes dopaminergiques indirects ? (3 réponses attendues)",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Par quels mécanismes agissent les antagonistes dopaminergiques indirects ?",
           "cours": {
             "surligner": "diminuer la synthèse, diminuer le stockage"
           },
@@ -1950,33 +1693,6 @@
               "id": "c",
               "reponse": "Diminuer la libération de la dopamine est un mécanisme d'antagoniste indirect.",
               "explication": "GHB."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "d",
-              "reponse": "Inhiber la recapture de la dopamine est un mécanisme d'antagoniste indirect.",
-              "explication": "Mécanisme d'agoniste indirect."
-            },
-            {
-              "id": "e",
-              "reponse": "Inhiber le catabolisme de la dopamine est un mécanisme d'antagoniste indirect.",
-              "explication": "Mécanisme d'agoniste indirect (IMAO-B, ICOMT)."
-            },
-            {
-              "id": "f",
-              "reponse": "Apporter un précurseur de la dopamine est un mécanisme d'antagoniste indirect.",
-              "explication": "Mécanisme d'agoniste indirect (lévodopa)."
-            },
-            {
-              "id": "g",
-              "reponse": "Bloquer directement les récepteurs D2 est un mécanisme d'antagoniste indirect.",
-              "explication": "C'est un antagonisme direct."
-            },
-            {
-              "id": "h",
-              "reponse": "Favoriser la libération de la dopamine est un mécanisme d'antagoniste indirect.",
-              "explication": "Mécanisme d'agoniste indirect (amantadine)."
             }
           ]
         },
@@ -2195,54 +1911,6 @@
           ]
         },
         {
-          "id": "neuro-pharmaco-dopamine-039",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quel antagoniste dopaminergique indirect agit en diminuant la libération de dopamine ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "Le gamma-hydroxybutyrate, ou GHB, est indiqué"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Le GHB est l'antagoniste dopaminergique indirect qui diminue la libération de dopamine.",
-              "explication": "Dernier mécanisme antagoniste indirect."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "La tétrabénazine est l'antagoniste dopaminergique indirect qui diminue la libération de dopamine.",
-              "explication": "Elle diminue le stockage vésiculaire."
-            },
-            {
-              "id": "c",
-              "reponse": "La réserpine est l'antagoniste dopaminergique indirect qui diminue la libération de dopamine.",
-              "explication": "Elle diminue le stockage vésiculaire."
-            },
-            {
-              "id": "d",
-              "reponse": "La carbidopa est l'antagoniste dopaminergique indirect qui diminue la libération de dopamine.",
-              "explication": "Elle diminue la synthèse périphérique."
-            },
-            {
-              "id": "e",
-              "reponse": "Le bensérazide est l'antagoniste dopaminergique indirect qui diminue la libération de dopamine.",
-              "explication": "Il diminue la synthèse périphérique."
-            },
-            {
-              "id": "f",
-              "reponse": "L'amantadine est l'antagoniste dopaminergique indirect qui diminue la libération de dopamine.",
-              "explication": "Elle favorise la libération (agoniste indirect)."
-            },
-            {
-              "id": "g",
-              "reponse": "La cocaïne est l'antagoniste dopaminergique indirect qui diminue la libération de dopamine.",
-              "explication": "Elle inhibe la recapture (effet agoniste)."
-            }
-          ]
-        },
-        {
           "id": "neuro-pharmaco-dopamine-040",
           "type": "qcm",
           "niveau": "difficile",
@@ -2320,7 +1988,7 @@
         {
           "id": "neuro-pharmaco-dopamine-041",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant la classification des médicaments du système dopaminergique, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "ou dopaminolytiques, le réduisent ou le suppriment"
@@ -2460,49 +2128,6 @@
               "id": "l",
               "reponse": "La famille D2 comprend le récepteur D5.",
               "explication": "D5 appartient à la famille D1."
-            }
-          ]
-        },
-        {
-          "id": "neuro-pharmaco-dopamine-043",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quelle classe d'antagonistes dopaminergiques directs a une affinité nulle pour la famille D1 ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "Les benzamides se distinguent par une affinité nulle"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Les benzamides ont une affinité nulle pour la famille D1.",
-              "explication": "Ce sont les plus sélectifs."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Les phénothiazines ont une affinité nulle pour la famille D1.",
-              "explication": "Affinité faible (+)."
-            },
-            {
-              "id": "c",
-              "reponse": "Les butyrophénones ont une affinité nulle pour la famille D1.",
-              "explication": "Affinité faible (+)."
-            },
-            {
-              "id": "d",
-              "reponse": "La clozapine a une affinité nulle pour la famille D1.",
-              "explication": "Affinité D1 la plus marquée des antagonistes (++)."
-            },
-            {
-              "id": "e",
-              "reponse": "L'apomorphine a une affinité nulle pour la famille D1.",
-              "explication": "Affinité faible (+) ; c'est un agoniste."
-            },
-            {
-              "id": "f",
-              "reponse": "La bromocriptine a une affinité nulle pour la famille D1.",
-              "explication": "Affinité faible (+) ; c'est un agoniste."
             }
           ]
         },

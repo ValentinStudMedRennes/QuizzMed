@@ -18,7 +18,7 @@
         {
           "id": "pharma-physio-histamine-001",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant la biosynthèse de l'histamine, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "c'est-à-dire produites par les êtres vivants"
@@ -80,97 +80,20 @@
         },
         {
           "id": "pharma-physio-histamine-002",
-          "type": "qcu",
+          "type": "qroc",
           "niveau": "facile",
-          "question": "Quelle enzyme catalyse la synthèse de l'histamine ? (une seule réponse attendue)",
+          "question": "Quelle enzyme catalyse la synthèse de l'histamine ?",
           "cours": {
             "surligner": "sous l'influence d'une enzyme : la L-histidine décarboxylase"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "La L-histidine décarboxylase.",
+              "reponse": "L-histidine décarboxylase",
+              "synonymes": [
+                "Histidine décarboxylase"
+              ],
               "explication": "Elle décarboxyle la L-histidine en histamine."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "La tryptophane hydroxylase.",
-              "explication": "Enzyme de la voie de la sérotonine."
-            },
-            {
-              "id": "c",
-              "reponse": "La tyrosine hydroxylase.",
-              "explication": "Enzyme de la voie des catécholamines."
-            },
-            {
-              "id": "d",
-              "reponse": "La monoamine oxydase (MAO).",
-              "explication": "Enzyme de dégradation des monoamines, pas de synthèse de l'histamine."
-            },
-            {
-              "id": "e",
-              "reponse": "La catéchol-O-méthyltransférase (COMT).",
-              "explication": "Enzyme de dégradation des catécholamines."
-            },
-            {
-              "id": "f",
-              "reponse": "La L-histidine hydroxylase.",
-              "explication": "La synthèse est une décarboxylation, pas une hydroxylation."
-            },
-            {
-              "id": "g",
-              "reponse": "L'acétylcholinestérase.",
-              "explication": "Enzyme de dégradation de l'acétylcholine."
-            }
-          ]
-        },
-        {
-          "id": "pharma-physio-histamine-003",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quel est le précurseur de l'histamine ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "essentiellement de la décarboxylation de la L-histidine"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "La L-histidine.",
-              "explication": "L'histamine provient de la décarboxylation de la L-histidine."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Le L-tryptophane.",
-              "explication": "Précurseur de la sérotonine."
-            },
-            {
-              "id": "c",
-              "reponse": "La L-tyrosine.",
-              "explication": "Précurseur des catécholamines."
-            },
-            {
-              "id": "d",
-              "reponse": "La L-DOPA.",
-              "explication": "Précurseur de la dopamine."
-            },
-            {
-              "id": "e",
-              "reponse": "La choline.",
-              "explication": "Précurseur de l'acétylcholine."
-            },
-            {
-              "id": "f",
-              "reponse": "Le 5-hydroxytryptophane.",
-              "explication": "Intermédiaire de la synthèse de la sérotonine."
-            },
-            {
-              "id": "g",
-              "reponse": "Le L-glutamate.",
-              "explication": "Ce n'est pas le précurseur de l'histamine."
             }
           ]
         },
@@ -289,126 +212,53 @@
       "questions": [
         {
           "id": "pharma-physio-histamine-006",
-          "type": "qrp",
-          "nb_bonnes": 4,
-          "niveau": "modere",
-          "question": "Quels types cellulaires sont capables de synthétiser, stocker et libérer de l'histamine ? (4 réponses attendues)",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quels sont les 4 types cellulaires capables de synthétiser et de stocker l'histamine ?",
           "cours": {
             "surligner": "capables de synthétiser, stocker et libérer de l'histamine"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "Les neurones histaminergiques.",
+              "reponse": "Neurones histaminergiques",
+              "synonymes": [
+                "Neurones"
+              ],
               "explication": "Un des 4 types cellulaires (SNC)."
             },
             {
               "id": "b",
-              "reponse": "Les mastocytes.",
+              "reponse": "Mastocytes",
+              "synonymes": [
+                "Mastocyte"
+              ],
               "explication": "Un des 4 types cellulaires (tissus périphériques)."
             },
             {
               "id": "c",
-              "reponse": "Les polynucléaires basophiles.",
+              "reponse": "Polynucléaires basophiles",
+              "synonymes": [
+                "Basophiles"
+              ],
               "explication": "Un des 4 types cellulaires (sang)."
             },
             {
               "id": "d",
-              "reponse": "Les cellules entérochromaffines-like (ECL).",
+              "reponse": "Cellules ECL",
+              "synonymes": [
+                "ECL",
+                "Cellules entérochromaffines-like",
+                "Cellules entérochromaffines"
+              ],
               "explication": "Un des 4 types cellulaires (paroi de l'estomac)."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
-              "reponse": "Les cellules pariétales gastriques.",
-              "explication": "Elles sont la cible de l'histamine (récepteurs H2) et sécrètent l'acide."
-            },
-            {
-              "id": "f",
-              "reponse": "Les cellules G de l'estomac.",
-              "explication": "Elles sécrètent la gastrine, qui stimule les cellules ECL."
-            },
-            {
-              "id": "g",
-              "reponse": "Les lymphocytes B.",
-              "explication": "Ils produisent les anticorps IgE, pas l'histamine."
-            },
-            {
-              "id": "h",
-              "reponse": "Les cellules endothéliales.",
-              "explication": "Elles portent des récepteurs H1, mais ne stockent pas d'histamine."
-            },
-            {
-              "id": "i",
-              "reponse": "Les neurones dopaminergiques.",
-              "explication": "Seuls les neurones histaminergiques font partie des 4 types cellulaires."
-            },
-            {
-              "id": "j",
-              "reponse": "Les hématies.",
-              "explication": "Elles ne font pas partie des 4 types cellulaires."
-            }
-          ]
-        },
-        {
-          "id": "pharma-physio-histamine-007",
-          "type": "qrp",
-          "nb_bonnes": 3,
-          "niveau": "modere",
-          "question": "Quelles cellules productrices d'histamine sont situées dans les tissus périphériques ? (3 réponses attendues)",
-          "cours": {
-            "surligner": "soit dans les tissus périphériques"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Les mastocytes.",
-              "explication": "Derme, muqueuse gastro-intestinale, conjonctives, voies aériennes."
-            },
-            {
-              "id": "b",
-              "reponse": "Les polynucléaires basophiles.",
-              "explication": "Cellules circulantes du sang."
-            },
-            {
-              "id": "c",
-              "reponse": "Les cellules ECL.",
-              "explication": "Paroi de l'estomac."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "d",
-              "reponse": "Les neurones histaminergiques.",
-              "explication": "Ils sont situés dans le système nerveux central."
-            },
-            {
-              "id": "e",
-              "reponse": "Les cellules pariétales.",
-              "explication": "Elles ne produisent pas d'histamine, elles y répondent."
-            },
-            {
-              "id": "f",
-              "reponse": "Les cellules G.",
-              "explication": "Elles produisent la gastrine."
-            },
-            {
-              "id": "g",
-              "reponse": "Les lymphocytes B.",
-              "explication": "Ils produisent les anticorps."
-            },
-            {
-              "id": "h",
-              "reponse": "Les cellules endothéliales.",
-              "explication": "Elles ne produisent pas d'histamine."
             }
           ]
         },
         {
           "id": "pharma-physio-histamine-008",
           "type": "qcu",
-          "niveau": "facile",
+          "niveau": "modere",
           "question": "Où sont situés les corps cellulaires des neurones histaminergiques ? (une seule réponse attendue)",
           "cours": {
             "surligner": "limitée à une petite zone de l'hypothalamus postérieur"
@@ -940,54 +790,6 @@
               "explication": "Au niveau de l'estomac, c'est la gastrine."
             }
           ]
-        },
-        {
-          "id": "pharma-physio-histamine-017",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quelles cellules sécrètent la gastrine ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "La gastrine est une hormone sécrétée par les cellules G"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Les cellules G.",
-              "explication": "G comme gastrine."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Les cellules ECL.",
-              "explication": "Elles libèrent l'histamine en réponse à la gastrine."
-            },
-            {
-              "id": "c",
-              "reponse": "Les cellules pariétales.",
-              "explication": "Elles sécrètent les ions H+."
-            },
-            {
-              "id": "d",
-              "reponse": "Les mastocytes.",
-              "explication": "Ils libèrent l'histamine."
-            },
-            {
-              "id": "e",
-              "reponse": "Les polynucléaires basophiles.",
-              "explication": "Ils libèrent l'histamine."
-            },
-            {
-              "id": "f",
-              "reponse": "Les neurones histaminergiques.",
-              "explication": "Ils libèrent l'histamine."
-            },
-            {
-              "id": "g",
-              "reponse": "Les cellules endothéliales.",
-              "explication": "Elles ne sécrètent pas la gastrine."
-            }
-          ]
         }
       ]
     },
@@ -999,7 +801,7 @@
         {
           "id": "pharma-physio-histamine-018",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant le syndrome de pseudo-allergie, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "aussi appelé intoxication histaminique"
@@ -1317,7 +1119,7 @@
         {
           "id": "pharma-physio-histamine-023",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant les récepteurs de l'histamine, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Ces récepteurs sont tous couplés aux protéines G"
@@ -1378,52 +1180,9 @@
           ]
         },
         {
-          "id": "pharma-physio-histamine-024",
-          "type": "qcu",
-          "niveau": "facile",
-          "question": "Combien de types de récepteurs de l'histamine ont été identifiés ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "types de récepteurs ont été identifiés"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "4 types de récepteurs de l'histamine ont été identifiés.",
-              "explication": "H1, H2, H3 et H4."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "2 types de récepteurs de l'histamine ont été identifiés.",
-              "explication": "Il y en a 4."
-            },
-            {
-              "id": "c",
-              "reponse": "3 types de récepteurs de l'histamine ont été identifiés.",
-              "explication": "Il y en a 4 ; H4 est le dernier identifié."
-            },
-            {
-              "id": "d",
-              "reponse": "5 types de récepteurs de l'histamine ont été identifiés.",
-              "explication": "Il y en a 4."
-            },
-            {
-              "id": "e",
-              "reponse": "6 types de récepteurs de l'histamine ont été identifiés.",
-              "explication": "Il y en a 4."
-            },
-            {
-              "id": "f",
-              "reponse": "7 types de récepteurs de l'histamine ont été identifiés.",
-              "explication": "Il y en a 4 ; 7 est le nombre d'hélices transmembranaires."
-            }
-          ]
-        },
-        {
           "id": "pharma-physio-histamine-025",
           "type": "qcm",
-          "niveau": "facile",
+          "niveau": "modere",
           "question": "Concernant la localisation des récepteurs de l'histamine, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Les localisations des 4 récepteurs sont les suivantes"
@@ -1942,7 +1701,7 @@
         {
           "id": "pharma-physio-histamine-035",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "difficile",
           "question": "Concernant les effets de l'histamine et les récepteurs qui les médient, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Il faut maîtriser la localisation de ces"
@@ -2013,68 +1772,9 @@
           ]
         },
         {
-          "id": "pharma-physio-histamine-036",
-          "type": "qrp",
-          "nb_bonnes": 2,
-          "niveau": "modere",
-          "question": "Quels effets de l'histamine sont médiés par les récepteurs H2 ? (2 réponses attendues)",
-          "cours": {
-            "surligner": "augmentation de la sécrétion gastrique"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Une augmentation de la fréquence cardiaque (effet chronotrope positif).",
-              "explication": "Récepteurs H2 cardiaques."
-            },
-            {
-              "id": "b",
-              "reponse": "Une augmentation de la sécrétion d'acide gastrique.",
-              "explication": "Récepteurs H2 des cellules pariétales."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "c",
-              "reponse": "Une bronchoconstriction.",
-              "explication": "Effet des récepteurs H1."
-            },
-            {
-              "id": "d",
-              "reponse": "Une augmentation de la sécrétion salivaire.",
-              "explication": "Effet des récepteurs H1."
-            },
-            {
-              "id": "e",
-              "reponse": "Un prurit et une douleur.",
-              "explication": "Effet des récepteurs H1."
-            },
-            {
-              "id": "f",
-              "reponse": "Des nausées et des vomissements.",
-              "explication": "Effet des récepteurs H1."
-            },
-            {
-              "id": "g",
-              "reponse": "Un ralentissement de la conduction auriculo-ventriculaire.",
-              "explication": "Effet des récepteurs H1."
-            },
-            {
-              "id": "h",
-              "reponse": "Une diminution de la vigilance.",
-              "explication": "Effet des récepteurs H3."
-            },
-            {
-              "id": "i",
-              "reponse": "Une augmentation de la motilité intestinale.",
-              "explication": "Effet des récepteurs H1."
-            }
-          ]
-        },
-        {
           "id": "pharma-physio-histamine-037",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "difficile",
           "question": "Concernant la régulation de la sécrétion acide gastrique par l'histamine, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Le schéma résume l'enchaînement"

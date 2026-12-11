@@ -4,7 +4,7 @@
     "section": "Pharmacologie",
     "titre": "Pharmacologie des antihypertenseurs",
     "description": "Mécanismes d'action, effets indésirables, précautions d'emploi et indications particulières des diurétiques, antagonistes calciques, médicaments du système sympathique, IEC et ARA II.",
-    "version": "4.3",
+    "version": "6.3",
     "cours": {
       "fichier": "cardio-pharmaco-aht.pdf"
     }
@@ -202,7 +202,7 @@
         {
           "id": "cardio-pharmaco-aht-004",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant les équations de l'hémodynamique systémique, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "débit cardiaque × résistances périphériques totales"
@@ -265,7 +265,7 @@
         {
           "id": "cardio-pharmaco-aht-005",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant les grandes classes d'antihypertenseurs, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Action sur la volémie : diurétiques"
@@ -828,74 +828,6 @@
               "id": "j",
               "reponse": "On associe d'emblée 2 diurétiques chez tout hypertendu.",
               "explication": "On le fait quand un seul ne suffit pas."
-            }
-          ]
-        },
-        {
-          "id": "cardio-pharmaco-aht-067",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant l'hydrochlorothiazide (diurétique thiazidique), quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "C'est le traitement de base de l'hypertension"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "C'est le traitement de base de l'hypertension artérielle, seul ou en association.",
-              "explication": "Diapositive n°9."
-            },
-            {
-              "id": "b",
-              "reponse": "Il induit un hyperaldostéronisme réactionnel.",
-              "explication": "Moins brutal qu'avec le furosémide."
-            },
-            {
-              "id": "c",
-              "reponse": "Il peut entraîner une hypokaliémie, qui expose à des troubles du rythme cardiaque.",
-              "explication": "Diapositive n°3, série 2."
-            },
-            {
-              "id": "d",
-              "reponse": "Il peut augmenter les triglycérides et le cholestérol.",
-              "explication": "Diapositive n°3, série 2."
-            },
-            {
-              "id": "e",
-              "reponse": "Son association à un diurétique anti-aldostérone permet de respecter la kaliémie.",
-              "explication": "Les effets sur le potassium s'annulent."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "C'est un diurétique hyperkaliémiant.",
-              "explication": "Il est hypokaliémiant."
-            },
-            {
-              "id": "g",
-              "reponse": "Il est plus puissant que le furosémide.",
-              "explication": "Il est beaucoup moins puissant et plus progressif."
-            },
-            {
-              "id": "h",
-              "reponse": "C'est le seul diurétique capable de traiter une hypertension en cas d'insuffisance rénale avancée.",
-              "explication": "C'est le furosémide."
-            },
-            {
-              "id": "i",
-              "reponse": "Il entraîne une acidose hyperchlorémique.",
-              "explication": "Il entraîne une alcalose hypochlorémique, comme les diurétiques de l'anse."
-            },
-            {
-              "id": "j",
-              "reponse": "Il peut entraîner une gynécomastie par effet hormonal.",
-              "explication": "C'est un effet de la spironolactone, de structure stéroïde."
-            },
-            {
-              "id": "k",
-              "reponse": "Son association à un inhibiteur de l'enzyme de conversion majore le risque d'hypokaliémie.",
-              "explication": "Les inhibiteurs de l'enzyme de conversion sont hyperkaliémiants et limitent ce risque."
             }
           ]
         }
@@ -1738,7 +1670,7 @@
           "niveau": "modere",
           "question": "Concernant les effets indésirables généraux des bêtabloquants, quelles propositions sont exactes ?",
           "cours": {
-            "surligner": "début progressif des doses"
+            "surligner": "Le début des doses doit être progressif"
           },
           "bonnes": [
             {
@@ -2109,74 +2041,6 @@
               "explication": "Ses effets indésirables en découlent."
             }
           ]
-        },
-        {
-          "id": "cardio-pharmaco-aht-068",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant le propranolol (bêtabloquant), quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "comme le propranolol, indiqué dans certaines formes"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "C'est un bêtabloquant non sélectif, sans activité sympathomimétique intrinsèque.",
-              "explication": "Tableau de la diapositive n°18."
-            },
-            {
-              "id": "b",
-              "reponse": "Il diminue la libération de noradrénaline par blocage des récepteurs bêta-2 présynaptiques.",
-              "explication": "Effet favorable des non sélectifs."
-            },
-            {
-              "id": "c",
-              "reponse": "Il inhibe la production de rénine.",
-              "explication": "Blocage bêta-1 juxtaglomérulaire."
-            },
-            {
-              "id": "d",
-              "reponse": "Il est indiqué dans certaines formes de migraine.",
-              "explication": "Diapositive n°13, série 2."
-            },
-            {
-              "id": "e",
-              "reponse": "Il est contre-indiqué chez l'asthmatique.",
-              "explication": "Risque de bronchoconstriction."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "C'est un bêtabloquant cardiosélectif.",
-              "explication": "Il est non sélectif."
-            },
-            {
-              "id": "g",
-              "reponse": "Il entraîne une vasodilatation artériolaire par blocage des récepteurs bêta-2 postsynaptiques.",
-              "explication": "Ce blocage entraîne une vasoconstriction."
-            },
-            {
-              "id": "h",
-              "reponse": "Il augmente le cholestérol sans modifier les triglycérides.",
-              "explication": "C'est l'inverse : triglycérides augmentés, pas le cholestérol."
-            },
-            {
-              "id": "i",
-              "reponse": "Chez le diabétique, il est préféré aux bêtabloquants cardiosélectifs.",
-              "explication": "Il faut privilégier les cardiosélectifs."
-            },
-            {
-              "id": "j",
-              "reponse": "Il améliore un syndrome de Raynaud.",
-              "explication": "Les bêtabloquants peuvent l'aggraver ou l'induire."
-            },
-            {
-              "id": "k",
-              "reponse": "Il peut être prescrit sans précaution en cas de bloc auriculo-ventriculaire préexistant.",
-              "explication": "C'est une contre-indication formelle."
-            }
-          ]
         }
       ]
     },
@@ -2188,7 +2052,7 @@
         {
           "id": "cardio-pharmaco-aht-029",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant la cascade rénine-angiotensine, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "synthétisée par le foie en grande quantité"
@@ -2663,64 +2527,6 @@
               "explication": "Ce n'est pas un de leurs effets décrits."
             }
           ]
-        },
-        {
-          "id": "cardio-pharmaco-aht-061",
-          "type": "qcm",
-          "niveau": "difficile",
-          "question": "Synthèse, à ne pas confondre : inhibiteurs de l'enzyme de conversion et antagonistes AT1. Quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "parfois croisés avec les inhibiteurs"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Les 2 classes peuvent entraîner une hyperkaliémie.",
-              "explication": "Même profil."
-            },
-            {
-              "id": "b",
-              "reponse": "La toux est un effet indésirable classique des inhibiteurs de l'enzyme de conversion, plus rarement rapporté avec les antagonistes AT1.",
-              "explication": "Diapositives n°11 et 12, série 2."
-            },
-            {
-              "id": "c",
-              "reponse": "Les angio-œdèmes peuvent être croisés entre les 2 classes.",
-              "explication": "Diapositive n°12, série 2."
-            },
-            {
-              "id": "d",
-              "reponse": "Les 2 classes sont globalement bien tolérées.",
-              "explication": "Point de vigilance."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
-              "reponse": "Les antagonistes AT1 sont hypokaliémiants alors que les inhibiteurs de l'enzyme de conversion sont hyperkaliémiants.",
-              "explication": "Les 2 sont hyperkaliémiants."
-            },
-            {
-              "id": "f",
-              "reponse": "La toux des inhibiteurs de l'enzyme de conversion est due à une baisse des bradykinines.",
-              "explication": "Elle est due à leur augmentation."
-            },
-            {
-              "id": "g",
-              "reponse": "Les antagonistes AT1 sont mal tolérés.",
-              "explication": "Ils sont très bien tolérés."
-            },
-            {
-              "id": "h",
-              "reponse": "L'agueusie est surtout décrite avec l'énalapril.",
-              "explication": "Elle est surtout décrite avec le captopril."
-            },
-            {
-              "id": "i",
-              "reponse": "Les 2 classes entraînent un syndrome extrapyramidal.",
-              "explication": "C'est un effet de la méthyldopa."
-            }
-          ]
         }
       ]
     },
@@ -2732,7 +2538,7 @@
         {
           "id": "cardio-pharmaco-aht-035",
           "type": "qcm",
-          "niveau": "difficile",
+          "niveau": "modere",
           "question": "Concernant l'efficacité comparée des antihypertenseurs en monothérapie (Materson, 1993), quelles propositions sont exactes ?",
           "cours": {
             "surligner": "des patients sont normalisés sous placebo"
@@ -3168,7 +2974,7 @@
           "niveau": "difficile",
           "question": "Synthèse : quels antihypertenseurs peuvent entraîner une hypotension orthostatique ou une hypotension de 1re dose ?",
           "cours": {
-            "surligner": "Précaution : débuter le traitement le soir"
+            "surligner": "Débuter le traitement le soir au coucher"
           },
           "bonnes": [
             {

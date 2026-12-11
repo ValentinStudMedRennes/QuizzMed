@@ -12,354 +12,13 @@
   "chapitres": [
     {
       "meta": {
-        "titre": "Organisation générale du système sérotoninergique"
-      },
-      "questions": [
-        {
-          "id": "pharmaco-neuro-serotonine-001",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les récepteurs sérotoninergiques, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "Toutes les familles de récepteurs sérotoninergiques sont des récepteurs couplés"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "On distingue 7 familles de récepteurs sérotoninergiques, de 5-HT1 à 5-HT7.",
-              "explication": "Le tableau du cours aligne sept familles, de 5-HT1 à 5-HT7."
-            },
-            {
-              "id": "b",
-              "reponse": "Toutes les familles de récepteurs sérotoninergiques sont couplées aux protéines G, sauf le récepteur 5-HT3.",
-              "explication": "Le 5-HT3 est la seule exception : c'est un récepteur-canal."
-            },
-            {
-              "id": "c",
-              "reponse": "Le récepteur 5-HT3 est un canal ionique perméable au sodium, au potassium et au calcium.",
-              "explication": "Définition du cours."
-            },
-            {
-              "id": "d",
-              "reponse": "Les récepteurs sérotoninergiques ont des localisations à la fois centrales et périphériques.",
-              "explication": "Cette dispersion explique qu'un médicament sérotoninergique agisse rarement sur un seul organe."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
-              "reponse": "Toutes les familles de récepteurs sérotoninergiques, sans exception, sont couplées aux protéines G.",
-              "explication": "Le récepteur 5-HT3 fait exception : c'est un récepteur-canal."
-            },
-            {
-              "id": "f",
-              "reponse": "Le récepteur 5-HT3 est couplé à une protéine Gq.",
-              "explication": "C'est un récepteur-canal, non couplé à une protéine G."
-            },
-            {
-              "id": "g",
-              "reponse": "Le récepteur 5-HT3 est un canal perméable uniquement aux ions chlorure.",
-              "explication": "Il est perméable au sodium, au potassium et au calcium."
-            },
-            {
-              "id": "h",
-              "reponse": "Les récepteurs sérotoninergiques sont exclusivement centraux.",
-              "explication": "Ils sont aussi périphériques : plaquettes, muscles lisses, tube digestif, cœur, vessie."
-            },
-            {
-              "id": "i",
-              "reponse": "Un médicament agissant sur la sérotonine n'agit en général que sur un seul organe.",
-              "explication": "C'est l'inverse : la dispersion des récepteurs fait qu'il agit rarement sur un seul organe."
-            },
-            {
-              "id": "j",
-              "reponse": "La plupart des récepteurs sérotoninergiques sont des récepteurs à activité tyrosine kinase.",
-              "explication": "Ce sont des récepteurs couplés aux protéines G."
-            }
-          ]
-        },
-        {
-          "id": "pharmaco-neuro-serotonine-002",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quel récepteur sérotoninergique est un récepteur-canal ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "le récepteur 5-HT3, qui est un récepteur-canal"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Le récepteur 5-HT3.",
-              "explication": "Seul récepteur-canal de la famille, perméable au sodium, au potassium et au calcium."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Le récepteur 5-HT1A.",
-              "explication": "Couplé à une protéine Gi."
-            },
-            {
-              "id": "c",
-              "reponse": "Le récepteur 5-HT2A.",
-              "explication": "Couplé à une protéine Gq."
-            },
-            {
-              "id": "d",
-              "reponse": "Le récepteur 5-HT4.",
-              "explication": "Couplé à une protéine Gs."
-            },
-            {
-              "id": "e",
-              "reponse": "Le récepteur 5-HT1B.",
-              "explication": "Couplé à une protéine Gi."
-            },
-            {
-              "id": "f",
-              "reponse": "Le récepteur 5-HT2C.",
-              "explication": "Couplé à une protéine Gq."
-            },
-            {
-              "id": "g",
-              "reponse": "Le récepteur 5-HT7.",
-              "explication": "Couplé à une protéine Gs."
-            }
-          ]
-        },
-        {
-          "id": "pharmaco-neuro-serotonine-003",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quel est le mode de transduction des récepteurs de la famille 5-HT2 ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "augmentation de la phospholipase C, protéine Gq"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Les récepteurs 5-HT2 sont couplés à une protéine Gq qui augmente l'activité de la phospholipase C.",
-              "explication": "Ligne « Effecteur » du tableau du cours."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Les récepteurs 5-HT2 sont couplés à une protéine Gi qui diminue l'activité de l'adénylate cyclase.",
-              "explication": "C'est le couplage des récepteurs 5-HT1 (et 5-HT5)."
-            },
-            {
-              "id": "c",
-              "reponse": "Les récepteurs 5-HT2 sont couplés à une protéine Gs qui augmente l'activité de l'adénylate cyclase.",
-              "explication": "C'est le couplage des récepteurs 5-HT4, 5-HT6 et 5-HT7."
-            },
-            {
-              "id": "d",
-              "reponse": "Les récepteurs 5-HT2 sont des canaux ioniques perméables au sodium, au potassium et au calcium.",
-              "explication": "C'est le récepteur 5-HT3."
-            },
-            {
-              "id": "e",
-              "reponse": "Les récepteurs 5-HT2 sont couplés à une protéine Gi qui augmente l'activité de la phospholipase C.",
-              "explication": "Couplage Gq, pas Gi."
-            },
-            {
-              "id": "f",
-              "reponse": "Les récepteurs 5-HT2 sont des récepteurs à activité tyrosine kinase.",
-              "explication": "Ce sont des récepteurs couplés à une protéine Gq."
-            }
-          ]
-        },
-        {
-          "id": "pharmaco-neuro-serotonine-004",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les mécanismes effecteurs des récepteurs 5-HT1 et 5-HT4, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "exercent donc une action inhibitrice"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Les récepteurs 5-HT1, couplés à une protéine Gi, diminuent la production d'AMP cyclique.",
-              "explication": "Couplage Gi, diminution de l'adénylate cyclase."
-            },
-            {
-              "id": "b",
-              "reponse": "Les récepteurs 5-HT1 exercent une action inhibitrice.",
-              "explication": "Conséquence de la baisse de l'AMPc."
-            },
-            {
-              "id": "c",
-              "reponse": "Une partie des récepteurs 5-HT1 est présynaptique et freine la libération de sérotonine.",
-              "explication": "Rétrocontrôle négatif présynaptique."
-            },
-            {
-              "id": "d",
-              "reponse": "Les récepteurs 5-HT4, couplés à une protéine Gs, augmentent la production d'AMP cyclique.",
-              "explication": "Ils produisent une stimulation postsynaptique."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
-              "reponse": "Les récepteurs 5-HT1 augmentent la production d'AMP cyclique.",
-              "explication": "Couplés à Gi, ils la diminuent."
-            },
-            {
-              "id": "f",
-              "reponse": "Les récepteurs 5-HT1 présynaptiques augmentent la libération de sérotonine.",
-              "explication": "Ils la freinent."
-            },
-            {
-              "id": "g",
-              "reponse": "Les récepteurs 5-HT4 exercent une action inhibitrice présynaptique.",
-              "explication": "Ils produisent une stimulation postsynaptique."
-            },
-            {
-              "id": "h",
-              "reponse": "Les récepteurs 5-HT4 sont couplés à une protéine Gi.",
-              "explication": "Ils sont couplés à une protéine Gs."
-            },
-            {
-              "id": "i",
-              "reponse": "Les récepteurs 5-HT1 sont couplés à une protéine Gq.",
-              "explication": "Ils sont couplés à une protéine Gi."
-            },
-            {
-              "id": "j",
-              "reponse": "Les récepteurs 5-HT1 sont tous exclusivement postsynaptiques.",
-              "explication": "Une partie d'entre eux est présynaptique."
-            }
-          ]
-        },
-        {
-          "id": "pharmaco-neuro-serotonine-005",
-          "type": "qrp",
-          "nb_bonnes": 3,
-          "niveau": "modere",
-          "question": "Quels sous-types appartiennent à la famille de récepteurs 5-HT2 ? (3 réponses attendues)",
-          "cours": {
-            "surligner": "La troisième ligne, « Sous-types », détaille les récepteurs"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Le récepteur 5-HT2A appartient à la famille 5-HT2.",
-              "explication": "Sous-type de la famille 5-HT2."
-            },
-            {
-              "id": "b",
-              "reponse": "Le récepteur 5-HT2B appartient à la famille 5-HT2.",
-              "explication": "Sous-type de la famille 5-HT2."
-            },
-            {
-              "id": "c",
-              "reponse": "Le récepteur 5-HT2C appartient à la famille 5-HT2.",
-              "explication": "Sous-type de la famille 5-HT2."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "d",
-              "reponse": "Le récepteur 5-HT1A appartient à la famille 5-HT2.",
-              "explication": "Il appartient à la famille 5-HT1."
-            },
-            {
-              "id": "e",
-              "reponse": "Le récepteur 5-HT1D appartient à la famille 5-HT2.",
-              "explication": "Il appartient à la famille 5-HT1."
-            },
-            {
-              "id": "f",
-              "reponse": "Le récepteur 5-HT1F appartient à la famille 5-HT2.",
-              "explication": "Il appartient à la famille 5-HT1."
-            },
-            {
-              "id": "g",
-              "reponse": "Le récepteur 5-HT5A appartient à la famille 5-HT2.",
-              "explication": "Il appartient à la famille 5-HT5."
-            },
-            {
-              "id": "h",
-              "reponse": "Le récepteur 5-HT3 appartient à la famille 5-HT2.",
-              "explication": "Le 5-HT3 forme une famille à lui seul, de récepteurs-canaux."
-            },
-            {
-              "id": "i",
-              "reponse": "Le récepteur 5-HT4 appartient à la famille 5-HT2.",
-              "explication": "Le 5-HT4 forme une famille à lui seul."
-            }
-          ]
-        },
-        {
-          "id": "pharmaco-neuro-serotonine-006",
-          "type": "qcm",
-          "niveau": "facile",
-          "question": "Concernant la localisation des récepteurs sérotoninergiques, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "Muscles, glandes du tube digestif, vessie, cœur"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Les récepteurs 5-HT1 sont situés dans le système nerveux central.",
-              "explication": "Pavé « SNC » sous les sous-types 5-HT1."
-            },
-            {
-              "id": "b",
-              "reponse": "Les récepteurs 5-HT4 sont présents dans les muscles et glandes du tube digestif, la vessie et le cœur.",
-              "explication": "Localisation indiquée sous le 5-HT4."
-            },
-            {
-              "id": "c",
-              "reponse": "Des récepteurs de la famille 5-HT2 sont présents sur les plaquettes, les muscles lisses et le cortex.",
-              "explication": "Pavé bleu rattaché à la zone 5-HT2A–5-HT2C."
-            },
-            {
-              "id": "d",
-              "reponse": "Des récepteurs sérotoninergiques sont impliqués au niveau du centre du vomissement.",
-              "explication": "Pavé « Centre vomissement » couvrant la zone 5-HT2C à 5-HT3."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
-              "reponse": "Les récepteurs 5-HT1 sont principalement situés dans le foie.",
-              "explication": "Ils sont situés dans le SNC."
-            },
-            {
-              "id": "f",
-              "reponse": "Les récepteurs 5-HT4 sont exclusivement centraux.",
-              "explication": "Ils sont aussi digestifs, vésicaux et cardiaques."
-            },
-            {
-              "id": "g",
-              "reponse": "Les récepteurs de la famille 5-HT2 sont absents du cœur.",
-              "explication": "Le tableau mentionne « Estomac-Cœur » pour la zone 5-HT2."
-            },
-            {
-              "id": "h",
-              "reponse": "Les plaquettes sont dépourvues de récepteurs sérotoninergiques.",
-              "explication": "Les plaquettes portent des récepteurs de la famille 5-HT2."
-            },
-            {
-              "id": "i",
-              "reponse": "Les récepteurs sérotoninergiques sont absents du tube digestif.",
-              "explication": "Les récepteurs 5-HT4 y sont présents (muscles, glandes)."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "meta": {
         "titre": "Effets pathologiques"
       },
       "questions": [
         {
           "id": "pharmaco-neuro-serotonine-013",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant la sérotonine et la crise migraineuse, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "une vasodilatation douloureuse, liée à un manque de sérotonine"
@@ -629,7 +288,7 @@
         {
           "id": "pharmaco-neuro-serotonine-018",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "difficile",
           "question": "Concernant l'utilisation thérapeutique du système sérotoninergique, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "ne peut pas être utilisée comme médicament"
@@ -770,52 +429,9 @@
           ]
         },
         {
-          "id": "pharmaco-neuro-serotonine-022",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quelle est la cible pharmacologique de la buspirone ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "Agonistes des récepteurs 5-HT1A : la buspirone"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "La buspirone est un agoniste des récepteurs 5-HT1A.",
-              "explication": "Agoniste 5-HT1A, effet sur l'anxiété."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "La buspirone est un antagoniste des récepteurs 5-HT3.",
-              "explication": "Ce sont les sétrons."
-            },
-            {
-              "id": "c",
-              "reponse": "La buspirone est un agoniste des récepteurs 5-HT4.",
-              "explication": "C'est le prucalopride."
-            },
-            {
-              "id": "d",
-              "reponse": "La buspirone est un antagoniste des récepteurs 5-HT2A/2C.",
-              "explication": "Ce sont les antipsychotiques de 2e génération."
-            },
-            {
-              "id": "e",
-              "reponse": "La buspirone est un inhibiteur de la recapture de la sérotonine.",
-              "explication": "C'est un agoniste direct, pas indirect."
-            },
-            {
-              "id": "f",
-              "reponse": "La buspirone est un inhibiteur de la monoamine oxydase.",
-              "explication": "Ce sont les IMAO."
-            }
-          ]
-        },
-        {
           "id": "pharmaco-neuro-serotonine-023",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant les triptans, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Ils possèdent une structure de type tryptamine"
@@ -937,7 +553,7 @@
           "id": "pharmaco-neuro-serotonine-025",
           "type": "qrp",
           "nb_bonnes": 3,
-          "niveau": "facile",
+          "niveau": "modere",
           "question": "Quelles molécules appartiennent à la classe des triptans ? (3 réponses attendues)",
           "cours": {
             "surligner": "Les sept molécules citées et leurs spécialités"
@@ -1009,55 +625,6 @@
               "id": "m",
               "reponse": "Le prucalopride est un triptan.",
               "explication": "C'est un agoniste 5-HT4."
-            }
-          ]
-        },
-        {
-          "id": "pharmaco-neuro-serotonine-026",
-          "type": "qrp",
-          "nb_bonnes": 2,
-          "niveau": "modere",
-          "question": "Par quels mécanismes les triptans soulagent-ils la crise migraineuse ? (2 réponses attendues)",
-          "cours": {
-            "surligner": "par vasoconstriction des vaisseaux intracrâniens"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Les triptans provoquent une vasoconstriction des vaisseaux intracrâniens.",
-              "explication": "Elle s'oppose à la vasodilatation douloureuse."
-            },
-            {
-              "id": "b",
-              "reponse": "Les triptans inhibent la libération de substances algogènes et inflammatoires.",
-              "explication": "Substances responsables de la douleur migraineuse."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "c",
-              "reponse": "Les triptans provoquent une vasodilatation des vaisseaux intracrâniens.",
-              "explication": "La vasodilatation est la cause de la douleur."
-            },
-            {
-              "id": "d",
-              "reponse": "Les triptans bloquent les récepteurs 5-HT3.",
-              "explication": "Ce sont des agonistes 5-HT1B/1D."
-            },
-            {
-              "id": "e",
-              "reponse": "Les triptans inhibent la recapture de la sérotonine.",
-              "explication": "Ce sont des agonistes directs."
-            },
-            {
-              "id": "f",
-              "reponse": "Les triptans inhibent la monoamine oxydase.",
-              "explication": "C'est le mécanisme des IMAO."
-            },
-            {
-              "id": "g",
-              "reponse": "Les triptans bloquent les récepteurs dopaminergiques D2.",
-              "explication": "Ce n'est pas leur mécanisme."
             }
           ]
         },
@@ -1204,49 +771,6 @@
               "id": "l",
               "reponse": "Les effets indésirables des dérivés amphétaminiques anorexigènes ne sont jamais mortels.",
               "explication": "Valvulopathies et HTAP parfois fatales."
-            }
-          ]
-        },
-        {
-          "id": "pharmaco-neuro-serotonine-029",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quel récepteur est responsable des valvulopathies provoquées par les dérivés amphétaminiques anorexigènes ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "stimulation des récepteurs 5-HT2B au niveau des valves"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Le récepteur 5-HT2B.",
-              "explication": "Sa stimulation active les fibroblastes valvulaires."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Le récepteur 5-HT1B.",
-              "explication": "Sa stimulation pulmonaire est responsable de l'HTAP."
-            },
-            {
-              "id": "c",
-              "reponse": "Le récepteur 5-HT1A.",
-              "explication": "Cible de la buspirone."
-            },
-            {
-              "id": "d",
-              "reponse": "Le récepteur 5-HT3.",
-              "explication": "Récepteur-canal impliqué dans les vomissements."
-            },
-            {
-              "id": "e",
-              "reponse": "Le récepteur 5-HT4.",
-              "explication": "Cible du prucalopride."
-            },
-            {
-              "id": "f",
-              "reponse": "Le récepteur dopaminergique D2.",
-              "explication": "Non sérotoninergique ; non impliqué dans ces valvulopathies."
             }
           ]
         },
@@ -1399,57 +923,9 @@
           ]
         },
         {
-          "id": "pharmaco-neuro-serotonine-032",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quel IMAO inhibe spécifiquement et réversiblement la MAO A ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "le moclobémide : molécule spécifique de la MAO A"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Le moclobémide.",
-              "explication": "IMAO sélectif de la MAO A, réversible."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "L'iproniazide.",
-              "explication": "Non spécifique et irréversible."
-            },
-            {
-              "id": "c",
-              "reponse": "L'imipramine.",
-              "explication": "Antidépresseur tricyclique."
-            },
-            {
-              "id": "d",
-              "reponse": "La fluoxétine.",
-              "explication": "ISRS."
-            },
-            {
-              "id": "e",
-              "reponse": "La venlafaxine.",
-              "explication": "IRSNa."
-            },
-            {
-              "id": "f",
-              "reponse": "La buspirone.",
-              "explication": "Agoniste 5-HT1A."
-            },
-            {
-              "id": "g",
-              "reponse": "Le linézolide.",
-              "explication": "Antibiotique inhibant les MAO, cité comme sérotoninergique caché, pas comme IMAO antidépresseur spécifique de la MAO A."
-            }
-          ]
-        },
-        {
           "id": "pharmaco-neuro-serotonine-033",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant les antidépresseurs tricycliques, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Leurs chefs de file sont l'imipramine et l'amitriptyline"
@@ -1520,60 +996,6 @@
           ]
         },
         {
-          "id": "pharmaco-neuro-serotonine-034",
-          "type": "qrp",
-          "nb_bonnes": 3,
-          "niveau": "modere",
-          "question": "Quels effets antagonistes des tricycliques sont correctement associés à leur conséquence ? (3 réponses attendues)",
-          "cours": {
-            "surligner": "récepteurs histaminergiques H1 → sédation"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Leur antagonisme des récepteurs H1 entraîne une sédation.",
-              "explication": "Association correcte."
-            },
-            {
-              "id": "b",
-              "reponse": "Leur antagonisme des récepteurs muscariniques M1 entraîne des effets atropiniques.",
-              "explication": "Association correcte."
-            },
-            {
-              "id": "c",
-              "reponse": "Leur antagonisme des récepteurs alpha-1 entraîne une hypotension orthostatique.",
-              "explication": "Association correcte."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "d",
-              "reponse": "Leur antagonisme des récepteurs H1 entraîne une hypotension orthostatique.",
-              "explication": "L'hypotension orthostatique vient de l'antagonisme alpha-1."
-            },
-            {
-              "id": "e",
-              "reponse": "Leur antagonisme des récepteurs H1 entraîne des effets atropiniques.",
-              "explication": "Les effets atropiniques viennent de l'antagonisme M1."
-            },
-            {
-              "id": "f",
-              "reponse": "Leur antagonisme des récepteurs muscariniques M1 entraîne une hypotension orthostatique.",
-              "explication": "L'hypotension orthostatique vient de l'antagonisme alpha-1."
-            },
-            {
-              "id": "g",
-              "reponse": "Leur antagonisme des récepteurs alpha-1 entraîne une sédation.",
-              "explication": "La sédation vient de l'antagonisme H1."
-            },
-            {
-              "id": "h",
-              "reponse": "Leur antagonisme des récepteurs alpha-1 entraîne des effets atropiniques.",
-              "explication": "Les effets atropiniques viennent de l'antagonisme M1."
-            }
-          ]
-        },
-        {
           "id": "pharmaco-neuro-serotonine-035",
           "type": "qcu",
           "niveau": "modere",
@@ -1619,7 +1041,7 @@
         {
           "id": "pharmaco-neuro-serotonine-036",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant les inhibiteurs spécifiques de la recapture de la sérotonine (ISRS), quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Ils sont très bien tolérés et sont donc beaucoup prescrits"
@@ -1688,7 +1110,7 @@
           "id": "pharmaco-neuro-serotonine-037",
           "type": "qrp",
           "nb_bonnes": 3,
-          "niveau": "facile",
+          "niveau": "modere",
           "question": "Quelles molécules sont des inhibiteurs spécifiques de la recapture de la sérotonine (ISRS) ? (3 réponses attendues)",
           "cours": {
             "surligner": "fluvoxamine, Floxyfral, 1986 ; fluoxétine, Prozac"
@@ -1818,49 +1240,6 @@
               "id": "j",
               "reponse": "Les IRSNa sont mal tolérés en raison de leurs effets atropiniques.",
               "explication": "Ils n'agissent pas sur les récepteurs muscariniques et sont bien tolérés."
-            }
-          ]
-        },
-        {
-          "id": "pharmaco-neuro-serotonine-039",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Qu'est-ce qui distingue les IRSNa des antidépresseurs tricycliques ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "Ce qui les distingue n'est donc pas ce mécanisme"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Les IRSNa n'ont pas d'effet antagoniste sur les récepteurs H1, M1 et alpha-1.",
-              "explication": "C'est la seule différence : le mécanisme sur les transporteurs est le même."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Les IRSNa inhibent la recapture de la sérotonine, contrairement aux tricycliques.",
-              "explication": "Les tricycliques l'inhibent aussi."
-            },
-            {
-              "id": "c",
-              "reponse": "Les IRSNa inhibent la recapture de la noradrénaline, contrairement aux tricycliques.",
-              "explication": "Les tricycliques l'inhibent aussi."
-            },
-            {
-              "id": "d",
-              "reponse": "Les IRSNa inhibent la monoamine oxydase, contrairement aux tricycliques.",
-              "explication": "Ni l'une ni l'autre classe n'inhibe la MAO."
-            },
-            {
-              "id": "e",
-              "reponse": "Les IRSNa sont des agonistes directs des récepteurs 5-HT1A, contrairement aux tricycliques.",
-              "explication": "C'est la buspirone."
-            },
-            {
-              "id": "f",
-              "reponse": "Les IRSNa sont des agonistes des récepteurs opiacés, contrairement aux tricycliques.",
-              "explication": "C'est le tramadol."
             }
           ]
         },
@@ -2048,7 +1427,7 @@
         {
           "id": "pharmaco-neuro-serotonine-044",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Quels signes peuvent s'observer au cours d'un syndrome sérotoninergique ?",
           "cours": {
             "surligner": "troubles moteurs : tremblements, myoclonies, rigidité"
@@ -2122,7 +1501,7 @@
           "id": "pharmaco-neuro-serotonine-045",
           "type": "qrp",
           "nb_bonnes": 2,
-          "niveau": "modere",
+          "niveau": "difficile",
           "question": "Quels éléments permettent de différencier le syndrome sérotoninergique du syndrome malin des neuroleptiques ? (2 réponses attendues)",
           "cours": {
             "surligner": "Mais 2 éléments les différencient : l'agitation"
@@ -2239,108 +1618,6 @@
               "explication": "Par définition, ce n'est pas son effet principal."
             }
           ]
-        },
-        {
-          "id": "pharmaco-neuro-serotonine-047",
-          "type": "qrp",
-          "nb_bonnes": 3,
-          "niveau": "facile",
-          "question": "Quelles molécules sont citées comme sérotoninergiques cachés ? (3 réponses attendues)",
-          "cours": {
-            "surligner": "Quatre exemples sont donnés"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Le linézolide est un sérotoninergique caché.",
-              "explication": "Antibiotique inhibant les MAO."
-            },
-            {
-              "id": "b",
-              "reponse": "Le lithium est un sérotoninergique caché.",
-              "explication": "Régulateur de l'humeur agissant sur les 5-HT1B."
-            },
-            {
-              "id": "c",
-              "reponse": "Le néfopam est un sérotoninergique caché.",
-              "explication": "Antalgique inhibant la recapture de la sérotonine."
-            },
-            {
-              "id": "d",
-              "reponse": "Le millepertuis est un sérotoninergique caché.",
-              "explication": "Phytothérapie inhibant la recapture de la sérotonine."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
-              "reponse": "L'ondansétron est un sérotoninergique caché.",
-              "explication": "C'est un antagoniste 5-HT3 assumé, pas un agoniste caché."
-            },
-            {
-              "id": "f",
-              "reponse": "Le paracétamol est un sérotoninergique caché.",
-              "explication": "Antalgique de palier 1, non cité comme sérotoninergique."
-            },
-            {
-              "id": "g",
-              "reponse": "L'amoxicilline est un sérotoninergique caché.",
-              "explication": "Antibiotique non cité ; c'est le linézolide qui l'est."
-            },
-            {
-              "id": "h",
-              "reponse": "La gentamicine est un sérotoninergique caché.",
-              "explication": "Antibiotique non cité ; c'est le linézolide qui l'est."
-            },
-            {
-              "id": "i",
-              "reponse": "La fluoxétine est un sérotoninergique caché.",
-              "explication": "C'est un ISRS : son effet sérotoninergique est son effet principal."
-            }
-          ]
-        },
-        {
-          "id": "pharmaco-neuro-serotonine-048",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quel sérotoninergique caché agit en inhibant les monoamines oxydases ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "antibiotique qui inhibe les monoamines oxydases"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Le linézolide.",
-              "explication": "Antibiotique inhibiteur des MAO."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Le néfopam.",
-              "explication": "Il inhibe la recapture de la sérotonine."
-            },
-            {
-              "id": "c",
-              "reponse": "Le millepertuis.",
-              "explication": "Il inhibe la recapture de la sérotonine."
-            },
-            {
-              "id": "d",
-              "reponse": "Le lithium.",
-              "explication": "Il favorise la libération de sérotonine via les 5-HT1B."
-            },
-            {
-              "id": "e",
-              "reponse": "Le tramadol.",
-              "explication": "Il inhibe la recapture de la sérotonine et est agoniste opiacé."
-            },
-            {
-              "id": "f",
-              "reponse": "La paroxétine.",
-              "explication": "ISRS, non caché."
-            }
-          ]
         }
       ]
     },
@@ -2426,7 +1703,7 @@
           "id": "pharmaco-neuro-serotonine-050",
           "type": "qrp",
           "nb_bonnes": 2,
-          "niveau": "facile",
+          "niveau": "modere",
           "question": "Quelles molécules sont des antipsychotiques de 2e génération ? (2 réponses attendues)",
           "cours": {
             "surligner": "liste quatre antipsychotiques de 2e génération"
@@ -2489,7 +1766,7 @@
         {
           "id": "pharmaco-neuro-serotonine-051",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant les sétrons, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "On les appelle les SÉTRONS : granisétron, ondansétron, palonosétron"
@@ -2622,7 +1899,7 @@
         {
           "id": "pharmaco-neuro-serotonine-055",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "difficile",
           "question": "D'après le tableau récapitulatif des récepteurs sérotoninergiques, quelles associations sont exactes ?",
           "cours": {
             "surligner": "agoniste prucalopride, pas d'antagoniste cité"
@@ -2684,112 +1961,6 @@
               "id": "k",
               "reponse": "Les triptans sont des agonistes 5-HT4.",
               "explication": "Ce sont des agonistes 5-HT1B/1D/1F."
-            }
-          ]
-        },
-        {
-          "id": "pharmaco-neuro-serotonine-056",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quel est le mécanisme d'action du prucalopride ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "stimulation postsynaptique, agoniste prucalopride"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Le prucalopride est un agoniste des récepteurs 5-HT4.",
-              "explication": "Effet sur la constipation chronique chez la femme."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Le prucalopride est un antagoniste des récepteurs 5-HT3.",
-              "explication": "Ce sont les sétrons."
-            },
-            {
-              "id": "c",
-              "reponse": "Le prucalopride est un agoniste des récepteurs 5-HT1A.",
-              "explication": "C'est la buspirone."
-            },
-            {
-              "id": "d",
-              "reponse": "Le prucalopride est un antagoniste des récepteurs 5-HT2A/2C.",
-              "explication": "Ce sont les antipsychotiques de 2e génération."
-            },
-            {
-              "id": "e",
-              "reponse": "Le prucalopride est un agoniste des récepteurs 5-HT1B/1D.",
-              "explication": "Ce sont les triptans."
-            },
-            {
-              "id": "f",
-              "reponse": "Le prucalopride est un inhibiteur de la recapture de la sérotonine.",
-              "explication": "Ce sont notamment les ISRS."
-            }
-          ]
-        },
-        {
-          "id": "pharmaco-neuro-serotonine-057",
-          "type": "qcm",
-          "niveau": "facile",
-          "question": "D'après le tableau récapitulatif, quelles propositions concernant le mode d'action et la localisation des récepteurs sont exactes ?",
-          "cours": {
-            "surligner": "hippocampe, cœur, vessie et tube digestif"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Les récepteurs 5-HT1A et 5-HT1B/1D/1F exercent une inhibition présynaptique.",
-              "explication": "Colonne « Mode d'action »."
-            },
-            {
-              "id": "b",
-              "reponse": "Les récepteurs 5-HT2A, 5-HT3 et 5-HT4 exercent une stimulation postsynaptique.",
-              "explication": "Colonne « Mode d'action »."
-            },
-            {
-              "id": "c",
-              "reponse": "Les récepteurs 5-HT4 sont présents dans l'hippocampe, le cœur, la vessie et les muscles lisses du tube digestif.",
-              "explication": "Colonne « Localisation »."
-            },
-            {
-              "id": "d",
-              "reponse": "Les récepteurs 5-HT3 ont un effet sur les vomissements et la douleur.",
-              "explication": "Colonne « Effet sur »."
-            },
-            {
-              "id": "e",
-              "reponse": "Les récepteurs 5-HT2A sont présents sur les plaquettes, les muscles lisses et le cortex.",
-              "explication": "Colonne « Localisation »."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "Les récepteurs 5-HT1A exercent une stimulation postsynaptique.",
-              "explication": "Le tableau indique une inhibition présynaptique."
-            },
-            {
-              "id": "g",
-              "reponse": "Les récepteurs 5-HT3 exercent une inhibition présynaptique.",
-              "explication": "Ils exercent une stimulation postsynaptique."
-            },
-            {
-              "id": "h",
-              "reponse": "Les récepteurs 5-HT4 exercent une inhibition présynaptique.",
-              "explication": "Ils exercent une stimulation postsynaptique."
-            },
-            {
-              "id": "i",
-              "reponse": "Les récepteurs 5-HT4 sont exclusivement localisés dans le SNC.",
-              "explication": "Ils sont aussi cardiaques, vésicaux et digestifs."
-            },
-            {
-              "id": "j",
-              "reponse": "Les récepteurs 5-HT3 n'ont aucun effet sur les vomissements.",
-              "explication": "Leur effet porte sur les vomissements et la douleur."
             }
           ]
         }

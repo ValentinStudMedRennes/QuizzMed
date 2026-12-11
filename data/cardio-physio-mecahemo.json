@@ -37,6 +37,16 @@
               "id": "c",
               "reponse": "Toutes les cellules cardiaques ont une activité électrique, mais elles sont plus ou moins spécialisées.",
               "explication": "C'est la spécialisation qui diffère."
+            },
+            {
+              "id": "j",
+              "reponse": "Les cellules nodales assurent une coordination de l'activité électrique.",
+              "explication": "Elle vise une contraction la plus homogène possible."
+            },
+            {
+              "id": "k",
+              "reponse": "Il existe dans le cœur des cellules autonomes qui peuvent parfois engendrer des contractions anarchiques.",
+              "explication": "Point signalé à l'oral par le professeur."
             }
           ],
           "mauvaises": [
@@ -69,64 +79,66 @@
               "id": "i",
               "reponse": "Les cellules contractiles sont les cellules spécialisées dans la conduction de l'influx électrique.",
               "explication": "La conduction relève des cellules nodales."
+            },
+            {
+              "id": "l",
+              "reponse": "Les cellules nodales rendent la contraction volontairement hétérogène.",
+              "explication": "Leur coordination vise une contraction homogène."
+            },
+            {
+              "id": "m",
+              "reponse": "La coordination de l'activité électrique est assurée uniquement par les cellules contractiles.",
+              "explication": "Ce rôle revient aux cellules nodales."
+            },
+            {
+              "id": "n",
+              "reponse": "Les cellules autonomes garantissent toujours des contractions parfaitement coordonnées.",
+              "explication": "Elles peuvent engendrer des contractions anarchiques."
+            },
+            {
+              "id": "o",
+              "reponse": "La contraction cardiaque est indépendante de l'activité électrique.",
+              "explication": "C'est l'activité électrique qui déclenche l'activité mécanique."
+            },
+            {
+              "id": "p",
+              "reponse": "Les propriétés électriques et mécaniques du cœur n'ont aucune interaction.",
+              "explication": "Elles sont en interaction permanente."
+            },
+            {
+              "id": "q",
+              "reponse": "Les cellules nodales assurent la coordination en se contractant plus fort que les autres.",
+              "explication": "Elles n'ont pas de contractilité."
             }
           ]
         },
         {
           "id": "cardio-physio-mecahemo-002",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Quelles propriétés caractérisent les cellules nodales ?",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles sont les trois propriétés qui caractérisent les cellules nodales ?",
           "cours": {
             "surligner": "interviennent donc dans l'excitabilité, l'automatisme et la conduction"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "L'excitabilité.",
+              "reponse": "Excitabilité",
               "explication": "Propriété très marquée (+++) des cellules nodales."
             },
             {
               "id": "b",
-              "reponse": "L'automatisme.",
+              "reponse": "Automatisme",
               "explication": "Propriété très marquée (+++) : elles génèrent l'influx."
             },
             {
               "id": "c",
-              "reponse": "La conduction de l'influx électrique.",
+              "reponse": "Conduction",
+              "synonymes": [
+                "Conduction de l'influx",
+                "Conductibilité"
+              ],
               "explication": "Propriété très marquée (+++)."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "d",
-              "reponse": "Une contractilité très marquée.",
-              "explication": "Contractilité nulle (0) pour les cellules nodales."
-            },
-            {
-              "id": "e",
-              "reponse": "Une distensibilité importante.",
-              "explication": "Distensibilité nulle (0) pour les cellules nodales."
-            },
-            {
-              "id": "f",
-              "reponse": "Le fait d'assurer l'essentiel du raccourcissement de la fibre cardiaque.",
-              "explication": "Elles n'interviennent pas dans la contraction."
-            },
-            {
-              "id": "g",
-              "reponse": "Une propriété de relaxation active consommant de l'ATP.",
-              "explication": "Les cellules nodales ne participent ni à la contractilité ni à la distensibilité."
-            },
-            {
-              "id": "h",
-              "reponse": "Une absence d'excitabilité.",
-              "explication": "Elles sont excitables (+++)."
-            },
-            {
-              "id": "i",
-              "reponse": "Une absence totale de conduction.",
-              "explication": "La conduction est très marquée (+++)."
             }
           ]
         },
@@ -189,62 +201,9 @@
           ]
         },
         {
-          "id": "cardio-physio-mecahemo-004",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la coordination de la contraction cardiaque, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "assurent en outre une coordination de l'activité électrique"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Les cellules nodales assurent une coordination de l'activité électrique.",
-              "explication": "Elle vise une contraction la plus homogène possible."
-            },
-            {
-              "id": "b",
-              "reponse": "Il existe dans le cœur des cellules autonomes qui peuvent parfois engendrer des contractions anarchiques.",
-              "explication": "Point signalé à l'oral par le professeur."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "c",
-              "reponse": "Les cellules nodales rendent la contraction volontairement hétérogène.",
-              "explication": "Leur coordination vise une contraction homogène."
-            },
-            {
-              "id": "d",
-              "reponse": "La coordination de l'activité électrique est assurée uniquement par les cellules contractiles.",
-              "explication": "Ce rôle revient aux cellules nodales."
-            },
-            {
-              "id": "e",
-              "reponse": "Les cellules autonomes garantissent toujours des contractions parfaitement coordonnées.",
-              "explication": "Elles peuvent engendrer des contractions anarchiques."
-            },
-            {
-              "id": "f",
-              "reponse": "La contraction cardiaque est indépendante de l'activité électrique.",
-              "explication": "C'est l'activité électrique qui déclenche l'activité mécanique."
-            },
-            {
-              "id": "g",
-              "reponse": "Les propriétés électriques et mécaniques du cœur n'ont aucune interaction.",
-              "explication": "Elles sont en interaction permanente."
-            },
-            {
-              "id": "h",
-              "reponse": "Les cellules nodales assurent la coordination en se contractant plus fort que les autres.",
-              "explication": "Elles n'ont pas de contractilité."
-            }
-          ]
-        },
-        {
           "id": "cardio-physio-mecahemo-005",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant les propriétés générales du cœur, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "c'est l'activité électrique qui déclenche l'activité mécanique"
@@ -339,6 +298,21 @@
               "id": "d",
               "reponse": "Le réticulum sarcoplasmique constitue une réserve d'ions calcium.",
               "explication": "Il joue un rôle dans la contraction et la relaxation."
+            },
+            {
+              "id": "k",
+              "reponse": "Les mitochondries fournissent l'énergie au cœur.",
+              "explication": "Elles produisent l'ATP."
+            },
+            {
+              "id": "l",
+              "reponse": "Les mitochondries fonctionnent en aérobie.",
+              "explication": "Leurs mécanismes nécessitent de l'oxygène."
+            },
+            {
+              "id": "m",
+              "reponse": "Les myofibrilles permettent la contraction.",
+              "explication": "Avec le sarcoplasme, elles réalisent la contraction."
             }
           ],
           "mauvaises": [
@@ -371,62 +345,34 @@
               "id": "j",
               "reponse": "Le potentiel d'action ne peut pas gagner l'intérieur de la cellule.",
               "explication": "Les tubules transverses le propagent à l'intérieur de toute la cellule."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-mecahemo-007",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les mitochondries, le sarcoplasme et les myofibrilles du cardiomyocyte, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "fonctionnent en aérobie"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Les mitochondries fournissent l'énergie au cœur.",
-              "explication": "Elles produisent l'ATP."
             },
             {
-              "id": "b",
-              "reponse": "Les mitochondries fonctionnent en aérobie.",
-              "explication": "Leurs mécanismes nécessitent de l'oxygène."
-            },
-            {
-              "id": "c",
-              "reponse": "Les myofibrilles permettent la contraction.",
-              "explication": "Avec le sarcoplasme, elles réalisent la contraction."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "d",
+              "id": "n",
               "reponse": "Les mitochondries fonctionnent en anaérobie stricte.",
               "explication": "Elles fonctionnent en aérobie."
             },
             {
-              "id": "e",
+              "id": "o",
               "reponse": "Les mitochondries sont le siège de la propagation du potentiel d'action.",
               "explication": "Il se propage par la membrane."
             },
             {
-              "id": "f",
+              "id": "p",
               "reponse": "Les myofibrilles constituent la réserve de calcium de la cellule.",
               "explication": "C'est le réticulum sarcoplasmique."
             },
             {
-              "id": "g",
+              "id": "q",
               "reponse": "Le sarcoplasme est la membrane de la cellule musculaire.",
               "explication": "C'est le cytoplasme."
             },
             {
-              "id": "h",
+              "id": "r",
               "reponse": "Les mitochondries sont des invaginations de la membrane vers l'intérieur de la cellule.",
               "explication": "Ce sont les tubules transverses."
             },
             {
-              "id": "i",
+              "id": "s",
               "reponse": "Les mitochondries n'ont pas besoin d'oxygène pour fournir l'énergie du cœur.",
               "explication": "Elles nécessitent de l'oxygène."
             }
@@ -435,7 +381,7 @@
         {
           "id": "cardio-physio-mecahemo-008",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant le complexe contractile de la myofibrille, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "complexe contractile associe 4 protéines"
@@ -566,7 +512,7 @@
         {
           "id": "cardio-physio-mecahemo-010",
           "type": "qcm",
-          "niveau": "facile",
+          "niveau": "modere",
           "question": "Concernant l'organisation fonctionnelle du cardiomyocyte, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "L'influx électrique arrive par la membrane"
@@ -631,7 +577,7 @@
         {
           "id": "cardio-physio-mecahemo-011",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant le couplage excitation-contraction (couplage électromécanique), quelles propositions sont exactes ?",
           "cours": {
             "surligner": "La dépolarisation entraîne la contraction des fibres myocardiques contractiles"
@@ -792,6 +738,26 @@
               "id": "e",
               "reponse": "Une petite entrée de calcium en libère une beaucoup plus grande.",
               "explication": "Mécanisme de libération de calcium induite par le calcium."
+            },
+            {
+              "id": "l",
+              "reponse": "L'arrivée du potentiel d'action ouvre les canaux calciques membranaires et permet l'entrée de calcium dans le cardiomyocyte.",
+              "explication": "Étapes 1 et 2. (réponse déduite du cours)"
+            },
+            {
+              "id": "m",
+              "reponse": "L'entrée de calcium dans la cellule est à l'origine de la libération de calcium par le réticulum.",
+              "explication": "Calcium-induced calcium release. (réponse déduite du cours)"
+            },
+            {
+              "id": "n",
+              "reponse": "Le calcium libéré dans le cytoplasme se fixe sur la troponine C.",
+              "explication": "Cela modifie la conformation du complexe actine-myosine. (réponse déduite du cours)"
+            },
+            {
+              "id": "o",
+              "reponse": "Le calcium qui déclenche la contraction provient à la fois du milieu extracellulaire et du réticulum sarcoplasmique.",
+              "explication": "L'entrée de calcium libère le calcium du réticulum."
             }
           ],
           "mauvaises": [
@@ -824,67 +790,34 @@
               "id": "k",
               "reponse": "Le calcium libéré par le réticulum s'éloigne des myofilaments.",
               "explication": "Il est libéré à proximité des myofilaments."
-            }
-          ]
-        },
-        {
-          "id": "cardio-physio-mecahemo-014",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant l'origine et le rôle du calcium dans la contraction, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "se fixe sur les récepteurs-canaux de la ryanodine"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "L'arrivée du potentiel d'action ouvre les canaux calciques membranaires et permet l'entrée de calcium dans le cardiomyocyte.",
-              "explication": "Étapes 1 et 2. (réponse déduite du cours)"
             },
             {
-              "id": "b",
-              "reponse": "L'entrée de calcium dans la cellule est à l'origine de la libération de calcium par le réticulum.",
-              "explication": "Calcium-induced calcium release. (réponse déduite du cours)"
-            },
-            {
-              "id": "c",
-              "reponse": "Le calcium libéré dans le cytoplasme se fixe sur la troponine C.",
-              "explication": "Cela modifie la conformation du complexe actine-myosine. (réponse déduite du cours)"
-            },
-            {
-              "id": "d",
-              "reponse": "Le calcium qui déclenche la contraction provient à la fois du milieu extracellulaire et du réticulum sarcoplasmique.",
-              "explication": "L'entrée de calcium libère le calcium du réticulum."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
+              "id": "p",
               "reponse": "Le calcium libéré dans le milieu intracellulaire se fixe sur la troponine I.",
               "explication": "Le cours indique la fixation sur la troponine C. (réponse déduite du cours)"
             },
             {
-              "id": "f",
+              "id": "q",
               "reponse": "Seul le calcium extracellulaire entré par les canaux membranaires se fixe sur la troponine.",
               "explication": "Le calcium du réticulum participe aussi. (réponse déduite du cours)"
             },
             {
-              "id": "g",
+              "id": "r",
               "reponse": "La libération de calcium par le réticulum précède l'ouverture des canaux calciques membranaires.",
               "explication": "L'entrée de calcium induit la libération."
             },
             {
-              "id": "h",
+              "id": "s",
               "reponse": "Le calcium libéré par le réticulum se fixe sur le sarcolemme pour déclencher la contraction.",
               "explication": "Il se fixe sur la troponine."
             },
             {
-              "id": "i",
+              "id": "t",
               "reponse": "Le calcium se fixe sur la myosine pour démasquer le site de liaison.",
               "explication": "Il se fixe sur la troponine."
             },
             {
-              "id": "j",
+              "id": "u",
               "reponse": "Le réticulum sarcoplasmique n'intervient pas dans la contraction du myocarde.",
               "explication": "Il libère le calcium qui la déclenche."
             }
@@ -1225,7 +1158,7 @@
         {
           "id": "cardio-physio-mecahemo-020",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant la sommation des contractions, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "la sommation n'est pas possible"
@@ -1351,7 +1284,7 @@
         {
           "id": "cardio-physio-mecahemo-022",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant la contractilité et la distensibilité des cardiomyocytes, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "la contractilité, propriété active (elle consomme de l'énergie)"
@@ -1552,7 +1485,7 @@
         {
           "id": "cardio-physio-mecahemo-025",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant la loi de Frank et Starling appliquée à la fibre, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "plus une fibre est étirée avant une stimulation donnée"
@@ -1811,7 +1744,7 @@
         {
           "id": "cardio-physio-mecahemo-029",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant le système parasympathique et le cœur, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "il diminue la force de contraction des oreillettes"
@@ -1874,7 +1807,7 @@
         {
           "id": "cardio-physio-mecahemo-030",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant le système sympathique et le cœur, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Sympathique (accélérateur cardiaque)"
@@ -2078,7 +2011,7 @@
         {
           "id": "cardio-physio-mecahemo-033",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "difficile",
           "question": "Concernant le cœur du transplanté cardiaque, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "leur fréquence cardiaque peut tout de même accélérer"
@@ -2274,7 +2207,7 @@
         {
           "id": "cardio-physio-mecahemo-036",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant les pressions et les valves cardiaques, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "L'ouverture des valves est passive"
@@ -2342,7 +2275,7 @@
         {
           "id": "cardio-physio-mecahemo-037",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant la définition du cycle cardiaque, de la systole et de la diastole, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Au repos, la systole occupe environ 1/3 du cycle"
@@ -2603,74 +2536,37 @@
         },
         {
           "id": "cardio-physio-mecahemo-041",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les 5 étapes du cycle ventriculaire, quelles propositions sont exactes ?",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quelles sont, dans l'ordre, les 5 étapes du cycle ventriculaire, en commençant par la systole ?",
           "cours": {
             "surligner": "les veines remplissent les oreillettes et la pression chute"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "La diastole ventriculaire comprend la relaxation isovolumique, le remplissage passif et le remplissage actif.",
-              "explication": "Étapes 1 à 3."
+              "reponse": "1. La contraction isovolumique (toutes les valves fermées).",
+              "explication": "La pression ventriculaire monte sans changement de volume tant qu'elle reste inférieure à la pression artérielle."
             },
             {
               "id": "b",
-              "reponse": "La systole ventriculaire comprend la contraction isovolumique puis l'éjection.",
-              "explication": "Étapes 4 et 5."
+              "reponse": "2. L'éjection.",
+              "explication": "La valve artérielle s'ouvre quand la pression ventriculaire dépasse la pression artérielle."
             },
             {
               "id": "c",
-              "reponse": "Pendant la relaxation isovolumique, toutes les valves sont fermées.",
-              "explication": "La pression chute sans changement de volume."
+              "reponse": "3. La relaxation isovolumique (toutes les valves fermées).",
+              "explication": "Début de la diastole : la pression chute sans changement de volume."
             },
             {
               "id": "d",
-              "reponse": "Pendant la contraction isovolumique, la pression ventriculaire reste inférieure à celle des artères aortique et pulmonaire.",
-              "explication": "Toutes les valves sont fermées."
+              "reponse": "4. Le remplissage passif.",
+              "explication": "Il commence quand la pression des oreillettes dépasse celle des ventricules."
             },
             {
               "id": "e",
-              "reponse": "Le remplissage passif commence quand la pression des oreillettes devient supérieure à celle des ventricules.",
-              "explication": "Gradient de pression."
-            },
-            {
-              "id": "f",
-              "reponse": "Le remplissage actif est dû à la contraction des oreillettes.",
-              "explication": "Systole auriculaire."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "Le remplissage actif fait partie de la systole ventriculaire.",
-              "explication": "Il fait partie de la diastole ventriculaire."
-            },
-            {
-              "id": "h",
-              "reponse": "La relaxation isovolumique se fait valves auriculo-ventriculaires ouvertes.",
-              "explication": "Toutes les valves sont fermées."
-            },
-            {
-              "id": "i",
-              "reponse": "Pendant la contraction isovolumique, les valves aortique et pulmonaire sont ouvertes.",
-              "explication": "Elles sont fermées."
-            },
-            {
-              "id": "j",
-              "reponse": "Le remplissage passif commence quand la pression ventriculaire devient supérieure à celle des oreillettes.",
-              "explication": "C'est l'inverse."
-            },
-            {
-              "id": "k",
-              "reponse": "L'éjection ventriculaire se fait par l'ouverture des valves tricuspide et mitrale.",
-              "explication": "Elle passe par les valves aortique et pulmonaire."
-            },
-            {
-              "id": "l",
-              "reponse": "Pendant la relaxation isovolumique, le volume ventriculaire diminue.",
-              "explication": "Le volume est constant."
+              "reponse": "5. Le remplissage actif, par la contraction des oreillettes.",
+              "explication": "C'est la systole auriculaire, en fin de diastole ventriculaire."
             }
           ]
         },
@@ -3204,132 +3100,35 @@
         },
         {
           "id": "cardio-physio-mecahemo-050",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la précharge ventriculaire, quelles propositions sont exactes ?",
+          "type": "qroc",
+          "niveau": "facile",
+          "definition": true,
+          "question": "Comment appelle-t-on l'ensemble des facteurs qui contribuent au volume télédiastolique du ventricule ?",
           "cours": {
             "surligner": "l'ensemble des facteurs contribuant au volume télédiastolique"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "La précharge est l'ensemble des facteurs contribuant au volume télédiastolique.",
-              "explication": "Définition du cours."
-            },
-            {
-              "id": "b",
-              "reponse": "La précharge dépend du volume sanguin et de la compliance ventriculaire.",
-              "explication": "Il faut que le ventricule se laisse remplir et que la volémie soit suffisante."
-            },
-            {
-              "id": "c",
-              "reponse": "Physiologiquement, la précharge est maximale en fin de diastole.",
-              "explication": "Moment du remplissage maximal."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "d",
-              "reponse": "La précharge est l'ensemble des résistances qui s'opposent à l'éjection ventriculaire.",
-              "explication": "C'est la postcharge."
-            },
-            {
-              "id": "e",
-              "reponse": "La précharge est représentée par la pression aortique.",
-              "explication": "La pression aortique représente la postcharge."
-            },
-            {
-              "id": "f",
-              "reponse": "La précharge est maximale en début de systole.",
-              "explication": "Elle est maximale en fin de diastole."
-            },
-            {
-              "id": "g",
-              "reponse": "La précharge dépend uniquement du volume sanguin, la compliance n'intervenant pas.",
-              "explication": "La compliance ventriculaire intervient."
-            },
-            {
-              "id": "h",
-              "reponse": "La précharge dépend de la contractilité ventriculaire.",
-              "explication": "Elle dépend de la volémie et de la compliance."
-            },
-            {
-              "id": "i",
-              "reponse": "La précharge est maximale en début de diastole.",
-              "explication": "Elle est maximale en fin de diastole."
+              "reponse": "Précharge",
+              "explication": "La précharge dépend du volume sanguin et de la compliance ventriculaire ; elle est maximale en fin de diastole."
             }
           ]
         },
         {
           "id": "cardio-physio-mecahemo-051",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la postcharge ventriculaire, quelles propositions sont exactes ?",
+          "type": "qroc",
+          "niveau": "facile",
+          "definition": true,
+          "question": "Comment appelle-t-on l'ensemble des résistances qui s'opposent à l'éjection ventriculaire ?",
           "cours": {
             "surligner": "l'ensemble des résistances qui s'opposent à l'éjection"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "La postcharge est l'ensemble des résistances qui s'opposent à l'éjection ventriculaire.",
-              "explication": "Elle est représentée par la pression aortique."
-            },
-            {
-              "id": "b",
-              "reponse": "Physiologiquement, la postcharge est maximale en début de systole.",
-              "explication": "Moment de l'ouverture contre la pression aortique."
-            },
-            {
-              "id": "c",
-              "reponse": "La postcharge est indépendante de la contractilité ventriculaire.",
-              "explication": "Elle se situe en dehors du ventricule."
-            },
-            {
-              "id": "d",
-              "reponse": "Face à une forte postcharge, le ventricule éjecte moins bien.",
-              "explication": "Elle peut influencer l'éjection."
-            },
-            {
-              "id": "e",
-              "reponse": "La postcharge ventriculaire gauche est majorée en cas d'hypertension artérielle.",
-              "explication": "Exemple cité à l'oral. (réponse déduite du cours)"
-            },
-            {
-              "id": "f",
-              "reponse": "La postcharge ventriculaire gauche est majorée en cas de rétrécissement aortique.",
-              "explication": "Le ventricule doit éjecter plus fort à travers une valve rétrécie. (réponse déduite du cours)"
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "La postcharge est l'ensemble des facteurs contribuant au volume télédiastolique.",
-              "explication": "C'est la précharge."
-            },
-            {
-              "id": "h",
-              "reponse": "La postcharge est maximale en fin de diastole.",
-              "explication": "Elle est maximale en début de systole."
-            },
-            {
-              "id": "i",
-              "reponse": "C'est la contractilité ventriculaire qui crée la postcharge.",
-              "explication": "La postcharge est indépendante de la contractilité."
-            },
-            {
-              "id": "j",
-              "reponse": "Une forte postcharge facilite l'éjection ventriculaire.",
-              "explication": "Le ventricule éjecte moins bien."
-            },
-            {
-              "id": "k",
-              "reponse": "La postcharge ventriculaire gauche est majorée en cas d'insuffisance mitrale.",
-              "explication": "Dans une fuite mitrale, le ventricule éjecte plus facilement vers l'oreillette gauche à basse pression. (réponse déduite du cours)"
-            },
-            {
-              "id": "l",
-              "reponse": "La postcharge est représentée par la pression de l'oreillette.",
-              "explication": "Elle est représentée par la pression aortique."
+              "reponse": "Postcharge",
+              "explication": "La postcharge est maximale en début de systole et majorée par l'HTA ou un rétrécissement aortique."
             }
           ]
         },
@@ -3399,7 +3198,7 @@
         {
           "id": "cardio-physio-mecahemo-053",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "difficile",
           "question": "Concernant les situations cliniques modifiant précharge et postcharge, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "une poussée hypertensive sévère peut diminuer la performance contractile"
@@ -3844,7 +3643,7 @@
         {
           "id": "cardio-physio-mecahemo-060",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant le débit cardiaque et ses relations, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "si l'un des 2 facteurs varie, l'autre peut compenser"
@@ -3970,7 +3769,7 @@
         {
           "id": "cardio-physio-mecahemo-062",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant la fraction d'éjection (FE), quelles propositions sont exactes ?",
           "cours": {
             "surligner": "La fraction d'éjection n'est pas synonyme de contractilité"
@@ -4038,7 +3837,7 @@
         {
           "id": "cardio-physio-mecahemo-063",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "difficile",
           "question": "Concernant la fuite mitrale, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "d'éjecter vers l'oreillette gauche, où la pression est basse"

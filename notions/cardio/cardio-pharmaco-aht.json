@@ -1,0 +1,412 @@
+{
+ "meta": {
+  "theme": "Appareil cardio-vasculaire",
+  "section": "Pharmacologie",
+  "titre": "Pharmacologie des antihypertenseurs",
+  "cours": "cardio-pharmaco-aht.pdf",
+  "resume": "cardio-pharmaco-aht-resume.pdf",
+  "version": "6.3"
+ },
+ "chapitres": [
+  {
+   "titre": "1. HTA et hémodynamique",
+   "notions": [
+    {
+     "id": "n-cg4kzd6p",
+     "notion": "Définition de l'HTA",
+     "contenu": "PAS > 140 mmHg ou PAD > 90 mmHg (les 2 ne sont pas nécessaires)",
+     "associe": [
+      "Constatée lors de 3 consultations sur 3 à 6 mois (moins si HTA sévère)",
+      "Au repos, selon les règles standard de mesure",
+      "Maladie chronique, indolore, souvent non diagnostiquée"
+     ]
+    },
+    {
+     "id": "n-yz7uouha",
+     "notion": "HTA essentielle et secondaire",
+     "contenu": "90 % essentielle (pas de cause organique, terrain génétique) ; 10 % secondaire (traiter la cause)",
+     "associe": [
+      "Surrénales : adénome corticosurrénalien, Conn (aldostérone), phéochromocytome",
+      "Rein : IR, polykystose, sténose de l'artère rénale",
+      "Coarctation de l'aorte ; Addison, acromégalie, dysthyroïdie",
+      "Iatrogène : estrogènes, ciclosporine, EPO"
+     ]
+    },
+    {
+     "id": "n-b7e8anno",
+     "notion": "Facteurs de risque de l'HTA",
+     "contenu": "Vieillissement (artères rigides => ↑ PAS), surpoids, sédentarité, sel, tabac, alcool",
+     "associe": [
+      "1er objectif : traiter les facteurs de risque"
+     ]
+    },
+    {
+     "id": "n-kzlgu6md",
+     "notion": "Complications organiques (OMS 1993)",
+     "contenu": "On traite pour prévenir les complications : cerveau, œil, rein, cœur, artères (stades II / III)",
+     "associe": [
+      "Cerveau : AIT, AVC, encéphalopathie (III)",
+      "Œil : rétrécissement artériel au FO (II) ; exsudats, hémorragies ± œdème papillaire (III)",
+      "Rein : protéinurie + créatininémie 1,2–2,0 mg/dl (II, pas 1,0) ; > 2,0 et IR (III)",
+      "Cœur : HVG (II) ; angor, IDM, IC (III)",
+      "Artères : plaque d'athérome (II) ; anévrisme disséquant, thrombose oblitérante (III)"
+     ]
+    },
+    {
+     "id": "n-lvkynnn8",
+     "notion": "Les 3 équations",
+     "contenu": "PAM = QC × RPT ; QC = FC × VES ; RPT = (8/π) × η × L / r⁴",
+     "associe": [
+      "Tout antihypertenseur ↓ QC et/ou RPT",
+      "r à la puissance 4 : la vasodilatation ↓ fortement les RPT",
+      "3 cibles : VES (inotropisme), FC, vasodilatation"
+     ]
+    },
+    {
+     "id": "n-b781it2z",
+     "notion": "Grandes classes d'antihypertenseurs",
+     "contenu": "Volémie : diurétiques ; CML vasculaire : antagonistes calciques ; sympathique : β-bloquants, α-bloquants, centraux ; SRAA : IEC, ARA II",
+     "associe": [
+      "Sympathique = régulation immédiate (orthostatisme) ; SRAA = plus lent (hémorragie)"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Diurétiques",
+   "notions": [
+    {
+     "id": "n-8yr02ldi",
+     "notion": "Sites d'action dans le néphron",
+     "contenu": "Branche ascendante médullaire 30 % du Na filtré ; corticale 5–10 % ; TCD < 5 % (aldostérone)",
+     "associe": [
+      "TCP et branche descendante : aucun diurétique",
+      "Tube collecteur : eau seule (ADH)",
+      "Plus on va vers le distal, plus l'effet diurétique est limité"
+     ]
+    },
+    {
+     "id": "n-x5zfxhns",
+     "notion": "Mécanisme commun des diurétiques",
+     "contenu": "Salidiurétiques : fuite de Na => fuite d'eau => ↓ volémie => ↓ PA",
+     "associe": [
+      "La ↓ de volémie surtout en aigu ; en chronique elle se normalise et la ↓ des RPT prend le relais",
+      "Vasodilatation via l'échangeur Na/Ca des CML"
+     ]
+    },
+    {
+     "id": "n-es7xj84v",
+     "notion": "Furosémide (anse) : mécanisme et indications",
+     "contenu": "Médullaire de l'anse, très puissant (30 % du Na) : fuite hydrosodée massive",
+     "associe": [
+      "=> hyperaldostéronisme réactionnel => hypokaliémie (troubles du rythme ventriculaire) => supplémenter en K⁺",
+      "Urgences : poussée hypertensive, décompensation cardiaque, OAP",
+      "Seul utilisable en IR avancée ; peu utilisé en chronique"
+     ]
+    },
+    {
+     "id": "n-mz6awkdd",
+     "notion": "Furosémide : effets indésirables",
+     "contenu": "Hypovolémie, hyponatrémie, hypokaliémie, alcalose hypochlorémique, hyperglycémie, hyperuricémie",
+     "associe": [
+      "Alcalose : perte de Cl⁻ et H⁺, favorisée par l'hyperaldostéronisme",
+      "Hyperglycémie via l'hypoK (diabétique)",
+      "Hyperuricémie => crises de goutte"
+     ]
+    },
+    {
+     "id": "n-lju3b8kl",
+     "notion": "Thiazidiques (hydrochlorothiazide)",
+     "contenu": "Corticale de l'anse pour l'examen ; moins puissant et plus progressif que le furosémide => traitement de base de l'HTA",
+     "associe": [
+      "Mêmes EI que l'anse, moins marqués et plus lents (hypoK dans la durée)",
+      "↑ triglycérides et cholestérol (surveiller, surtout avec un β-bloquant)",
+      "Les sources hors cours le placent au TCD"
+     ]
+    },
+    {
+     "id": "n-ujgb33iv",
+     "notion": "Anti-aldostérone : molécules et mécanisme",
+     "contenu": "Spironolactone (antagoniste direct, stéroïdien) ; amiloride (pseudo-anti-aldostérone, non stéroïdien) ; au TCD => hyperkaliémiants",
+     "associe": [
+      "Effet modeste : médicaments d'appoint",
+      "Spironolactone : récepteur intracellulaire"
+     ]
+    },
+    {
+     "id": "n-lje2fyct",
+     "notion": "Anti-aldostérone : effets indésirables",
+     "contenu": "Hyperkaliémie, acidose hyperchlorémique (« inverse » de l'anse)",
+     "associe": [
+      "Spironolactone : effets hormonaux (gynécomastie, galactorrhée, troubles des règles, impuissance)",
+      "Amiloride : troubles digestifs, réactions cutanées, pas d'effet hormonal"
+     ]
+    },
+    {
+     "id": "n-79z8t4j7",
+     "notion": "Kaliémie et associations de diurétiques",
+     "contenu": "Thiazidique + anti-aldostérone = association « intelligente » : ↑ natriurèse, K⁺ neutre (HTA résistantes)",
+     "associe": [
+      "HypoK (anse, thiazidiques) et hyperK (anti-aldostérone) = EI graves ; vérifier l'ionogramme",
+      "Diurétique + β-bloquant : réponse variable, déconseillée",
+      "Diurétique + IEC / ARA II : ↓ risque d'hypoK, synergie ; avec un anti-aldostérone : risque d'hyperK"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Antagonistes calciques",
+   "notions": [
+    {
+     "id": "n-f3z69qlo",
+     "notion": "Concentrations du calcium",
+     "contenu": "10⁻³ M extracellulaire ; 10⁻⁵ M contraction ; 10⁻⁷ M repos",
+     "associe": [
+      "Le Ca²⁺ entre => contraction ; il sort => relaxation",
+      "Entrées : canaux voltage-dépendants, canaux de fuite ; sorties : Ca-ATPase (membrane, RS), échangeur Na/Ca"
+     ]
+    },
+    {
+     "id": "n-n4ylh4h5",
+     "notion": "Calcium et cellules cardiaques",
+     "contenu": "Cellule rapide : phase 2 = plateau calcique = contraction ; cellule nodale : dépolarisation lente calcique",
+     "associe": [
+      "Bloquer le plateau => inotrope négatif",
+      "↓ de la pente de la cellule nodale => ↓ FC"
+     ]
+    },
+    {
+     "id": "n-l2kkbxzn",
+     "notion": "Points communs des antagonistes calciques",
+     "contenu": "Antagonistes des canaux Ca voltage-dépendants : in vitro tous vasodilatateurs, inotropes et chronotropes négatifs",
+     "associe": [
+      "In vivo, 2 profils selon la sélectivité vasculaire",
+      "Leurs effets, trop marqués, deviennent leurs EI"
+     ]
+    },
+    {
+     "id": "n-hdsvdz4x",
+     "notion": "Dihydropyridines (nifédipine, -dipine)",
+     "contenu": "Tropisme vasculaire : vasodilatation importante, ↓ RPT",
+     "associe": [
+      "Cœur : ↑ FC et inotrope + réflexes (baroréflexe => stimulation sympathique)",
+      "EI vasculaires : bouffées vasomotrices, céphalées",
+      "Hypotension orthostatique avec vertiges (due à la vasodilatation)",
+      "Œdèmes des membres inférieurs, mal tolérés"
+     ]
+    },
+    {
+     "id": "n-7ek88d5e",
+     "notion": "Vérapamil, diltiazem (non sélectifs)",
+     "contenu": "Bloquent les canaux du myocarde, du tissu nodal et des vaisseaux : ↓ FC, inotrope négatif, vasodilatation sans réaction sympathique",
+     "associe": [
+      "EI cardiaques : bradycardie sinusale, BAV (dromotrope –), décompensation d'une IC latente",
+      "CI : BAV ; prudence si IC latente"
+     ]
+    },
+    {
+     "id": "n-fl9m61ok",
+     "notion": "Bilan des antagonistes calciques",
+     "contenu": "Vérapamil / diltiazem ↓ PA par 3 paramètres (FC, VES, RPT) ; nifédipine par les RPT seules ; même baisse de PA",
+     "associe": [
+      "Traitent aussi l'angor",
+      "EI communs peu spécifiques : nausées, ↑ transaminases, asthénie ou nervosité"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Système sympathique",
+   "notions": [
+    {
+     "id": "n-jadbartp",
+     "notion": "Noradrénaline et adrénaline",
+     "contenu": "NA = neuromédiateur (pré- et postsynaptique) ; A = hormone médullosurrénale (postsynaptique seul)",
+     "associe": [
+      "Présynaptique : α2 ↓ la libération de NA ; β2 l'↑"
+     ]
+    },
+    {
+     "id": "n-tgi288cv",
+     "notion": "Récepteurs postsynaptiques",
+     "contenu": "Cœur β1 (chrono et inotrope +) ; artérioles α1 (vasoconstriction) et β2 (vasodilatation) ; rein β1 => rénine",
+     "associe": [
+      "Sympathique hypertenseur : ↑ FC et contractilité, vasoconstriction, stimule le SRAA"
+     ]
+    },
+    {
+     "id": "n-qlk4kf3u",
+     "notion": "Baroréflexe",
+     "contenu": "Sinus carotidien et crosse aortique => NTS",
+     "associe": [
+      "Si ↑ PA : vasodilatation + bradycardie",
+      "Si ↓ PA : vasoconstriction + tachycardie"
+     ]
+    },
+    {
+     "id": "n-9s6ytb2w",
+     "notion": "Classement des β-bloquants",
+     "contenu": "Non sélectifs : propranolol (sans ASI), pindolol (avec ASI) ; cardiosélectifs β1 : aténolol (sans ASI), acébutolol (avec ASI)",
+     "associe": [
+      "ASI = stimulation partielle => moins de bradycardie au repos",
+      "Vasodilatateurs : carvédilol, labétalol (non sélectifs sans ASI) ; cartéolol (non sélectif avec ASI) ; bétaxolol, nébivolol (cardiosélectifs sans ASI) ; céliprolol (cardiosélectif avec ASI)",
+      "Piège : « stimule les β2 » ≠ « avec ASI » (labétalol = sans ASI) ; classer d'après le tableau"
+     ]
+    },
+    {
+     "id": "n-ct6k7kpb",
+     "notion": "β-bloquants : mécanisme",
+     "contenu": "Cœur β1 : ↓ FC (majeur) ; rein β1 : ↓ rénine = effet essentiel",
+     "associe": [
+      "Inotrope négatif discret (visible si IC)",
+      "β2 présynaptique bloqué : favorable (↓ NA) ; β2 postsynaptique bloqué : vasoconstriction"
+     ]
+    },
+    {
+     "id": "n-m6n97wlo",
+     "notion": "β-bloquants : indications",
+     "contenu": "HTA (1re intention), angor, insuffisance coronaire, IC, troubles du rythme",
+     "associe": [
+      "Migraine : propranolol"
+     ]
+    },
+    {
+     "id": "n-uyev2irw",
+     "notion": "β-bloquants : effets indésirables",
+     "contenu": "Bradycardie, BAV, décompensation d'IC latente ; dyspnée, bronchospasme ; Raynaud, aggravation d'une artériopathie",
+     "associe": [
+      "Centraux : asthénie, syndrome dépressif, troubles du sommeil",
+      "Métaboliques : hypo/hyperglycémie, masquent l'hypoglycémie ; ↑ TG (pas le cholestérol) ; prise de poids"
+     ]
+    },
+    {
+     "id": "n-iyytpra0",
+     "notion": "β-bloquants : précautions et CI",
+     "contenu": "CI formelles : BAV préexistant, asthme (même cardiosélectif), antécédent anaphylactique, dépression",
+     "associe": [
+      "Introduction progressive (FC cible)",
+      "IC : CI non formelle, début progressif (4 β-bloquants ont l'AMM dans l'IC)",
+      "Cardiosélectif si BPCO ou diabète"
+     ]
+    },
+    {
+     "id": "n-r1tqou4a",
+     "notion": "α-bloquants (classe mineure)",
+     "contenu": "Prazosine (α1 sélectif) : bloc α1 artériolaire => vasodilatation, ↓ RPT ; pas d'effet cardiaque",
+     "associe": [
+      "Yohimbine (α2), phentolamine (non sélectif) ; bloc α2 présynaptique : ↑ NA, sans intérêt",
+      "EI : hypotension orthostatique + tachycardie, palpitations, vertiges ; œdèmes, incontinence urinaire, dépression, bouche sèche",
+      "1re prise le soir au coucher"
+     ]
+    },
+    {
+     "id": "n-tf0zgx32",
+     "notion": "Antihypertenseurs centraux",
+     "contenu": "Agonistes α2 centraux et des récepteurs aux imidazolines : clonidine, méthyldopa ; moxonidine, rilménidine => ↓ NA, vasodilatation",
+     "associe": [
+      "EI : somnolence, asthénie, dépression, bouche sèche (anticholinergique), ↓ libido, troubles érectiles",
+      "Méthyldopa : signes extrapyramidaux, galactorrhée (hyperprolactinémie)"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Système rénine-angiotensine",
+   "notions": [
+    {
+     "id": "n-22o05ckc",
+     "notion": "Cascade du SRAA",
+     "contenu": "Angiotensinogène (foie) –rénine→ Ang I (inactif) –enzyme de conversion (poumon)→ Ang II (actif)",
+     "associe": [
+      "Ang II : ↑ contractilité, vasoconstriction (via AT1), ↑ aldostérone, ↑ ADH"
+     ]
+    },
+    {
+     "id": "n-myrmjhrz",
+     "notion": "Stimuli de la rénine",
+     "contenu": "β1 sympathique ; macula densa (fuite Na, Cl, eau) ; ↓ pression dans l'artériole afférente",
+     "associe": [
+      "Macula densa => hyperaldostéronisme sous diurétique",
+      "↓ pression afférente => sténose de l'artère rénale = HTA secondaire"
+     ]
+    },
+    {
+     "id": "n-37muj1ra",
+     "notion": "Enzyme de conversion doublement hypertensive",
+     "contenu": "Fabrique l'Ang II et dégrade la bradykinine (natriurétique, vasodilatatrice)",
+     "associe": []
+    },
+    {
+     "id": "n-q6qbjea4",
+     "notion": "IEC : molécules et mécanisme",
+     "contenu": "Captopril, énalapril (-pril) : cœur 0, vasodilatation, ↓ volémie (↓ aldostérone)",
+     "associe": [
+      "↑ rénine par rétrocontrôle ; ↓ Ang II ; ↑ bradykinine"
+     ]
+    },
+    {
+     "id": "n-e9rtl54m",
+     "notion": "IEC : effets indésirables",
+     "contenu": "Hypotension de 1re dose, insuffisance rénale, hyperkaliémie, toux irritative, agueusie",
+     "associe": [
+      "Hypotension de 1re dose : sténose de l'artère rénale, déplétion sodée",
+      "IR (4 situations) : sténose bilatérale, sténose sur rein unique, diurétique associé, régime désodé",
+      "Toux : ↑ bradykinine bronchique ; agueusie : surtout captopril"
+     ]
+    },
+    {
+     "id": "n-vqe5qvzf",
+     "notion": "ARA II",
+     "contenu": "Losartan (-sartan) : bloquent AT1 ; mêmes effets que les IEC mais ↑ rénine ET ↑ Ang II",
+     "associe": [
+      "Ang II disponible pour AT2 ; agissent aussi sur l'Ang II formée par les chymases",
+      "EI : profil des IEC (toux, goût), angio-œdèmes croisés avec les IEC",
+      "Troubles digestifs, arthralgies, myalgies, anomalies hépatiques ; classe très bien tolérée"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Comorbidités",
+   "notions": [
+    {
+     "id": "n-zbs1byee",
+     "notion": "Comorbidités favorables",
+     "contenu": "Angor : β-bloquants, inhibiteurs calciques ; tachycardie / stress : β-bloquants (1re intention), vérapamil ; migraine : propranolol",
+     "associe": []
+    },
+    {
+     "id": "n-t2acx1xe",
+     "notion": "Comorbidités défavorables",
+     "contenu": "Asthme : β-bloquants CI (même cardiosélectifs) ; BAV : β-bloquants et inhibiteurs calciques cardiospécifiques CI",
+     "associe": [
+      "Dépression : β-bloquants CI ; α-bloquants et centraux à éviter",
+      "Diabète : attention aux β-bloquants"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Repères et synthèse",
+   "notions": [
+    {
+     "id": "n-5m4ih3p2",
+     "notion": "Efficacité comparée en monothérapie",
+     "contenu": "Placebo 25 % ; classes 40–60 % : 1 patient sur 2, 1 de plus sur 4 par rapport au placebo",
+     "associe": [
+      "Différences entre classes non significatives",
+      "=> associations justifiées (contre-régulation)"
+     ]
+    },
+    {
+     "id": "n-rsubnq62",
+     "notion": "Kaliémie par classe",
+     "contenu": "Anse et thiazidiques ↓ K⁺ ; anti-aldostérone, IEC et ARA II ↑ K⁺",
+     "associe": [
+      "DHP et α-bloquants n'agissent que sur les RPT ; vérapamil / diltiazem et β-bloquants ralentissent le cœur (BAV)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3040 @@
+{
+  "meta": {
+    "theme": "Appareil cardio-vasculaire",
+    "section": "Pharmacologie",
+    "titre": "Pharmacologie des antiarythmiques",
+    "description": "Rappels d'électrophysiologie cardiaque, classification de Vaughan-Williams et pharmacologie des antiarythmiques de classes I à V : mécanismes, effets, indications, effets indésirables, contre-indications et interactions.",
+    "version": "6.3",
+    "cours": {
+      "fichier": "cardio-pharmaco-aar.pdf"
+    }
+  },
+  "chapitres": [
+    {
+      "meta": {
+        "titre": "Rappels physiologiques"
+      },
+      "questions": [
+        {
+          "id": "q-rw5813xv",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles sont les 4 propriétés fondamentales des cellules du tissu cardiaque ?",
+          "cours": {
+            "surligner": "Les cellules du tissu cardiaque possèdent 4 propriétés fondamentales"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Automatisme",
+              "explication": "Capacité de se dépolariser lentement et spontanément à partir de l'état de repos : c'est l'origine du rythme cardiaque."
+            },
+            {
+              "id": "b",
+              "reponse": "Excitabilité",
+              "explication": "Capacité de se dépolariser brutalement à partir d'un potentiel seuil ; nécessaire à la propagation des influx."
+            },
+            {
+              "id": "c",
+              "reponse": "Conduction",
+              "explication": "Capacité de propager aux cellules voisines l'influx électrique né de la dépolarisation."
+            },
+            {
+              "id": "d",
+              "reponse": "Repolarisation",
+              "explication": "Capacité de revenir à l'état de repos ; il faut s'être au moins en partie repolarisé pour être à nouveau excitable."
+            }
+          ]
+        },
+        {
+          "id": "q-zaib680r",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les propriétés fondamentales des cellules cardiaques, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "capacité de se dépolariser lentement et spontanément"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'automatisme est la capacité de se dépolariser lentement et spontanément à partir de l'état polarisé de repos.",
+              "explication": "C'est la définition du cours ; l'automatisme est à l'origine du rythme cardiaque."
+            },
+            {
+              "id": "b",
+              "reponse": "L'excitabilité est la capacité de se dépolariser brutalement à partir d'un potentiel électrique seuil.",
+              "explication": "Elle met fin à l'état de repos et est nécessaire à la propagation des influx."
+            },
+            {
+              "id": "c",
+              "reponse": "La conduction est la capacité de propager aux cellules voisines l'influx électrique résultant de la dépolarisation.",
+              "explication": "Définition du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Pour être à nouveau excitable, une cellule cardiaque doit s'être au moins en partie repolarisée.",
+              "explication": "C'est le sens de la propriété de repolarisation."
+            },
+            {
+              "id": "e",
+              "reponse": "L'automatisme est à l'origine du rythme cardiaque.",
+              "explication": "La dépolarisation lente et spontanée des cellules automatiques donne le rythme."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'excitabilité est la capacité de se dépolariser lentement et spontanément à partir de l'état de repos.",
+              "explication": "Faux : c'est la définition de l'automatisme. L'excitabilité est une dépolarisation brutale à partir d'un seuil."
+            },
+            {
+              "id": "g",
+              "reponse": "L'automatisme est la capacité de propager l'influx électrique aux cellules voisines.",
+              "explication": "Faux : c'est la conduction."
+            },
+            {
+              "id": "h",
+              "reponse": "La conduction est la capacité de se dépolariser brutalement à partir d'un potentiel seuil.",
+              "explication": "Faux : c'est l'excitabilité."
+            },
+            {
+              "id": "i",
+              "reponse": "Une cellule cardiaque peut être à nouveau excitée sans aucune repolarisation préalable.",
+              "explication": "Faux : elle doit s'être au moins en partie repolarisée."
+            },
+            {
+              "id": "j",
+              "reponse": "La repolarisation est la capacité de se dépolariser spontanément à partir de l'état de repos.",
+              "explication": "Faux : la repolarisation est le retour à l'état de repos ; la dépolarisation spontanée est l'automatisme."
+            }
+          ]
+        },
+        {
+          "id": "q-ycdr37ug",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quels mouvements ioniques caractérisent chacune des phases du potentiel d'action d'une cellule à réponse rapide ?",
+          "cours": {
+            "surligner": "Le potentiel d'action est une notion très importante"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "1. Phase 0 : entrée rapide de Na⁺ par les canaux sodiques rapides potentiel-dépendants.",
+              "explication": "C'est la dépolarisation rapide (courant INa) ; les canaux Na⁺ se ferment vers +20 millivolts."
+            },
+            {
+              "id": "b",
+              "reponse": "2. Phase 1 : sortie faible et transitoire de K⁺.",
+              "explication": "Ouverture de canaux K⁺ : repolarisation initiale."
+            },
+            {
+              "id": "c",
+              "reponse": "3. Phase 2 (plateau) : entrée de Ca²⁺ et de Na⁺ par des canaux lents.",
+              "explication": "L'entrée de Ca²⁺ est à l'origine de la contraction."
+            },
+            {
+              "id": "d",
+              "reponse": "4. Phase 3 : sortie de K⁺, qui repolarise la cellule.",
+              "explication": "Les canaux calciques de type L se ferment et les canaux K⁺ potentiel-dépendants s'ouvrent (courant IK)."
+            },
+            {
+              "id": "e",
+              "reponse": "5. Phase 4 : la pompe Na⁺/K⁺ ATPase rétablit les concentrations ioniques.",
+              "explication": "C'est la diastole (dépolarisation diastolique lente)."
+            }
+          ]
+        },
+        {
+          "id": "q-xo71e3jy",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les transferts ioniques et le potentiel d'action, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Le potentiel d'action est une inversion momentanée de cette polarisation"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Au repos, le milieu intracellulaire est négatif par rapport au milieu extracellulaire.",
+              "explication": "La membrane est polarisée : intérieur négatif, extérieur positif."
+            },
+            {
+              "id": "b",
+              "reponse": "Le potentiel de membrane de repos est compris entre -90 et -50 millivolts.",
+              "explication": "Valeurs du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Les transferts ioniques passent par des canaux, des échangeurs et des pompes.",
+              "explication": "Ce sont les 3 types de structures du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "La pompe Na⁺/K⁺ ATPase fait sortir 3 Na⁺ et entrer 2 K⁺.",
+              "explication": "Schéma de la diapositive 4."
+            },
+            {
+              "id": "e",
+              "reponse": "Les canaux Na⁺ rapides se ferment quand le potentiel de membrane atteint +20 millivolts.",
+              "explication": "Fin de la phase 0."
+            },
+            {
+              "id": "f",
+              "reponse": "Les contractions cardiaques sont secondaires à l'entrée de Ca²⁺ pendant le plateau.",
+              "explication": "Phase 2 du potentiel d'action."
+            },
+            {
+              "id": "g",
+              "reponse": "La phase 3 s'accompagne de la fermeture des canaux calciques de type L.",
+              "explication": "Et de l'ouverture des canaux K⁺ potentiel-dépendants."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Au repos, le milieu intracellulaire est positif par rapport au milieu extracellulaire.",
+              "explication": "Faux : l'intérieur est négatif au repos ; c'est le potentiel d'action qui inverse momentanément cette polarité."
+            },
+            {
+              "id": "i",
+              "reponse": "Le potentiel de membrane de repos est compris entre +50 et +90 millivolts.",
+              "explication": "Faux : il est compris entre -90 et -50 millivolts."
+            },
+            {
+              "id": "j",
+              "reponse": "La pompe Na⁺/K⁺ ATPase fait entrer 3 Na⁺ et sortir 2 K⁺.",
+              "explication": "Faux : elle fait sortir 3 Na⁺ et entrer 2 K⁺."
+            },
+            {
+              "id": "k",
+              "reponse": "Les canaux ioniques assurent un transport actif consommant de l'ATP.",
+              "explication": "Faux : les canaux assurent une perméabilité passive ; ce sont les pompes qui consomment de l'ATP."
+            },
+            {
+              "id": "l",
+              "reponse": "Les contractions cardiaques sont secondaires à la sortie de K⁺ de la phase 3.",
+              "explication": "Faux : elles sont secondaires à l'entrée de Ca²⁺ du plateau (phase 2)."
+            },
+            {
+              "id": "m",
+              "reponse": "La pompe Na⁺/K⁺ ATPase est responsable de la dépolarisation rapide de la phase 0.",
+              "explication": "Faux : la phase 0 est due à l'entrée de Na⁺ par les canaux rapides ; la pompe agit en phase 4."
+            }
+          ]
+        },
+        {
+          "id": "q-t84a4mrk",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les périodes réfractaires, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Période réfractaire absolue : toute stimulation est ignorée"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Pendant la période réfractaire absolue, toute stimulation est ignorée.",
+              "explication": "Définition du cours."
+            },
+            {
+              "id": "b",
+              "reponse": "La période réfractaire absolue s'étend du début du QRS au sommet de l'onde T.",
+              "explication": "Elle va de la phase 0 à la phase 3 du potentiel d'action."
+            },
+            {
+              "id": "c",
+              "reponse": "Dans les fibres à réponse rapide, la période réfractaire absolue est due à l'inactivation des canaux Na⁺ rapides.",
+              "explication": "Dans les fibres à réponse lente, ce sont les canaux Ca²⁺-Na⁺."
+            },
+            {
+              "id": "d",
+              "reponse": "Pendant la période réfractaire relative, une stimulation peut à nouveau déclencher une réponse.",
+              "explication": "C'est une période d'hypoexcitabilité."
+            },
+            {
+              "id": "e",
+              "reponse": "La période réfractaire relative correspond à une réactivation incomplète des canaux ioniques.",
+              "explication": "Les canaux commencent à se réactiver."
+            },
+            {
+              "id": "f",
+              "reponse": "L'endocarde se dépolarise avant l'épicarde mais se repolarise après lui.",
+              "explication": "D'où l'onde T positive ; les influx doivent être synchronisés."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Pendant la période réfractaire absolue, une stimulation suffisamment forte déclenche un nouveau potentiel d'action.",
+              "explication": "Faux : toute stimulation est ignorée pendant la période réfractaire absolue."
+            },
+            {
+              "id": "h",
+              "reponse": "La période réfractaire absolue s'étend de la fin de l'onde T au QRS suivant.",
+              "explication": "Faux : elle va du début du QRS au sommet de l'onde T."
+            },
+            {
+              "id": "i",
+              "reponse": "Pendant la période réfractaire relative, tous les canaux ioniques sont inactivés.",
+              "explication": "Faux : leur réactivation a commencé (réactivation incomplète)."
+            },
+            {
+              "id": "j",
+              "reponse": "L'épicarde se dépolarise en premier et se repolarise en dernier.",
+              "explication": "Faux : c'est l'endocarde qui se dépolarise en premier et se repolarise en dernier."
+            },
+            {
+              "id": "k",
+              "reponse": "L'endocarde et l'épicarde ont la même durée de potentiel d'action.",
+              "explication": "Faux : leurs durées diffèrent, celui de l'endocarde est plus long."
+            },
+            {
+              "id": "l",
+              "reponse": "Dans les fibres à réponse lente, la période réfractaire absolue est due à l'inactivation des canaux K⁺.",
+              "explication": "Faux : elle est due à l'inactivation des canaux Ca²⁺-Na⁺."
+            }
+          ]
+        },
+        {
+          "id": "q-2w430amc",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la conduction de l'influx électrique cardiaque, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Le nœud atrioventriculaire est formé de fibres étroites"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'influx naît de la dépolarisation spontanée des cellules du nœud sinusal, situé dans l'oreillette droite.",
+              "explication": "Étape 1 de la conduction."
+            },
+            {
+              "id": "b",
+              "reponse": "Le nœud atrioventriculaire ralentit l'influx avant le faisceau de His.",
+              "explication": "Il est formé de fibres étroites."
+            },
+            {
+              "id": "c",
+              "reponse": "Le nœud atrioventriculaire est la seule connexion entre oreillettes et ventricules.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Le délai nodal permet aux oreillettes de terminer leur contraction avant la conduction dans le faisceau de His.",
+              "explication": "Le remplissage ventriculaire est alors maximal."
+            },
+            {
+              "id": "e",
+              "reponse": "Ce sont les branches du faisceau de His qui descendent vers l'apex.",
+              "explication": "Version corrigée du cours."
+            },
+            {
+              "id": "f",
+              "reponse": "De nombreuses arythmies sont des troubles de la conduction entre les oreillettes et les ventricules.",
+              "explication": "Dit à l'oral : d'où l'importance du ralentissement nodal."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Le nœud sinusal est situé dans l'oreillette gauche.",
+              "explication": "Faux : il est situé dans l'oreillette droite."
+            },
+            {
+              "id": "h",
+              "reponse": "Le nœud atrioventriculaire accélère l'influx avant le faisceau de His.",
+              "explication": "Faux : il le ralentit."
+            },
+            {
+              "id": "i",
+              "reponse": "Le nœud atrioventriculaire est formé de « fibres froides ».",
+              "explication": "Faux : erreur de la prise de notes ; le cours parle de fibres étroites."
+            },
+            {
+              "id": "j",
+              "reponse": "La conduction peut se faire indifféremment des ventricules vers les oreillettes.",
+              "explication": "Faux : la conduction se fait toujours dans le sens oreillettes → ventricules."
+            },
+            {
+              "id": "k",
+              "reponse": "À l'état normal, plusieurs voies électriques relient les oreillettes aux ventricules.",
+              "explication": "Faux : le nœud atrioventriculaire est la seule connexion normale."
+            },
+            {
+              "id": "l",
+              "reponse": "Le délai nodal permet aux ventricules de terminer leur contraction avant les oreillettes.",
+              "explication": "Faux : il permet aux oreillettes de terminer leur contraction avant les ventricules."
+            }
+          ]
+        },
+        {
+          "id": "q-hxbv07kw",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "À quoi correspondent les différents éléments de l'électrocardiogramme ?",
+          "cours": {
+            "surligner": "L'électrocardiogramme enregistre l'activation successive des différents sites"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le nœud sinusal n'a pas de traduction sur l'électrocardiogramme.",
+              "explication": "Son activité est trop faible pour être enregistrée."
+            },
+            {
+              "id": "b",
+              "reponse": "L'onde P correspond aux oreillettes.",
+              "explication": "Activation atriale."
+            },
+            {
+              "id": "c",
+              "reponse": "Le segment PQ correspond à la conduction par le nœud auriculo-ventriculaire et le faisceau de His.",
+              "explication": "Temps de conduction entre le nœud sinusal et le faisceau de His."
+            },
+            {
+              "id": "d",
+              "reponse": "Le complexe QRS correspond aux branches du faisceau de His, aux fibres de Purkinje et aux ventricules.",
+              "explication": "Activation ventriculaire."
+            },
+            {
+              "id": "e",
+              "reponse": "Le segment ST correspond à la phase de contraction.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "f",
+              "reponse": "L'onde T correspond à la relaxation (retour au repos).",
+              "explication": "Repolarisation ventriculaire."
+            }
+          ]
+        },
+        {
+          "id": "q-tl6qsyl7",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles sont les cellules cardiaques à réponse lente (automatiques) ?",
+          "cours": {
+            "surligner": "On distingue les cellules à réponse lente (automatiques)"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Nœud sinusal",
+              "synonymes": [
+                "NS"
+              ],
+              "explication": "Cellules automatiques à réponse lente."
+            },
+            {
+              "id": "b",
+              "reponse": "Nœud auriculo-ventriculaire",
+              "synonymes": [
+                "Nœud atrioventriculaire",
+                "NAV"
+              ],
+              "explication": "Cellules automatiques à réponse lente ; les myocytes et les fibres de Purkinje sont des cellules à réponse rapide (conduction)."
+            }
+          ]
+        },
+        {
+          "id": "q-ov74avcr",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Que désignent les termes inotrope, chronotrope, dromotrope et bathmotrope ?",
+          "cours": {
+            "surligner": "Ces 4 définitions sont très importantes à savoir"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Inotrope : qui modifie la force de contraction cardiaque.",
+              "explication": "Positif s'il l'augmente, négatif s'il la diminue."
+            },
+            {
+              "id": "b",
+              "reponse": "Chronotrope : qui modifie le rythme (la fréquence) cardiaque.",
+              "explication": "Positif s'il l'accélère, négatif s'il le ralentit."
+            },
+            {
+              "id": "c",
+              "reponse": "Dromotrope : qui modifie la vitesse de conduction cardiaque.",
+              "explication": "Positif s'il l'accélère, négatif s'il la ralentit."
+            },
+            {
+              "id": "d",
+              "reponse": "Bathmotrope : qui modifie l'excitabilité cardiaque.",
+              "explication": "Positif s'il l'augmente, négatif s'il la diminue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Arythmies et antiarythmiques"
+      },
+      "questions": [
+        {
+          "id": "q-zxhai1xq",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Qu'est-ce qu'une arythmie ?",
+          "cours": {
+            "surligner": "Une arythmie est une irrégularité du rythme cardiaque"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "C'est une irrégularité du rythme cardiaque.",
+              "explication": "Définition du cours."
+            },
+            {
+              "id": "b",
+              "reponse": "Elle correspond à une modification de l'activité électrique du cœur.",
+              "explication": "L'activité mécanique dépend de l'activité électrique."
+            },
+            {
+              "id": "c",
+              "reponse": "Cette modification découle d'une modification des transferts ioniques de Na⁺, Ca²⁺ et K⁺.",
+              "explication": "L'activité électrique dépend elle-même des transferts ioniques."
+            },
+            {
+              "id": "d",
+              "reponse": "Elle peut être pathologique ou liée à un traitement.",
+              "explication": "Dit à l'oral."
+            }
+          ]
+        },
+        {
+          "id": "q-586cqu8l",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la classification des troubles du rythme dans le cours, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Troubles supraventriculaires : tachycardie ou bradycardie sinusale"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La fibrillation atriale est un trouble supraventriculaire.",
+              "explication": "Elle concerne les oreillettes."
+            },
+            {
+              "id": "b",
+              "reponse": "La tachycardie sinusale est un trouble supraventriculaire.",
+              "explication": "Classement du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Le cours range les troubles de la conduction parmi les troubles supraventriculaires.",
+              "explication": "Avec la tachycardie ou bradycardie sinusale et la fibrillation atriale."
+            },
+            {
+              "id": "d",
+              "reponse": "Le cours range le bigéminisme parmi les troubles ventriculaires.",
+              "explication": "Avec les extrasystoles et la fibrillation ventriculaire."
+            },
+            {
+              "id": "e",
+              "reponse": "La fibrillation ventriculaire est un trouble ventriculaire.",
+              "explication": "Classement du cours."
+            },
+            {
+              "id": "f",
+              "reponse": "Le cours range les extrasystoles parmi les troubles ventriculaires.",
+              "explication": "Troubles ventriculaires : extrasystoles, bigéminisme, fibrillation ventriculaire."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La fibrillation atriale est un trouble ventriculaire.",
+              "explication": "Faux : c'est un trouble supraventriculaire."
+            },
+            {
+              "id": "h",
+              "reponse": "La fibrillation ventriculaire est un trouble supraventriculaire.",
+              "explication": "Faux : c'est un trouble ventriculaire."
+            },
+            {
+              "id": "i",
+              "reponse": "La bradycardie sinusale est un trouble ventriculaire.",
+              "explication": "Faux : c'est un trouble supraventriculaire."
+            },
+            {
+              "id": "j",
+              "reponse": "Le cours range le bigéminisme parmi les troubles supraventriculaires.",
+              "explication": "Faux : le cours le range parmi les troubles ventriculaires."
+            },
+            {
+              "id": "k",
+              "reponse": "La tachycardie sinusale est un trouble ventriculaire.",
+              "explication": "Faux : c'est un trouble supraventriculaire."
+            }
+          ]
+        },
+        {
+          "id": "q-e000yl0e",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quel est l'objectif du traitement antiarythmique, et pourquoi son utilisation est-elle délicate ?",
+          "cours": {
+            "surligner": "Objectif principal : diminuer la mortalité liée aux troubles"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'objectif principal est de diminuer la mortalité liée aux troubles du rythme.",
+              "explication": "Point du cours ; le suivi concerne toutes les spécialités (500 000 à 750 000 patients atteints de fibrillation atriale en France)."
+            },
+            {
+              "id": "b",
+              "reponse": "L'index thérapeutique des antiarythmiques est étroit.",
+              "explication": "Une faible variation de concentration peut suffire à provoquer des effets toxiques."
+            },
+            {
+              "id": "c",
+              "reponse": "Leurs effets indésirables peuvent être graves, voire mortels.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Les molécules sont hétérogènes (pharmacocinétique, effets cellulaires et cliniques).",
+              "explication": "Chaque classe a son profil."
+            },
+            {
+              "id": "e",
+              "reponse": "Les interactions médicamenteuses sont nombreuses.",
+              "explication": "Pharmacocinétiques et/ou pharmacodynamiques (À retenir)."
+            },
+            {
+              "id": "f",
+              "reponse": "La variabilité interindividuelle est importante et impose une surveillance.",
+              "explication": "Dosages des médicaments, électrocardiogramme, surveillance des effets indésirables."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Classification de Vaughan-Williams"
+      },
+      "questions": [
+        {
+          "id": "q-5vy65t2v",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Sur quel mécanisme repose chacune des 5 classes de Vaughan-Williams ?",
+          "cours": {
+            "surligner": "La classification de Vaughan-Williams range les antiarythmiques en"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "1. Classe I : blocage des canaux Na⁺.",
+              "explication": "Action pendant la phase 0."
+            },
+            {
+              "id": "b",
+              "reponse": "2. Classe II : inhibition de la stimulation β-adrénergique (β-bloquants).",
+              "explication": "Action sur la phase 4."
+            },
+            {
+              "id": "c",
+              "reponse": "3. Classe III : blocage des canaux K⁺.",
+              "explication": "Action pendant la phase 3 (repolarisation)."
+            },
+            {
+              "id": "d",
+              "reponse": "4. Classe IV : blocage des canaux Ca²⁺.",
+              "explication": "Action pendant la phase 2 (plateau)."
+            },
+            {
+              "id": "e",
+              "reponse": "5. Classe V : autres antiarythmiques, dont la digoxine, qui inhibe la Na⁺/K⁺ ATPase.",
+              "explication": "Classe « fourre-tout »."
+            }
+          ]
+        },
+        {
+          "id": "q-7x518lht",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant le classement des molécules dans la classification de Vaughan-Williams, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Ib : lidocaïne ; Ic : flécaïnide, propafénone, cibenzoline"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La flécaïnide est un antiarythmique de classe Ic.",
+              "explication": "Avec la propafénone et la cibenzoline."
+            },
+            {
+              "id": "b",
+              "reponse": "La lidocaïne est un antiarythmique de classe Ib.",
+              "explication": "Seul représentant cité de la classe Ib."
+            },
+            {
+              "id": "c",
+              "reponse": "La quinidine est un antiarythmique de classe Ia.",
+              "explication": "Avec le disopyramide."
+            },
+            {
+              "id": "d",
+              "reponse": "L'amiodarone est un antiarythmique de classe III.",
+              "explication": "Avec le sotalol et la dronédarone."
+            },
+            {
+              "id": "e",
+              "reponse": "Le sotalol est un β-bloquant qui possède aussi un effet de classe III.",
+              "explication": "Il est cité dans les classes II et III."
+            },
+            {
+              "id": "f",
+              "reponse": "Le vérapamil et le diltiazem sont des antiarythmiques de classe IV.",
+              "explication": "Inhibiteurs calciques."
+            },
+            {
+              "id": "g",
+              "reponse": "La digoxine est rangée dans la classe V.",
+              "explication": "Autres antiarythmiques."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "La lidocaïne est un antiarythmique de classe Ic.",
+              "explication": "Faux : elle est de classe Ib."
+            },
+            {
+              "id": "i",
+              "reponse": "La flécaïnide est un antiarythmique de classe Ia.",
+              "explication": "Faux : elle est de classe Ic."
+            },
+            {
+              "id": "j",
+              "reponse": "L'amiodarone est un inhibiteur calcique de classe IV.",
+              "explication": "Faux : c'est un antiarythmique de classe III ; la classe IV comprend le vérapamil et le diltiazem."
+            },
+            {
+              "id": "k",
+              "reponse": "Le vérapamil est un β-bloquant de classe II.",
+              "explication": "Faux : c'est un inhibiteur calcique de classe IV."
+            },
+            {
+              "id": "l",
+              "reponse": "La digoxine est un inhibiteur des canaux K⁺ de classe III.",
+              "explication": "Faux : elle inhibe la Na⁺/K⁺ ATPase et est rangée en classe V."
+            },
+            {
+              "id": "m",
+              "reponse": "Le diltiazem est un antiarythmique de classe I.",
+              "explication": "Faux : il est de classe IV."
+            },
+            {
+              "id": "n",
+              "reponse": "Le propranolol possède un effet de classe III.",
+              "explication": "Faux : parmi les β-bloquants, seul le sotalol a en plus un effet de classe III."
+            }
+          ]
+        },
+        {
+          "id": "q-ah1wvqpf",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la phase du potentiel d'action sur laquelle agit chaque classe d'antiarythmiques, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "selon l'endroit où ils agissent sur le potentiel d'action"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les antiarythmiques de classe I agissent pendant la phase 0 (dépolarisation).",
+              "explication": "Ils bloquent les canaux Na⁺."
+            },
+            {
+              "id": "b",
+              "reponse": "Les antiarythmiques de classe II agissent sur la phase 4.",
+              "explication": "Inhibition de la stimulation β-adrénergique."
+            },
+            {
+              "id": "c",
+              "reponse": "Les antiarythmiques de classe III agissent pendant la phase 3 et allongent le potentiel d'action.",
+              "explication": "Blocage des canaux K⁺ de la repolarisation."
+            },
+            {
+              "id": "d",
+              "reponse": "Les antiarythmiques de classe IV agissent pendant la phase 2 (plateau).",
+              "explication": "Blocage de l'entrée de Ca²⁺ (version corrigée)."
+            },
+            {
+              "id": "e",
+              "reponse": "Les antiarythmiques de classe IV ont un effet surtout cardiaque, moins vasculaire.",
+              "explication": "Précision de la classification."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Les antiarythmiques de classe IV agissent pendant la phase 1.",
+              "explication": "Faux : erreur de la prise de notes ; ils agissent sur le plateau (phase 2), qui correspond à l'entrée de Ca²⁺."
+            },
+            {
+              "id": "g",
+              "reponse": "Les antiarythmiques de classe III agissent pendant la phase 0.",
+              "explication": "Faux : c'est la classe I ; la classe III agit en phase 3."
+            },
+            {
+              "id": "h",
+              "reponse": "Les antiarythmiques de classe II agissent pendant le plateau.",
+              "explication": "Faux : c'est la classe IV ; la classe II agit sur la phase 4."
+            },
+            {
+              "id": "i",
+              "reponse": "Les antiarythmiques de classe I agissent pendant la phase 4.",
+              "explication": "Faux : c'est la classe II ; la classe I agit en phase 0."
+            },
+            {
+              "id": "j",
+              "reponse": "Les antiarythmiques de classe III raccourcissent le potentiel d'action.",
+              "explication": "Faux : ils l'allongent."
+            },
+            {
+              "id": "k",
+              "reponse": "Les antiarythmiques de classe IV ont un effet surtout vasculaire, peu cardiaque.",
+              "explication": "Faux : la classification leur attribue un effet surtout cardiaque, moins vasculaire."
+            }
+          ]
+        },
+        {
+          "id": "q-wrdptghr",
+          "type": "qcu",
+          "niveau": "difficile",
+          "question": "Chez un patient traité par un antiarythmique, l'électrocardiogramme montre un allongement net du complexe QRS, sans autre modification notable. Quelle molécule est la plus probablement en cause ? (une seule réponse attendue)",
+          "cours": {
+            "surligner": "Les classes I à IV correspondent à un mécanisme précis"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Flécaïnide",
+              "explication": "Les antiarythmiques de classe I (blocage Na⁺, phase 0) allongent le QRS ; la classe Ic, de puissance élevée, est celle qui l'allonge le plus."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "b",
+              "reponse": "Propranolol",
+              "explication": "Faux : sous β-bloquant, le QRS est inchangé ; l'ECG montre un allongement du PR et une baisse de la fréquence cardiaque."
+            },
+            {
+              "id": "c",
+              "reponse": "Vérapamil",
+              "explication": "Faux : les inhibiteurs calciques allongent le PR et diminuent la fréquence cardiaque, sans élargir le QRS."
+            },
+            {
+              "id": "d",
+              "reponse": "Diltiazem",
+              "explication": "Faux : comme le vérapamil, il allonge le PR et diminue la fréquence cardiaque."
+            },
+            {
+              "id": "e",
+              "reponse": "Amiodarone",
+              "explication": "Faux : l'effet électrocardiographique de la classe III est l'allongement du QTc."
+            },
+            {
+              "id": "f",
+              "reponse": "Digoxine",
+              "explication": "Faux : elle donne une cupule digitalique (sous-décalage de ST) et un raccourcissement du QT."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Classe I — inhibiteurs des canaux Na⁺"
+      },
+      "questions": [
+        {
+          "id": "q-d06ncu17",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quels sont le mécanisme d'action et les effets cellulaires des antiarythmiques de classe I ?",
+          "cours": {
+            "surligner": "Mécanisme d'action : diminution de la perméabilité membranaire"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ils diminuent la perméabilité membranaire, surtout aux ions Na⁺, pendant la phase 0.",
+              "explication": "Toutes les sous-classes bloquent les canaux sodiques."
+            },
+            {
+              "id": "b",
+              "reponse": "Ils diminuent la vitesse de conduction (Vmax) dans les cellules à réponse rapide.",
+              "explication": "Système His-Purkinje et myocytes."
+            },
+            {
+              "id": "c",
+              "reponse": "Ils diminuent l'excitabilité (le seuil d'excitabilité augmente).",
+              "explication": "Effet bathmotrope négatif."
+            },
+            {
+              "id": "d",
+              "reponse": "Ils diminuent l'automaticité.",
+              "explication": "Troisième effet cellulaire du cours."
+            }
+          ]
+        },
+        {
+          "id": "q-1ivjt1cn",
+          "type": "qroc",
+          "niveau": "facile",
+          "definition": true,
+          "question": "Comment appelle-t-on la forme particulière de tachycardie ventriculaire polymorphe qui survient chez un patient présentant un allongement pathologique de l'intervalle QT ?",
+          "cours": {
+            "surligner": "forme particulière de tachycardie ventriculaire polymorphe"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Torsade de pointes",
+              "synonymes": [
+                "Torsades de pointes",
+                "TdP"
+              ],
+              "explication": "Définition du cours ; c'est le risque des médicaments qui allongent le QT (classe Ia, classe III, torsadogènes)."
+            }
+          ]
+        },
+        {
+          "id": "q-amqtveab",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les sous-classes des antiarythmiques de classe I, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Elles sont classées selon leur cinétique (durée du blocage)"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La classe Ib a une cinétique rapide et une puissance d'effet faible.",
+              "explication": "Lidocaïne."
+            },
+            {
+              "id": "b",
+              "reponse": "La classe Ic a une cinétique lente et une puissance d'effet élevée.",
+              "explication": "Flécaïnide, propafénone, cibenzoline."
+            },
+            {
+              "id": "c",
+              "reponse": "La classe Ia a une cinétique intermédiaire et une puissance d'effet moyenne.",
+              "explication": "Quinidine, disopyramide."
+            },
+            {
+              "id": "d",
+              "reponse": "La classe Ia possède une propriété de classe III : elle retarde la repolarisation (phase 3).",
+              "explication": "Elle agit aussi sur les ions K⁺ (version corrigée)."
+            },
+            {
+              "id": "e",
+              "reponse": "La classe Ia allonge les périodes réfractaires effectives atriales et ventriculaires.",
+              "explication": "C'est l'effet recherché de son action sur K⁺."
+            },
+            {
+              "id": "f",
+              "reponse": "La classe Ib raccourcit la durée du potentiel d'action.",
+              "explication": "Repolarisation plus précoce sur le schéma du cours."
+            },
+            {
+              "id": "g",
+              "reponse": "La flécaïnide, principal représentant de la classe I, est utilisable par voie orale ou intraveineuse.",
+              "explication": "Dit à l'oral : très efficace."
+            },
+            {
+              "id": "h",
+              "reponse": "La lidocaïne est aussi un anesthésique local.",
+              "explication": "Dit à l'oral : très utilisée dans plusieurs spécialités."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "La classe Ib a une cinétique lente et une puissance d'effet élevée.",
+              "explication": "Faux : c'est la classe Ic ; la classe Ib a une cinétique rapide et une puissance faible."
+            },
+            {
+              "id": "j",
+              "reponse": "Le retard de la repolarisation par action sur K⁺ caractérise la classe Ic.",
+              "explication": "Faux : erreur de la prise de notes ; c'est la classe Ia."
+            },
+            {
+              "id": "k",
+              "reponse": "La classe Ib allonge nettement la durée du potentiel d'action.",
+              "explication": "Faux : elle la raccourcit ; c'est la classe Ia qui l'allonge."
+            },
+            {
+              "id": "l",
+              "reponse": "La classe Ic a une puissance d'effet faible.",
+              "explication": "Faux : sa puissance est élevée ; la puissance faible est celle de la classe Ib."
+            },
+            {
+              "id": "m",
+              "reponse": "La flécaïnide n'est utilisable que par voie intraveineuse.",
+              "explication": "Faux : elle s'utilise par voie orale ou intraveineuse."
+            },
+            {
+              "id": "n",
+              "reponse": "Les sous-classes Ia, Ib et Ic bloquent les canaux Na⁺ pendant des phases différentes du potentiel d'action.",
+              "explication": "Faux : toutes bloquent les canaux sodiques pendant la phase 0 ; elles diffèrent par leur cinétique et leur puissance."
+            },
+            {
+              "id": "o",
+              "reponse": "L'allongement excessif du QT par la classe Ia est l'effet recherché.",
+              "explication": "Faux : c'est un effet délétère ; l'effet recherché est l'allongement des périodes réfractaires effectives."
+            }
+          ]
+        },
+        {
+          "id": "q-e4x9igrr",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets électrocardiographiques et le terrain d'utilisation des antiarythmiques de classe I, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Conséquences sur l'électrocardiogramme : allongement du QRS"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les antiarythmiques de classe I allongent le QRS.",
+              "explication": "Diminution de la vitesse de conduction."
+            },
+            {
+              "id": "b",
+              "reponse": "Les antiarythmiques de classe I peuvent allonger le PR.",
+              "explication": "Allongement plus ou moins marqué du PR."
+            },
+            {
+              "id": "c",
+              "reponse": "Ils exposent à une bradycardie et à l'aggravation d'un trouble de conduction préexistant.",
+              "explication": "Conséquence de leurs effets électrocardiographiques."
+            },
+            {
+              "id": "d",
+              "reponse": "Les antiarythmiques de classe I sont inotropes, dromotropes et bathmotropes négatifs.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Les antiarythmiques de classe I sont déconseillés chez les patients bradycardes.",
+              "explication": "Dit à l'oral."
+            },
+            {
+              "id": "f",
+              "reponse": "Leurs effets sont amplifiés chez les coronariens, avec un risque d'insuffisance cardiaque et de proarythmie.",
+              "explication": "Ils ne doivent pas être utilisés chez le coronarien insuffisant cardiaque."
+            },
+            {
+              "id": "g",
+              "reponse": "Ils diminuent le risque de fibrillation atriale et ventriculaire.",
+              "explication": "Effet de l'action sur les ions Na⁺."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Les antiarythmiques de classe I raccourcissent le QRS.",
+              "explication": "Faux : ils l'allongent."
+            },
+            {
+              "id": "i",
+              "reponse": "Les antiarythmiques de classe I sont inotropes positifs.",
+              "explication": "Faux : ils sont inotropes négatifs ; l'inotrope positif du cours est la digoxine."
+            },
+            {
+              "id": "j",
+              "reponse": "Les antiarythmiques de classe I sont bathmotropes positifs.",
+              "explication": "Faux : ils diminuent l'excitabilité (bathmotropes négatifs)."
+            },
+            {
+              "id": "k",
+              "reponse": "Les effets des antiarythmiques de classe I sont atténués chez les coronariens.",
+              "explication": "Faux : ils sont amplifiés, avec un risque d'insuffisance cardiaque et de proarythmie."
+            },
+            {
+              "id": "l",
+              "reponse": "Les antiarythmiques de classe I sont indiqués de préférence chez les patients bradycardes.",
+              "explication": "Faux : ils sont déconseillés chez les bradycardes."
+            },
+            {
+              "id": "m",
+              "reponse": "Les antiarythmiques de classe Ia ne modifient pas l'intervalle QT.",
+              "explication": "Faux : par leur action sur K⁺, ils allongent le QT."
+            }
+          ]
+        },
+        {
+          "id": "q-64pa645g",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets indésirables des antiarythmiques de classe I, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Arythmies par troubles de la dépolarisation"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les effets indésirables de la classe I sont principalement des perturbations électrophysiologiques liées au mécanisme d'action.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "b",
+              "reponse": "Les antiarythmiques de classe Ic peuvent provoquer un flutter ou une fibrillation atriale.",
+              "explication": "Arythmie atriale par trouble de la dépolarisation."
+            },
+            {
+              "id": "c",
+              "reponse": "Les antiarythmiques de classe Ia peuvent provoquer un bloc auriculo-ventriculaire.",
+              "explication": "Arythmie atrioventriculaire par trouble de la dépolarisation."
+            },
+            {
+              "id": "d",
+              "reponse": "Les antiarythmiques de classe I peuvent provoquer des extrasystoles ventriculaires, une tachycardie ou une fibrillation ventriculaire.",
+              "explication": "Arythmies ventriculaires par trouble de la dépolarisation."
+            },
+            {
+              "id": "e",
+              "reponse": "En allongeant la phase 3, la classe Ia allonge le QT et expose aux torsades de pointes.",
+              "explication": "Arythmie par trouble de la repolarisation."
+            },
+            {
+              "id": "f",
+              "reponse": "Un effet excessif sur la fonction cardiaque produit l'inverse de l'effet recherché.",
+              "explication": "Dit à l'oral : c'est l'effet proarythmique."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Les effets indésirables de la classe I sont surtout immuno-allergiques, sans lien avec le mécanisme d'action.",
+              "explication": "Faux : ce sont surtout des perturbations électrophysiologiques liées au mécanisme d'action."
+            },
+            {
+              "id": "h",
+              "reponse": "L'allongement du QT et les torsades de pointes sous classe I sont surtout attribués à la classe Ib.",
+              "explication": "Faux : ils sont attribués à la classe Ia ; la classe Ib raccourcit le potentiel d'action."
+            },
+            {
+              "id": "i",
+              "reponse": "Les antiarythmiques de classe I ne peuvent pas provoquer d'arythmie ventriculaire.",
+              "explication": "Faux : ils peuvent provoquer extrasystoles, tachycardie et fibrillation ventriculaires."
+            },
+            {
+              "id": "j",
+              "reponse": "Le flutter et la fibrillation atriale sous classe Ic sont dus à un trouble de la repolarisation.",
+              "explication": "Faux : ce sont des arythmies par trouble de la dépolarisation ; le trouble de la repolarisation concerne la classe Ia."
+            },
+            {
+              "id": "k",
+              "reponse": "Le cours attribue le bloc auriculo-ventriculaire à la classe Ib.",
+              "explication": "Faux : il l'attribue à la classe Ia."
+            }
+          ]
+        },
+        {
+          "id": "q-08irsnbe",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les interactions pharmacocinétiques des antiarythmiques de classe I, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Quinidine et digoxine : diminution de l'élimination rénale"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les antiarythmiques de classe I sont métabolisés par les cytochromes P450 hépatiques.",
+              "explication": "D'où des interactions avec les inhibiteurs et les inducteurs enzymatiques."
+            },
+            {
+              "id": "b",
+              "reponse": "La quinidine inhibe les cytochromes P450.",
+              "explication": "Les antiarythmiques de classe I peuvent eux-mêmes être inhibiteurs."
+            },
+            {
+              "id": "c",
+              "reponse": "La quinidine diminue l'élimination rénale de la digoxine, par compétition.",
+              "explication": "Interaction très souvent interrogée."
+            },
+            {
+              "id": "d",
+              "reponse": "La flécaïnide étant métabolisée par le foie, il faut se méfier des inducteurs et des inhibiteurs enzymatiques.",
+              "explication": "Insistance : le patient peut en mourir ; prescription avec un spécialiste."
+            },
+            {
+              "id": "e",
+              "reponse": "Le jus de pamplemousse est un inhibiteur du cytochrome P450 3A4.",
+              "explication": "Exemple du cours."
+            },
+            {
+              "id": "f",
+              "reponse": "Un médicament éliminé par voie hépatique ne nécessite pas d'adaptation à la fonction rénale.",
+              "explication": "Piège fréquent signalé par l'intervenant."
+            },
+            {
+              "id": "g",
+              "reponse": "Une insuffisance rénale ou hépatique peut conduire à une intoxication.",
+              "explication": "Le foie et le rein sont les 2 grandes voies d'élimination."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "La quinidine est un inducteur enzymatique.",
+              "explication": "Faux : elle inhibe les cytochromes P450."
+            },
+            {
+              "id": "i",
+              "reponse": "La quinidine augmente l'élimination rénale de la digoxine.",
+              "explication": "Faux : elle la diminue, par compétition."
+            },
+            {
+              "id": "j",
+              "reponse": "Le jus de pamplemousse est un inducteur du cytochrome P450 3A4.",
+              "explication": "Faux : c'est un inhibiteur."
+            },
+            {
+              "id": "k",
+              "reponse": "La flécaïnide est éliminée par le rein sans métabolisme hépatique.",
+              "explication": "Faux : elle est métabolisée par le foie."
+            },
+            {
+              "id": "l",
+              "reponse": "Un médicament éliminé par voie hépatique nécessite une adaptation à la fonction rénale.",
+              "explication": "Faux : c'est précisément le piège signalé ; l'adaptation se fait à la fonction hépatique."
+            },
+            {
+              "id": "m",
+              "reponse": "Le foie n'intervient pas dans l'élimination des antiarythmiques de classe I.",
+              "explication": "Faux : ils sont métabolisés par les cytochromes P450 hépatiques."
+            }
+          ]
+        },
+        {
+          "id": "q-rxrc2s4h",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un patient traité par flécaïnide pour une fibrillation atriale, insuffisant rénal modéré, reçoit un antibiotique macrolide ; son médecin envisage d'ajouter un β-bloquant. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "La prescription de flécaïnide doit se faire avec un spécialiste"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le macrolide, inhibiteur enzymatique, expose à un surdosage en flécaïnide.",
+              "explication": "La flécaïnide est métabolisée par le foie (cytochromes P450) ; les macrolides sont des inhibiteurs enzymatiques."
+            },
+            {
+              "id": "b",
+              "reponse": "L'insuffisance rénale ne justifie pas à elle seule une adaptation de la dose de flécaïnide.",
+              "explication": "Elle est éliminée par voie hépatique : pas d'adaptation à la fonction rénale."
+            },
+            {
+              "id": "c",
+              "reponse": "L'ajout d'un β-bloquant additionne les effets inotropes négatifs.",
+              "explication": "Interaction pharmacodynamique citée dans le cours."
+            },
+            {
+              "id": "d",
+              "reponse": "L'association flécaïnide-β-bloquant majore le risque de bradycardie et de trouble de conduction.",
+              "explication": "Les deux sont dromotropes négatifs et exposent à la bradycardie."
+            },
+            {
+              "id": "e",
+              "reponse": "La prescription de flécaïnide doit se faire avec un spécialiste.",
+              "explication": "Insistance de l'intervenant."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "La dose de flécaïnide doit être adaptée à la fonction rénale.",
+              "explication": "Faux : la flécaïnide est éliminée par voie hépatique."
+            },
+            {
+              "id": "g",
+              "reponse": "Le macrolide, inducteur enzymatique, diminue le risque de surdosage en flécaïnide.",
+              "explication": "Faux : les macrolides sont des inhibiteurs enzymatiques."
+            },
+            {
+              "id": "h",
+              "reponse": "L'association à un β-bloquant est sans conséquence, car les deux classes agissent sur des phases différentes.",
+              "explication": "Faux : leurs effets inotropes et dromotropes négatifs s'additionnent."
+            },
+            {
+              "id": "i",
+              "reponse": "Un raccourcissement du QRS serait le signe électrocardiographique attendu d'un surdosage en flécaïnide.",
+              "explication": "Faux : la classe I allonge le QRS."
+            },
+            {
+              "id": "j",
+              "reponse": "Du jus de pamplemousse réduirait le risque de surdosage en flécaïnide.",
+              "explication": "Faux : c'est un inhibiteur du CYP3A4, qui augmenterait ce risque."
+            },
+            {
+              "id": "k",
+              "reponse": "La flécaïnide, de puissance faible, ne présente pas de risque proarythmique.",
+              "explication": "Faux : la classe Ic a une puissance élevée et peut provoquer des arythmies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Classe II — β-bloquants"
+      },
+      "questions": [
+        {
+          "id": "q-9omziot5",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quelles sont les indications des β-bloquants ?",
+          "cours": {
+            "surligner": "Elles sont nombreuses, en fonction de leurs effets"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'hypertension artérielle.",
+              "explication": "Diminution du débit cardiaque, de la rénine et des résistances vasculaires."
+            },
+            {
+              "id": "b",
+              "reponse": "L'angor stable.",
+              "explication": "Diminution de la fréquence et du débit cardiaques, donc de la consommation en oxygène du myocarde."
+            },
+            {
+              "id": "c",
+              "reponse": "Les troubles du rythme supraventriculaires et ventriculaires.",
+              "explication": "Indication antiarythmique."
+            },
+            {
+              "id": "d",
+              "reponse": "L'infarctus du myocarde.",
+              "explication": "Diminution de la mortalité et augmentation de la survie après l'infarctus."
+            },
+            {
+              "id": "e",
+              "reponse": "L'insuffisance cardiaque.",
+              "explication": "Elle figure aussi dans les contre-indications (vigilance)."
+            },
+            {
+              "id": "f",
+              "reponse": "Les migraines.",
+              "explication": "Surtout le propranolol, qui passe la barrière hémato-encéphalique."
+            },
+            {
+              "id": "g",
+              "reponse": "La prévention de la rupture des varices œsophagiennes.",
+              "explication": "Dernière indication du cours."
+            }
+          ]
+        },
+        {
+          "id": "q-dc7rb13u",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment doit-on arrêter un traitement par β-bloquant, et pourquoi ?",
+          "cours": {
+            "surligner": "Il faut donc une décroissance progressive des doses"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'arrêt doit toujours être progressif, par décroissance des doses, jamais brutal.",
+              "explication": "Insistance de l'intervenant."
+            },
+            {
+              "id": "b",
+              "reponse": "Un arrêt brutal expose à un effet rebond.",
+              "explication": "Vigilance du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "L'effet rebond reproduit l'inverse des effets du traitement : tachycardie, hypertension artérielle, sueurs, nervosité.",
+              "explication": "Les récepteurs β, longtemps bloqués, sont brutalement stimulés."
+            },
+            {
+              "id": "d",
+              "reponse": "Chez le coronarien, l'effet rebond peut aller jusqu'à la mort subite.",
+              "explication": "Vigilance du cours."
+            }
+          ]
+        },
+        {
+          "id": "q-coj57nv6",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant le mécanisme d'action et les effets des β-bloquants antiarythmiques, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "fibres à réponse lente : diminution de la pente"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les β-bloquants bloquent les récepteurs β1-adrénergiques (et β2).",
+              "explication": "Mécanisme d'action."
+            },
+            {
+              "id": "b",
+              "reponse": "Les β-bloquants agissent sur la phase 4 du potentiel d'action.",
+              "explication": "Site d'action de la classe II."
+            },
+            {
+              "id": "c",
+              "reponse": "Dans les fibres à réponse lente, ils diminuent la pente de dépolarisation diastolique lente, d'où une baisse de l'automatisme sinusal.",
+              "explication": "Effet chronotrope négatif."
+            },
+            {
+              "id": "d",
+              "reponse": "Les β-bloquants ralentissent la conduction nodale.",
+              "explication": "Effet dromotrope négatif."
+            },
+            {
+              "id": "e",
+              "reponse": "Dans les fibres à réponse rapide, ils diminuent la durée du potentiel d'action.",
+              "explication": "Schéma de la diapositive 21."
+            },
+            {
+              "id": "f",
+              "reponse": "Sous β-bloquant, l'ECG montre un allongement du PR et une baisse de la fréquence cardiaque.",
+              "explication": "Version corrigée du cours."
+            },
+            {
+              "id": "g",
+              "reponse": "Sous β-bloquant, le QRS est inchangé et le QT non modifié, voire diminué.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "h",
+              "reponse": "Les β-bloquants sont inotropes, chronotropes, dromotropes et bathmotropes négatifs.",
+              "explication": "Point du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "Les β-bloquants allongent le QRS.",
+              "explication": "Faux : le QRS est inchangé ; l'allongement du QRS est l'effet de la classe I."
+            },
+            {
+              "id": "j",
+              "reponse": "Les β-bloquants allongent nettement le QTc.",
+              "explication": "Faux : le QT est inchangé, voire diminué ; l'allongement du QTc est l'effet de la classe III."
+            },
+            {
+              "id": "k",
+              "reponse": "Les β-bloquants allongent la durée du potentiel d'action des fibres à réponse rapide.",
+              "explication": "Faux : ils la diminuent ; c'est la classe III qui l'allonge."
+            },
+            {
+              "id": "l",
+              "reponse": "Les β-bloquants augmentent la pente de dépolarisation diastolique lente.",
+              "explication": "Faux : ils la diminuent."
+            },
+            {
+              "id": "m",
+              "reponse": "Les β-bloquants agissent principalement pendant le plateau du potentiel d'action.",
+              "explication": "Faux : c'est la classe IV ; les β-bloquants agissent sur la phase 4."
+            },
+            {
+              "id": "n",
+              "reponse": "Les β-bloquants sont inotropes positifs.",
+              "explication": "Faux : ils sont inotropes négatifs ; l'inotrope positif du cours est la digoxine."
+            },
+            {
+              "id": "o",
+              "reponse": "Les β-bloquants provoquent une vasodilatation périphérique.",
+              "explication": "Faux : ils induisent une vasoconstriction périphérique (dit à l'oral) ; la vasodilatation est l'effet des inhibiteurs calciques."
+            }
+          ]
+        },
+        {
+          "id": "q-5xhutt1e",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets indésirables des β-bloquants, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Ils sont principalement liés au blocage des récepteurs"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les effets indésirables des β-bloquants sont principalement liés au blocage des récepteurs β-adrénergiques périphériques.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "b",
+              "reponse": "Les β-bloquants peuvent provoquer un syndrome de Raynaud, par vasoconstriction des vaisseaux cutanés.",
+              "explication": "Le bout des doigts est privé d'apport sanguin."
+            },
+            {
+              "id": "c",
+              "reponse": "La fatigue sous β-bloquant est liée à la réduction du débit cardiaque.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Le propranolol peut provoquer insomnies et cauchemars, car il passe la barrière hémato-encéphalique.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Les β-bloquants exposent à l'hypoglycémie par diminution de la glycogénolyse.",
+              "explication": "Prudence chez les diabétiques."
+            },
+            {
+              "id": "f",
+              "reponse": "Le passage de la barrière hémato-encéphalique explique aussi l'indication du propranolol dans la migraine.",
+              "explication": "Dit à l'oral."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Les β-bloquants exposent à l'hyperglycémie par augmentation de la glycogénolyse.",
+              "explication": "Faux : ils exposent à l'hypoglycémie, par diminution de la glycogénolyse."
+            },
+            {
+              "id": "h",
+              "reponse": "Les β-bloquants provoquent des flushes par vasodilatation.",
+              "explication": "Faux : c'est un effet des inhibiteurs calciques ; les β-bloquants sont vasoconstricteurs."
+            },
+            {
+              "id": "i",
+              "reponse": "Les β-bloquants provoquent une dyschromatopsie avec vision jaunâtre.",
+              "explication": "Faux : c'est un signe de surdosage en digoxine."
+            },
+            {
+              "id": "j",
+              "reponse": "Les β-bloquants provoquent une pneumopathie interstitielle liée à la dose cumulée.",
+              "explication": "Faux : c'est un effet indésirable de l'amiodarone."
+            },
+            {
+              "id": "k",
+              "reponse": "Les cauchemars sous propranolol s'expliquent par son absence de passage de la barrière hémato-encéphalique.",
+              "explication": "Faux : c'est justement parce qu'il la passe."
+            },
+            {
+              "id": "l",
+              "reponse": "La fatigue sous β-bloquant est liée à l'augmentation du débit cardiaque.",
+              "explication": "Faux : elle est liée à la réduction du débit cardiaque."
+            }
+          ]
+        },
+        {
+          "id": "q-2z99j6no",
+          "type": "qrp",
+          "nb_bonnes": 3,
+          "niveau": "modere",
+          "question": "Quelles sont des contre-indications des β-bloquants ? (3 réponses attendues)",
+          "cours": {
+            "surligner": "Elles sont principalement liées au mécanisme d'action en périphérie"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Asthme",
+              "explication": "Risque de bronchoconstriction."
+            },
+            {
+              "id": "b",
+              "reponse": "Bronchopneumopathie chronique obstructive",
+              "explication": "Risque de bronchoconstriction."
+            },
+            {
+              "id": "c",
+              "reponse": "Bradycardie",
+              "explication": "Les β-bloquants diminuent la fréquence cardiaque."
+            },
+            {
+              "id": "d",
+              "reponse": "Hypotension",
+              "explication": "Les β-bloquants sont antihypertenseurs."
+            },
+            {
+              "id": "e",
+              "reponse": "Bloc auriculo-ventriculaire",
+              "explication": "Les β-bloquants ralentissent la conduction nodale."
+            },
+            {
+              "id": "f",
+              "reponse": "Angor de Prinzmetal",
+              "explication": "Contre-indication du cours."
+            },
+            {
+              "id": "g",
+              "reponse": "Phénomène de Raynaud",
+              "explication": "Les β-bloquants sont vasoconstricteurs."
+            },
+            {
+              "id": "h",
+              "reponse": "Phéochromocytome non traité",
+              "explication": "Contre-indication du cours."
+            },
+            {
+              "id": "i",
+              "reponse": "Insuffisance cardiaque",
+              "explication": "Réduction du débit cardiaque ; vigilance : elle figure aussi parmi les indications."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "j",
+              "reponse": "Angor stable",
+              "explication": "Faux : c'est une indication (baisse de la consommation en oxygène du myocarde) ; c'est l'angor de Prinzmetal qui est contre-indiqué."
+            },
+            {
+              "id": "k",
+              "reponse": "Hypertension artérielle",
+              "explication": "Faux : c'est une indication."
+            },
+            {
+              "id": "l",
+              "reponse": "Migraine",
+              "explication": "Faux : c'est une indication, surtout du propranolol."
+            },
+            {
+              "id": "m",
+              "reponse": "Prévention de la rupture des varices œsophagiennes",
+              "explication": "Faux : c'est une indication."
+            },
+            {
+              "id": "n",
+              "reponse": "Antécédent d'infarctus du myocarde",
+              "explication": "Faux : c'est une indication (augmentation de la survie après l'infarctus)."
+            },
+            {
+              "id": "o",
+              "reponse": "Troubles du rythme supraventriculaires",
+              "explication": "Faux : c'est une indication."
+            }
+          ]
+        },
+        {
+          "id": "q-5dwi5nv7",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la classification et la pharmacocinétique des β-bloquants, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Un β-bloquant cardiosélectif agit préférentiellement sur le cœur"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Un β-bloquant cardiosélectif agit préférentiellement sur le cœur et donne moins d'effets indésirables périphériques.",
+              "explication": "Définition du cours."
+            },
+            {
+              "id": "b",
+              "reponse": "L'ASI est une légère activité sympathomimétique qui contrebalance l'effet sympatholytique du β-bloquant.",
+              "explication": "Activité sympathomimétique intrinsèque."
+            },
+            {
+              "id": "c",
+              "reponse": "Le propranolol et le timolol sont des β-bloquants non sélectifs sans ASI.",
+              "explication": "Version corrigée : ce sont les principaux β-bloquants antiarythmiques."
+            },
+            {
+              "id": "d",
+              "reponse": "Le propranolol et le timolol ont des effets indésirables périphériques et une forte amplitude d'effet.",
+              "explication": "Conséquence de leur non-sélectivité et de l'absence d'ASI."
+            },
+            {
+              "id": "e",
+              "reponse": "Le bisoprolol est un β1-bloquant cardiosélectif sans ASI.",
+              "explication": "Tableau du cours."
+            },
+            {
+              "id": "f",
+              "reponse": "L'acébutolol est un β1-bloquant cardiosélectif avec ASI.",
+              "explication": "Tableau du cours."
+            },
+            {
+              "id": "g",
+              "reponse": "Un β-bloquant à élimination rénale impose la prudence chez l'insuffisant rénal.",
+              "explication": "La pharmacocinétique dépend de la molécule."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Le propranolol est un β1-bloquant cardiosélectif.",
+              "explication": "Faux : malgré l'intitulé de la classe II dans le cours, le propranolol est non sélectif (tableau du cours, Vidal)."
+            },
+            {
+              "id": "i",
+              "reponse": "Un β-bloquant cardiosélectif donne plus d'effets indésirables périphériques qu'un non sélectif.",
+              "explication": "Faux : il en donne moins, car il agit préférentiellement sur le cœur."
+            },
+            {
+              "id": "j",
+              "reponse": "L'ASI est une activité sympatholytique supplémentaire.",
+              "explication": "Faux : c'est une légère activité sympathomimétique."
+            },
+            {
+              "id": "k",
+              "reponse": "Le pindolol est un β-bloquant cardiosélectif.",
+              "explication": "Faux : c'est un β-bloquant non sélectif avec ASI."
+            },
+            {
+              "id": "l",
+              "reponse": "Tous les β-bloquants sont éliminés par voie rénale.",
+              "explication": "Faux : selon la molécule, l'élimination est rénale ou hépatique."
+            },
+            {
+              "id": "m",
+              "reponse": "L'aténolol est un β-bloquant non sélectif avec ASI.",
+              "explication": "Faux : c'est un β1-bloquant cardiosélectif sans ASI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Classe III — inhibiteurs des canaux K⁺"
+      },
+      "questions": [
+        {
+          "id": "q-9f9d8s7j",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quel est le mécanisme d'action des antiarythmiques de classe III, et quel est leur effet sur l'électrocardiogramme ?",
+          "cours": {
+            "surligner": "Le mécanisme d'action est très souvent interrogé"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ils bloquent les canaux K⁺.",
+              "explication": "Ces canaux sont responsables de la repolarisation."
+            },
+            {
+              "id": "b",
+              "reponse": "En diminuant la sortie de K⁺, ils allongent la phase 3 (repolarisation).",
+              "explication": "D'où l'allongement du potentiel d'action."
+            },
+            {
+              "id": "c",
+              "reponse": "Ils diminuent la pente de dépolarisation diastolique lente du nœud sinusal et du nœud auriculo-ventriculaire.",
+              "explication": "D'où la bradycardie et le ralentissement de la conduction."
+            },
+            {
+              "id": "d",
+              "reponse": "Sur l'électrocardiogramme, ils allongent le QTc.",
+              "explication": "Avec plus ou moins une baisse de la fréquence cardiaque."
+            }
+          ]
+        },
+        {
+          "id": "q-pxkyarz3",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quelles sont les caractéristiques pharmacocinétiques de l'amiodarone ?",
+          "cours": {
+            "surligner": "La pharmacocinétique de l'amiodarone est très souvent interrogée"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Sa demi-vie est très longue, de 20 à 100 jours.",
+              "explication": "La molécule est donc peu maniable."
+            },
+            {
+              "id": "b",
+              "reponse": "On administre une dose de charge, puis une dose d'entretien.",
+              "explication": "600 milligrammes 3 fois par jour pendant 8 à 10 jours, puis 100 à 400 milligrammes par jour."
+            },
+            {
+              "id": "c",
+              "reponse": "Son action initiale est lente : ce n'est pas un médicament d'urgence.",
+              "explication": "Le délai entre la première prise et les premiers effets est long."
+            },
+            {
+              "id": "d",
+              "reponse": "Son effet persiste après l'arrêt du traitement (effet rémanent).",
+              "explication": "1 mois selon le cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Elle est métabolisée par le foie, par le cytochrome P450 3A4.",
+              "explication": "D'où les interactions avec les inhibiteurs et inducteurs puissants du CYP3A4 et l'adaptation à la fonction hépatique."
+            },
+            {
+              "id": "f",
+              "reponse": "Sa dose n'est pas adaptée à la fonction rénale.",
+              "explication": "Son métabolisme est hépatique : l'adaptation se fait à la fonction hépatique, pas à la fonction rénale."
+            }
+          ]
+        },
+        {
+          "id": "q-1zrn5quu",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets cellulaires et électrocardiographiques des antiarythmiques de classe III, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "allongement de la durée du potentiel d'action"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les antiarythmiques de classe III allongent la durée du potentiel d'action.",
+              "explication": "Effet du blocage des canaux K⁺."
+            },
+            {
+              "id": "b",
+              "reponse": "Les antiarythmiques de classe III diminuent l'excitabilité myocardique.",
+              "explication": "Effet cellulaire du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Les antiarythmiques de classe III provoquent une bradycardie et diminuent la conduction auriculo-ventriculaire.",
+              "explication": "Effets sur le nœud sinusal et le nœud auriculo-ventriculaire."
+            },
+            {
+              "id": "d",
+              "reponse": "Les antiarythmiques de classe III ont en plus des effets de classe Ib et de classe II.",
+              "explication": "Diminution de la Vmax de dépolarisation (Ib)."
+            },
+            {
+              "id": "e",
+              "reponse": "Les antiarythmiques de classe III augmentent les périodes réfractaires des cellules à réponse rapide.",
+              "explication": "Effet cellulaire du cours."
+            },
+            {
+              "id": "f",
+              "reponse": "Les antiarythmiques de classe III sont chronotropes et dromotropes négatifs.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "g",
+              "reponse": "Les antiarythmiques de classe III exposent au bloc auriculo-ventriculaire et aux torsades de pointes.",
+              "explication": "Risques découlant de leurs effets électrocardiographiques."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Les antiarythmiques de classe III raccourcissent la durée du potentiel d'action.",
+              "explication": "Faux : ils l'allongent."
+            },
+            {
+              "id": "i",
+              "reponse": "Les antiarythmiques de classe III augmentent l'excitabilité myocardique.",
+              "explication": "Faux : ils la diminuent."
+            },
+            {
+              "id": "j",
+              "reponse": "Le cours attribue aux antiarythmiques de classe III des effets associés de classe Ic.",
+              "explication": "Faux : le cours leur attribue des effets de classe Ib et de classe II."
+            },
+            {
+              "id": "k",
+              "reponse": "Les antiarythmiques de classe III augmentent surtout les périodes réfractaires des cellules à réponse lente.",
+              "explication": "Faux : ils augmentent celles des cellules à réponse rapide ; ce sont les inhibiteurs calciques qui agissent sur les cellules à réponse lente."
+            },
+            {
+              "id": "l",
+              "reponse": "Les antiarythmiques de classe III raccourcissent le QTc.",
+              "explication": "Faux : ils l'allongent."
+            },
+            {
+              "id": "m",
+              "reponse": "Les antiarythmiques de classe III accélèrent la conduction auriculo-ventriculaire.",
+              "explication": "Faux : ils la diminuent (dromotropes négatifs)."
+            }
+          ]
+        },
+        {
+          "id": "q-r9nusk4d",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les torsades de pointes sous antiarythmiques de classe III, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "apparition de post-potentiels dépolarisants précoces"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les torsades de pointes sont dues à un allongement excessif du QTc.",
+              "explication": "Trouble de la repolarisation."
+            },
+            {
+              "id": "b",
+              "reponse": "Les torsades de pointes s'accompagnent de l'apparition de post-potentiels dépolarisants précoces.",
+              "explication": "S'ils ont une amplitude suffisante, ils déclenchent la tachyarythmie."
+            },
+            {
+              "id": "c",
+              "reponse": "Une hypokaliémie préexistante favorise les torsades de pointes.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Une bradycardie préexistante favorise les torsades de pointes.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Dans une torsade de pointes, une nouvelle dépolarisation survient avant la fin de la repolarisation.",
+              "explication": "Dit à l'oral."
+            },
+            {
+              "id": "f",
+              "reponse": "Devant une torsade de pointes, il faut appeler un réanimateur.",
+              "explication": "Dit à l'oral : c'est très grave."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Les torsades de pointes sont dues à un raccourcissement du QTc.",
+              "explication": "Faux : elles sont dues à un allongement excessif du QTc."
+            },
+            {
+              "id": "h",
+              "reponse": "Une tachycardie préexistante est le terrain favorisant décrit pour les torsades de pointes.",
+              "explication": "Faux : le cours cite la bradycardie et l'hypokaliémie préexistantes."
+            },
+            {
+              "id": "i",
+              "reponse": "Une hyperkaliémie préexistante est le trouble ionique favorisant les torsades de pointes.",
+              "explication": "Faux : c'est l'hypokaliémie."
+            },
+            {
+              "id": "j",
+              "reponse": "Dans une torsade de pointes, la nouvelle dépolarisation survient après une repolarisation complète.",
+              "explication": "Faux : elle survient avant la fin de la repolarisation."
+            },
+            {
+              "id": "k",
+              "reponse": "Une torsade de pointes est bénigne et se surveille simplement en ambulatoire.",
+              "explication": "Faux : c'est très grave, il faut appeler un réanimateur."
+            },
+            {
+              "id": "l",
+              "reponse": "Associer deux médicaments qui allongent le QT diminue le risque de torsades de pointes.",
+              "explication": "Faux : les effets s'additionnent et le risque augmente."
+            }
+          ]
+        },
+        {
+          "id": "q-6v1jotga",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets indésirables extracardiaques de l'amiodarone, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Pneumopathie interstitielle (amiodarone) : incidence de"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'amiodarone peut provoquer une pneumopathie interstitielle, d'incidence d'environ 10 %.",
+              "explication": "Évolution fatale possible (fibrose pulmonaire)."
+            },
+            {
+              "id": "b",
+              "reponse": "La pneumopathie interstitielle de l'amiodarone est liée à la dose totale cumulée.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "L'amiodarone, molécule iodée, peut provoquer des troubles thyroïdiens.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Sous amiodarone, la T4 augmente et la T3 diminue, le plus souvent de façon subclinique.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Une hyperthyroïdie sous amiodarone impose l'interruption du traitement, voire une chirurgie.",
+              "explication": "L'hyperthyroïdie est grave (dit à l'oral)."
+            },
+            {
+              "id": "f",
+              "reponse": "L'amiodarone peut provoquer ataxie, tremblements, cauchemars, hypertension intracrânienne et neuromyopathie.",
+              "explication": "Troubles neurologiques du cours."
+            },
+            {
+              "id": "g",
+              "reponse": "Sous amiodarone, le patient doit se protéger du rayonnement solaire.",
+              "explication": "Phototoxicité."
+            },
+            {
+              "id": "h",
+              "reponse": "Malgré ses nombreux effets indésirables, le rapport bénéfice-risque de l'amiodarone reste favorable.",
+              "explication": "Dit à l'oral."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "La pneumopathie interstitielle de l'amiodarone dépend de la dose quotidienne et non de la dose cumulée.",
+              "explication": "Faux : elle est liée à la dose totale cumulée."
+            },
+            {
+              "id": "j",
+              "reponse": "Sous amiodarone, la T4 diminue et la T3 augmente.",
+              "explication": "Faux : la T4 augmente et la T3 diminue."
+            },
+            {
+              "id": "k",
+              "reponse": "Sous amiodarone, l'hypothyroïdie est plus grave que l'hyperthyroïdie.",
+              "explication": "Faux : l'hyperthyroïdie est grave, l'hypothyroïdie « moins grave »."
+            },
+            {
+              "id": "l",
+              "reponse": "L'amiodarone provoque une dyschromatopsie avec vision jaunâtre.",
+              "explication": "Faux : c'est un signe de surdosage en digoxine."
+            },
+            {
+              "id": "m",
+              "reponse": "L'amiodarone provoque une hypoglycémie par diminution de la glycogénolyse.",
+              "explication": "Faux : c'est un effet indésirable des β-bloquants."
+            },
+            {
+              "id": "n",
+              "reponse": "L'amiodarone provoque des flushes et des œdèmes périphériques par vasodilatation.",
+              "explication": "Faux : ce sont des effets indésirables des inhibiteurs calciques."
+            },
+            {
+              "id": "o",
+              "reponse": "Le rapport bénéfice-risque de l'amiodarone est défavorable.",
+              "explication": "Faux : il reste favorable malgré les effets indésirables."
+            }
+          ]
+        },
+        {
+          "id": "q-uru5cxda",
+          "type": "qrp",
+          "nb_bonnes": 3,
+          "niveau": "modere",
+          "question": "Quelles sont des contre-indications des antiarythmiques de classe III ? (3 réponses attendues)",
+          "cours": {
+            "surligner": "Les contre-indications sont très souvent interrogées"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Bradycardie sinusale préexistante",
+              "explication": "Arythmie supraventriculaire préexistante."
+            },
+            {
+              "id": "b",
+              "reponse": "Bloc sino-auriculaire",
+              "explication": "Arythmie supraventriculaire préexistante."
+            },
+            {
+              "id": "c",
+              "reponse": "Bloc auriculo-ventriculaire",
+              "explication": "Arythmie supraventriculaire préexistante."
+            },
+            {
+              "id": "d",
+              "reponse": "Hyperthyroïdie préexistante",
+              "explication": "L'amiodarone est iodée."
+            },
+            {
+              "id": "e",
+              "reponse": "Association à un autre médicament torsadogène",
+              "explication": "La classe III allonge déjà le QT."
+            },
+            {
+              "id": "f",
+              "reponse": "Grossesse",
+              "explication": "Contre-indication du cours."
+            },
+            {
+              "id": "g",
+              "reponse": "Allaitement",
+              "explication": "Contre-indication du cours."
+            },
+            {
+              "id": "h",
+              "reponse": "Enfant de moins de 3 ans",
+              "explication": "Contre-indication du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "Insuffisance rénale",
+              "explication": "Faux : l'amiodarone est métabolisée par le foie, sans adaptation à la fonction rénale."
+            },
+            {
+              "id": "j",
+              "reponse": "Fibrillation atriale",
+              "explication": "Faux : c'est une indication (réduction)."
+            },
+            {
+              "id": "k",
+              "reponse": "Flutter atrial",
+              "explication": "Faux : c'est une indication (réduction)."
+            },
+            {
+              "id": "l",
+              "reponse": "Syndrome de Wolff-Parkinson-White",
+              "explication": "Faux : c'est une indication de la classe III."
+            },
+            {
+              "id": "m",
+              "reponse": "Tachycardie ventriculaire",
+              "explication": "Faux : c'est une indication."
+            },
+            {
+              "id": "n",
+              "reponse": "Coronarien à fonction ventriculaire gauche altérée",
+              "explication": "Faux : c'est le terrain de la prévention de la fibrillation ventriculaire."
+            }
+          ]
+        },
+        {
+          "id": "q-k8xecfs7",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les indications des antiarythmiques de classe III, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "réduction des flutters et de la fibrillation atriale"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les antiarythmiques de classe III sont indiqués dans la réduction des flutters et de la fibrillation atriale.",
+              "explication": "Indication du cours."
+            },
+            {
+              "id": "b",
+              "reponse": "Les antiarythmiques de classe III sont indiqués dans les tachycardies supraventriculaires et ventriculaires.",
+              "explication": "Indication du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Les antiarythmiques de classe III préviennent la fibrillation ventriculaire chez le coronarien à fonction ventriculaire gauche altérée.",
+              "explication": "Indication du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Le syndrome de Wolff-Parkinson-White est une indication des antiarythmiques de classe III.",
+              "explication": "Indication du cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Le syndrome de Wolff-Parkinson-White est dû à une voie accessoire anormale entre oreillettes et ventricules, le faisceau de Kent.",
+              "explication": "Définition du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'amiodarone est le médicament de choix de l'urgence, grâce à son action rapide.",
+              "explication": "Faux : son action initiale est lente ; ce n'est pas un médicament d'urgence."
+            },
+            {
+              "id": "g",
+              "reponse": "Le faisceau de Kent est la voie normale de conduction du nœud auriculo-ventriculaire.",
+              "explication": "Faux : c'est une voie accessoire anormale."
+            },
+            {
+              "id": "h",
+              "reponse": "La prévention de la fibrillation ventriculaire par la classe III est réservée aux patients à fonction ventriculaire gauche normale.",
+              "explication": "Faux : elle concerne les coronariens à fonction ventriculaire gauche altérée."
+            },
+            {
+              "id": "i",
+              "reponse": "Les bradycardies sinusales sont une indication des antiarythmiques de classe III.",
+              "explication": "Faux : une bradycardie sinusale préexistante est une contre-indication."
+            },
+            {
+              "id": "j",
+              "reponse": "Le syndrome de Wolff-Parkinson-White est aussi une indication de la digoxine.",
+              "explication": "Faux : c'est une contre-indication de la digoxine."
+            },
+            {
+              "id": "k",
+              "reponse": "Le syndrome de Wolff-Parkinson-White se définit par l'absence de toute connexion entre oreillettes et ventricules.",
+              "explication": "Faux : il se définit par une connexion accessoire en plus de la voie normale."
+            }
+          ]
+        },
+        {
+          "id": "q-h82u4sy8",
+          "type": "qrp",
+          "nb_bonnes": 2,
+          "niveau": "modere",
+          "question": "Quels médicaments sont des inducteurs enzymatiques ? (2 réponses attendues)",
+          "cours": {
+            "surligner": "inducteurs enzymatiques : rifampicine (traitement de la tuberculose)"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Rifampicine",
+              "explication": "Traitement de la tuberculose ; inducteur cité par le cours."
+            },
+            {
+              "id": "b",
+              "reponse": "Carbamazépine",
+              "explication": "Antiépileptique inducteur."
+            },
+            {
+              "id": "c",
+              "reponse": "Phénobarbital",
+              "explication": "Antiépileptique inducteur."
+            },
+            {
+              "id": "d",
+              "reponse": "Phénytoïne",
+              "explication": "Antiépileptique inducteur."
+            },
+            {
+              "id": "e",
+              "reponse": "Millepertuis",
+              "explication": "Inducteur cité par le cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Ritonavir",
+              "explication": "Faux : c'est un inhibiteur enzymatique (antirétroviral, Paxlovid)."
+            },
+            {
+              "id": "g",
+              "reponse": "Jus de pamplemousse",
+              "explication": "Faux : c'est un inhibiteur enzymatique."
+            },
+            {
+              "id": "h",
+              "reponse": "Antifongiques azolés",
+              "explication": "Faux : ce sont des inhibiteurs enzymatiques."
+            },
+            {
+              "id": "i",
+              "reponse": "Antibiotiques macrolides",
+              "explication": "Faux : ce sont des inhibiteurs enzymatiques."
+            },
+            {
+              "id": "j",
+              "reponse": "Quinidine",
+              "explication": "Faux : elle inhibe les cytochromes P450."
+            },
+            {
+              "id": "k",
+              "reponse": "Vérapamil",
+              "explication": "Faux : les inhibiteurs calciques sont des inhibiteurs puissants du CYP3A4/5."
+            }
+          ]
+        },
+        {
+          "id": "q-hjyg0l7d",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les interactions pharmacodynamiques des antiarythmiques de classe III, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "médicaments hypokaliémiants : diurétiques de l'anse et thiazidiques"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'hydroxyzine est un médicament torsadogène.",
+              "explication": "Ajoutée cette année, avec insistance pour l'examen."
+            },
+            {
+              "id": "b",
+              "reponse": "L'érythromycine est un médicament torsadogène.",
+              "explication": "Interaction pharmacodynamique citée."
+            },
+            {
+              "id": "c",
+              "reponse": "Les antiarythmiques de classe Ia majorent le risque de torsades de pointes sous classe III.",
+              "explication": "Ce sont aussi des torsadogènes."
+            },
+            {
+              "id": "d",
+              "reponse": "Les diurétiques de l'anse et thiazidiques sont hypokaliémiants.",
+              "explication": "D'où un risque de torsades de pointes."
+            },
+            {
+              "id": "e",
+              "reponse": "Les corticoïdes sont hypokaliémiants.",
+              "explication": "D'où un risque de torsades de pointes."
+            },
+            {
+              "id": "f",
+              "reponse": "Les β-bloquants, les digitaliques et les inhibiteurs calciques sont bradycardisants.",
+              "explication": "Leurs effets s'additionnent à ceux de la classe III."
+            },
+            {
+              "id": "g",
+              "reponse": "Les neuroleptiques allongent le QT.",
+              "explication": "Ils figurent parmi les médicaments torsadogènes du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Tous les diurétiques sont hypokaliémiants.",
+              "explication": "Faux : erreur de la prise de notes ; le cours cite les diurétiques de l'anse et thiazidiques."
+            },
+            {
+              "id": "i",
+              "reponse": "Une hypokaliémie diminue le risque de torsades de pointes.",
+              "explication": "Faux : elle l'augmente."
+            },
+            {
+              "id": "j",
+              "reponse": "Une interaction pharmacodynamique résulte d'une modification du métabolisme hépatique.",
+              "explication": "Faux : c'est une interaction pharmacocinétique ; l'interaction pharmacodynamique est une addition d'effets."
+            },
+            {
+              "id": "k",
+              "reponse": "Associer deux médicaments bradycardisants diminue le risque de bradycardie.",
+              "explication": "Faux : leurs effets s'additionnent."
+            },
+            {
+              "id": "l",
+              "reponse": "Les macrolides raccourcissent le QT.",
+              "explication": "Faux : ils l'allongent (torsadogènes)."
+            }
+          ]
+        },
+        {
+          "id": "q-q96rvr3i",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un patient de 70 ans traité par amiodarone pour une fibrillation atriale et par un diurétique thiazidique pour une hypertension artérielle reçoit de l'érythromycine pour une infection. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Les torsades de pointes sont un point essentiel"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'érythromycine majore le risque de torsades de pointes par addition d'effets.",
+              "explication": "C'est un médicament torsadogène ; la classe III allonge déjà le QT."
+            },
+            {
+              "id": "b",
+              "reponse": "L'érythromycine, macrolide inhibiteur enzymatique, expose à un surdosage en amiodarone.",
+              "explication": "L'amiodarone est métabolisée par le CYP3A4."
+            },
+            {
+              "id": "c",
+              "reponse": "Le diurétique thiazidique, hypokaliémiant, favorise la survenue de torsades de pointes.",
+              "explication": "L'hypokaliémie est un facteur favorisant."
+            },
+            {
+              "id": "d",
+              "reponse": "L'association de l'amiodarone à un autre médicament torsadogène est une contre-indication.",
+              "explication": "Contre-indication très souvent interrogée."
+            },
+            {
+              "id": "e",
+              "reponse": "Si une torsade de pointes survient, il faut appeler un réanimateur.",
+              "explication": "Dit à l'oral."
+            },
+            {
+              "id": "f",
+              "reponse": "Un arrêt de l'amiodarone ne fait pas disparaître rapidement son effet.",
+              "explication": "Demi-vie de 20 à 100 jours et effet rémanent."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "L'arrêt de l'amiodarone supprime son effet en 24 heures.",
+              "explication": "Faux : sa demi-vie est de 20 à 100 jours et son effet persiste après l'arrêt."
+            },
+            {
+              "id": "h",
+              "reponse": "Le diurétique thiazidique protège des torsades de pointes en augmentant la kaliémie.",
+              "explication": "Faux : il est hypokaliémiant et favorise les torsades."
+            },
+            {
+              "id": "i",
+              "reponse": "La dose d'amiodarone doit être adaptée à la fonction rénale de ce patient âgé.",
+              "explication": "Faux : l'amiodarone n'est pas adaptée à la fonction rénale."
+            },
+            {
+              "id": "j",
+              "reponse": "Ajouter de l'hydroxyzine contre l'anxiété serait sans risque.",
+              "explication": "Faux : l'hydroxyzine est torsadogène."
+            },
+            {
+              "id": "k",
+              "reponse": "L'érythromycine, inducteur enzymatique, diminue le risque de surdosage en amiodarone.",
+              "explication": "Faux : les macrolides sont des inhibiteurs enzymatiques."
+            },
+            {
+              "id": "l",
+              "reponse": "Une tachycardie préexistante serait le principal facteur favorisant les torsades de pointes.",
+              "explication": "Faux : le cours cite l'hypokaliémie et la bradycardie préexistantes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Classe IV — inhibiteurs calciques"
+      },
+      "questions": [
+        {
+          "id": "q-yeu0gnf3",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quels sont le mécanisme d'action et les effets des antiarythmiques de classe IV ?",
+          "cours": {
+            "surligner": "diminution du flux calcique entrant, par blocage"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ils bloquent les canaux calciques de type L et diminuent le flux calcique entrant.",
+              "explication": "Mécanisme d'action."
+            },
+            {
+              "id": "b",
+              "reponse": "Ils agissent pendant le plateau (phase 2) du potentiel d'action.",
+              "explication": "Phase de l'entrée de Ca²⁺."
+            },
+            {
+              "id": "c",
+              "reponse": "Ils sont inotropes négatifs.",
+              "explication": "Diminution de la force de contraction."
+            },
+            {
+              "id": "d",
+              "reponse": "Ils sont chronotropes négatifs.",
+              "explication": "Diminution de la fréquence cardiaque."
+            },
+            {
+              "id": "e",
+              "reponse": "Ils sont dromotropes négatifs : ils diminuent la conduction auriculo-ventriculaire.",
+              "explication": "D'où l'indication dans les tachycardies jonctionnelles."
+            },
+            {
+              "id": "f",
+              "reponse": "Sur l'électrocardiogramme, ils allongent le PR et diminuent la fréquence cardiaque.",
+              "explication": "Effets électrocardiographiques du cours."
+            }
+          ]
+        },
+        {
+          "id": "q-iif5htzb",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les indications et la pharmacocinétique du vérapamil et du diltiazem, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "demi-vies courtes : les concentrations varient rapidement"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le vérapamil et le diltiazem sont indiqués dans les tachycardies jonctionnelles paroxystiques.",
+              "explication": "Grâce à leur effet dromotrope négatif."
+            },
+            {
+              "id": "b",
+              "reponse": "Le vérapamil et le diltiazem sont indiqués dans les troubles du rythme supraventriculaires.",
+              "explication": "Indication du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Le vérapamil et le diltiazem sont aussi indiqués dans l'angor et l'hypertension artérielle.",
+              "explication": "Indication du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Leurs demi-vies courtes font varier rapidement les concentrations, ce qui provoque des tachycardies réactionnelles.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Les formes à libération prolongée permettent de lisser les concentrations.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "f",
+              "reponse": "Le vérapamil et le diltiazem sont des inhibiteurs puissants du CYP3A4/5, avec un risque de surdosage des autres médicaments.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "g",
+              "reponse": "Les inhibiteurs calciques diminuent la consommation myocardique en oxygène.",
+              "explication": "Effet cellulaire du cours."
+            },
+            {
+              "id": "h",
+              "reponse": "Les inhibiteurs calciques augmentent les périodes réfractaires des cellules à réponse lente.",
+              "explication": "Effet cellulaire du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "Le vérapamil et le diltiazem ont une demi-vie très longue, de 20 à 100 jours.",
+              "explication": "Faux : c'est la demi-vie de l'amiodarone ; celle des inhibiteurs calciques est courte."
+            },
+            {
+              "id": "j",
+              "reponse": "Le vérapamil et le diltiazem sont des inducteurs puissants du CYP3A4, qui diminuent les concentrations des autres médicaments.",
+              "explication": "Faux : ce sont des inhibiteurs puissants du CYP3A4/5, avec un risque de surdosage."
+            },
+            {
+              "id": "k",
+              "reponse": "Les inhibiteurs calciques augmentent surtout les périodes réfractaires des cellules à réponse rapide.",
+              "explication": "Faux : c'est l'effet de la classe III ; la classe IV agit sur les cellules à réponse lente."
+            },
+            {
+              "id": "l",
+              "reponse": "Les formes à libération prolongée accentuent les variations de concentration.",
+              "explication": "Faux : elles les lissent."
+            },
+            {
+              "id": "m",
+              "reponse": "Le vérapamil et le diltiazem ne sont pas métabolisés par le foie.",
+              "explication": "Faux : leur métabolisme est hépatique (attention aux inhibiteurs et inducteurs)."
+            },
+            {
+              "id": "n",
+              "reponse": "La digoxine partage avec eux l'indication des tachycardies jonctionnelles paroxystiques.",
+              "explication": "Faux : la digoxine est indiquée dans la fibrillation atriale et le flutter à réponse ventriculaire rapide."
+            }
+          ]
+        },
+        {
+          "id": "q-exhz84wf",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets indésirables et les contre-indications des antiarythmiques de classe IV, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "périphériques, liés à la vasodilatation : flushes, céphalées"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les inhibiteurs calciques peuvent provoquer troubles de la conduction, insuffisance cardiaque et bradycardies.",
+              "explication": "Effets cardiaques liés aux effets chronotrope et dromotrope négatifs."
+            },
+            {
+              "id": "b",
+              "reponse": "Les inhibiteurs calciques peuvent provoquer des flushes, par vasodilatation.",
+              "explication": "Effet périphérique."
+            },
+            {
+              "id": "c",
+              "reponse": "Les céphalées sous inhibiteurs calciques surviennent surtout en début de traitement.",
+              "explication": "Effet périphérique lié à la vasodilatation."
+            },
+            {
+              "id": "d",
+              "reponse": "Les inhibiteurs calciques peuvent provoquer des œdèmes périphériques.",
+              "explication": "Effet périphérique lié à la vasodilatation."
+            },
+            {
+              "id": "e",
+              "reponse": "Les formes à libération non prolongée exposent à une tachycardie réactionnelle de fin de dose.",
+              "explication": "Dit à l'oral."
+            },
+            {
+              "id": "f",
+              "reponse": "Le bloc auriculo-ventriculaire du 2e et du 3e degré contre-indique les inhibiteurs calciques antiarythmiques.",
+              "explication": "Contre-indication du cours."
+            },
+            {
+              "id": "g",
+              "reponse": "L'insuffisance ventriculaire gauche contre-indique les inhibiteurs calciques antiarythmiques.",
+              "explication": "Contre-indication du cours."
+            },
+            {
+              "id": "h",
+              "reponse": "Une hypotension artérielle ou une bradycardie sévères contre-indiquent les inhibiteurs calciques antiarythmiques.",
+              "explication": "Contre-indication du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "Les inhibiteurs calciques provoquent un syndrome de Raynaud par vasoconstriction.",
+              "explication": "Faux : c'est un effet des β-bloquants ; les inhibiteurs calciques sont vasodilatateurs."
+            },
+            {
+              "id": "j",
+              "reponse": "Les tachycardies réactionnelles sous inhibiteurs calciques surviennent surtout avec les formes à libération prolongée.",
+              "explication": "Faux : elles surviennent avec les formes à libération non prolongée."
+            },
+            {
+              "id": "k",
+              "reponse": "Les inhibiteurs calciques provoquent une dyschromatopsie avec vision jaunâtre.",
+              "explication": "Faux : c'est un signe de surdosage en digoxine."
+            },
+            {
+              "id": "l",
+              "reponse": "Les inhibiteurs calciques provoquent une hypoglycémie.",
+              "explication": "Faux : c'est un effet indésirable des β-bloquants."
+            },
+            {
+              "id": "m",
+              "reponse": "Les inhibiteurs calciques provoquent une pneumopathie interstitielle.",
+              "explication": "Faux : c'est un effet indésirable de l'amiodarone."
+            },
+            {
+              "id": "n",
+              "reponse": "Les effets indésirables périphériques des inhibiteurs calciques sont liés à une vasoconstriction.",
+              "explication": "Faux : ils sont liés à la vasodilatation."
+            }
+          ]
+        },
+        {
+          "id": "q-3e4e7qeq",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un patient asthmatique présente des accès de tachycardie jonctionnelle paroxystique. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "d'où l'indication dans les tachycardies jonctionnelles"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le propranolol est contre-indiqué chez ce patient.",
+              "explication": "L'asthme est une contre-indication des β-bloquants (bronchoconstriction)."
+            },
+            {
+              "id": "b",
+              "reponse": "Le vérapamil ou le diltiazem sont indiqués dans les tachycardies jonctionnelles paroxystiques.",
+              "explication": "Indication de la classe IV."
+            },
+            {
+              "id": "c",
+              "reponse": "L'efficacité du vérapamil repose sur la diminution de la conduction auriculo-ventriculaire.",
+              "explication": "Effet dromotrope négatif."
+            },
+            {
+              "id": "d",
+              "reponse": "Un bloc auriculo-ventriculaire du 2e ou du 3e degré contre-indiquerait le vérapamil.",
+              "explication": "Contre-indication de la classe IV."
+            },
+            {
+              "id": "e",
+              "reponse": "Sous vérapamil, l'électrocardiogramme peut montrer un allongement du PR.",
+              "explication": "Effet électrocardiographique de la classe IV."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Le propranolol reste utilisable chez l'asthmatique car il est cardiosélectif.",
+              "explication": "Faux : le propranolol est non sélectif, et l'asthme contre-indique les β-bloquants."
+            },
+            {
+              "id": "g",
+              "reponse": "La digoxine est l'indication de choix des tachycardies jonctionnelles paroxystiques.",
+              "explication": "Faux : la digoxine est indiquée dans la fibrillation atriale et le flutter à réponse ventriculaire rapide."
+            },
+            {
+              "id": "h",
+              "reponse": "Le vérapamil agit en bloquant les canaux Na⁺ pendant la phase 0.",
+              "explication": "Faux : c'est la classe I ; le vérapamil bloque les canaux calciques de type L."
+            },
+            {
+              "id": "i",
+              "reponse": "Le vérapamil allonge typiquement le QRS.",
+              "explication": "Faux : l'allongement du QRS est l'effet de la classe I ; le vérapamil allonge le PR."
+            },
+            {
+              "id": "j",
+              "reponse": "L'effet inotrope positif du vérapamil est utile en cas d'insuffisance ventriculaire gauche associée.",
+              "explication": "Faux : il est inotrope négatif, et l'insuffisance ventriculaire gauche le contre-indique."
+            },
+            {
+              "id": "k",
+              "reponse": "Une forme à libération non prolongée évite les tachycardies réactionnelles.",
+              "explication": "Faux : ce sont les formes à libération prolongée qui lissent les concentrations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Classe V — digoxine"
+      },
+      "questions": [
+        {
+          "id": "q-s456oui9",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quels sont le mécanisme d'action et les effets cardiaques de la digoxine ?",
+          "cours": {
+            "surligner": "Mécanisme d'action : inhibiteur puissant du transporteur"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Elle inhibe puissamment la pompe Na⁺/K⁺ ATPase.",
+              "explication": "Mécanisme d'action."
+            },
+            {
+              "id": "b",
+              "reponse": "Le Ca²⁺ intracellulaire augmente.",
+              "explication": "Le calcium reste dans la cellule."
+            },
+            {
+              "id": "c",
+              "reponse": "Elle est inotrope positive.",
+              "explication": "Augmentation de la contractilité."
+            },
+            {
+              "id": "d",
+              "reponse": "Elle est bathmotrope positive.",
+              "explication": "Augmentation de l'excitabilité."
+            },
+            {
+              "id": "e",
+              "reponse": "Elle est chronotrope négative.",
+              "explication": "Diminution de l'automaticité."
+            },
+            {
+              "id": "f",
+              "reponse": "Elle est dromotrope négative.",
+              "explication": "Diminution de la conduction auriculo-ventriculaire."
+            }
+          ]
+        },
+        {
+          "id": "q-og94saw3",
+          "type": "qroc",
+          "niveau": "facile",
+          "definition": true,
+          "question": "Comment appelle-t-on le sous-décalage arrondi du segment ST observé sur l'électrocardiogramme d'un patient traité par digoxine ?",
+          "cours": {
+            "surligner": "sous-décalage du segment ST en cupule"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Cupule digitalique",
+              "explication": "Signe assez caractéristique, associé à un raccourcissement du QT ; on l'observe aussi chez des enfants qui auraient mangé des feuilles de digitale."
+            }
+          ]
+        },
+        {
+          "id": "q-dp4xjyyj",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les indications et la pharmacocinétique de la digoxine, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Très grand volume de distribution (muscle squelettique)"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La digoxine est un glycoside cardiotonique extrait de la feuille de la digitale laineuse.",
+              "explication": "Point du cours ; elle est peu utilisée (dit à l'oral)."
+            },
+            {
+              "id": "b",
+              "reponse": "La digoxine est indiquée dans la fibrillation atriale et le flutter atrial à réponse ventriculaire rapide.",
+              "explication": "Indication du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Dans la fibrillation atriale, la digoxine agit de façon indirecte, en diminuant la fréquence cardiaque et la conduction auriculo-ventriculaire.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "La marge thérapeutique étroite de la digoxine impose le dosage de ses concentrations.",
+              "explication": "Les doses doivent être rigoureuses."
+            },
+            {
+              "id": "e",
+              "reponse": "Le très grand volume de distribution de la digoxine rend l'hémodialyse inefficace en cas d'intoxication.",
+              "explication": "Elle se fixe surtout dans le muscle squelettique."
+            },
+            {
+              "id": "f",
+              "reponse": "Il existe un antidote de la digoxine.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "g",
+              "reponse": "L'élimination rénale de la digoxine impose une adaptation à la fonction rénale.",
+              "explication": "Point du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "La digoxine est éliminée par voie hépatique et adaptée à la fonction hépatique.",
+              "explication": "Faux : son élimination est rénale."
+            },
+            {
+              "id": "i",
+              "reponse": "La digoxine a un petit volume de distribution, ce qui rend l'hémodialyse efficace.",
+              "explication": "Faux : son volume de distribution est très grand et l'hémodialyse est inefficace."
+            },
+            {
+              "id": "j",
+              "reponse": "Il n'existe aucun antidote de la digoxine.",
+              "explication": "Faux : il en existe un."
+            },
+            {
+              "id": "k",
+              "reponse": "La digoxine a une marge thérapeutique large, qui dispense de doser ses concentrations.",
+              "explication": "Faux : sa marge est étroite et ses concentrations sont dosées."
+            },
+            {
+              "id": "l",
+              "reponse": "La digoxine est indiquée dans les tachycardies jonctionnelles paroxystiques.",
+              "explication": "Faux : c'est l'indication des inhibiteurs calciques de classe IV."
+            },
+            {
+              "id": "m",
+              "reponse": "Dans la fibrillation atriale, la digoxine agit en rétablissant directement le rythme sinusal.",
+              "explication": "Faux : son action est indirecte (baisse de la fréquence et de la conduction auriculo-ventriculaire)."
+            }
+          ]
+        },
+        {
+          "id": "q-664lhjpg",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets indésirables de la digoxine, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Les effets indésirables sont rares aux concentrations thérapeutiques"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les effets indésirables de la digoxine sont rares aux concentrations thérapeutiques : leur survenue signe un surdosage.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "b",
+              "reponse": "Les nausées et vomissements sont les premiers signes de surdosage en digoxine.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Les extrasystoles ventriculaires sous digoxine sont un signe d'alerte.",
+              "explication": "Troubles de l'excitabilité ventriculaire."
+            },
+            {
+              "id": "d",
+              "reponse": "Le surdosage en digoxine peut donner une dyschromatopsie avec vision jaunâtre de l'environnement.",
+              "explication": "Trouble visuel du cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Chez le patient âgé, le surdosage en digoxine peut donner vertiges, céphalées et troubles psychiques.",
+              "explication": "Troubles neurologiques du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Les effets indésirables de la digoxine sont fréquents aux doses thérapeutiques et n'ont pas de valeur d'alerte.",
+              "explication": "Faux : ils sont rares aux concentrations thérapeutiques et signent un surdosage."
+            },
+            {
+              "id": "g",
+              "reponse": "Le premier signe de surdosage en digoxine est une pneumopathie interstitielle.",
+              "explication": "Faux : ce sont les nausées et vomissements ; la pneumopathie interstitielle est un effet de l'amiodarone."
+            },
+            {
+              "id": "h",
+              "reponse": "Le surdosage en digoxine donne une vision bleutée de l'environnement.",
+              "explication": "Faux : la vision est jaunâtre."
+            },
+            {
+              "id": "i",
+              "reponse": "Un allongement du QT est le signe électrocardiographique typique de la digoxine.",
+              "explication": "Faux : la digoxine raccourcit le QT."
+            },
+            {
+              "id": "j",
+              "reponse": "La digoxine provoque une hypoglycémie par diminution de la glycogénolyse.",
+              "explication": "Faux : c'est un effet indésirable des β-bloquants."
+            },
+            {
+              "id": "k",
+              "reponse": "La digoxine impose une protection contre le rayonnement solaire.",
+              "explication": "Faux : la phototoxicité est un effet de l'amiodarone."
+            }
+          ]
+        },
+        {
+          "id": "q-1e7pp1qu",
+          "type": "qrp",
+          "nb_bonnes": 3,
+          "niveau": "modere",
+          "question": "Quelles sont des contre-indications de la digoxine ? (3 réponses attendues)",
+          "cours": {
+            "surligner": "conditions favorisant le surdosage (insuffisance rénale, âge avancé)"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Bloc auriculo-ventriculaire",
+              "explication": "Contre-indication du cours."
+            },
+            {
+              "id": "b",
+              "reponse": "Hyperexcitabilité ventriculaire",
+              "explication": "Contre-indication du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Syndrome de Wolff-Parkinson-White",
+              "explication": "Contre-indication du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Cardiomyopathie hypertrophique",
+              "explication": "Contre-indication du cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Cardiothyréose",
+              "explication": "Contre-indication du cours."
+            },
+            {
+              "id": "f",
+              "reponse": "Insuffisance rénale",
+              "explication": "Favorise le surdosage (élimination rénale)."
+            },
+            {
+              "id": "g",
+              "reponse": "Hypokaliémie",
+              "explication": "Favorise les troubles du rythme."
+            },
+            {
+              "id": "h",
+              "reponse": "Hypercalcémie",
+              "explication": "Favorise les troubles du rythme."
+            },
+            {
+              "id": "i",
+              "reponse": "Calcithérapie intraveineuse",
+              "explication": "Favorise les troubles du rythme."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "j",
+              "reponse": "Fibrillation atriale à réponse ventriculaire rapide",
+              "explication": "Faux : c'est l'indication de la digoxine."
+            },
+            {
+              "id": "k",
+              "reponse": "Flutter atrial à réponse ventriculaire rapide",
+              "explication": "Faux : c'est une indication de la digoxine."
+            },
+            {
+              "id": "l",
+              "reponse": "Insuffisance hépatique",
+              "explication": "Faux : la digoxine est éliminée par le rein ; c'est l'insuffisance rénale qui favorise le surdosage."
+            },
+            {
+              "id": "m",
+              "reponse": "Asthme",
+              "explication": "Faux : c'est une contre-indication des β-bloquants."
+            },
+            {
+              "id": "n",
+              "reponse": "Phénomène de Raynaud",
+              "explication": "Faux : c'est une contre-indication des β-bloquants."
+            }
+          ]
+        },
+        {
+          "id": "q-7j1zimc7",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Une patiente de 85 ans, insuffisante rénale, traitée par digoxine pour une fibrillation atriale à réponse ventriculaire rapide et par un diurétique thiazidique, consulte pour nausées, vomissements et vision jaunâtre. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "il faut bien surveiller la fonction rénale et adapter"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ce tableau évoque un surdosage en digoxine.",
+              "explication": "Nausées, vomissements (premiers signes) et dyschromatopsie jaunâtre."
+            },
+            {
+              "id": "b",
+              "reponse": "L'insuffisance rénale favorise le surdosage en digoxine.",
+              "explication": "Élimination rénale ; les intoxications sont fréquentes chez le sujet âgé."
+            },
+            {
+              "id": "c",
+              "reponse": "Le diurétique thiazidique, hypokaliémiant, favorise les troubles du rythme sous digoxine.",
+              "explication": "L'hypokaliémie est une contre-indication de la digoxine."
+            },
+            {
+              "id": "d",
+              "reponse": "Un dosage de la concentration de digoxine est utile.",
+              "explication": "Sa marge thérapeutique est étroite."
+            },
+            {
+              "id": "e",
+              "reponse": "L'apparition d'extrasystoles ventriculaires serait un signe d'alerte.",
+              "explication": "Troubles de l'excitabilité ventriculaire."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'hémodialyse est le traitement de choix de cette intoxication.",
+              "explication": "Faux : le très grand volume de distribution la rend inefficace ; il existe un antidote."
+            },
+            {
+              "id": "g",
+              "reponse": "Ces signes sont des effets indésirables attendus aux concentrations thérapeutiques.",
+              "explication": "Faux : les effets indésirables sont rares aux concentrations thérapeutiques et signent un surdosage."
+            },
+            {
+              "id": "h",
+              "reponse": "La dose de digoxine doit être adaptée à la fonction hépatique.",
+              "explication": "Faux : elle est adaptée à la fonction rénale."
+            },
+            {
+              "id": "i",
+              "reponse": "Un allongement du QT est attendu sur l'électrocardiogramme sous digoxine.",
+              "explication": "Faux : la digoxine raccourcit le QT."
+            },
+            {
+              "id": "j",
+              "reponse": "Remplacer le thiazidique par un diurétique de l'anse supprimerait le risque d'hypokaliémie.",
+              "explication": "Faux : les diurétiques de l'anse sont aussi hypokaliémiants."
+            },
+            {
+              "id": "k",
+              "reponse": "Ajouter de l'amiodarone serait sans conséquence sur la fréquence cardiaque.",
+              "explication": "Faux : les digitaliques et la classe III sont bradycardisants, leurs effets s'additionnent."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

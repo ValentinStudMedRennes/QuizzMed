@@ -135,12 +135,12 @@ label.chk.yr input{width:18px;height:18px}
 #course.menu #cbig{display:none}
 /* ----- programme des cours (volet à gauche) ----- */
 .progbtn{min-height:44px;margin:0 0 6px}
-#progbg,#statbg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:45}
+#progbg,#statbg,#notbg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:45}
 #prog{position:fixed;top:0;left:0;bottom:0;width:min(640px,100vw);z-index:50;display:flex;flex-direction:column;background:var(--card);border-right:1px solid var(--border);box-shadow:4px 0 24px rgba(0,0,0,.25);padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 .phead{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px 10px 16px;border-bottom:1px solid var(--border)}
 .phead button{width:44px;height:44px;padding:0;font-size:1.4rem;background:var(--card);color:var(--text);border:1px solid var(--line)}
 .ptip{padding:8px 16px 0}
-#progbody,#statbody{flex:1;overflow:auto;padding:8px 16px 16px}
+#progbody,#statbody,#notbody{flex:1;overflow:auto;padding:8px 16px 16px}
 .progtab{width:100%;border-collapse:collapse;font-size:.92rem}
 .progtab th,.progtab td{border-bottom:1px solid var(--border);padding:8px 6px;text-align:left;vertical-align:top}
 .progtab thead th{position:sticky;top:0;z-index:1;background:var(--card);color:var(--muted);font-size:.8rem;border-bottom:2px solid var(--line)}
@@ -163,7 +163,7 @@ label.chk.yr input{width:18px;height:18px}
 :root[data-theme="dark"]{--l0:#ff6b6b;--l1:#f5964a;--l2:#f0cc3c;--l3:#b5dc5c;--l4:#5fcf6f;--l5:#2f9e55}
 .l0{--lc:var(--l0)}.l1{--lc:var(--l1)}.l2{--lc:var(--l2)}.l3{--lc:var(--l3)}.l4{--lc:var(--l4)}.l5{--lc:var(--l5)}
 #statbtn{margin-left:6px}
-#stat{position:fixed;top:0;right:0;bottom:0;width:min(760px,100vw);z-index:50;display:flex;flex-direction:column;background:var(--card);border-left:1px solid var(--border);box-shadow:-4px 0 24px rgba(0,0,0,.25);padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+#stat,#notv{position:fixed;top:0;right:0;bottom:0;width:min(760px,100vw);z-index:50;display:flex;flex-direction:column;background:var(--card);border-left:1px solid var(--border);box-shadow:-4px 0 24px rgba(0,0,0,.25);padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 .stattab tbody th{width:auto;background:none;font-weight:500}
 .stattab tbody tr.d0>*{background:var(--tint)}.stattab tbody tr.d0 th{font-weight:700}
 .stattab th,.stattab td{vertical-align:middle}
@@ -182,3 +182,16 @@ label.chk.yr input{width:18px;height:18px}
 .badge.lvb{background:color-mix(in srgb,var(--lc) 18%,var(--card));color:var(--text);border-color:var(--lc)}
 .lvnote{font-weight:500;color:var(--muted);font-size:.9rem;margin-top:2px}
 @media (max-width:560px){.stattab .lv{display:none}#statbtn{margin-left:0}}
+
+/* Volet « Notions à connaître » : thème › cours › chapitre, une case par notion */
+.ntog{display:flex;align-items:center;gap:8px;width:100%;border-bottom:1px solid var(--border);border-radius:0}
+.ntog.d0{background:var(--tint);padding:0 8px}.ntog.d1{padding-left:20px;font-weight:600}
+.ntog small{color:var(--muted);font-weight:500}
+.ncnt{margin-left:auto;font-size:.85rem;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ncnt.full{color:var(--ok)}
+.nchap{display:flex;gap:8px;margin:14px 0 4px 20px;font-size:.95rem}
+.nrow{display:flex;gap:10px;align-items:flex-start;margin-left:20px;padding:8px 6px;border-bottom:1px solid var(--border);cursor:pointer}
+.nrow input{width:24px;height:24px;margin:10px;flex:none}
+.nrow ul{margin:4px 0 0;padding-left:18px;color:var(--muted);font-size:.9rem}
+.nrow.ok>div>b{color:var(--ok)}
+@media (max-width:560px){.nrow,.nchap{margin-left:4px}.ntog.d1{padding-left:10px}}

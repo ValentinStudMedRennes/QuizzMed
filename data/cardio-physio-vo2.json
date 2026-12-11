@@ -138,10 +138,9 @@
         },
         {
           "id": "cardio-physio-vo2-003",
-          "type": "qrp",
-          "nb_bonnes": 3,
-          "niveau": "modere",
-          "question": "Selon la chaîne de transport de l'oxygène, de quels éléments la V'O2 est-elle le reflet ? (3 réponses attendues)",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Selon la chaîne de transport de l'oxygène, de quels éléments dépend la V'O2 ?",
           "cours": {
             "surligner": "La consommation d'oxygène est donc le reflet de plusieurs"
           },
@@ -165,33 +164,6 @@
               "id": "d",
               "reponse": "La différence artério-veineuse en oxygène (extraction musculaire).",
               "explication": "Niveau périphérique : extraction de l'oxygène par le muscle."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
-              "reponse": "La réserve musculaire en phosphocréatine.",
-              "explication": "Elle relève de la filière anaérobie alactique, sans oxygène."
-            },
-            {
-              "id": "f",
-              "reponse": "La production de lactate par la lactate déshydrogénase.",
-              "explication": "C'est la voie anaérobie, qui ne consomme pas d'oxygène."
-            },
-            {
-              "id": "g",
-              "reponse": "La filtration glomérulaire.",
-              "explication": "Fonction rénale, sans place dans la chaîne de transport de l'oxygène."
-            },
-            {
-              "id": "h",
-              "reponse": "La sécrétion d'insuline.",
-              "explication": "Sans place dans la chaîne de transport de l'oxygène."
-            },
-            {
-              "id": "i",
-              "reponse": "La pression oncotique plasmatique.",
-              "explication": "Sans place dans la chaîne de transport de l'oxygène."
             }
           ]
         },
@@ -500,7 +472,7 @@
         {
           "id": "cardio-physio-vo2-009",
           "type": "qcm",
-          "niveau": "facile",
+          "niveau": "modere",
           "question": "Concernant la composition de l'air sec, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "La composition de l'air sec est la suivante"
@@ -757,7 +729,7 @@
         {
           "id": "cardio-physio-vo2-013",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant la réalisation d'un test d'effort avec mesure de la V'O2 et son intérêt, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Lors de tout test d'effort, il faut étalonner la turbine"
@@ -1011,7 +983,7 @@
         {
           "id": "cardio-physio-vo2-017",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant l'exercice triangulaire, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "progressif, mené jusqu'à l'épuisement"
@@ -1755,7 +1727,7 @@
           "id": "cardio-physio-vo2-030",
           "type": "qrp",
           "nb_bonnes": 3,
-          "niveau": "modere",
+          "niveau": "difficile",
           "question": "Quels mécanismes contribuent à la baisse de la V'O2max en altitude ? (3 réponses attendues)",
           "cours": {
             "surligner": "diminution de la capacité de diffusion de l'oxygène"
@@ -1817,65 +1789,6 @@
         "titre": "Facteurs limitants de la V'O2max"
       },
       "questions": [
-        {
-          "id": "cardio-physio-vo2-031",
-          "type": "qrp",
-          "nb_bonnes": 3,
-          "niveau": "modere",
-          "question": "Quels sont les facteurs limitants possibles de la V'O2max ? (3 réponses attendues)",
-          "cours": {
-            "surligner": "Les facteurs limitants possibles sont la ventilation"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "La ventilation.",
-              "explication": "Facteur limitant cité par le cours."
-            },
-            {
-              "id": "b",
-              "reponse": "La diffusion alvéolo-capillaire.",
-              "explication": "Facteur limitant cité par le cours."
-            },
-            {
-              "id": "c",
-              "reponse": "Le débit cardiaque.",
-              "explication": "Facteur limitant cité par le cours."
-            },
-            {
-              "id": "d",
-              "reponse": "L'extraction de l'oxygène au niveau musculaire.",
-              "explication": "Facteur limitant cité par le cours."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
-              "reponse": "La filtration glomérulaire.",
-              "explication": "Sans rôle dans la chaîne de transport de l'oxygène."
-            },
-            {
-              "id": "f",
-              "reponse": "La sécrétion d'insuline.",
-              "explication": "Sans rôle dans la chaîne de transport de l'oxygène."
-            },
-            {
-              "id": "g",
-              "reponse": "La vitesse de conduction nerveuse motrice.",
-              "explication": "Sans rôle dans la chaîne de transport de l'oxygène."
-            },
-            {
-              "id": "h",
-              "reponse": "La réserve musculaire en phosphocréatine.",
-              "explication": "Elle relève de la filière anaérobie, pas de la V'O2."
-            },
-            {
-              "id": "i",
-              "reponse": "L'absorption intestinale du glucose.",
-              "explication": "Sans rôle dans la chaîne de transport de l'oxygène."
-            }
-          ]
-        },
         {
           "id": "cardio-physio-vo2-032",
           "type": "qcm",
@@ -2078,7 +1991,7 @@
         {
           "id": "cardio-physio-vo2-035",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant le transport de l'oxygène et le débit cardiaque, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Selon le principe de Fick"
@@ -2232,7 +2145,7 @@
         {
           "id": "cardio-physio-vo2-038",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "difficile",
           "question": "Concernant l'extraction musculaire de l'oxygène et l'intérêt de la V'O2, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "capillarisation du muscle et l'extraction"

@@ -4,7 +4,7 @@
     "section": "Biochimie",
     "titre": "Évaluation biochimique de la fonction rénale",
     "description": "Rappels sur les fonctions du rein, marqueurs biochimiques (urée, créatinine, cystatine C), estimation du débit de filtration glomérulaire et caractérisation des protéinuries.",
-    "version": "6.2",
+    "version": "6.3",
     "cours": {
       "fichier": "rein-biochimie-fonctionrenale.pdf"
     }
@@ -17,106 +17,96 @@
       "questions": [
         {
           "id": "rein-bioch-fonction-001",
-          "type": "qrp",
-          "nb_bonnes": 3,
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
-          "question": "Quelles substances sont produites par le rein ? (3 réponses attendues)",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles sont les trois substances à action hormonale produites par le rein ?",
           "cours": {
-            "page": 3,
-            "surligner": "Le rein produit trois substances"
+            "surligner": "l'érythropoïétine (qui agit sur la moelle osseuse)"
           },
           "bonnes": [
             {
-              "reponse": "Le rein produit l'érythropoïétine.",
+              "id": "a",
+              "reponse": "Érythropoïétine",
+              "synonymes": [
+                "EPO"
+              ],
               "explication": "Vrai : elle agit sur la moelle osseuse."
             },
             {
-              "reponse": "Le rein produit la rénine.",
+              "id": "b",
+              "reponse": "Rénine",
               "explication": "Vrai : elle transforme l'angiotensinogène en angiotensine I."
             },
             {
-              "reponse": "Le rein produit le calcitriol (1,25-dihydroxycholécalciférol).",
+              "id": "c",
+              "reponse": "Calcitriol",
+              "synonymes": [
+                "1,25-dihydroxycholécalciférol",
+                "Vitamine D active",
+                "1,25(OH)2D"
+              ],
               "explication": "Vrai : c'est la forme active de la vitamine D, qui agit sur l'intestin."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Le rein produit l'aldostérone.",
-              "explication": "Faux : l'aldostérone vient du cortex surrénalien ; elle agit sur le rein."
-            },
-            {
-              "reponse": "Le rein produit la PTH (hormone parathyroïdienne).",
-              "explication": "Faux : la PTH vient des parathyroïdes ; elle agit sur le rein."
-            },
-            {
-              "reponse": "Le rein produit l'arginine-vasopressine.",
-              "explication": "Faux : elle vient de la post-hypophyse et agit sur le rein."
-            },
-            {
-              "reponse": "Le rein produit l'urée.",
-              "explication": "Faux : l'urée est formée dans le foie (cycle de l'urée) ; le rein l'élimine."
-            },
-            {
-              "reponse": "Le rein produit la créatinine.",
-              "explication": "Faux : la créatinine se forme dans le muscle à partir de la créatine ; le rein l'élimine."
             }
           ]
         },
         {
           "id": "rein-bioch-fonction-002",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Concernant la formation de l'urine, quelles propositions sont exactes ?",
           "cours": {
-            "page": 3,
-            "surligner": "est la résultante de trois mécanismes essentiels"
+            "surligner": "est la résultante de 3 mécanismes"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La formation de l'urine fait intervenir la filtration glomérulaire, la réabsorption tubulaire et la sécrétion tubulaire.",
               "explication": "Vrai : ce sont les trois mécanismes essentiels."
             },
             {
+              "id": "b",
               "reponse": "La quantité d'urine excrétée est égale à la quantité filtrée moins la quantité réabsorbée plus la quantité sécrétée.",
               "explication": "Vrai : c'est la formule du cours."
             },
             {
+              "id": "c",
               "reponse": "La diurèse d'un adulte est d'environ 1,5 L par 24 heures.",
               "explication": "Vrai : environ 1500 mL par 24 heures."
             },
             {
+              "id": "d",
               "reponse": "Environ 99 % de l'ultrafiltrat glomérulaire est réabsorbé.",
               "explication": "Vrai : seul 1 % forme l'urine terminale."
             },
             {
+              "id": "e",
               "reponse": "La formation de l'urine est le rôle principal du rein.",
               "explication": "Vrai : c'est son rôle principal parmi ses multiples fonctions."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La quantité d'urine excrétée est égale à la quantité filtrée plus la quantité réabsorbée moins la quantité sécrétée.",
               "explication": "Faux : les signes sont inversés (filtrée − réabsorbée + sécrétée)."
             },
             {
+              "id": "g",
               "reponse": "Environ 10 % de l'ultrafiltrat glomérulaire forme l'urine terminale.",
               "explication": "Faux : c'est environ 1 % (1,5 L sur 180 L)."
             },
             {
+              "id": "h",
               "reponse": "La diurèse d'un adulte est d'environ 15 L par 24 heures.",
               "explication": "Faux : environ 1,5 L par 24 heures."
             },
             {
+              "id": "i",
               "reponse": "La principale réabsorption du filtrat a lieu dans le tube collecteur.",
               "explication": "Faux : elle a lieu surtout dans le premier segment du tubule (tubule proximal) ; le tube collecteur réabsorbe l'eau sous régulation hormonale."
             },
             {
+              "id": "j",
               "reponse": "L'urine primitive est formée par la sécrétion tubulaire.",
               "explication": "Faux : l'urine primitive est l'ultrafiltrat glomérulaire ; la sécrétion tubulaire forme l'urine terminale."
             }
@@ -125,55 +115,61 @@
         {
           "id": "rein-bioch-fonction-003",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Concernant la filtration glomérulaire, quelles propositions sont exactes ?",
           "cours": {
-            "page": 6,
             "surligner": "diffuse d'autant mieux qu'elle est de petite taille"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'ultrafiltrat glomérulaire est aussi appelé urine primitive.",
               "explication": "Vrai : il résulte de l'ultrafiltration à travers la paroi des capillaires glomérulaires."
             },
             {
+              "id": "b",
               "reponse": "Les cellules sanguines restent dans la lumière des capillaires glomérulaires.",
               "explication": "Vrai : seules l'eau plasmatique et ses constituants non protéiques passent dans l'espace de Bowman."
             },
             {
+              "id": "c",
               "reponse": "Le filtre glomérulaire exerce une restriction de taille et une restriction de charge.",
               "explication": "Vrai : c'est la double restriction du filtre."
             },
             {
+              "id": "d",
               "reponse": "La paroi glomérulaire contient des glycoprotéines polyanioniques qui retiennent surtout les molécules chargées négativement.",
               "explication": "Vrai : c'est la restriction de charge."
             },
             {
+              "id": "e",
               "reponse": "Une molécule est d'autant mieux filtrée qu'elle est petite et chargée positivement.",
               "explication": "Vrai : la filtration dépend de la taille et de la charge."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Une molécule est d'autant mieux filtrée qu'elle est chargée négativement.",
               "explication": "Faux : les glycoprotéines polyanioniques retiennent les molécules chargées négativement."
             },
             {
+              "id": "g",
               "reponse": "L'ultrafiltrat glomérulaire contient les protéines de haut poids moléculaire du plasma.",
               "explication": "Faux : les grosses protéines restent dans le plasma."
             },
             {
+              "id": "h",
               "reponse": "La paroi glomérulaire contient des glycoprotéines polycationiques.",
               "explication": "Faux : elles sont polyanioniques (chargées négativement)."
             },
             {
+              "id": "i",
               "reponse": "La filtration glomérulaire repose principalement sur des pompes sodium/potassium ATPases.",
               "explication": "Faux : c'est le mécanisme principal de la réabsorption tubulaire."
             },
             {
+              "id": "j",
               "reponse": "La filtration glomérulaire est un mécanisme saturable d'endocytose par récepteurs.",
               "explication": "Faux : l'endocytose absorptive par récepteurs, saturable, intervient dans la réabsorption tubulaire."
             }
@@ -182,59 +178,66 @@
         {
           "id": "rein-bioch-fonction-004",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la réabsorption et la sécrétion tubulaires, quelles propositions sont exactes ?",
           "cours": {
-            "page": 6,
-            "surligner": "l'endocytose absorptive par des récepteurs, saturable"
+            "surligner": "l'endocytose absorptive par récepteurs, saturable"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La réabsorption tubulaire fait intervenir principalement les pompes sodium/potassium ATPases.",
               "explication": "Vrai : c'est le mécanisme principal, qui participe à l'équilibre électrolytique."
             },
             {
+              "id": "b",
               "reponse": "L'endocytose en phase liquide est un mécanisme non saturable.",
               "explication": "Vrai : contrairement à l'endocytose absorptive par récepteurs."
             },
             {
+              "id": "c",
               "reponse": "L'endocytose absorptive par des récepteurs est un mécanisme saturable.",
               "explication": "Vrai : elle plafonne quand les récepteurs sont occupés."
             },
             {
+              "id": "d",
               "reponse": "La sécrétion tubulaire permet l'élimination des ions potassium en excès.",
               "explication": "Vrai : elle élimine les ions en excès comme K+."
             },
             {
+              "id": "e",
               "reponse": "Le but essentiel de la sécrétion tubulaire est le maintien de l'équilibre acido-basique du sang.",
               "explication": "Vrai : notamment par sécrétion de protons H+ et d'ammoniac NH3."
             },
             {
+              "id": "f",
               "reponse": "Physiologiquement, certaines protéines sont réabsorbées par le tubule.",
               "explication": "Vrai : sont réabsorbés l'eau, les électrolytes, certains nutriments et certaines protéines."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "L'endocytose en phase liquide est un mécanisme saturable.",
               "explication": "Faux : elle est non saturable ; c'est l'endocytose par récepteurs qui est saturable."
             },
             {
+              "id": "h",
               "reponse": "L'endocytose absorptive par des récepteurs est un mécanisme non saturable.",
               "explication": "Faux : elle est saturable."
             },
             {
+              "id": "i",
               "reponse": "Le mécanisme principal de la réabsorption tubulaire est l'endocytose en phase liquide.",
               "explication": "Faux : ce sont les pompes sodium/potassium ATPases."
             },
             {
+              "id": "j",
               "reponse": "Le but essentiel de la sécrétion tubulaire est la formation de l'ultrafiltrat glomérulaire.",
               "explication": "Faux : l'ultrafiltrat est formé par la filtration glomérulaire."
             },
             {
+              "id": "k",
               "reponse": "La sécrétion tubulaire élimine les protons sous forme de bicarbonates.",
               "explication": "Faux : elle sécrète des protons H+ et de l'ammoniac NH3 ; les bicarbonates sont réabsorbés."
             }
@@ -243,55 +246,61 @@
         {
           "id": "rein-bioch-fonction-005",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les caractéristiques générales de l'urine, quelles propositions sont exactes ?",
           "cours": {
-            "page": 7,
-            "surligner": "L'urine est composée à 95 % d'eau"
+            "surligner": "d'eau et 5 % de solutés divers"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'urine est composée d'environ 95 % d'eau.",
               "explication": "Vrai : et de 5 % de solutés divers (ions et protéines)."
             },
             {
+              "id": "b",
               "reponse": "Le pH urinaire est compris entre 5 et 8.",
               "explication": "Vrai : l'urine peut être acide ou basique."
             },
             {
+              "id": "c",
               "reponse": "La gamme de pH de l'urine est plus large que celle du sang.",
               "explication": "Vrai : le pH sanguin est finement régulé entre 7,38 et 7,42."
             },
             {
+              "id": "d",
               "reponse": "La densité urinaire est comprise entre 1,01 et 1,035.",
               "explication": "Vrai : elle est légèrement supérieure à celle de l'eau."
             },
             {
+              "id": "e",
               "reponse": "La densité urinaire dépend de la dilution de l'urine.",
               "explication": "Vrai."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Le pH urinaire est compris entre 7,38 et 7,42.",
               "explication": "Faux : c'est le pH du sang ; le pH urinaire est compris entre 5 et 8."
             },
             {
+              "id": "g",
               "reponse": "La densité urinaire est inférieure à celle de l'eau.",
               "explication": "Faux : elle est légèrement supérieure (1,01 à 1,035)."
             },
             {
+              "id": "h",
               "reponse": "Le pH urinaire est plus finement régulé que le pH sanguin.",
               "explication": "Faux : c'est l'inverse ; les systèmes tampons sanguins régulent finement le pH du sang."
             },
             {
+              "id": "i",
               "reponse": "L'urine est composée d'environ 5 % d'eau et de 95 % de solutés.",
               "explication": "Faux : 95 % d'eau et 5 % de solutés."
             },
             {
+              "id": "j",
               "reponse": "L'urée et l'acide urique sont les deux marqueurs dosés pour évaluer la fonction rénale.",
               "explication": "Faux : ce sont l'urée et la créatinine ; l'acide urique n'est pas un très bon marqueur."
             }
@@ -300,63 +309,71 @@
         {
           "id": "rein-bioch-fonction-006",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les solutés normalement absents de l'urine, quelles propositions sont exactes ?",
           "cours": {
-            "page": 8,
             "surligner": "la myoglobinurie témoigne d'une rhabdomyolyse"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La protéinurie physiologique est inférieure à 150 mg par 24 heures.",
               "explication": "Vrai : au-delà, elle est pathologique."
             },
             {
+              "id": "b",
               "reponse": "Une hémoglobinurie témoigne d'une hémolyse intravasculaire.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "Une myoglobinurie témoigne d'une rhabdomyolyse.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "Une glycosurie se retrouve notamment chez les patients diabétiques.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "La présence de pigments biliaires dans l'urine est appelée bilirubinurie.",
               "explication": "Vrai : les urines sont alors très jaunes."
             },
             {
+              "id": "f",
               "reponse": "La recherche de protéines dans l'urine évalue l'intégrité du filtre glomérulaire.",
               "explication": "Vrai : les solutés anormalement présents (protéinuries) renseignent sur l'intégrité du filtre."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "Une hémoglobinurie témoigne d'une rhabdomyolyse.",
               "explication": "Faux : c'est la myoglobinurie ; l'hémoglobinurie témoigne d'une hémolyse intravasculaire."
             },
             {
+              "id": "h",
               "reponse": "Une myoglobinurie témoigne d'une hémolyse intravasculaire.",
               "explication": "Faux : c'est l'hémoglobinurie ; la myoglobinurie témoigne d'une rhabdomyolyse."
             },
             {
+              "id": "i",
               "reponse": "La créatinine est normalement absente de l'urine.",
               "explication": "Faux : c'est un soluté normalement présent."
             },
             {
+              "id": "j",
               "reponse": "La présence de corps cétoniques en faible quantité dans l'urine est toujours pathologique.",
               "explication": "Faux : ils sont présents en quantité relativement faible de façon physiologique."
             },
             {
+              "id": "k",
               "reponse": "La protéinurie physiologique est inférieure à 1,5 g par 24 heures.",
               "explication": "Faux : elle est inférieure à 150 mg par 24 heures."
             },
             {
+              "id": "l",
               "reponse": "La recherche des solutés normalement présents évalue l'intégrité du filtre glomérulaire.",
               "explication": "Faux : elle évalue l'efficacité de la filtration ; l'intégrité du filtre est évaluée par les protéinuries."
             }
@@ -365,55 +382,61 @@
         {
           "id": "rein-bioch-fonction-007",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'interprétation d'un bilan biochimique rénal, quelles propositions sont exactes ?",
           "cours": {
-            "page": 8,
-            "surligner": "il faut d'abord regarder l'aspect du sérum"
+            "surligner": "on regarde l'aspect du sérum"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Avant toute analyse, il faut regarder l'aspect du sérum.",
               "explication": "Vrai : on vérifie les indices de qualité (lipémie, hémolyse, ictère)."
             },
             {
+              "id": "b",
               "reponse": "Une hémolyse du prélèvement peut donner une fausse hyperkaliémie.",
               "explication": "Vrai : d'où l'importance de vérifier que le sérum n'est pas hémolysé."
             },
             {
+              "id": "c",
               "reponse": "L'urée, la créatinine et le débit de filtration glomérulaire forment la triade de l'insuffisance rénale.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "La créatinine est un marqueur d'insuffisance rénale et d'atteinte musculaire.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "La créatinine est le marqueur rénal le plus utilisé car son dosage est simple et peu cher.",
               "explication": "Vrai."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Une hémolyse du prélèvement peut donner une fausse hypokaliémie.",
               "explication": "Faux : elle donne une fausse hyperkaliémie."
             },
             {
+              "id": "g",
               "reponse": "L'urée, l'acide urique et la kaliémie forment la triade de l'insuffisance rénale.",
               "explication": "Faux : la triade est urée + créatinine + débit de filtration glomérulaire."
             },
             {
+              "id": "h",
               "reponse": "Le débit de filtration glomérulaire normal est d'environ 12 mL/min.",
               "explication": "Faux : il est d'environ 120 mL/min."
             },
             {
+              "id": "i",
               "reponse": "La créatinine est le marqueur rénal le plus utilisé car elle est spécifique du rein.",
               "explication": "Faux : elle est aussi un marqueur d'atteinte musculaire ; elle est utilisée car son dosage est simple et peu cher."
             },
             {
+              "id": "j",
               "reponse": "Les indices de qualité du sérum s'évaluent après l'interprétation des résultats.",
               "explication": "Faux : on regarde l'aspect du sérum avant toute analyse."
             }
@@ -422,71 +445,81 @@
         {
           "id": "rein-bioch-fonction-008",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le potassium et ses anomalies, quelles propositions sont exactes ?",
           "cours": {
-            "page": 10,
-            "surligner": "La première cause d'hypokaliémie est une carence d'apport"
+            "surligner": "La première cause d'hypokaliémie serait une carence d'apport"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Environ 800 mmol de potassium sont filtrés par le glomérule chaque jour.",
               "explication": "Vrai : 4,2 mmol/L × 180 L/jour."
             },
             {
+              "id": "b",
               "reponse": "Environ 65 % du potassium filtré est réabsorbé dans le tubule proximal.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "On retrouve environ 100 mmol de potassium par jour dans l'urine.",
               "explication": "Vrai : soit environ 12 % de la quantité filtrée."
             },
             {
+              "id": "d",
               "reponse": "Une hypokaliémie inférieure à 3 mmol/L met en jeu le pronostic vital.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "La première cause d'hypokaliémie est une carence d'apport en potassium.",
               "explication": "Vrai : plus rarement un transfert, ou des pertes digestives ou rénales."
             },
             {
+              "id": "f",
               "reponse": "La principale cause d'hyperkaliémie est l'insuffisance rénale, notamment aiguë.",
               "explication": "Vrai : par réduction de l'excrétion rénale du potassium."
             },
             {
+              "id": "g",
               "reponse": "La concentration de potassium est plus importante en intracellulaire qu'en extracellulaire.",
               "explication": "Vrai : un transfert vers l'extracellulaire donne une hyperkaliémie."
             },
             {
+              "id": "h",
               "reponse": "Une hyperkaliémie chez un patient dialysé nécessite un ajustement de la dialyse mais n'est pas forcément une urgence.",
               "explication": "Vrai : elle s'installe progressivement entre deux séances et est mieux tolérée."
             }
           ],
           "mauvaises": [
             {
+              "id": "i",
               "reponse": "La principale cause d'hyperkaliémie est une carence d'apport en potassium.",
               "explication": "Faux : la carence d'apport est la première cause d'hypokaliémie."
             },
             {
+              "id": "j",
               "reponse": "La première cause d'hypokaliémie est l'insuffisance rénale.",
               "explication": "Faux : l'insuffisance rénale est la principale cause d'hyperkaliémie."
             },
             {
+              "id": "k",
               "reponse": "La concentration de potassium est plus importante en extracellulaire qu'en intracellulaire.",
               "explication": "Faux : elle est plus importante en intracellulaire."
             },
             {
+              "id": "l",
               "reponse": "Un patient sain tolère bien une hyperkaliémie importante.",
               "explication": "Faux : l'impact cardiaque est fort ; seul l'insuffisant rénal, chez qui elle s'installe progressivement, la tolère mieux."
             },
             {
+              "id": "m",
               "reponse": "Environ 65 % du potassium filtré se retrouve dans l'urine.",
               "explication": "Faux : on en retrouve environ 12 % ; 65 % sont réabsorbés dans le tubule proximal."
             },
             {
+              "id": "n",
               "reponse": "Un transfert du potassium du milieu extracellulaire vers le milieu intracellulaire provoque une hyperkaliémie.",
               "explication": "Faux : il provoque une hypokaliémie."
             }
@@ -495,67 +528,76 @@
         {
           "id": "rein-bioch-fonction-009",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le calcium et la vitamine D au cours de l'insuffisance rénale chronique, quelles propositions sont exactes ?",
           "cours": {
-            "page": 12,
-            "surligner": "d'où une diminution de la synthèse de calcitriol"
+            "surligner": "à une diminution de la synthèse de calcitriol"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'insuffisance rénale chronique entraîne une réduction du nombre de néphrons.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "La réduction du nombre de néphrons diminue la synthèse de calcitriol, d'où une hypocalcémie.",
               "explication": "Vrai : hypocalcémie par défaut d'hydroxylation rénale en 1-alpha."
             },
             {
+              "id": "c",
               "reponse": "Le calcitriol est la forme active de la vitamine D.",
               "explication": "Vrai : c'est la 1,25-dihydroxyvitamine D."
             },
             {
+              "id": "d",
               "reponse": "L'hydroxylation de la vitamine D en position 1-alpha a lieu dans le tubule proximal du rein.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "La réduction du nombre de néphrons entraîne une rétention de phosphate.",
               "explication": "Vrai : responsable d'une hyperphosphatémie."
             },
             {
+              "id": "f",
               "reponse": "L'hypocalcémie stimule la synthèse de PTH.",
               "explication": "Vrai : pour corriger l'hypocalcémie."
             },
             {
+              "id": "g",
               "reponse": "Environ 2 % du calcium plasmatique se retrouve dans les urines.",
               "explication": "Vrai."
             }
           ],
           "mauvaises": [
             {
+              "id": "h",
               "reponse": "Le calcitriol est un précurseur de la vitamine D.",
               "explication": "Faux : c'est la forme active de la vitamine D (erreur corrigée dans le cours)."
             },
             {
+              "id": "i",
               "reponse": "L'insuffisance rénale chronique entraîne une hypophosphatémie par fuite urinaire de phosphate.",
               "explication": "Faux : elle entraîne une rétention de phosphate, donc une hyperphosphatémie."
             },
             {
+              "id": "j",
               "reponse": "L'hypocalcémie inhibe la synthèse de PTH.",
               "explication": "Faux : elle la stimule."
             },
             {
+              "id": "k",
               "reponse": "L'hydroxylation de la vitamine D en position 1-alpha a lieu dans l'anse de Henlé.",
               "explication": "Faux : elle a lieu dans le tubule proximal."
             },
             {
+              "id": "l",
               "reponse": "La réabsorption tubulaire du calcium est couplée à celle du sodium via un cotransporteur.",
               "explication": "Faux : c'est le phosphore qui est réabsorbé via un cotransporteur sodium-phosphate ; le calcium est réabsorbé passivement."
             },
             {
+              "id": "m",
               "reponse": "Environ 20 % du calcium plasmatique se retrouve dans les urines.",
               "explication": "Faux : environ 2 %."
             }
@@ -564,63 +606,71 @@
         {
           "id": "rein-bioch-fonction-010",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'acidose métabolique d'origine rénale et la régulation de l'équilibre acido-basique, quelles propositions sont exactes ?",
           "cours": {
-            "page": 13,
-            "surligner": "le rein, par la réabsorption des bicarbonates"
+            "surligner": "les reins, par la réabsorption des bicarbonates"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'acidose métabolique de l'insuffisance rénale peut s'accompagner d'un pH inférieur à 7,38.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "La concentration en bicarbonates est régulée essentiellement par le rein.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "La PCO2 est régulée par la ventilation pulmonaire.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "Le rein réabsorbe les bicarbonates au niveau du tubule proximal.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "Le rein élimine des ions H+ complexés au phosphate (H2PO4−).",
               "explication": "Vrai."
             },
             {
+              "id": "f",
               "reponse": "Le rein élimine des ions H+ sous forme d'ammonium (NH4+).",
               "explication": "Vrai : ions H+ complexés à l'azote."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "La PCO2 est régulée essentiellement par le rein.",
               "explication": "Faux : elle est régulée par la ventilation pulmonaire."
             },
             {
+              "id": "h",
               "reponse": "La concentration en bicarbonates est régulée essentiellement par la ventilation pulmonaire.",
               "explication": "Faux : elle est régulée essentiellement par le rein."
             },
             {
+              "id": "i",
               "reponse": "Le rein élimine les ions H+ principalement sous forme de bicarbonates.",
               "explication": "Faux : les bicarbonates sont réabsorbés ; les ions H+ sont éliminés complexés au phosphate ou sous forme d'ammonium."
             },
             {
+              "id": "j",
               "reponse": "Au cours d'une acidose métabolique, les bicarbonates plasmatiques augmentent.",
               "explication": "Faux : ils diminuent, consommés pour compenser la baisse du pH."
             },
             {
+              "id": "k",
               "reponse": "Il n'existe que deux niveaux de régulation de l'équilibre acido-basique : les tampons et le rein.",
               "explication": "Faux : il en existe 3 (tampons, poumons, rein)."
             },
             {
+              "id": "l",
               "reponse": "Le système tampon bicarbonate repose sur l'équilibre NH3 + H+ ⇌ NH4+.",
               "explication": "Faux : il repose sur l'équilibre CO2 + H2O ⇌ HCO3− + H+."
             }
@@ -629,59 +679,66 @@
         {
           "id": "rein-bioch-fonction-011",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le phosphore et l'hyperphosphatémie de l'insuffisance rénale, quelles propositions sont exactes ?",
           "cours": {
-            "page": 13,
-            "surligner": "Le rein est l'organe de la régulation de la phosphatémie"
+            "surligner": "le rein est l'organe de régulation de la phosphatémie"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le rein est l'organe de la régulation de la phosphatémie.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "Le phosphore est réabsorbé au niveau tubulaire à 70 à 80 %.",
               "explication": "Vrai, après filtration glomérulaire."
             },
             {
+              "id": "c",
               "reponse": "La réabsorption du phosphore est couplée à celle du sodium via un cotransporteur sodium-phosphate.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "La rétention phosphatée apparaît dès le début de l'insuffisance rénale.",
               "explication": "Vrai : pour une clairance de la créatinine de 60 à 70 mL/min."
             },
             {
+              "id": "e",
               "reponse": "En cas d'atteinte rénale, le rein n'adapte plus correctement l'excrétion urinaire de phosphate.",
               "explication": "Vrai : d'où l'hyperphosphatémie."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La rétention phosphatée n'apparaît qu'au stade terminal de l'insuffisance rénale.",
               "explication": "Faux : elle apparaît dès le début, pour une clairance de 60 à 70 mL/min."
             },
             {
+              "id": "g",
               "reponse": "Le phosphore est réabsorbé passivement par osmose au niveau des jonctions intercellulaires.",
               "explication": "Faux : c'est le mécanisme de réabsorption du calcium au tube proximal ; le phosphore utilise un cotransporteur sodium-phosphate."
             },
             {
+              "id": "h",
               "reponse": "L'hyperphosphatémie de l'insuffisance rénale est due à la diminution de la synthèse de calcitriol.",
               "explication": "Faux : elle est due à la rétention de phosphate ; la baisse du calcitriol explique l'hypocalcémie."
             },
             {
+              "id": "i",
               "reponse": "Le phosphore n'est pas filtré par le glomérule.",
               "explication": "Faux : il est filtré puis réabsorbé à 70 à 80 %."
             },
             {
+              "id": "j",
               "reponse": "Le phosphore est réabsorbé au niveau tubulaire à environ 99 %.",
               "explication": "Faux : 70 à 80 % ; 99 % est la part de l'ultrafiltrat réabsorbée."
             },
             {
+              "id": "k",
               "reponse": "La phosphatémie est régulée principalement par le foie.",
               "explication": "Faux : le rein est l'organe de la régulation de la phosphatémie."
             }
@@ -690,231 +747,68 @@
         {
           "id": "rein-bioch-fonction-012",
           "type": "qcm",
-          "mode": "annale",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "difficile",
           "question": "Concernant le bilan biochimique d'un patient insuffisant rénal chronique, quelles propositions sont exactes ?",
           "cours": {
-            "page": 10,
-            "surligner": "On a donc ici le tableau de l'insuffisance rénale"
+            "surligner": "bilan montre donc le tableau de l'insuffisance rénale"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Une kaliémie à 6,8 mmol/L correspond à une hyperkaliémie majeure.",
               "explication": "Vrai : valeurs de référence 3,4 à 4,5 mmol/L."
             },
             {
+              "id": "b",
               "reponse": "Des bicarbonates abaissés traduisent une acidose, les bicarbonates ayant été consommés pour tamponner la baisse du pH.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "Une calcémie basse s'interprète en tenant compte de la protidémie, car une partie du calcium est liée aux protéines.",
               "explication": "Vrai : d'où la vigilance devant une hypocalcémie sans hypoprotidémie."
             },
             {
+              "id": "d",
               "reponse": "Un débit de filtration glomérulaire estimé à 5 mL/min/1,73 m² correspond au stade 5 de la maladie rénale chronique.",
               "explication": "Vrai : stade 5 = DFG < 15 mL/min/1,73 m² (insuffisance rénale chronique terminale)."
             },
             {
+              "id": "e",
               "reponse": "Une créatininémie doit toujours être accompagnée d'une estimation du débit de filtration glomérulaire par la formule CKD-EPI.",
               "explication": "Vrai : recommandation de la Haute Autorité de santé."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Un débit de filtration glomérulaire estimé à 5 mL/min/1,73 m² correspond au stade 4 de la maladie rénale chronique.",
               "explication": "Faux : le stade 4 correspond à un DFG entre 15 et 29 ; en dessous de 15, c'est le stade 5."
             },
             {
+              "id": "g",
               "reponse": "Une kaliémie à 6,8 mmol/L est bien tolérée par un sujet sain.",
               "explication": "Faux : un sujet sain ne tolère pas cette hyperkaliémie (fort impact cardiaque)."
             },
             {
+              "id": "h",
               "reponse": "Des bicarbonates abaissés traduisent une alcalose métabolique.",
               "explication": "Faux : ils traduisent une acidose."
             },
             {
+              "id": "i",
               "reponse": "Au cours de l'insuffisance rénale chronique, l'hypocalcémie freine la synthèse de PTH.",
               "explication": "Faux : elle stimule la synthèse de PTH."
             },
             {
+              "id": "j",
               "reponse": "Une créatininémie à 885 µmol/L correspond à environ 2 fois la normale.",
               "explication": "Faux : elle correspond à environ 10 fois la normale."
             },
             {
+              "id": "k",
               "reponse": "Au cours de l'insuffisance rénale chronique, la phosphorémie diminue précocement.",
               "explication": "Faux : la rétention phosphatée entraîne une hyperphosphatémie dès le début de l'insuffisance rénale."
-            }
-          ]
-        },
-        {
-          "id": "rein-bioch-fonction-013",
-          "type": "qcm",
-          "mode": "annale",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Reins et voies urinaires",
-                "discipline": "Biochimie",
-                "annee": "2025-2026",
-                "qcm": 1
-              }
-            ]
-          },
-          "question": "Concernant l'évaluation biochimique de la fonction rénale, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 6,
-            "surligner": "La filtration glomérulaire filtre environ 180 litres"
-          },
-          "bonnes": [
-            {
-              "reponse": "Environ 180 L de plasma sont filtrés par jour par la filtration glomérulaire pour former l'urine primitive.",
-              "annale": true,
-              "explication": "Vrai (correction officielle)."
-            },
-            {
-              "reponse": "La concentration normale d'urée urinaire est comprise entre 200 et 500 mmol/24 h.",
-              "annale": true,
-              "explication": "Vrai (correction officielle)."
-            },
-            {
-              "reponse": "Il existe deux types de protéines urinaires physiologiques : environ 60 % d'origine plasmatique et 40 % d'origine rénale.",
-              "annale": true,
-              "explication": "Vrai (correction officielle)."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Le pH de l'urine est compris entre 3 et 5.",
-              "annale": true,
-              "explication": "Faux (correction officielle) : il est compris entre 5 et 8."
-            },
-            {
-              "reponse": "L'urée est une grosse molécule résultant du catabolisme protéique.",
-              "annale": true,
-              "explication": "Faux (correction officielle) : c'est une toute petite molécule (60 daltons)."
-            }
-          ]
-        },
-        {
-          "id": "rein-bioch-fonction-014",
-          "type": "qcm",
-          "mode": "annale",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Reins et voies urinaires",
-                "discipline": "Biochimie",
-                "annee": "2025-2026",
-                "qcm": 2
-              }
-            ]
-          },
-          "question": "Parmi ces solutés, lesquels sont normalement présents dans l'urine ?",
-          "cours": {
-            "page": 7,
-            "surligner": "Solutés normalement présents"
-          },
-          "bonnes": [
-            {
-              "reponse": "Les sels sont normalement présents dans l'urine.",
-              "annale": true,
-              "explication": "Vrai (correction officielle) : sodium, potassium, chlore."
-            },
-            {
-              "reponse": "La créatinine est normalement présente dans l'urine.",
-              "annale": true,
-              "explication": "Vrai (correction officielle) : issue de la dégradation de la phosphocréatine musculaire."
-            },
-            {
-              "reponse": "L'ammoniac est normalement présent dans l'urine.",
-              "annale": true,
-              "explication": "Vrai (correction officielle) : le cours cite l'ammonium (NH4+) parmi les solutés normalement présents."
-            },
-            {
-              "reponse": "Des hormones sont normalement présentes dans l'urine.",
-              "annale": true,
-              "explication": "Vrai (correction officielle)."
-            },
-            {
-              "reponse": "L'acide urique est normalement présent dans l'urine.",
-              "annale": true,
-              "explication": "Vrai (correction officielle) : issu du catabolisme des acides nucléiques."
-            },
-            {
-              "reponse": "L'urée est normalement présente dans l'urine.",
-              "annale": true,
-              "explication": "Vrai (correction officielle) : issue du catabolisme protéique."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "La myoglobine est normalement présente dans l'urine.",
-              "annale": true,
-              "explication": "Faux (correction officielle) : la myoglobinurie témoigne d'une rhabdomyolyse."
-            },
-            {
-              "reponse": "Les glucides sont normalement présents dans l'urine.",
-              "annale": true,
-              "explication": "Faux (correction officielle) : une glycosurie se voit notamment chez le diabétique."
-            },
-            {
-              "reponse": "Des protéines à plus de 150 mg/24 h sont normalement présentes dans l'urine.",
-              "annale": true,
-              "explication": "Faux (correction officielle) : au-delà de 150 mg/24 h, la protéinurie est pathologique."
-            }
-          ]
-        },
-        {
-          "id": "rein-bioch-fonction-015",
-          "type": "qcm",
-          "mode": "annale",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Reins et voies urinaires",
-                "discipline": "Biochimie",
-                "annee": "2025-2026",
-                "qcm": 3
-              }
-            ]
-          },
-          "question": "Concernant l'examen biochimique d'un patient insuffisant rénal, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 11,
-            "surligner": "s'installe de façon très progressive entre deux séances"
-          },
-          "bonnes": [
-            {
-              "reponse": "Chez l'insuffisant rénal, l'hypocalcémie s'explique par une diminution de la synthèse de calcitriol.",
-              "annale": true,
-              "explication": "Vrai (correction officielle)."
-            },
-            {
-              "reponse": "La créatinine et l'acide urique font partie des molécules « déchets » dont la concentration est modifiée chez l'insuffisant rénal.",
-              "annale": true,
-              "explication": "Vrai (correction officielle)."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Chez l'insuffisant rénal, l'hyperkaliémie est très mal supportée.",
-              "annale": true,
-              "explication": "Faux (correction officielle) : l'hyperkaliémie progressive est tolérée chez l'insuffisant rénal."
-            },
-            {
-              "reponse": "Chez l'insuffisant rénal, on peut observer une acidose métabolique d'origine pulmonaire.",
-              "annale": true,
-              "explication": "Faux (correction officielle) : elle est d'origine rénale."
-            },
-            {
-              "reponse": "Chez l'insuffisant rénal, la rétention phosphatée est responsable d'une hypophosphatémie.",
-              "annale": true,
-              "explication": "Faux (correction officielle) : elle est responsable d'une hyperphosphatémie."
             }
           ]
         }
@@ -926,119 +820,78 @@
       },
       "questions": [
         {
-          "id": "rein-bioch-fonction-016",
-          "type": "qcm",
-          "mode": "annale",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Reins et voies urinaires",
-                "discipline": "Biochimie",
-                "annee": "2024-2025",
-                "qcm": 1
-              }
-            ]
-          },
-          "question": "Concernant l'urée, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 16,
-            "surligner": "la concentration en urée sanguine dépend"
-          },
-          "bonnes": [
-            {
-              "reponse": "L'urée est le produit ultime du catabolisme protéique chez l'homme.",
-              "annale": true,
-              "explication": "Vrai (correction officielle)."
-            },
-            {
-              "reponse": "L'urée est un paramètre « grossier » de dépistage des maladies rénales.",
-              "annale": true,
-              "explication": "Vrai (correction officielle) : elle varie aussi avec le foie et le catabolisme protéique."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "La concentration en urée sanguine dépend de 2 paramètres.",
-              "annale": true,
-              "explication": "Faux (correction officielle) : elle dépend de 3 paramètres : catabolisme des protéines, filtration glomérulaire et débit tubulaire."
-            },
-            {
-              "reponse": "L'urée sanguine diminue avec l'âge et augmente au cours de la grossesse.",
-              "annale": true,
-              "explication": "Faux (correction officielle) : elle augmente avec l'âge et diminue au cours de la grossesse."
-            },
-            {
-              "reponse": "Un dysfonctionnement du cycle de l'urée entraîne une accumulation d'ammonium.",
-              "annale": true,
-              "explication": "Faux (correction officielle) : il entraîne une accumulation d'ammoniac."
-            }
-          ]
-        },
-        {
           "id": "rein-bioch-fonction-017",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le métabolisme de l'urée, quelles propositions sont exactes ?",
           "cours": {
-            "page": 14,
-            "surligner": "L'urée est une toute petite molécule"
+            "surligner": "L'urée est le témoin majeur du"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'urée est une très petite molécule d'environ 60 daltons.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "L'urée est très hydrosoluble et non toxique.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "L'urée est formée dans le foie à partir de deux molécules d'ammoniac et d'une molécule de dioxyde de carbone.",
               "explication": "Vrai : c'est l'uréogenèse (cycle de l'urée)."
             },
             {
+              "id": "d",
               "reponse": "L'élimination de l'urée est essentiellement rénale (environ 90 %).",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "L'urée subit une filtration glomérulaire presque totale.",
               "explication": "Vrai : elle reflète la fonction glomérulaire."
             },
             {
+              "id": "f",
               "reponse": "L'urée subit une réabsorption tubulaire partielle par diffusion passive.",
               "explication": "Vrai."
             },
             {
+              "id": "g",
               "reponse": "La formation d'urée est la voie de détoxification de l'azote.",
               "explication": "Vrai : l'ammoniac, toxique pour le cerveau, est éliminé sous forme d'urée."
             }
           ],
           "mauvaises": [
             {
+              "id": "h",
               "reponse": "L'urée est formée dans le muscle à partir de la créatine.",
               "explication": "Faux : c'est la créatinine qui se forme dans le muscle ; l'urée est formée dans le foie."
             },
             {
+              "id": "i",
               "reponse": "L'urée est toxique pour le cerveau.",
               "explication": "Faux : c'est l'ammoniac qui est toxique ; l'urée est non toxique."
             },
             {
+              "id": "j",
               "reponse": "L'urée subit une réabsorption tubulaire active saturable.",
               "explication": "Faux : la réabsorption de l'urée est partielle, par diffusion passive."
             },
             {
+              "id": "k",
               "reponse": "L'urée est éliminée de façon majeure par la sueur et la salive.",
               "explication": "Faux : son élimination y est faible ; elle est essentiellement rénale."
             },
             {
+              "id": "l",
               "reponse": "L'urée est le produit final du catabolisme des bases puriques.",
               "explication": "Faux : c'est l'acide urique."
             },
             {
+              "id": "m",
               "reponse": "L'urée est formée dans le foie à partir d'une molécule d'ammoniac et de deux molécules de dioxyde de carbone.",
               "explication": "Faux : deux molécules d'ammoniac et une molécule de dioxyde de carbone."
             }
@@ -1047,67 +900,76 @@
         {
           "id": "rein-bioch-fonction-018",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le dosage de l'urée et ses variations, quelles propositions sont exactes ?",
           "cours": {
-            "page": 16,
-            "surligner": "Les atteintes hépatiques diminuent l'urée sanguine"
+            "surligner": "l'urée diminue dans la cirrhose hépatique"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'urée sanguine normale est comprise entre 2,5 et 7,5 mmol/L.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "L'urée peut être dosée par méthode colorimétrique ou enzymatique.",
               "explication": "Vrai, sur sérum, plasma ou urines de 24 heures."
             },
             {
+              "id": "c",
               "reponse": "Un catabolisme protidique important, comme une fièvre ou un traumatisme musculaire, augmente l'urée sanguine.",
               "explication": "Vrai : plus on dégrade de protéines, plus on forme d'urée."
             },
             {
+              "id": "d",
               "reponse": "Les atteintes hépatiques sévères, comme la cirrhose, diminuent l'urée sanguine.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "Une baisse de la filtration glomérulaire augmente l'urée sanguine.",
               "explication": "Vrai."
             },
             {
+              "id": "f",
               "reponse": "Une augmentation de la réabsorption tubulaire de l'urée augmente l'urée sanguine.",
               "explication": "Vrai."
             },
             {
+              "id": "g",
               "reponse": "L'urée sanguine varie selon l'alimentation et le degré d'hydratation.",
               "explication": "Vrai."
             }
           ],
           "mauvaises": [
             {
+              "id": "h",
               "reponse": "Les atteintes hépatiques augmentent l'urée sanguine.",
               "explication": "Faux : elles la diminuent."
             },
             {
+              "id": "i",
               "reponse": "L'urée sanguine normale est comprise entre 0,62 et 1,11 mg/L.",
               "explication": "Faux : ce sont les valeurs normales de la cystatine C."
             },
             {
+              "id": "j",
               "reponse": "L'urée est un marqueur spécifique de l'atteinte rénale.",
               "explication": "Faux : c'est un paramètre grossier, non spécifique, qui varie aussi avec le foie et le catabolisme protéique."
             },
             {
+              "id": "k",
               "reponse": "L'urée sanguine est indépendante de l'apport protéique alimentaire.",
               "explication": "Faux : c'est la production de créatinine qui en est indépendante ; l'urée dépend du catabolisme protéique endogène et exogène."
             },
             {
+              "id": "l",
               "reponse": "En cas d'atteinte rénale, c'est l'augmentation de la sécrétion tubulaire de l'urée qui élève l'urée sanguine.",
               "explication": "Faux : c'est la baisse de la filtration et/ou l'augmentation de la réabsorption tubulaire (erreur corrigée dans le cours)."
             },
             {
+              "id": "m",
               "reponse": "L'urée urinaire normale est de 9 à 16 mmol/24 h.",
               "explication": "Faux : c'est la créatininurie de l'homme ; l'urée urinaire est de 200 à 500 mmol/24 h."
             }
@@ -1116,59 +978,66 @@
         {
           "id": "rein-bioch-fonction-019",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Concernant le métabolisme de la créatinine, quelles propositions sont exactes ?",
           "cours": {
-            "page": 16,
-            "surligner": "La créatinine est un produit du métabolisme musculaire"
+            "surligner": "produit du métabolisme musculaire dérivant de la créatine"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La créatinine est un produit du métabolisme musculaire.",
               "explication": "Vrai : et non hépatique."
             },
             {
+              "id": "b",
               "reponse": "La créatinine dérive de la créatine du muscle.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "La production de créatinine est proportionnelle à la masse musculaire.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "La production de créatinine est indépendante de l'apport protéique alimentaire.",
               "explication": "Vrai : toute la créatinine mesurée est d'origine endogène, contrairement à l'urée."
             },
             {
+              "id": "e",
               "reponse": "La créatine est synthétisée principalement dans le foie, la première étape ayant aussi lieu dans le rein.",
               "explication": "Vrai."
             },
             {
+              "id": "f",
               "reponse": "Dans le muscle, la créatine est phosphorylée en créatine-phosphate avec consommation d'ATP.",
               "explication": "Vrai : étape réversible."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "La créatinine est synthétisée au niveau rénal et hépatique.",
               "explication": "Faux : c'est la créatine qui est synthétisée dans le rein et le foie ; la créatinine se forme dans le muscle (erreur corrigée dans le cours)."
             },
             {
+              "id": "h",
               "reponse": "La production de créatinine dépend de l'apport protéique alimentaire.",
               "explication": "Faux : elle en est indépendante ; c'est l'urée qui en dépend."
             },
             {
+              "id": "i",
               "reponse": "La créatinine est le produit ultime du catabolisme protéique.",
               "explication": "Faux : c'est l'urée."
             },
             {
+              "id": "j",
               "reponse": "La production de créatinine est identique chez tous les individus.",
               "explication": "Faux : elle est proportionnelle à la masse musculaire."
             },
             {
+              "id": "k",
               "reponse": "La créatinine est formée dans le foie à partir de deux molécules d'ammoniac.",
               "explication": "Faux : c'est l'urée qui est formée ainsi."
             }
@@ -1177,63 +1046,71 @@
         {
           "id": "rein-bioch-fonction-020",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le dosage de la créatinine et ses variations, quelles propositions sont exactes ?",
           "cours": {
-            "page": 17,
             "surligner": "méthode recommandée par la Haute Autorité de santé"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La méthode enzymatique est la méthode de dosage de la créatinine recommandée par la Haute Autorité de santé.",
               "explication": "Vrai : c'est la plus fiable ; la colorimétrie est quasiment abandonnée."
             },
             {
+              "id": "b",
               "reponse": "La créatininémie est exprimée en µmol/L.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "La créatininémie normale de l'homme est d'environ 64 à 104 µmol/L.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "La créatininémie normale de la femme est d'environ 40 à 90 µmol/L.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "La créatininémie diminue chez les personnes âgées.",
               "explication": "Vrai : leur masse musculaire est généralement diminuée."
             },
             {
+              "id": "f",
               "reponse": "La créatininémie diminue au cours de la grossesse.",
               "explication": "Vrai : par dilution."
             },
             {
+              "id": "g",
               "reponse": "La créatininémie augmente chez les sujets très musclés.",
               "explication": "Vrai."
             }
           ],
           "mauvaises": [
             {
+              "id": "h",
               "reponse": "La méthode colorimétrique est la méthode de dosage de la créatinine recommandée par la Haute Autorité de santé.",
               "explication": "Faux : elle est quasiment abandonnée ; c'est la méthode enzymatique qui est recommandée."
             },
             {
+              "id": "i",
               "reponse": "La créatininémie augmente physiologiquement avec l'âge.",
               "explication": "Faux : elle diminue chez le sujet âgé ; c'est l'urée qui augmente avec l'âge."
             },
             {
+              "id": "j",
               "reponse": "La Haute Autorité de santé recommande d'exprimer la créatininémie en mg/L.",
               "explication": "Faux : elle doit être exprimée en µmol/L."
             },
             {
+              "id": "k",
               "reponse": "La créatininémie augmente après une amputation.",
               "explication": "Faux : elle diminue en cas de fonte musculaire importante ou d'amputation."
             },
             {
+              "id": "l",
               "reponse": "Les valeurs normales de la créatininémie sont identiques chez l'homme et chez la femme.",
               "explication": "Faux : elles dépendent du sexe (masse musculaire différente)."
             }
@@ -1242,59 +1119,66 @@
         {
           "id": "rein-bioch-fonction-021",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'acide urique, quelles propositions sont exactes ?",
           "cours": {
-            "page": 18,
             "surligner": "produit final du catabolisme des bases puriques"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'acide urique est le produit final du catabolisme des bases puriques.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "L'acide urique subit une filtration glomérulaire assez faible.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "L'acide urique subit une réabsorption tubulaire assez importante.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "L'acide urique ne peut pas être utilisé seul pour déceler une atteinte rénale.",
               "explication": "Vrai : il n'est pas très spécifique."
             },
             {
+              "id": "e",
               "reponse": "Une élévation de l'acide urique peut être à la fois la cause et la conséquence d'une insuffisance rénale chronique.",
               "explication": "Vrai : il a une toxicité rénale."
             },
             {
+              "id": "f",
               "reponse": "Une hyperuricémie peut résulter d'une hyperproduction, d'une diminution de la clairance rénale, ou des deux.",
               "explication": "Vrai."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "L'acide urique est le produit ultime du catabolisme protéique.",
               "explication": "Faux : c'est l'urée."
             },
             {
+              "id": "h",
               "reponse": "L'acide urique est un marqueur très spécifique de l'atteinte rénale.",
               "explication": "Faux : il n'est pas très spécifique."
             },
             {
+              "id": "i",
               "reponse": "L'acide urique est dépourvu de toxicité rénale.",
               "explication": "Faux : il a une toxicité rénale."
             },
             {
+              "id": "j",
               "reponse": "L'acide urique subit une filtration glomérulaire presque totale et une réabsorption tubulaire faible.",
               "explication": "Faux : c'est l'inverse (filtration assez faible, réabsorption assez importante) ; la filtration presque totale caractérise l'urée."
             },
             {
+              "id": "k",
               "reponse": "L'acide urique est issu de la dégradation de la phosphocréatine musculaire.",
               "explication": "Faux : c'est la créatinine."
             }
@@ -1303,59 +1187,66 @@
         {
           "id": "rein-bioch-fonction-022",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Concernant la maladie rénale chronique, quelles propositions sont exactes ?",
           "cours": {
-            "page": 19,
-            "surligner": "La maladie rénale chronique est définie comme une diminution progressive"
+            "surligner": "La maladie rénale chronique est une diminution progressive des"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La maladie rénale chronique est définie par la présence pendant plus de 3 mois de marqueurs d'atteinte rénale ou d'un débit de filtration glomérulaire inférieur à 60 mL/min/1,73 m².",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "Une estimation du débit de filtration glomérulaire et une recherche de marqueurs d'atteinte rénale sont recommandées chez les patients à risque de maladie rénale chronique.",
               "explication": "Vrai : rapport de la Haute Autorité de santé de 2011."
             },
             {
+              "id": "c",
               "reponse": "La protéinurie est recherchée pour évaluer le risque de progression de l'insuffisance rénale chronique.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "Les stades de la maladie rénale chronique reposent sur la sévérité de l'atteinte.",
               "explication": "Vrai : et non sur son origine."
             },
             {
+              "id": "e",
               "reponse": "L'albuminurie, l'hématurie et la leucocyturie sont des marqueurs d'atteinte rénale.",
               "explication": "Vrai."
             },
             {
+              "id": "f",
               "reponse": "Une maladie rénale chronique peut exister avec un débit de filtration glomérulaire normal.",
               "explication": "Vrai : stade 1, avec marqueurs d'atteinte rénale."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "La maladie rénale chronique est définie par un débit de filtration glomérulaire inférieur à 90 mL/min/1,73 m².",
               "explication": "Faux : le seuil de définition est 60 mL/min/1,73 m²."
             },
             {
+              "id": "h",
               "reponse": "Les stades de la maladie rénale chronique reposent sur l'origine de l'atteinte.",
               "explication": "Faux : ils reposent sur la sévérité."
             },
             {
+              "id": "i",
               "reponse": "Une maladie rénale chronique ne peut pas exister avec un débit de filtration glomérulaire normal.",
               "explication": "Faux : au stade 1, le DFG est normal ou augmenté avec des marqueurs d'atteinte rénale."
             },
             {
+              "id": "j",
               "reponse": "La recherche de la protéinurie n'a pas d'intérêt lorsque le débit de filtration glomérulaire est supérieur à 60 mL/min/1,73 m².",
               "explication": "Faux : c'est justement elle qui permet alors le diagnostic de maladie rénale."
             },
             {
+              "id": "k",
               "reponse": "La leucocyturie n'est pas un marqueur d'atteinte rénale.",
               "explication": "Faux : elle en fait partie, avec l'albuminurie et l'hématurie."
             }
@@ -1364,39 +1255,41 @@
         {
           "id": "rein-bioch-fonction-023",
           "type": "qcu",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Une maladie rénale chronique s'accompagne d'un débit de filtration glomérulaire de 35 mL/min/1,73 m². À quel stade correspond-elle ? (une seule réponse attendue)",
           "cours": {
-            "page": 19,
             "surligner": "Insuffisance rénale chronique modérée"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Un débit de filtration glomérulaire de 35 mL/min/1,73 m² correspond au stade 3B de la maladie rénale chronique.",
               "explication": "Vrai : stade 3B = DFG entre 30 et 44 (insuffisance rénale chronique modérée)."
             }
           ],
           "mauvaises": [
             {
+              "id": "b",
               "reponse": "Un débit de filtration glomérulaire de 35 mL/min/1,73 m² correspond au stade 3A de la maladie rénale chronique.",
               "explication": "Faux : le stade 3A correspond à un DFG entre 45 et 59."
             },
             {
+              "id": "c",
               "reponse": "Un débit de filtration glomérulaire de 35 mL/min/1,73 m² correspond au stade 4 de la maladie rénale chronique.",
               "explication": "Faux : le stade 4 correspond à un DFG entre 15 et 29 (insuffisance rénale chronique sévère)."
             },
             {
+              "id": "d",
               "reponse": "Un débit de filtration glomérulaire de 35 mL/min/1,73 m² correspond au stade 2 de la maladie rénale chronique.",
               "explication": "Faux : le stade 2 correspond à un DFG entre 60 et 89."
             },
             {
+              "id": "e",
               "reponse": "Un débit de filtration glomérulaire de 35 mL/min/1,73 m² correspond au stade 5 de la maladie rénale chronique.",
               "explication": "Faux : le stade 5 correspond à un DFG inférieur à 15 (insuffisance rénale terminale)."
             },
             {
+              "id": "f",
               "reponse": "Un débit de filtration glomérulaire de 35 mL/min/1,73 m² correspond au stade 1 de la maladie rénale chronique.",
               "explication": "Faux : le stade 1 correspond à un DFG supérieur ou égal à 90."
             }
@@ -1405,63 +1298,71 @@
         {
           "id": "rein-bioch-fonction-024",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Concernant le débit de filtration glomérulaire, quelles propositions sont exactes ?",
           "cours": {
-            "page": 20,
             "surligner": "Son déterminant principal est la pression intraglomérulaire"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le débit de filtration glomérulaire correspond au volume de plasma passant à travers la paroi capillaire glomérulaire par unité de temps.",
               "explication": "Vrai : il s'exprime en mL/min."
             },
             {
+              "id": "b",
               "reponse": "Le débit de filtration glomérulaire est le meilleur témoin de la fonction rénale.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "Le déterminant principal du débit de filtration glomérulaire est la pression intraglomérulaire.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "La pression intraglomérulaire dépend principalement de la pression artérielle et des résistances des artérioles afférente et efférente.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "Plus la pression qui pousse le sang dans le glomérule est forte, plus la quantité filtrée est importante.",
               "explication": "Vrai (dit à l'oral)."
             },
             {
+              "id": "f",
               "reponse": "La clairance rénale d'une substance est le volume de plasma totalement épuré de cette substance par le rein par unité de temps.",
               "explication": "Vrai."
             },
             {
+              "id": "g",
               "reponse": "Le débit de filtration glomérulaire peut être mesuré ou estimé.",
               "explication": "Vrai : la mesure donne la meilleure évaluation."
             }
           ],
           "mauvaises": [
             {
+              "id": "h",
               "reponse": "Le débit de filtration glomérulaire correspond au volume de sang filtré par le rein par unité de temps.",
               "explication": "Faux : c'est un volume de plasma, et non de sang."
             },
             {
+              "id": "i",
               "reponse": "Le déterminant principal du débit de filtration glomérulaire est la réabsorption tubulaire.",
               "explication": "Faux : c'est la pression intraglomérulaire ; seule la filtration est prise en compte."
             },
             {
+              "id": "j",
               "reponse": "La clairance rénale d'une substance est la quantité de cette substance excrétée dans l'urine par jour.",
               "explication": "Faux : c'est un volume de plasma épuré par unité de temps."
             },
             {
+              "id": "k",
               "reponse": "Le débit de filtration glomérulaire normal est d'environ 1,5 L/min.",
               "explication": "Faux : il est d'environ 120 mL/min ; 1,5 L est la diurèse quotidienne."
             },
             {
+              "id": "l",
               "reponse": "La créatininémie seule est un meilleur témoin de la fonction rénale que le débit de filtration glomérulaire.",
               "explication": "Faux : isolée, la créatininémie est un mauvais marqueur ; le DFG est le meilleur témoin."
             }
@@ -1471,55 +1372,61 @@
           "id": "rein-bioch-fonction-025",
           "type": "qrp",
           "nb_bonnes": 3,
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Quelles propriétés doit avoir une substance dont la clairance permet d'apprécier le débit de filtration glomérulaire ? (3 réponses attendues)",
           "cours": {
-            "page": 20,
             "surligner": "dont la production est constante"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Une substance dont la clairance apprécie le débit de filtration glomérulaire a une production constante.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "Une substance dont la clairance apprécie le débit de filtration glomérulaire est éliminée exclusivement par filtration glomérulaire.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "Une substance dont la clairance apprécie le débit de filtration glomérulaire n'est pas réabsorbée par les tubules.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "Une substance dont la clairance apprécie le débit de filtration glomérulaire n'est pas sécrétée par les tubules.",
               "explication": "Vrai."
             }
           ],
           "mauvaises": [
             {
+              "id": "e",
               "reponse": "Une substance dont la clairance apprécie le débit de filtration glomérulaire est sécrétée par le tubule.",
               "explication": "Faux : la sécrétion tubulaire de la créatinine fait justement surestimer le DFG par sa clairance."
             },
             {
+              "id": "f",
               "reponse": "Une substance dont la clairance apprécie le débit de filtration glomérulaire est totalement réabsorbée et catabolisée par le tubule proximal.",
               "explication": "Faux : c'est le devenir de la cystatine C ; la substance ne doit pas être réabsorbée."
             },
             {
+              "id": "g",
               "reponse": "Une substance dont la clairance apprécie le débit de filtration glomérulaire a une production proportionnelle à la masse musculaire.",
               "explication": "Faux : c'est le cas de la créatinine ; la production doit être constante."
             },
             {
+              "id": "h",
               "reponse": "Une substance dont la clairance apprécie le débit de filtration glomérulaire a une production qui dépend du catabolisme protéique.",
               "explication": "Faux : c'est le cas de l'urée."
             },
             {
+              "id": "i",
               "reponse": "Une substance dont la clairance apprécie le débit de filtration glomérulaire subit une réabsorption tubulaire partielle par diffusion passive.",
               "explication": "Faux : c'est le cas de l'urée."
             },
             {
+              "id": "j",
               "reponse": "Une substance dont la clairance apprécie le débit de filtration glomérulaire a un poids moléculaire supérieur à celui de l'albumine.",
               "explication": "Faux : une telle molécule n'est pas filtrée."
             }
@@ -1528,67 +1435,76 @@
         {
           "id": "rein-bioch-fonction-026",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la mesure du débit de filtration glomérulaire, quelles propositions sont exactes ?",
           "cours": {
-            "page": 20,
-            "surligner": "est la mesure directe de la clairance"
+            "surligner": "référence : mesure directe de la clairance"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La méthode de référence est la mesure directe de la clairance d'un traceur exogène injecté par voie intraveineuse.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "L'inuline et les produits de contraste iodés peuvent servir de traceurs exogènes pour mesurer le débit de filtration glomérulaire.",
               "explication": "Vrai : ils sont totalement filtrés, ni réabsorbés ni sécrétés."
             },
             {
+              "id": "c",
               "reponse": "La clairance se calcule par la formule (U × V) / P.",
               "explication": "Vrai : U = concentration urinaire, V = débit urinaire, P = concentration plasmatique."
             },
             {
+              "id": "d",
               "reponse": "La mesure de la clairance de la créatinine nécessite un prélèvement sanguin et un recueil des urines de 24 heures.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "La clairance de la créatinine est discrètement supérieure au débit de filtration glomérulaire car la créatinine est aussi sécrétée par le tubule.",
               "explication": "Vrai."
             },
             {
+              "id": "f",
               "reponse": "Le recueil des urines de 24 heures est souvent incomplet, même à l'hôpital.",
               "explication": "Vrai."
             },
             {
+              "id": "g",
               "reponse": "La mesure du débit de filtration glomérulaire est indiquée avant un don de rein.",
               "explication": "Vrai : comme pour le suivi d'un greffon ou les masses musculaires extrêmes."
             }
           ],
           "mauvaises": [
             {
+              "id": "h",
               "reponse": "La clairance de la créatinine est discrètement inférieure au débit de filtration glomérulaire car la créatinine est en partie réabsorbée.",
               "explication": "Faux : elle est discrètement supérieure, car la créatinine est sécrétée par le tubule."
             },
             {
+              "id": "i",
               "reponse": "La clairance se calcule par la formule (U × P) / V.",
               "explication": "Faux : la formule est (U × V) / P."
             },
             {
+              "id": "j",
               "reponse": "Le traceur exogène utilisé pour mesurer le débit de filtration glomérulaire doit être réabsorbé par le tubule proximal.",
               "explication": "Faux : il ne doit être ni réabsorbé ni sécrété."
             },
             {
+              "id": "k",
               "reponse": "La mesure de la clairance de la créatinine ne nécessite qu'un échantillon d'urine.",
               "explication": "Faux : elle nécessite un recueil des urines de 24 heures."
             },
             {
+              "id": "l",
               "reponse": "La créatinine urinaire est parfaitement stable d'un jour à l'autre.",
               "explication": "Faux : elle fluctue physiologiquement (masse musculaire, cyclisation de la créatine)."
             },
             {
+              "id": "m",
               "reponse": "La formule (U × V) / P s'applique chez l'enfant sans correction de surface corporelle.",
               "explication": "Faux : chez l'enfant, il faut calculer une surface corrigée (table de Dubois)."
             }
@@ -1597,67 +1513,76 @@
         {
           "id": "rein-bioch-fonction-027",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la formule de Cockcroft et Gault, quelles propositions sont exactes ?",
           "cours": {
-            "page": 21,
-            "surligner": "C'est la plus ancienne, assez simple"
+            "surligner": "c'est la formule la plus ancienne"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La formule de Cockcroft et Gault intègre l'âge, le poids, le sexe et la créatininémie.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "Dans la formule de Cockcroft et Gault, le coefficient K vaut 1,23 chez l'homme et 1,04 chez la femme.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "La formule de Cockcroft et Gault sous-estime le débit de filtration glomérulaire chez les personnes de plus de 75 ans et les sujets maigres.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "La formule de Cockcroft et Gault surestime le débit de filtration glomérulaire chez les obèses.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "La formule de Cockcroft et Gault estime une clairance de la créatinine, et non directement le débit de filtration glomérulaire.",
               "explication": "Vrai."
             },
             {
+              "id": "f",
               "reponse": "La formule de Cockcroft et Gault reste utilisée pour l'adaptation des posologies des médicaments.",
               "explication": "Vrai : selon les résumés des caractéristiques du produit."
             },
             {
+              "id": "g",
               "reponse": "La formule de Cockcroft et Gault a été établie avec la colorimétrie de Jaffé.",
               "explication": "Vrai : méthode moins fiable, qui n'est plus pratiquée."
             }
           ],
           "mauvaises": [
             {
+              "id": "h",
               "reponse": "Dans la formule de Cockcroft et Gault, le coefficient K vaut 1,23 chez la femme et 1,04 chez l'homme.",
               "explication": "Faux : 1,23 chez l'homme et 1,04 chez la femme."
             },
             {
+              "id": "i",
               "reponse": "La formule de Cockcroft et Gault est la formule d'estimation du débit de filtration glomérulaire recommandée par la Haute Autorité de santé.",
               "explication": "Faux : c'est la formule CKD-EPI."
             },
             {
+              "id": "j",
               "reponse": "La formule de Cockcroft et Gault ne fait appel ni au poids ni à la taille.",
               "explication": "Faux : c'est la formule MDRD ; Cockcroft et Gault intègre le poids."
             },
             {
+              "id": "k",
               "reponse": "La formule de Cockcroft et Gault s'utilise chez l'enfant.",
               "explication": "Faux : chez l'enfant, on utilise la formule de Schwartz."
             },
             {
+              "id": "l",
               "reponse": "Dans l'insuffisance rénale chronique, la formule de Cockcroft et Gault sous-estime le débit de filtration glomérulaire.",
               "explication": "Faux : elle le surestime, du fait de la sécrétion tubulaire de créatinine."
             },
             {
+              "id": "m",
               "reponse": "La formule de Cockcroft et Gault s'exprime directement en mL/min/1,73 m².",
               "explication": "Faux : c'est le cas de la formule MDRD ; Cockcroft et Gault donne des mL/min."
             }
@@ -1666,67 +1591,76 @@
         {
           "id": "rein-bioch-fonction-028",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la formule MDRD, quelles propositions sont exactes ?",
           "cours": {
-            "page": 22,
             "surligner": "ne fait appel ni au poids, ni à la taille"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La formule MDRD ne fait appel ni au poids ni à la taille.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "La formule MDRD s'exprime directement en mL/min/1,73 m².",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "La formule MDRD a été établie dans une population de patients atteints d'insuffisance rénale chronique.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "La formule MDRD sous-estime la fonction rénale chez les patients à fonction rénale normale.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "La formule MDRD ne donne une valeur précise qu'en dessous de 60 mL/min.",
               "explication": "Vrai : au-dessus, elle rend « supérieur à 60 mL/min »."
             },
             {
+              "id": "f",
               "reponse": "La formule MDRD a été établie avec la méthode enzymatique de dosage de la créatinine.",
               "explication": "Vrai, comme la formule CKD-EPI."
             },
             {
+              "id": "g",
               "reponse": "La formule MDRD intègre l'âge, le sexe, un facteur ethnique et la créatininémie.",
               "explication": "Vrai."
             }
           ],
           "mauvaises": [
             {
+              "id": "h",
               "reponse": "La formule MDRD surestime la fonction rénale chez les patients à fonction rénale normale.",
               "explication": "Faux : elle la sous-estime."
             },
             {
+              "id": "i",
               "reponse": "La formule MDRD a été établie dans une population indemne de pathologie rénale.",
               "explication": "Faux : dans une population d'insuffisants rénaux chroniques."
             },
             {
+              "id": "j",
               "reponse": "La formule MDRD intègre le poids du patient.",
               "explication": "Faux : c'est la formule de Cockcroft et Gault qui intègre le poids."
             },
             {
+              "id": "k",
               "reponse": "La formule MDRD est la formule recommandée aujourd'hui par la Haute Autorité de santé.",
               "explication": "Faux : c'est la formule CKD-EPI ; la MDRD n'est quasiment plus utilisée."
             },
             {
+              "id": "l",
               "reponse": "La formule MDRD a été établie avec la colorimétrie de Jaffé.",
               "explication": "Faux : c'est la formule de Cockcroft et Gault."
             },
             {
+              "id": "m",
               "reponse": "La formule MDRD repose sur la créatine sanguine.",
               "explication": "Faux : elle repose sur la créatinine sanguine (erreur corrigée dans le cours)."
             }
@@ -1735,71 +1669,81 @@
         {
           "id": "rein-bioch-fonction-029",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la formule CKD-EPI, quelles propositions sont exactes ?",
           "cours": {
-            "page": 22,
-            "surligner": "Les formules CKD-EPI sont probablement les meilleures"
+            "surligner": "Les formules CKD-EPI (Chronic Kidney Disease Epidemiology Collaboration)"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La formule CKD-EPI est la formule d'estimation du débit de filtration glomérulaire recommandée par la Haute Autorité de santé.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "La formule CKD-EPI de 2009 estime le débit de filtration glomérulaire à partir de la créatininémie, de l'âge, du sexe et de l'origine ethnique.",
               "explication": "Vrai (l'âge a été ajouté par correction dans le cours)."
             },
             {
+              "id": "c",
               "reponse": "Pour un patient d'origine afro-américaine, le résultat de la formule CKD-EPI est multiplié par 1,159.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "En France, la correction ethnique de la formule CKD-EPI est faite par le clinicien.",
               "explication": "Vrai : le laboratoire ne peut pas demander l'origine ethnique du patient."
             },
             {
+              "id": "e",
               "reponse": "La formule CKD-EPI n'est pas validée chez les patients de plus de 75 ans.",
               "explication": "Vrai."
             },
             {
+              "id": "f",
               "reponse": "La formule CKD-EPI n'est pas validée chez l'enfant.",
               "explication": "Vrai : on utilise alors la formule de Schwartz."
             },
             {
+              "id": "g",
               "reponse": "La formule CKD-EPI n'est pas validée chez les patients dénutris.",
               "explication": "Vrai, ni chez ceux ayant une alimentation pauvre en protéines animales."
             },
             {
+              "id": "h",
               "reponse": "La formule CKD-EPI présente les meilleures performances quel que soit le niveau de la fonction rénale.",
               "explication": "Vrai : biais, précision, exactitude."
             }
           ],
           "mauvaises": [
             {
+              "id": "i",
               "reponse": "La formule CKD-EPI ne prend pas en compte l'âge du patient.",
               "explication": "Faux : elle intègre l'âge (erreur corrigée dans le cours)."
             },
             {
+              "id": "j",
               "reponse": "La formule CKD-EPI a été établie avec la colorimétrie de Jaffé.",
               "explication": "Faux : elle a été établie avec la méthode enzymatique ; c'est Cockcroft et Gault qui repose sur Jaffé."
             },
             {
+              "id": "k",
               "reponse": "La formule CKD-EPI mesure le débit de filtration glomérulaire.",
               "explication": "Faux : elle l'estime."
             },
             {
+              "id": "l",
               "reponse": "La formule CKD-EPI est validée chez les patients d'origine asiatique.",
               "explication": "Faux : elle n'est validée que chez les patients d'origine caucasienne ou africaine."
             },
             {
+              "id": "m",
               "reponse": "Pour un patient d'origine afro-américaine, le résultat de la formule CKD-EPI est multiplié par 1,23.",
               "explication": "Faux : par 1,159 ; 1,23 est le coefficient K de l'homme dans Cockcroft et Gault."
             },
             {
+              "id": "n",
               "reponse": "La formule CKD-EPI-cystatine C est la plus utilisée en pratique courante en France.",
               "explication": "Faux : le dosage de la cystatine C n'est pas remboursé ; on reste sur la formule de la créatinine."
             }
@@ -1808,75 +1752,86 @@
         {
           "id": "rein-bioch-fonction-030",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les caractéristiques de la cystatine C, quelles propositions sont exactes ?",
           "cours": {
-            "page": 24,
-            "surligner": "C'est une protéine de petite taille"
+            "surligner": "protéine de petite taille"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La cystatine C est un puissant inhibiteur des cystéine-protéases.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "La cystatine C est synthétisée par toutes les cellules nucléées de l'organisme.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "La production de cystatine C est constante car elle est codée par un gène de ménage.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "La cystatine C est une petite protéine d'environ 13 kilodaltons.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "La cystatine C est chargée positivement au pH physiologique.",
               "explication": "Vrai."
             },
             {
+              "id": "f",
               "reponse": "La cystatine C est librement filtrée par le glomérule.",
               "explication": "Vrai."
             },
             {
+              "id": "g",
               "reponse": "La cystatine C est totalement réabsorbée et catabolisée dans le tube contourné proximal.",
               "explication": "Vrai."
             },
             {
+              "id": "h",
               "reponse": "La demi-vie de la cystatine C est courte, d'environ 2 heures.",
               "explication": "Vrai."
             },
             {
+              "id": "i",
               "reponse": "La concentration sérique de cystatine C augmente en cas de maladie rénale d'origine glomérulaire.",
               "explication": "Vrai : elle dépend uniquement du DFG."
             }
           ],
           "mauvaises": [
             {
+              "id": "j",
               "reponse": "La production de cystatine C est proportionnelle à la masse musculaire.",
               "explication": "Faux : c'est la créatinine ; la production de cystatine C est constante."
             },
             {
+              "id": "k",
               "reponse": "La cystatine C est chargée négativement au pH physiologique.",
               "explication": "Faux : elle est chargée positivement."
             },
             {
+              "id": "l",
               "reponse": "La cystatine C est sécrétée par le tubule, ce qui fait surestimer le débit de filtration glomérulaire.",
               "explication": "Faux : c'est la créatinine qui est sécrétée ; la cystatine C est réabsorbée et catabolisée."
             },
             {
+              "id": "m",
               "reponse": "La cystatine C est une grosse protéine de 67 kilodaltons.",
               "explication": "Faux : c'est le poids de l'albumine ; la cystatine C pèse 13 kilodaltons."
             },
             {
+              "id": "n",
               "reponse": "La cystatine C est synthétisée uniquement par le foie.",
               "explication": "Faux : elle est synthétisée par toutes les cellules nucléées."
             },
             {
+              "id": "o",
               "reponse": "La demi-vie de la cystatine C est d'environ 2 semaines.",
               "explication": "Faux : elle est d'environ 2 heures."
             }
@@ -1885,63 +1840,71 @@
         {
           "id": "rein-bioch-fonction-031",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le dosage de la cystatine C, quelles propositions sont exactes ?",
           "cours": {
-            "page": 24,
             "surligner": "pas de dosage dans les urines"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La cystatine C se dose dans le sérum ou le plasma.",
               "explication": "Vrai (voire le liquide cérébrospinal, rarement)."
             },
             {
+              "id": "b",
               "reponse": "La cystatine C ne se dose pas dans les urines car elle y est peu stable.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "La cystatine C se dose par immunodosage en turbidimétrie ou en néphélémétrie.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "Le dosage de la cystatine C n'est pas remboursé par la Sécurité sociale.",
               "explication": "Vrai : il est standardisé mais coûteux."
             },
             {
+              "id": "e",
               "reponse": "Les valeurs normales de la cystatine C sont d'environ 0,62 à 1,11 mg/L.",
               "explication": "Vrai."
             },
             {
+              "id": "f",
               "reponse": "La cystatinémie ne varie pas selon le sexe.",
               "explication": "Vrai."
             },
             {
+              "id": "g",
               "reponse": "Avant l'âge de 1 an, la cystatinémie est très supérieure aux valeurs normales.",
               "explication": "Vrai : faible volume de distribution."
             }
           ],
           "mauvaises": [
             {
+              "id": "h",
               "reponse": "La cystatine C se dose préférentiellement dans les urines de 24 heures.",
               "explication": "Faux : elle ne se dose pas dans les urines (peu stable)."
             },
             {
+              "id": "i",
               "reponse": "La cystatine C se dose par méthode enzymatique.",
               "explication": "Faux : c'est la méthode recommandée pour la créatinine ; la cystatine C se dose par immunodosage."
             },
             {
+              "id": "j",
               "reponse": "La cystatinémie est plus élevée chez l'homme que chez la femme.",
               "explication": "Faux : pas de différence selon le sexe."
             },
             {
+              "id": "k",
               "reponse": "Les valeurs normales de la cystatine C sont de 2,5 à 7,5 mmol/L.",
               "explication": "Faux : ce sont les valeurs de l'urée sanguine."
             },
             {
+              "id": "l",
               "reponse": "Le dosage de la cystatine C est peu coûteux et remboursé.",
               "explication": "Faux : il est coûteux et non remboursé."
             }
@@ -1950,67 +1913,76 @@
         {
           "id": "rein-bioch-fonction-032",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "difficile",
           "question": "Concernant les conséquences biochimiques de l'insuffisance rénale chronique et l'effet d'une séance de dialyse, quelles propositions sont exactes ?",
           "cours": {
-            "page": 26,
-            "surligner": "anémie normochrome, normocytaire, arégénérative"
+            "surligner": "anémie normochrome normocytaire arégénérative"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Une séance de dialyse normalise la kaliémie.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "Une séance de dialyse corrige l'acidose.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "Une séance de dialyse diminue la phosphorémie.",
               "explication": "Vrai : la dialyse filtre un maximum d'ions."
             },
             {
+              "id": "d",
               "reponse": "Après une séance de dialyse, l'urée et la créatinine diminuent sans se normaliser.",
               "explication": "Vrai, du fait de l'insuffisance rénale chronique."
             },
             {
+              "id": "e",
               "reponse": "Une séance de dialyse ne corrige pas l'insuffisance rénale chronique terminale.",
               "explication": "Vrai : le DFG reste inférieur à 15 mL/min."
             },
             {
+              "id": "f",
               "reponse": "L'insuffisance rénale chronique s'accompagne d'une anémie normochrome, normocytaire, arégénérative.",
               "explication": "Vrai."
             },
             {
+              "id": "g",
               "reponse": "L'anémie de l'insuffisance rénale chronique est due à un défaut de production d'érythropoïétine.",
               "explication": "Vrai."
             }
           ],
           "mauvaises": [
             {
+              "id": "h",
               "reponse": "L'anémie de l'insuffisance rénale chronique est microcytaire et régénérative.",
               "explication": "Faux : elle est normochrome, normocytaire, arégénérative."
             },
             {
+              "id": "i",
               "reponse": "L'anémie de l'insuffisance rénale chronique est due à un défaut de synthèse de calcitriol.",
               "explication": "Faux : elle est due au défaut d'érythropoïétine ; le défaut de calcitriol explique l'hypocalcémie."
             },
             {
+              "id": "j",
               "reponse": "Une séance de dialyse normalise le débit de filtration glomérulaire.",
               "explication": "Faux : l'insuffisance rénale reste au stade terminal."
             },
             {
+              "id": "k",
               "reponse": "Une séance de dialyse augmente la phosphorémie.",
               "explication": "Faux : elle la diminue."
             },
             {
+              "id": "l",
               "reponse": "Une séance de dialyse aggrave l'hyperkaliémie.",
               "explication": "Faux : elle normalise la kaliémie."
             },
             {
+              "id": "m",
               "reponse": "L'insuffisance rénale chronique entraîne une alcalose métabolique.",
               "explication": "Faux : elle entraîne une acidose métabolique."
             }
@@ -2019,63 +1991,71 @@
         {
           "id": "rein-bioch-fonction-033",
           "type": "qcm",
-          "mode": "annale",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'urée et la créatinine comme marqueurs de la fonction rénale, quelles propositions sont exactes ?",
           "cours": {
-            "page": 19,
-            "surligner": "lequel est le meilleur marqueur, ou le moins mauvais"
+            "surligner": "L'urée et la créatinine sont les deux marqueurs"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'urée et la créatinine sont les deux marqueurs dosés en routine pour évaluer la fonction rénale.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "La créatinine est issue de la dégradation de la phosphocréatine musculaire.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "Contrairement à l'urée, la production de créatinine est indépendante de l'apport protéique alimentaire.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "Isolément, la créatininémie est un mauvais marqueur d'atteinte rénale.",
               "explication": "Vrai : elle dépend aussi de la masse musculaire ; il faut l'associer au DFG."
             },
             {
+              "id": "e",
               "reponse": "L'urée est avant tout un marqueur du catabolisme azoté.",
               "explication": "Vrai : c'est un marqueur grossier de la fonction rénale."
             },
             {
+              "id": "f",
               "reponse": "L'urée et la créatininémie diminuent toutes deux au cours de la grossesse.",
               "explication": "Vrai : effet de dilution."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "L'urée et la créatinine sont toutes deux synthétisées dans le foie.",
               "explication": "Faux : l'urée est formée dans le foie, la créatinine dans le muscle."
             },
             {
+              "id": "h",
               "reponse": "L'urée et la créatininémie augmentent toutes deux physiologiquement avec l'âge.",
               "explication": "Faux : l'urée augmente avec l'âge, la créatininémie diminue chez le sujet âgé."
             },
             {
+              "id": "i",
               "reponse": "La créatinine est le produit ultime du catabolisme protéique.",
               "explication": "Faux : c'est l'urée."
             },
             {
+              "id": "j",
               "reponse": "L'urée est un meilleur marqueur de la fonction rénale que la créatinine associée au débit de filtration glomérulaire.",
               "explication": "Faux : l'urée est un marqueur grossier et non spécifique."
             },
             {
+              "id": "k",
               "reponse": "Une atteinte hépatique sévère augmente l'urée sanguine.",
               "explication": "Faux : elle la diminue."
             },
             {
+              "id": "l",
               "reponse": "La production de créatinine augmente avec un régime riche en protéines.",
               "explication": "Faux : elle est indépendante de l'apport protéique."
             }
@@ -2084,55 +2064,61 @@
         {
           "id": "rein-bioch-fonction-034",
           "type": "qcm",
-          "mode": "annale",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "difficile",
           "question": "Concernant le diagnostic et le suivi de la maladie rénale chronique, quelles propositions sont exactes ?",
           "cours": {
-            "page": 18,
             "surligner": "une recherche de marqueurs d'atteinte rénale"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le diagnostic d'insuffisance rénale chronique repose sur l'estimation du débit de filtration glomérulaire par une équation validée, et non sur une valeur de créatininémie.",
               "explication": "Vrai : position du groupe de travail de néphrologie."
             },
             {
+              "id": "b",
               "reponse": "Un débit de filtration glomérulaire entre 15 et 29 mL/min/1,73 m² correspond à une insuffisance rénale chronique sévère.",
               "explication": "Vrai : stade 4."
             },
             {
+              "id": "c",
               "reponse": "La recherche de la protéinurie permet d'établir le diagnostic de maladie rénale lorsque le débit de filtration glomérulaire est supérieur à 60 mL/min/1,73 m².",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "Une hyperphosphatémie peut apparaître dès le début de l'insuffisance rénale chronique.",
               "explication": "Vrai : la rétention phosphatée apparaît pour une clairance de 60 à 70 mL/min."
             },
             {
+              "id": "e",
               "reponse": "L'insuffisance rénale chronique terminale s'accompagne d'une hyperkaliémie et d'une acidose métabolique.",
               "explication": "Vrai : comme dans le cas clinique du cours."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "Un débit de filtration glomérulaire supérieur à 60 mL/min/1,73 m² exclut une maladie rénale chronique.",
               "explication": "Faux : aux stades 1 et 2, le DFG est supérieur à 60 avec des marqueurs d'atteinte rénale."
             },
             {
+              "id": "g",
               "reponse": "La formule de Cockcroft et Gault doit être utilisée préférentiellement pour le diagnostic de l'insuffisance rénale chronique.",
               "explication": "Faux : elle ne doit plus être utilisée ; on utilise CKD-EPI."
             },
             {
+              "id": "h",
               "reponse": "Un débit de filtration glomérulaire entre 15 et 29 mL/min/1,73 m² correspond à une insuffisance rénale chronique terminale.",
               "explication": "Faux : c'est le stade 4 (sévère) ; le stade terminal correspond à un DFG < 15."
             },
             {
+              "id": "i",
               "reponse": "Les stades de la maladie rénale chronique sont définis par la valeur de la créatininémie.",
               "explication": "Faux : ils sont définis par le débit de filtration glomérulaire."
             },
             {
+              "id": "j",
               "reponse": "Une maladie rénale chronique est définie par des marqueurs d'atteinte rénale persistant plus de 3 semaines.",
               "explication": "Faux : ils doivent persister plus de 3 mois."
             }
@@ -2141,59 +2127,66 @@
         {
           "id": "rein-bioch-fonction-035",
           "type": "qcm",
-          "mode": "annale",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "difficile",
           "question": "Concernant la créatinine et la cystatine C comme marqueurs endogènes de la fonction rénale, quelles propositions sont exactes ?",
           "cours": {
-            "page": 24,
-            "surligner": "le bon témoin de la filtration glomérulaire"
+            "surligner": "dosée isolément, c'est un mauvais marqueur"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La production de cystatine C est constante, contrairement à celle de la créatinine qui dépend de la masse musculaire.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "La cystatine C fait partie des protéines de bas poids moléculaire retrouvées dans l'urine en cas de protéinurie tubulaire.",
               "explication": "Vrai : normalement totalement réabsorbée, elle apparaît dans l'urine si le tubule proximal est atteint."
             },
             {
+              "id": "c",
               "reponse": "La formule CKD-EPI-créatinine-cystatine C affine l'estimation du débit de filtration glomérulaire.",
               "explication": "Vrai : elle prend en compte la créatininémie et la cystatinémie."
             },
             {
+              "id": "d",
               "reponse": "La créatininémie dépend du sexe, contrairement à la cystatinémie.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "La créatinine est sécrétée par le tubule.",
               "explication": "Vrai : d'où une clairance de la créatinine discrètement supérieure au DFG."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La cystatine C est normalement retrouvée en grande quantité dans l'urine.",
               "explication": "Faux : elle est totalement réabsorbée et catabolisée dans le tube contourné proximal."
             },
             {
+              "id": "g",
               "reponse": "La cystatine C, comme la créatinine, est produite par le muscle.",
               "explication": "Faux : elle est produite par toutes les cellules nucléées."
             },
             {
+              "id": "h",
               "reponse": "La cystatine C est une protéine de haut poids moléculaire retrouvée dans l'urine en cas d'atteinte glomérulaire.",
               "explication": "Faux : c'est une petite protéine (13 kilodaltons), marqueur d'atteinte tubulaire dans l'urine."
             },
             {
+              "id": "i",
               "reponse": "Le dosage de la cystatine C est recommandé en première intention à la place de la créatinine.",
               "explication": "Faux : on reste sur la créatinine ; le dosage de la cystatine C n'est pas remboursé."
             },
             {
+              "id": "j",
               "reponse": "La créatinine est librement filtrée puis totalement réabsorbée par le tubule proximal.",
               "explication": "Faux : c'est le devenir de la cystatine C ; la créatinine est sécrétée par le tubule."
             },
             {
+              "id": "k",
               "reponse": "La cystatinémie dépend du catabolisme protéique.",
               "explication": "Faux : c'est l'urée ; la cystatinémie dépend uniquement du DFG."
             }
@@ -2209,63 +2202,71 @@
         {
           "id": "rein-bioch-fonction-036",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'élimination urinaire physiologique des protéines, quelles propositions sont exactes ?",
           "cours": {
-            "page": 27,
-            "surligner": "La limite entre protéines filtrées et non filtrées est l'albumine"
+            "surligner": "le poids moléculaire de l'albumine (67 kDa) sert de seuil"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La protéinurie physiologique est de l'ordre de 20 à 150 mg/24 h.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "Les protéines urinaires d'origine rénale comprennent des IgA sécrétoires synthétisées localement.",
               "explication": "Vrai : elles représentent 40 % des protéines urinaires."
             },
             {
+              "id": "c",
               "reponse": "L'urine définitive contient physiologiquement environ 1/3 d'albumine et 2/3 de globulines.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "La limite entre protéines filtrées et non filtrées est l'albumine, de 67 kilodaltons.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "Les microprotéines filtrées sont normalement réabsorbées en grande partie par le tubule.",
               "explication": "Vrai : on ne les retrouve normalement plus dans l'urine."
             },
             {
+              "id": "f",
               "reponse": "La protéine de Tamm-Horsfall provient de la sécrétion tubulaire.",
               "explication": "Vrai."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "L'urine définitive contient physiologiquement environ 2/3 d'albumine et 1/3 de globulines.",
               "explication": "Faux : 1/3 d'albumine et 2/3 de globulines."
             },
             {
+              "id": "h",
               "reponse": "Les protéines de poids moléculaire supérieur à celui de l'albumine sont librement filtrées.",
               "explication": "Faux : ce sont les protéines plus petites que l'albumine qui sont filtrées."
             },
             {
+              "id": "i",
               "reponse": "La limite entre protéines filtrées et non filtrées est la transferrine.",
               "explication": "Faux : c'est l'albumine (67 kilodaltons)."
             },
             {
+              "id": "j",
               "reponse": "Les IgA sécrétoires urinaires proviennent de la filtration glomérulaire.",
               "explication": "Faux : elles sont synthétisées localement (origine rénale)."
             },
             {
+              "id": "k",
               "reponse": "La protéinurie physiologique est de l'ordre de 1 à 3 g/24 h.",
               "explication": "Faux : 20 à 150 mg/24 h."
             },
             {
+              "id": "l",
               "reponse": "La réabsorption tubulaire proximale des protéines porte essentiellement sur les protéines de haut poids moléculaire.",
               "explication": "Faux : elle porte essentiellement sur les protéines de bas poids moléculaire."
             }
@@ -2274,63 +2275,71 @@
         {
           "id": "rein-bioch-fonction-037",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "facile",
           "question": "Concernant la protéinurie pathologique, quelles propositions sont exactes ?",
           "cours": {
-            "page": 27,
-            "surligner": "On peut avoir une protéinurie sans insuffisance rénale"
+            "surligner": "une protéinurie peut exister sans insuffisance rénale"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Toute protéinurie permanente supérieure à 0,15 g/24 h doit être considérée comme pathologique.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "On peut avoir une protéinurie sans insuffisance rénale.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "Une protéinurie peut être intermittente, liée à un effort, une fièvre ou un état de jeûne.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "La protéinurie est l'une des premières manifestations des affections rénales.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "La recherche de la protéinurie sert à apprécier le risque de maladie cardiovasculaire, notamment chez les diabétiques.",
               "explication": "Vrai."
             },
             {
+              "id": "f",
               "reponse": "La recherche et le suivi de la protéinurie servent à évaluer l'efficacité de la prise en charge thérapeutique de la maladie rénale chronique.",
               "explication": "Vrai."
             },
             {
+              "id": "g",
               "reponse": "Une protéinurie pathologique peut être d'origine glomérulaire, tubulaire ou mixte.",
               "explication": "Vrai."
             }
           ],
           "mauvaises": [
             {
+              "id": "h",
               "reponse": "Une protéinurie témoigne toujours d'une insuffisance rénale.",
               "explication": "Faux : on peut avoir une protéinurie sans insuffisance rénale."
             },
             {
+              "id": "i",
               "reponse": "Une protéinurie intermittente après un effort signe une maladie rénale chronique.",
               "explication": "Faux : une protéinurie intermittente peut être liée à un effort, une fièvre ou un jeûne."
             },
             {
+              "id": "j",
               "reponse": "Une protéinurie permanente de 0,5 g/24 h est physiologique.",
               "explication": "Faux : au-delà de 0,15 g/24 h, elle est pathologique."
             },
             {
+              "id": "k",
               "reponse": "L'évaluation de la protéinurie est indispensable pour rendre compte de toute affection rénale.",
               "explication": "Faux : on peut aussi évaluer la créatininurie ou le DFG."
             },
             {
+              "id": "l",
               "reponse": "La recherche de la protéinurie n'a pas d'intérêt dans l'appréciation du risque cardiovasculaire.",
               "explication": "Faux : elle sert notamment à l'apprécier chez les diabétiques."
             }
@@ -2339,59 +2348,66 @@
         {
           "id": "rein-bioch-fonction-038",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la protéinurie glomérulaire, quelles propositions sont exactes ?",
           "cours": {
-            "page": 28,
             "surligner": "constituée pour plus de 80 % d'albumine"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La protéinurie glomérulaire est due à une altération de la perméabilité de la membrane basale du glomérule.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "La protéinurie glomérulaire peut résulter d'une modification de la charge ou de la taille des pores de la barrière glomérulaire.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "Une protéinurie glomérulaire sélective est constituée pour plus de 80 % d'albumine.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "Une protéinurie glomérulaire non sélective contient toutes les classes de globulines du sérum.",
               "explication": "Vrai : avec moins de 80 % d'albumine."
             },
             {
+              "id": "e",
               "reponse": "Dans une protéinurie glomérulaire, on retrouve dans l'urine des protéines de haut poids moléculaire.",
               "explication": "Vrai : de poids moléculaire supérieur à celui de l'albumine."
             },
             {
+              "id": "f",
               "reponse": "On parle de protéinurie glomérulaire lorsque la concentration urinaire est supérieure à 1 g/24 h.",
               "explication": "Vrai."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "Une protéinurie glomérulaire sélective contient moins de 80 % d'albumine.",
               "explication": "Faux : elle en contient plus de 80 %."
             },
             {
+              "id": "h",
               "reponse": "Une protéinurie glomérulaire non sélective est constituée pour plus de 80 % d'albumine.",
               "explication": "Faux : c'est la définition de la protéinurie sélective."
             },
             {
+              "id": "i",
               "reponse": "Dans une protéinurie glomérulaire pure, les protéines de bas poids moléculaire filtrées ne sont pas réabsorbées par le tubule.",
               "explication": "Faux : elles sont réabsorbées et catabolisées par le tubule, qui est intact."
             },
             {
+              "id": "j",
               "reponse": "La protéinurie glomérulaire est due à une saturation des mécanismes de transport tubulaire.",
               "explication": "Faux : c'est le mécanisme de la protéinurie de surcharge."
             },
             {
+              "id": "k",
               "reponse": "Une protéinurie glomérulaire est inférieure à 0,5 g/24 h.",
               "explication": "Faux : c'est la protéinurie tubulaire ; la glomérulaire dépasse 1 g/24 h."
             }
@@ -2401,63 +2417,71 @@
           "id": "rein-bioch-fonction-039",
           "type": "qrp",
           "nb_bonnes": 3,
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Quelles protéines de bas poids moléculaire sont augmentées dans l'urine en cas de protéinurie tubulaire ? (3 réponses attendues)",
           "cours": {
-            "page": 29,
-            "surligner": "Protéines de bas poids moléculaire augmentées dans l'urine"
+            "surligner": "protéines de bas poids moléculaire augmentent dans l'urine"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Le lysozyme est augmenté dans l'urine en cas de protéinurie tubulaire.",
               "explication": "Vrai (15 kilodaltons)."
             },
             {
+              "id": "b",
               "reponse": "La bêta-2-microglobuline est augmentée dans l'urine en cas de protéinurie tubulaire.",
               "explication": "Vrai (12 kilodaltons)."
             },
             {
+              "id": "c",
               "reponse": "La protéine de liaison du rétinol (RBP) est augmentée dans l'urine en cas de protéinurie tubulaire.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "Les chaînes légères libres d'immunoglobulines sont augmentées dans l'urine en cas de protéinurie tubulaire.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "L'alpha-1-microglobuline est augmentée dans l'urine en cas de protéinurie tubulaire.",
               "explication": "Vrai."
             },
             {
+              "id": "f",
               "reponse": "La cystatine C est augmentée dans l'urine en cas de protéinurie tubulaire.",
               "explication": "Vrai."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "La transferrine est augmentée dans l'urine en cas de protéinurie tubulaire.",
               "explication": "Faux : protéine de haut poids moléculaire (80 kilodaltons), elle signe une atteinte glomérulaire."
             },
             {
+              "id": "h",
               "reponse": "L'immunoglobuline G complète est augmentée dans l'urine en cas de protéinurie tubulaire.",
               "explication": "Faux : protéine de haut poids moléculaire (160 kilodaltons), d'origine glomérulaire."
             },
             {
+              "id": "i",
               "reponse": "L'immunoglobuline M est augmentée dans l'urine en cas de protéinurie tubulaire.",
               "explication": "Faux : très grosse protéine (800 à 900 kilodaltons), d'origine glomérulaire."
             },
             {
+              "id": "j",
               "reponse": "L'alpha-2-macroglobuline est augmentée dans l'urine en cas de protéinurie tubulaire.",
               "explication": "Faux : grosse protéine d'origine glomérulaire."
             },
             {
+              "id": "k",
               "reponse": "L'albumine fait partie des protéines de bas poids moléculaire augmentées dans l'urine en cas de protéinurie tubulaire.",
               "explication": "Faux : l'albumine (67 kilodaltons) est la limite ; en atteinte tubulaire pure, le glomérule est intact."
             },
             {
+              "id": "l",
               "reponse": "Les haptoglobines sont augmentées dans l'urine en cas de protéinurie tubulaire.",
               "explication": "Faux : protéines de haut poids moléculaire, d'origine glomérulaire."
             }
@@ -2466,63 +2490,71 @@
         {
           "id": "rein-bioch-fonction-040",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la protéinurie de surcharge, quelles propositions sont exactes ?",
           "cours": {
-            "page": 30,
             "surligner": "par saturation des mécanismes"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La protéinurie de surcharge est due à la synthèse excessive d'une protéine présente en excès dans le sang.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "Dans la protéinurie de surcharge, la protéine en excès est de faible poids moléculaire et librement filtrée.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "Dans la protéinurie de surcharge, la réabsorption tubulaire est dépassée par saturation des transporteurs.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "Dans la protéinurie de surcharge, la fonction tubulaire n'est pas altérée.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "Les chaînes légères libres d'immunoglobulines des gammapathies monoclonales sont une cause typique de protéinurie de surcharge.",
               "explication": "Vrai."
             },
             {
+              "id": "f",
               "reponse": "La myoglobine et le lysozyme peuvent être à l'origine d'une protéinurie de surcharge.",
               "explication": "Vrai."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "Dans la protéinurie de surcharge, les urines contiennent typiquement une immunoglobuline entière de faible poids moléculaire.",
               "explication": "Faux : une immunoglobuline entière est une grosse protéine ; ce sont ses chaînes légères libres qui sont en cause (erreur corrigée dans le cours)."
             },
             {
+              "id": "h",
               "reponse": "La protéinurie de surcharge est due à une altération de la fonction des tubules proximaux.",
               "explication": "Faux : c'est la protéinurie tubulaire ; dans la surcharge, la fonction tubulaire est normale."
             },
             {
+              "id": "i",
               "reponse": "La protéinurie de surcharge est due à une lésion du glomérule.",
               "explication": "Faux : le glomérule est intact."
             },
             {
+              "id": "j",
               "reponse": "La protéinurie de surcharge est toujours bien détectée par la bandelette urinaire.",
               "explication": "Faux : la bandelette peut être faussement négative (chaînes légères mal reconnues)."
             },
             {
+              "id": "k",
               "reponse": "La transferrine est la protéine typique de la protéinurie de surcharge.",
               "explication": "Faux : c'est une protéine de haut poids moléculaire, d'origine glomérulaire."
             },
             {
+              "id": "l",
               "reponse": "Une immunoglobuline G entière pèse environ 25 kilodaltons.",
               "explication": "Faux : elle pèse 160 kilodaltons ; 25 kilodaltons est le poids d'une chaîne légère libre."
             }
@@ -2531,67 +2563,76 @@
         {
           "id": "rein-bioch-fonction-041",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le dépistage de la protéinurie par la bandelette urinaire, quelles propositions sont exactes ?",
           "cours": {
-            "page": 31,
-            "surligner": "La bandelette urinaire est la recherche la plus simple"
+            "surligner": "Le dépistage de la protéinurie à la bandelette"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La bandelette urinaire est une analyse semi-quantitative.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "La bandelette urinaire se fait sur un échantillon, sans urines de 24 heures.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "Le seuil de positivité de la bandelette urinaire pour les protéines est d'environ 300 mg/L.",
               "explication": "Vrai : sa sensibilité n'est donc pas très bonne."
             },
             {
+              "id": "d",
               "reponse": "La bandelette urinaire détecte surtout l'albumine.",
               "explication": "Vrai : une protéinurie détectée à la bandelette est une albuminurie."
             },
             {
+              "id": "e",
               "reponse": "Une urine alcaline peut donner un faux positif à la bandelette.",
               "explication": "Vrai."
             },
             {
+              "id": "f",
               "reponse": "La présence de pus ou de sang d'origine post-rénale peut donner un faux positif à la bandelette.",
               "explication": "Vrai."
             },
             {
+              "id": "g",
               "reponse": "Les chaînes légères libres d'immunoglobulines sont mal reconnues par la bandelette.",
               "explication": "Vrai : source de faux négatifs."
             }
           ],
           "mauvaises": [
             {
+              "id": "h",
               "reponse": "Le seuil de positivité de la bandelette urinaire pour les protéines est d'environ 30 mg/L.",
               "explication": "Faux : il est d'environ 300 mg/L."
             },
             {
+              "id": "i",
               "reponse": "La bandelette urinaire détecte surtout les protéines de bas poids moléculaire.",
               "explication": "Faux : elle est surtout spécifique de l'albumine."
             },
             {
+              "id": "j",
               "reponse": "Une urine acide est une cause classique de faux positif à la bandelette.",
               "explication": "Faux : c'est l'urine alcaline."
             },
             {
+              "id": "k",
               "reponse": "La bandelette urinaire est une analyse qualitative qui identifie la nature des protéines.",
               "explication": "Faux : elle est semi-quantitative ; l'analyse qualitative repose sur l'électrophorèse et l'immunofixation."
             },
             {
+              "id": "l",
               "reponse": "La bandelette urinaire a une très bonne sensibilité pour les faibles protéinuries.",
               "explication": "Faux : entre 150 et 300 mg, elle reste négative."
             },
             {
+              "id": "m",
               "reponse": "La bandelette urinaire est un examen coûteux réservé au laboratoire.",
               "explication": "Faux : elle est rapide, peu coûteuse et se fait au lit du patient."
             }
@@ -2600,55 +2641,61 @@
         {
           "id": "rein-bioch-fonction-042",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'analyse quantitative de la protéinurie, quelles propositions sont exactes ?",
           "cours": {
-            "page": 32,
             "surligner": "prélevé à tout moment de la journée"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Selon la Haute Autorité de santé, l'excrétion urinaire d'albumine peut être déterminée sur un échantillon prélevé à tout moment de la journée.",
               "explication": "Vrai : le recueil des urines de 24 heures n'est pas nécessaire."
             },
             {
+              "id": "b",
               "reponse": "Le résultat de l'analyse quantitative de la protéinurie s'exprime en rapport protéinurie/créatininurie ou albuminurie/créatininurie.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "Le rapport albuminurie/créatininurie s'exprime en mg/mmol.",
               "explication": "Vrai : unités du système international."
             },
             {
+              "id": "d",
               "reponse": "En pratique, l'analyse quantitative de la protéinurie est aussi utilisée pour le suivi de la maladie rénale chronique.",
               "explication": "Vrai : faute d'autre analyse accessible."
             },
             {
+              "id": "e",
               "reponse": "Les recommandations réservent l'analyse quantitative de la protéinurie au dépistage de la maladie rénale chronique.",
               "explication": "Vrai : et non à son suivi, même si elle y est utilisée en pratique."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "L'analyse quantitative de la protéinurie nécessite obligatoirement un recueil des urines de 24 heures.",
               "explication": "Faux : un échantillon prélevé à tout moment suffit."
             },
             {
+              "id": "g",
               "reponse": "Le résultat de l'analyse quantitative de la protéinurie s'exprime en rapport protéinurie/urée urinaire.",
               "explication": "Faux : il est normalisé à la créatininurie."
             },
             {
+              "id": "h",
               "reponse": "Le rapport albuminurie/créatininurie s'exprime en g/L.",
               "explication": "Faux : en mg/mmol."
             },
             {
+              "id": "i",
               "reponse": "L'analyse quantitative de la protéinurie permet de typer l'atteinte glomérulaire ou tubulaire.",
               "explication": "Faux : c'est le rôle de l'analyse qualitative."
             },
             {
+              "id": "j",
               "reponse": "L'analyse quantitative de la protéinurie repose sur l'électrophorèse en gel d'agarose.",
               "explication": "Faux : l'électrophorèse est une méthode d'analyse qualitative."
             }
@@ -2657,63 +2704,71 @@
         {
           "id": "rein-bioch-fonction-043",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'électrophorèse des protéines urinaires, quelles propositions sont exactes ?",
           "cours": {
-            "page": 32,
-            "surligner": "les protéines ne se séparent donc que selon leur masse"
+            "surligner": "protéines ne se séparent plus que selon leur masse"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'analyse qualitative de la protéinurie caractérise le niveau de l'atteinte rénale ou une protéinurie de surcharge.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "L'électrophorèse des protéines urinaires se fait en gel d'agarose avec un tampon SDS.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "Le SDS donne aux protéines une charge négative uniforme par unité de masse.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "En électrophorèse SDS, les protéines se séparent selon leur masse.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "En électrophorèse SDS, les protéines migrent d'autant plus vite que leur poids moléculaire est faible.",
               "explication": "Vrai : de la cathode vers l'anode."
             },
             {
+              "id": "f",
               "reponse": "En électrophorèse SDS, la présence de protéines plus légères que l'albumine témoigne d'une atteinte tubulaire.",
               "explication": "Vrai."
             },
             {
+              "id": "g",
               "reponse": "En électrophorèse SDS, les chaînes légères migrent très près de l'albumine.",
               "explication": "Vrai : d'où un risque de masquer une protéinurie de surcharge."
             }
           ],
           "mauvaises": [
             {
+              "id": "h",
               "reponse": "En électrophorèse SDS, les protéines se séparent selon leur charge électrique.",
               "explication": "Faux : c'est le principe de l'immunofixation ; le SDS uniformise la charge."
             },
             {
+              "id": "i",
               "reponse": "En électrophorèse SDS, les protéines migrent d'autant plus vite que leur poids moléculaire est élevé.",
               "explication": "Faux : elles migrent d'autant plus vite qu'elles sont légères."
             },
             {
+              "id": "j",
               "reponse": "En électrophorèse SDS, la présence de protéines plus légères que l'albumine témoigne d'une atteinte glomérulaire.",
               "explication": "Faux : elle témoigne d'une atteinte tubulaire ; les protéines plus lourdes témoignent d'une atteinte glomérulaire ou mixte."
             },
             {
+              "id": "k",
               "reponse": "En électrophorèse SDS, les protéines migrent de l'anode vers la cathode.",
               "explication": "Faux : elles migrent de la cathode vers l'anode."
             },
             {
+              "id": "l",
               "reponse": "En électrophorèse SDS, une protéinurie de surcharge reste toujours visible même en présence de beaucoup d'albumine.",
               "explication": "Faux : les bandes fusionnent ; on passe alors à l'immunofixation."
             }
@@ -2722,67 +2777,76 @@
         {
           "id": "rein-bioch-fonction-044",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant l'immunofixation des protéines urinaires, quelles propositions sont exactes ?",
           "cours": {
-            "page": 33,
-            "surligner": "selon la charge électrique des protéines"
+            "surligner": "méthode électrophorétique plus facile à lire"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'immunofixation des protéines urinaires est une méthode électrophorétique sur gel.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "En immunofixation, la séparation des protéines se fait selon leur charge électrique.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "L'immunofixation urinaire se fait sur un gel d'agarose à pH alcalin.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "L'immunofixation permet en une seule étape de caractériser l'atteinte rénale et de détecter une protéinurie de surcharge.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "L'immunofixation permet le typage des protéines de Bence Jones.",
               "explication": "Vrai."
             },
             {
+              "id": "f",
               "reponse": "En immunofixation, l'apparition d'une bande sur la piste des chaînes légères kappa ou lambda traduit une protéinurie de surcharge.",
               "explication": "Vrai."
             },
             {
+              "id": "g",
               "reponse": "En immunofixation, la présence de transferrine ou d'immunoglobulines complètes dans l'urine signe une atteinte glomérulaire.",
               "explication": "Vrai : ce sont des protéines de haut poids moléculaire."
             }
           ],
           "mauvaises": [
             {
+              "id": "h",
               "reponse": "En immunofixation, la séparation des protéines se fait uniquement selon leur masse grâce au SDS.",
               "explication": "Faux : c'est l'électrophorèse SDS ; l'immunofixation sépare selon la charge."
             },
             {
+              "id": "i",
               "reponse": "L'immunofixation urinaire se fait sur un gel à pH acide.",
               "explication": "Faux : à pH alcalin."
             },
             {
+              "id": "j",
               "reponse": "L'immunofixation ne permet pas de détecter une protéinurie de surcharge.",
               "explication": "Faux : elle détecte et type les protéinuries de surcharge."
             },
             {
+              "id": "k",
               "reponse": "L'immunofixation est plus difficile à lire que l'électrophorèse SDS.",
               "explication": "Faux : elle est plus facile à lire."
             },
             {
+              "id": "l",
               "reponse": "En immunofixation, la piste des protéines tubulaires révèle l'albumine.",
               "explication": "Faux : elle révèle les protéines de faible poids moléculaire (protéine de liaison du rétinol, bêta-2-microglobuline)."
             },
             {
+              "id": "m",
               "reponse": "L'immunofixation est une analyse semi-quantitative réalisée au lit du patient.",
               "explication": "Faux : c'est la bandelette urinaire."
             }
@@ -2791,55 +2855,61 @@
         {
           "id": "rein-bioch-fonction-045",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant la microalbuminurie, quelles propositions sont exactes ?",
           "cours": {
-            "page": 34,
             "surligner": "marqueur de glomérulopathie débutante"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La microalbuminurie correspond à une albuminurie comprise entre 30 et 300 mg/24 h.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "La microalbuminurie se recherche notamment chez les patients diabétiques ou hypertendus.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "La microalbuminurie est un marqueur de glomérulopathie débutante.",
               "explication": "Vrai : c'est le signe d'une atteinte glomérulaire."
             },
             {
+              "id": "d",
               "reponse": "La microalbuminurie est associée à un risque cardiovasculaire élevé.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "La microalbuminurie n'est pas détectée par la bandelette urinaire.",
               "explication": "Vrai : il ne faut pas hésiter à faire un dosage."
             }
           ],
           "mauvaises": [
             {
+              "id": "f",
               "reponse": "La microalbuminurie correspond à une albuminurie comprise entre 300 et 3000 mg/24 h.",
               "explication": "Faux : entre 30 et 300 mg/24 h."
             },
             {
+              "id": "g",
               "reponse": "La microalbuminurie est un marqueur d'atteinte tubulaire.",
               "explication": "Faux : c'est un marqueur d'atteinte glomérulaire."
             },
             {
+              "id": "h",
               "reponse": "La microalbuminurie est bien détectée par la bandelette urinaire.",
               "explication": "Faux : la bandelette n'est positive qu'au-delà d'environ 300 mg."
             },
             {
+              "id": "i",
               "reponse": "La microalbuminurie correspond à la présence de microprotéines de bas poids moléculaire dans l'urine.",
               "explication": "Faux : c'est une faible quantité d'albumine."
             },
             {
+              "id": "j",
               "reponse": "La microalbuminurie est physiologique chez le diabétique.",
               "explication": "Faux : c'est le marqueur d'une glomérulopathie débutante."
             }
@@ -2847,125 +2917,103 @@
         },
         {
           "id": "rein-bioch-fonction-046",
-          "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
-          "question": "Concernant la définition du syndrome néphrotique, quelles propositions sont exactes ?",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment définit-on le syndrome néphrotique ?",
           "cours": {
-            "page": 35,
-            "surligner": "Le syndrome néphrotique est assez fréquent"
+            "surligner": "Définition strictement biologique"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "La définition du syndrome néphrotique est strictement biologique.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "Le syndrome néphrotique associe une protéinurie supérieure à 3 g/24 h.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "Le syndrome néphrotique associe une albuminémie inférieure à 30 g/L.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "Le syndrome néphrotique associe une protidémie inférieure à 60 g/L.",
               "explication": "Vrai."
-            },
-            {
-              "reponse": "Le syndrome néphrotique est lié à une altération de la perméabilité glomérulaire.",
-              "explication": "Vrai."
-            },
-            {
-              "reponse": "Le bilan d'un syndrome néphrotique comporte une électrophorèse des protéines sériques et urinaires.",
-              "explication": "Vrai."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Le syndrome néphrotique associe une protéinurie supérieure à 0,5 g/24 h, une albuminémie inférieure à 30 g/L et une protidémie inférieure à 60 g/L.",
-              "explication": "Faux : la protéinurie doit dépasser 3 g/24 h."
-            },
-            {
-              "reponse": "La définition du syndrome néphrotique repose sur la présence d'œdèmes.",
-              "explication": "Faux : elle est strictement biologique ; les œdèmes sont un signe d'appel."
-            },
-            {
-              "reponse": "Le syndrome néphrotique associe une albuminémie inférieure à 60 g/L.",
-              "explication": "Faux : albuminémie < 30 g/L ; 60 g/L est le seuil de la protidémie."
-            },
-            {
-              "reponse": "Le syndrome néphrotique est lié à une altération de la réabsorption tubulaire des protéines de bas poids moléculaire.",
-              "explication": "Faux : c'est le mécanisme de la protéinurie tubulaire."
-            },
-            {
-              "reponse": "Le syndrome néphrotique s'accompagne d'une polyurie.",
-              "explication": "Faux : il s'accompagne d'une oligurie."
             }
           ]
         },
         {
           "id": "rein-bioch-fonction-047",
           "type": "qcm",
-          "mode": "revision",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant le retentissement du syndrome néphrotique, quelles propositions sont exactes ?",
           "cours": {
-            "page": 36,
-            "surligner": "la fraction alpha-2 est élevée"
+            "surligner": "fraction α2 élevée : le glomérule laisse fuir"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "L'électrophorèse des protéines sériques d'un syndrome néphrotique montre une hypoalbuminémie importante.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "Dans le syndrome néphrotique, la fraction alpha-2 est élevée car elle contient une très grosse protéine retenue par le glomérule.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "Dans le syndrome néphrotique, la baisse de la pression oncotique déclenche la synthèse hépatique de lipoprotéines.",
               "explication": "Vrai."
             },
             {
+              "id": "d",
               "reponse": "L'hyperlipidémie est une complication chronique du syndrome néphrotique.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "Le syndrome néphrotique augmente la fraction libre des médicaments liés à l'albumine.",
               "explication": "Vrai."
             },
             {
+              "id": "f",
               "reponse": "L'hypertension artérielle et l'insuffisance rénale chronique sont des complications chroniques du syndrome néphrotique.",
               "explication": "Vrai."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "Dans le syndrome néphrotique, la fraction alpha-2 est diminuée car elle passe dans l'urine.",
               "explication": "Faux : elle est élevée, la très grosse protéine qu'elle contient étant retenue."
             },
             {
+              "id": "h",
               "reponse": "Dans le syndrome néphrotique, l'albuminémie est augmentée.",
               "explication": "Faux : l'hypoalbuminémie est importante."
             },
             {
+              "id": "i",
               "reponse": "Le syndrome néphrotique diminue la fraction libre des médicaments liés à l'albumine.",
               "explication": "Faux : il l'augmente."
             },
             {
+              "id": "j",
               "reponse": "Dans le syndrome néphrotique, la baisse de la pression oncotique inhibe la synthèse hépatique de lipoprotéines.",
               "explication": "Faux : elle la déclenche."
             },
             {
+              "id": "k",
               "reponse": "L'hypolipidémie est une complication chronique du syndrome néphrotique.",
               "explication": "Faux : c'est l'hyperlipidémie."
             },
             {
+              "id": "l",
               "reponse": "Dans le syndrome néphrotique, la fraction gamma des protéines sériques est augmentée.",
               "explication": "Faux : elle est diminuée dans l'exemple du cours."
             }
@@ -2974,59 +3022,66 @@
         {
           "id": "rein-bioch-fonction-048",
           "type": "qcm",
-          "mode": "annale",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "modere",
           "question": "Concernant les différents types de protéinurie pathologique, quelles propositions sont exactes ?",
           "cours": {
-            "page": 29,
             "surligner": "atteinte diffuse du parenchyme rénal"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Une protéinurie glomérulaire est supérieure à 1 g/24 h.",
               "explication": "Vrai."
             },
             {
+              "id": "b",
               "reponse": "Une protéinurie tubulaire est inférieure à 0,5 g/24 h.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "Dans une protéinurie tubulaire, le glomérule est intact et les protéines de haut poids moléculaire ne passent pas la barrière glomérulaire.",
               "explication": "Vrai : la capacité de réabsorption des tubules proximaux est réduite."
             },
             {
+              "id": "d",
               "reponse": "Une protéinurie mixte traduit une atteinte diffuse du parenchyme rénal.",
               "explication": "Vrai : elle contient des protéines de haut et de bas poids moléculaire, à plus de 1 g/24 h."
             },
             {
+              "id": "e",
               "reponse": "La protéinurie de surcharge résulte de la saturation des mécanismes de réabsorption tubulaire.",
               "explication": "Vrai : sans altération de la fonction tubulaire."
             },
             {
+              "id": "f",
               "reponse": "La cystatine C peut être retrouvée dans l'urine en cas de protéinurie tubulaire.",
               "explication": "Vrai : normalement totalement réabsorbée par le tubule proximal."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "Une protéinurie tubulaire est supérieure à 3 g/24 h.",
               "explication": "Faux : elle est inférieure à 0,5 g/24 h ; 3 g/24 h est le seuil du syndrome néphrotique."
             },
             {
+              "id": "h",
               "reponse": "Dans une protéinurie tubulaire, la fonction glomérulaire est altérée.",
               "explication": "Faux : elle est normale."
             },
             {
+              "id": "i",
               "reponse": "Dans une protéinurie de surcharge, la fonction tubulaire est altérée.",
               "explication": "Faux : elle est normale, mais saturée."
             },
             {
+              "id": "j",
               "reponse": "Une protéinurie mixte ne contient que des protéines de bas poids moléculaire.",
               "explication": "Faux : elle contient des protéines de haut et de bas poids moléculaire."
             },
             {
+              "id": "k",
               "reponse": "Une protéinurie tubulaire est due à une modification de la charge de la membrane basale glomérulaire.",
               "explication": "Faux : c'est un mécanisme de protéinurie glomérulaire."
             }
@@ -3035,115 +3090,73 @@
         {
           "id": "rein-bioch-fonction-049",
           "type": "qcm",
-          "mode": "annale",
-          "source": {
-            "type": "generee"
-          },
+          "niveau": "difficile",
           "question": "Concernant l'exploration rénale d'un patient diabétique, quelles propositions sont exactes ?",
           "cours": {
-            "page": 35,
-            "surligner": "Le risque de rater cette microalbuminurie"
+            "surligner": "appelée « microalbuminurie », est une zone"
           },
           "bonnes": [
             {
+              "id": "a",
               "reponse": "Une glycosurie chez un diabétique ne traduit pas, à elle seule, une atteinte rénale.",
               "explication": "Vrai : elle a une origine extrarénale."
             },
             {
+              "id": "b",
               "reponse": "Une microalbuminurie chez un diabétique est un marqueur de glomérulopathie débutante.",
               "explication": "Vrai."
             },
             {
+              "id": "c",
               "reponse": "Chez un diabétique, une bandelette urinaire négative n'élimine pas une microalbuminurie.",
               "explication": "Vrai : le seuil de positivité de la bandelette est d'environ 300 mg."
             },
             {
+              "id": "d",
               "reponse": "Chez un diabétique, la recherche de la protéinurie sert aussi à apprécier le risque cardiovasculaire.",
               "explication": "Vrai."
             },
             {
+              "id": "e",
               "reponse": "L'albuminurie d'un diabétique peut être quantifiée sur un échantillon par le rapport albuminurie/créatininurie.",
               "explication": "Vrai."
             },
             {
+              "id": "f",
               "reponse": "Chez un diabétique, le débit de filtration glomérulaire est estimé par la formule CKD-EPI à partir de la créatininémie dosée par méthode enzymatique.",
               "explication": "Vrai : recommandation de la Haute Autorité de santé."
             }
           ],
           "mauvaises": [
             {
+              "id": "g",
               "reponse": "Une glycosurie chez un diabétique signe une atteinte tubulaire rénale.",
               "explication": "Faux : elle a une origine extrarénale (diabète)."
             },
             {
+              "id": "h",
               "reponse": "Chez un diabétique, une bandelette urinaire négative élimine une atteinte glomérulaire débutante.",
               "explication": "Faux : la bandelette ne détecte pas la microalbuminurie."
             },
             {
+              "id": "i",
               "reponse": "Une microalbuminurie chez un diabétique traduit une protéinurie de surcharge.",
               "explication": "Faux : elle traduit une atteinte glomérulaire débutante."
             },
             {
+              "id": "j",
               "reponse": "Le dépistage de la microalbuminurie nécessite obligatoirement un recueil des urines de 24 heures.",
               "explication": "Faux : un échantillon suffit, avec un rapport à la créatininurie."
             },
             {
+              "id": "k",
               "reponse": "Une microalbuminurie est définie par une albuminurie supérieure à 3 g/24 h.",
               "explication": "Faux : 30 à 300 mg/24 h ; plus de 3 g/24 h est le seuil du syndrome néphrotique."
             },
             {
+              "id": "l",
               "reponse": "Chez un diabétique, le débit de filtration glomérulaire est estimé de préférence par la formule de Cockcroft et Gault.",
               "explication": "Faux : on utilise CKD-EPI ; Cockcroft et Gault sert à l'adaptation des posologies."
-            }
-          ]
-        },
-        {
-          "id": "rein-bioch-fonction-050",
-          "type": "qcm",
-          "mode": "annale",
-          "source": {
-            "type": "annale",
-            "references": [
-              {
-                "sujet": "Reins et voies urinaires",
-                "discipline": "Biochimie",
-                "annee": "2024-2025",
-                "qcm": 2
-              }
-            ]
-          },
-          "question": "Concernant la protéinurie, quelles propositions sont exactes ?",
-          "cours": {
-            "page": 26,
-            "surligner": "Les protéines d'origine plasmatique représentent"
-          },
-          "bonnes": [
-            {
-              "reponse": "La majorité des protéines urinaires physiologiques sont d'origine plasmatique.",
-              "annale": true,
-              "explication": "Vrai (correction officielle) : environ 60 %."
-            },
-            {
-              "reponse": "Les protéines de poids moléculaire inférieur à celui de l'albumine sont filtrées par le glomérule.",
-              "annale": true,
-              "explication": "Vrai (correction officielle)."
-            },
-            {
-              "reponse": "Le syndrome néphrotique se manifeste par des œdèmes et une oligurie.",
-              "annale": true,
-              "explication": "Vrai (correction officielle)."
-            }
-          ],
-          "mauvaises": [
-            {
-              "reponse": "Dans la protéinurie de surcharge, les urines contiennent une quantité importante de protéine de haut poids moléculaire.",
-              "annale": true,
-              "explication": "Faux (correction officielle) : il s'agit de protéines de bas poids moléculaire."
-            },
-            {
-              "reponse": "L'insuffisance rénale chronique se traduit par une augmentation irréversible du débit de filtration glomérulaire.",
-              "annale": true,
-              "explication": "Faux (correction officielle) : elle se traduit par une diminution irréversible du DFG."
             }
           ]
         }

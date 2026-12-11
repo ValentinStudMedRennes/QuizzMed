@@ -18,7 +18,7 @@
         {
           "id": "cardio-semio-ic-001",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant la définition de l'insuffisance cardiaque, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "l’incapacité de la pompe cardiaque à assurer un débit"
@@ -246,74 +246,45 @@
         },
         {
           "id": "cardio-semio-ic-004",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant l'acronyme EPOF, quelles propositions sont exactes ?",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "À quels signes correspond l'acronyme EPOF, à rechercher systématiquement pour évoquer une insuffisance cardiaque ?",
           "cours": {
             "surligner": "acronyme créé par la Haute Autorité de santé"
           },
           "bonnes": [
             {
-              "id": "a",
-              "reponse": "L'acronyme EPOF a été créé par la Haute Autorité de santé.",
-              "explication": "C'est l'origine indiquée par le cours."
-            },
-            {
               "id": "b",
-              "reponse": "Le E d'EPOF correspond à l'essoufflement.",
+              "reponse": "Essoufflement",
+              "synonymes": [
+                "Dyspnée"
+              ],
               "explication": "Essoufflement au repos ou à l'effort, orthopnée, toux nocturne."
             },
             {
               "id": "c",
-              "reponse": "Le P d'EPOF correspond à une prise de poids rapide.",
+              "reponse": "Prise de poids",
+              "synonymes": [
+                "Prise de poids rapide"
+              ],
               "explication": "P = prise de poids rapide."
             },
             {
               "id": "d",
-              "reponse": "Le O d'EPOF correspond aux œdèmes périphériques.",
+              "reponse": "Œdèmes",
+              "synonymes": [
+                "Œdèmes périphériques",
+                "Œdème"
+              ],
               "explication": "O = œdèmes périphériques."
             },
             {
               "id": "e",
-              "reponse": "Le F d'EPOF correspond à la fatigue.",
+              "reponse": "Fatigue",
+              "synonymes": [
+                "Asthénie"
+              ],
               "explication": "F = fatigue : asthénie, difficultés à réaliser les activités quotidiennes."
-            },
-            {
-              "id": "f",
-              "reponse": "L'acronyme EPOF doit faire l'objet d'un questionnement systématique.",
-              "explication": "Le cours le précise."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "L'acronyme EPOF a été créé par la New York Heart Association.",
-              "explication": "Faux : il a été créé par la Haute Autorité de santé."
-            },
-            {
-              "id": "h",
-              "reponse": "Le O d'EPOF correspond à l'orthopnée.",
-              "explication": "Faux : O = œdèmes périphériques (l'orthopnée relève du E)."
-            },
-            {
-              "id": "i",
-              "reponse": "Le P d'EPOF correspond aux palpitations.",
-              "explication": "Faux : P = prise de poids rapide."
-            },
-            {
-              "id": "j",
-              "reponse": "Le F d'EPOF correspond à la fièvre.",
-              "explication": "Faux : F = fatigue."
-            },
-            {
-              "id": "k",
-              "reponse": "Le E d'EPOF correspond à l'épanchement pleural.",
-              "explication": "Faux : E = essoufflement."
-            },
-            {
-              "id": "l",
-              "reponse": "Il faut au moins deux signes de l'acronyme EPOF pour évoquer une insuffisance cardiaque.",
-              "explication": "Faux : dès qu'un patient présente un de ces signes, il faut avoir l'insuffisance cardiaque en tête."
             }
           ]
         },
@@ -394,60 +365,35 @@
       "questions": [
         {
           "id": "cardio-semio-ic-007",
-          "type": "qrp",
-          "nb_bonnes": 3,
-          "niveau": "modere",
-          "question": "Quels sont les principaux signes fonctionnels en cardiologie ? (3 réponses attendues)",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quels sont les 4 principaux signes fonctionnels en cardiologie ?",
           "cours": {
             "surligner": "On retrouve en cardiologie 4 principaux signes fonctionnels"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "La douleur thoracique est un des principaux signes fonctionnels en cardiologie.",
+              "reponse": "Douleur thoracique",
               "explication": "Un des 4 principaux signes fonctionnels."
             },
             {
               "id": "b",
-              "reponse": "Les palpitations sont un des principaux signes fonctionnels en cardiologie.",
+              "reponse": "Palpitations",
               "explication": "Un des 4 principaux signes fonctionnels."
             },
             {
               "id": "c",
-              "reponse": "La dyspnée est un des principaux signes fonctionnels en cardiologie.",
+              "reponse": "Dyspnée",
+              "synonymes": [
+                "Essoufflement"
+              ],
               "explication": "Un des 4 principaux signes fonctionnels, principale plainte retrouvée."
             },
             {
               "id": "d",
-              "reponse": "La syncope est un des principaux signes fonctionnels en cardiologie.",
+              "reponse": "Syncope",
               "explication": "Un des 4 principaux signes fonctionnels."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
-              "reponse": "Les œdèmes des membres inférieurs sont un des principaux signes fonctionnels en cardiologie.",
-              "explication": "C'est un signe physique, constaté à l'examen."
-            },
-            {
-              "id": "f",
-              "reponse": "La turgescence jugulaire est un des principaux signes fonctionnels en cardiologie.",
-              "explication": "C'est un signe physique, vu à l'inspection."
-            },
-            {
-              "id": "g",
-              "reponse": "Le souffle cardiaque est un des principaux signes fonctionnels en cardiologie.",
-              "explication": "C'est un signe physique, entendu à l'auscultation."
-            },
-            {
-              "id": "h",
-              "reponse": "L'hépatomégalie est un des principaux signes fonctionnels en cardiologie.",
-              "explication": "C'est un signe physique, retrouvé à la palpation."
-            },
-            {
-              "id": "i",
-              "reponse": "Le choc de pointe est un des principaux signes fonctionnels en cardiologie.",
-              "explication": "C'est un signe physique, retrouvé à la palpation."
             }
           ]
         },
@@ -497,7 +443,7 @@
         {
           "id": "cardio-semio-ic-009",
           "type": "qcu",
-          "niveau": "facile",
+          "niveau": "modere",
           "question": "Parmi les causes de dyspnée suivantes, laquelle le cours cite-t-il en premier pour sa gravité (urgence vitale) ? (une seule réponse attendue)",
           "cours": {
             "surligner": "On retrouve en premier la tamponnade (urgence vitale)"
@@ -540,7 +486,7 @@
         {
           "id": "cardio-semio-ic-010",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant l'orthopnée, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "qui apparaît ou s’aggrave en position allongée"
@@ -680,51 +626,25 @@
         },
         {
           "id": "cardio-semio-ic-012",
-          "type": "qcu",
+          "type": "qroc",
           "niveau": "facile",
-          "question": "Comment appelle-t-on une dyspnée qui apparaît lorsque le patient se penche en avant (en se baissant ou en position accroupie) ? (une seule réponse attendue)",
+          "definition": true,
+          "question": "Comment appelle-t-on une dyspnée qui apparaît lorsque le patient se penche en avant ?",
           "cours": {
             "surligner": "dyspnée qui apparaît lorsqu’on se penche en avant"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "La bendopnée.",
+              "reponse": "Bendopnée",
               "explication": "Définition du cours ; c'est un autre signe d'insuffisance cardiaque."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "L'orthopnée.",
-              "explication": "L'orthopnée apparaît en position allongée."
-            },
-            {
-              "id": "c",
-              "reponse": "La platypnée.",
-              "explication": "La platypnée apparaît en position assise ou debout."
-            },
-            {
-              "id": "d",
-              "reponse": "La polypnée.",
-              "explication": "La polypnée est une respiration rapide."
-            },
-            {
-              "id": "e",
-              "reponse": "La bradypnée.",
-              "explication": "La bradypnée est un ralentissement du rythme respiratoire."
-            },
-            {
-              "id": "f",
-              "reponse": "La dyspnée de Kussmaul.",
-              "explication": "C'est la dyspnée de l'acidocétose diabétique (inspiration, pause, expiration, pause)."
             }
           ]
         },
         {
           "id": "cardio-semio-ic-013",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant la classification de la New York Heart Association (NYHA), quelles propositions sont exactes ?",
           "cours": {
             "surligner": "classification de la New York Heart Association"
@@ -791,49 +711,6 @@
               "id": "l",
               "reponse": "L'échelle mMRC est une échelle de cardiologie qui remplace la NYHA.",
               "explication": "Faux : le cours la cite comme une échelle de pneumologie."
-            }
-          ]
-        },
-        {
-          "id": "cardio-semio-ic-014",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Un patient âgé est essoufflé pour des efforts modestes et habituels : il ne parvient pas à monter 2 étages. Quel est son stade NYHA ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "moins de 2 étages, c’est un stade III"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Stade III.",
-              "explication": "Dyspnée pour des efforts modestes et habituels ; moins de 2 étages montés = stade III."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Stade I.",
-              "explication": "Stade I = absence de dyspnée dans la vie quotidienne."
-            },
-            {
-              "id": "c",
-              "reponse": "Stade II.",
-              "explication": "Stade II = dyspnée pour des efforts importants et inhabituels."
-            },
-            {
-              "id": "d",
-              "reponse": "Stade IV.",
-              "explication": "Stade IV = dyspnée de repos."
-            },
-            {
-              "id": "e",
-              "reponse": "Stade V.",
-              "explication": "La classification NYHA ne comporte que 4 stades."
-            },
-            {
-              "id": "f",
-              "reponse": "Stade 0.",
-              "explication": "La classification NYHA commence au stade I."
             }
           ]
         },
@@ -918,7 +795,7 @@
         {
           "id": "cardio-semio-ic-016",
           "type": "qcm",
-          "niveau": "facile",
+          "niveau": "modere",
           "question": "Concernant la classification des causes de dyspnée par localisation (schéma du cours), quelles propositions sont exactes ?",
           "cours": {
             "surligner": "classent les causes de dyspnée par localisation"
@@ -1069,7 +946,7 @@
         {
           "id": "cardio-semio-ic-018",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "difficile",
           "question": "Concernant l'arbre décisionnel de la dyspnée aiguë, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "arbre décisionnel de la dyspnée"
@@ -1664,44 +1541,21 @@
         },
         {
           "id": "cardio-semio-ic-029",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quel signe correspond à la perception pulsatile des battements cardiaques à l'épigastre ? (une seule réponse attendue)",
+          "type": "qroc",
+          "niveau": "facile",
+          "definition": true,
+          "question": "Comment appelle-t-on la perception pulsatile des battements cardiaques à l'épigastre, qui traduit une dilatation du ventricule droit ?",
           "cours": {
             "surligner": "perception pulsatile des battements cardiaques à l’épigastre"
           },
           "bonnes": [
             {
               "id": "a",
-              "reponse": "Le signe de Harzer.",
+              "reponse": "Signe de Harzer",
+              "synonymes": [
+                "Harzer"
+              ],
               "explication": "Il traduit une dilatation du ventricule droit."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Le choc de pointe.",
-              "explication": "Il se palpe au 5e espace intercostal gauche, sur la ligne médio-claviculaire."
-            },
-            {
-              "id": "c",
-              "reponse": "Le reflux hépato-jugulaire.",
-              "explication": "C'est la dilatation de la jugulaire provoquée par l'appui sur le foie."
-            },
-            {
-              "id": "d",
-              "reponse": "La turgescence jugulaire.",
-              "explication": "C'est une dilatation spontanée de la veine jugulaire externe, vue à l'inspection."
-            },
-            {
-              "id": "e",
-              "reponse": "Le frémissement.",
-              "explication": "C'est la vibration perçue en regard d'un souffle intense (à partir de 4/6)."
-            },
-            {
-              "id": "f",
-              "reponse": "Le pouls filant.",
-              "explication": "C'est un pouls rapide et faible de l'insuffisance cardiaque."
             }
           ]
         },
@@ -1781,7 +1635,7 @@
         {
           "id": "cardio-semio-ic-031",
           "type": "qcm",
-          "niveau": "facile",
+          "niveau": "modere",
           "question": "Concernant les foyers auscultatoires, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Il existe 4 foyers auscultatoires"
@@ -1844,7 +1698,7 @@
         {
           "id": "cardio-semio-ic-032",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant les bruits normaux du cœur, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "fermeture des valves atrioventriculaires"
@@ -1917,7 +1771,7 @@
         {
           "id": "cardio-semio-ic-033",
           "type": "qcm",
-          "niveau": "facile",
+          "niveau": "modere",
           "question": "Concernant la description d'un souffle cardiaque, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Les souffles sont des bruits surajoutés"
@@ -1989,49 +1843,6 @@
               "id": "m",
               "reponse": "L'intensité d'un souffle reflète directement sa gravité.",
               "explication": "Faux : l'intensité du souffle n'est pas en rapport avec sa gravité."
-            }
-          ]
-        },
-        {
-          "id": "cardio-semio-ic-034",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Comment est coté un souffle d'intensité maximale, perçu sans stéthoscope ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "intensité maximale, perçu sans stéthoscope"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "6/6.",
-              "explication": "6/6 : intensité maximale, perçu sans stéthoscope."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "1/6.",
-              "explication": "1/6 : très faible intensité, difficilement perçu."
-            },
-            {
-              "id": "c",
-              "reponse": "2/6.",
-              "explication": "2/6 : faible intensité."
-            },
-            {
-              "id": "d",
-              "reponse": "3/6.",
-              "explication": "3/6 : intensité moyenne à forte."
-            },
-            {
-              "id": "e",
-              "reponse": "4/6.",
-              "explication": "4/6 : intensité forte avec frémissement."
-            },
-            {
-              "id": "f",
-              "reponse": "5/6.",
-              "explication": "5/6 : intensité très forte avec frémissement, mais encore perçu au stéthoscope."
             }
           ]
         },
@@ -2193,60 +2004,6 @@
               "id": "o",
               "reponse": "Le souffle losangique a une intensité constante pendant toute la systole.",
               "explication": "Faux : c'est le souffle rectangulaire ; le losangique augmente puis diminue."
-            }
-          ]
-        },
-        {
-          "id": "cardio-semio-ic-037",
-          "type": "qrp",
-          "nb_bonnes": 2,
-          "niveau": "modere",
-          "question": "Quelles anomalies donnent un souffle rectangulaire ? (2 réponses attendues)",
-          "cours": {
-            "surligner": "insuffisance mitrale, insuffisance tricuspide"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "L'insuffisance mitrale donne un souffle rectangulaire.",
-              "explication": "Souffle rectangulaire."
-            },
-            {
-              "id": "b",
-              "reponse": "L'insuffisance tricuspide donne un souffle rectangulaire.",
-              "explication": "Souffle rectangulaire."
-            },
-            {
-              "id": "c",
-              "reponse": "La communication interventriculaire donne un souffle rectangulaire.",
-              "explication": "Souffle rectangulaire."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "d",
-              "reponse": "Le rétrécissement aortique donne un souffle rectangulaire.",
-              "explication": "Souffle losangique."
-            },
-            {
-              "id": "e",
-              "reponse": "Le rétrécissement pulmonaire donne un souffle rectangulaire.",
-              "explication": "Souffle losangique."
-            },
-            {
-              "id": "f",
-              "reponse": "L'insuffisance aortique donne un souffle rectangulaire.",
-              "explication": "Souffle décroissant."
-            },
-            {
-              "id": "g",
-              "reponse": "L'insuffisance pulmonaire donne un souffle rectangulaire.",
-              "explication": "Souffle décroissant."
-            },
-            {
-              "id": "h",
-              "reponse": "Le canal artériel donne un souffle rectangulaire.",
-              "explication": "Souffle continu."
             }
           ]
         },
@@ -2719,52 +2476,9 @@
           ]
         },
         {
-          "id": "cardio-semio-ic-053",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Quelle formule donne le débit cardiaque ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "Débit cardiaque = fréquence cardiaque × volume d’éjection systolique"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Débit cardiaque = fréquence cardiaque × volume d'éjection systolique.",
-              "explication": "Formule du cours."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Débit cardiaque = fréquence cardiaque × pression artérielle moyenne.",
-              "explication": "Formule fausse."
-            },
-            {
-              "id": "c",
-              "reponse": "Débit cardiaque = volume d'éjection systolique / fréquence cardiaque.",
-              "explication": "Formule fausse : c'est un produit."
-            },
-            {
-              "id": "d",
-              "reponse": "Débit cardiaque = pression systolique − pression diastolique.",
-              "explication": "C'est la pression artérielle différentielle (pulsée)."
-            },
-            {
-              "id": "e",
-              "reponse": "Débit cardiaque = volume d'éjection systolique × pression artérielle systolique.",
-              "explication": "Formule fausse."
-            },
-            {
-              "id": "f",
-              "reponse": "Débit cardiaque = fréquence respiratoire × volume courant.",
-              "explication": "C'est une formule de ventilation, pas de débit cardiaque."
-            }
-          ]
-        },
-        {
           "id": "cardio-semio-ic-054",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "difficile",
           "question": "Concernant la distinction entre insuffisance cardiaque gauche et droite, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "retentissement hépatique (hépatomégalie)"

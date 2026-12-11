@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Fabrique l'index du site : la liste de tous les PDF de cours/, de tous les JSON de data/ et des programmes d'UE de programme/ (sous-dossiers compris),
+# Fabrique l'index du site : la liste de tous les PDF de cours/, de tous les JSON de data/, des programmes d'UE de programme/ et des notions de notions/ (sous-dossiers compris),
 # plus la version de chaque cours (PDF hors résumés), lue avec pypdf (pip install pypdf) ; sans pypdf, pas de versions.
 # Le site s'en sert pour savoir quels cours existent et retrouver un PDF à partir de son seul nom, où qu'il soit rangé.
 # En ligne : l'Action de déploiement lance ce script, qui écrit index.json dans le site publié (index.json n'est pas dans le dépôt).
@@ -39,7 +39,7 @@ def lister(dossier, ext, ignorer=()):
     return sorted(out)
 
 def construire():   # les listes de fichiers seulement (sans les versions)
-    return {"cours": lister("cours", ".pdf"), "data": lister("data", ".json"), "programme": lister("programme", ".json")}
+    return {"cours": lister("cours", ".pdf"), "data": lister("data", ".json"), "programme": lister("programme", ".json"), "notions": lister("notions", ".json")}
 
 def construire_tout(cache=None):   # l'index complet : listes + versions ("4.1", ou null si non indiquée). cache : {chemin: (date, taille, version)} pour ne relire que les PDF modifiés
     index = construire()
@@ -72,4 +72,4 @@ if __name__ == "__main__":
         json.dump(index, f, ensure_ascii=False, indent=1)
     for a in avertissements(index):
         print(a)
-    print(f"index.json : {len(index['cours'])} PDF, {len(index['data'])} JSON, {len(index['programme'])} programme(s)")
+    print(f"index.json : {len(index['cours'])} PDF, {len(index['data'])} JSON, {len(index['programme'])} programme(s), {len(index['notions'])} fichier(s) de notions")

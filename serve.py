@@ -5,6 +5,7 @@
 # Pour voir les versions des cours : pip install pypdf
 # Suivi des réponses : /mes-stats renvoie (GET) ou complète (POST) le fichier mes-stats.json, à côté de ce script (jamais dans Git).
 # Sur GitHub Pages, cette adresse n'existe pas : le site n'enregistre rien et tire les questions au hasard.
+# Notions comprises : /mes-notions renvoie (GET) ou complète (POST) le fichier mes-notions.json, de la même façon (en ligne : notions en lecture seule).
 import http.server, json, os, sys, threading
 os.chdir(os.path.dirname(os.path.abspath(__file__)))   # marche lancé depuis n'importe quel dossier
 from genindex import construire_tout, avertissements
@@ -12,16 +13,17 @@ from genindex import construire_tout, avertissements
 PORT = int(sys.argv[1]) if len(sys.argv) > 1 else 8000
 cache = {}   # versions déjà lues : seuls les PDF modifiés sont relus
 STATS = "mes-stats.json"
+SUIVIS = {"/mes-stats": ("mes-stats.json", "questions"), "/mes-notions": ("mes-notions.json", "notions")}   # adresse → (fichier local, clé des entrées)
 verrou = threading.Lock()   # deux onglets ouverts : les écritures passent l'une après l'autre
 
-def lire_stats():
+def lire_stats(fichier=STATS, cle="questions"):
     try:
-        with open(STATS, encoding="utf-8") as f:
+        with open(fichier, encoding="utf-8") as f:
             d = json.load(f)
     except FileNotFoundError:
         d = {}
-    if not isinstance(d, dict) or not isinstance(d.get("questions"), dict):
-        d = {"questions": {}}
+    if not isinstance(d, dict) or not isinstance(d.get(cle), dict):
+        d = {cle: {}}
     d["version"] = 1
     return d
 
@@ -36,12 +38,13 @@ class Site(http.server.SimpleHTTPRequestHandler):
 
     def do_GET(self):
         chemin = self.path.split("?")[0]
-        if chemin == "/mes-stats":
+        if chemin in SUIVIS:
+            fichier, cle = SUIVIS[chemin]
             with verrou:
                 try:
-                    return self.envoyer(200, lire_stats())
+                    return self.envoyer(200, lire_stats(fichier, cle))
                 except json.JSONDecodeError as e:   # fichier abîmé : on ne l'écrase pas, le site affiche l'erreur
-                    return self.envoyer(500, {"erreur": STATS + " illisible (" + str(e) + ")"})
+                    return self.envoyer(500, {"erreur": fichier + " illisible (" + str(e) + ")"})
         if chemin != "/index.json":
             return super().do_GET()
         index = construire_tout(cache)
@@ -54,19 +57,21 @@ class Site(http.server.SimpleHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(corps)
 
-    def do_POST(self):   # corps : { "id de question": { niveau, prochaine, vue, ratee, derniere, props }, … } ; remplace ces questions dans mes-stats.json
-        if self.path.split("?")[0] != "/mes-stats":
+    def do_POST(self):   # corps : { "id de question": { niveau, prochaine, vue, ratee, derniere, props }, … } ; remplace ces questions dans mes-stats.json (/mes-notions : { "id de notion": { ok, date } } dans mes-notions.json)
+        chemin = self.path.split("?")[0]
+        if chemin not in SUIVIS:
             return self.envoyer(404, {"erreur": "adresse inconnue"})
+        fichier, cle = SUIVIS[chemin]
         try:
             maj = json.loads(self.rfile.read(int(self.headers.get("Content-Length") or 0)) or b"{}")
             if not isinstance(maj, dict) or not all(isinstance(v, dict) for v in maj.values()):
                 raise ValueError("objet { id: suivi } attendu")
             with verrou:
-                d = lire_stats()
-                d["questions"].update(maj)
-                with open(STATS + ".tmp", "w", encoding="utf-8") as f:   # écrit à côté puis remplace : jamais de fichier à moitié écrit
+                d = lire_stats(fichier, cle)
+                d[cle].update(maj)
+                with open(fichier + ".tmp", "w", encoding="utf-8") as f:   # écrit à côté puis remplace : jamais de fichier à moitié écrit
                     json.dump(d, f, ensure_ascii=False, indent=1, sort_keys=True)
-                os.replace(STATS + ".tmp", STATS)
+                os.replace(fichier + ".tmp", fichier)
             self.envoyer(200, {"ok": True})
         except Exception as e:
             self.envoyer(400 if isinstance(e, ValueError) else 500, {"erreur": str(e)})

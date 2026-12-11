@@ -9,9 +9,6 @@ traite que des questions tirées du cours.
 - **Le cours retravaillé (PDF), dit « fichier 2 »** : la source unique des questions. C'est
   ce PDF que le site affiche. Il porte un numéro de version « MAJEUR.MINEUR » (souvent sous
   la forme « prompt vX.Y » en page de titre).
-- **Les autres JSON de cours du même thème, ou leur index** (produit par `index.py`) : ils
-  servent à ne pas refaire une question qui existe déjà (voir « Pas de doublon entre
-  cours »). Si je ne les joins pas, demande-les-moi s'il en existe, sinon continue.
 - **Pour une mise à jour : l'ancien JSON du cours**, pour garder les « id ».
 - **Éventuellement, le fichier d'annales du thème** (ex. `cardio-annales.json`). Si je le
   joins, applique aussi l'étape 3 des instructions annales (confirmation par le
@@ -102,14 +99,6 @@ des **qroc** et des **listes** pour les faits nets (un terme, une valeur, une li
 fermée), et des qcm seulement quand la réponse ne s'écrit pas en quelques mots. La
 Consolidation et l'Expert font travailler la **discrimination** : qcm, qcu et qrp, avec
 des pièges. Une notion posée en question ouverte n'est pas reprise en qcm à la Base.
-
-## Pas de doublon entre cours
-Avant de générer, lis les autres JSON du thème (ou leur index).
-- **Notion déjà testée ailleurs, même angle** → ne crée pas la question. Signale-le à la fin
-  (« notion déjà testée par q-xxxx dans cardio-semio-valvu ») et propose, si c'est utile,
-  les propositions à y ajouter. Je les ajouterai lors de la mise à jour de ce cours.
-- **Même notion, angle vraiment différent** (le mécanisme en physiologie, l'auscultation
-  en sémiologie) → la question a sa place.
 
 ## Étiquettes du cours retravaillé
 - [Hors cours] et [Non abordé cette année] : aucune question dessus.
@@ -453,32 +442,11 @@ Relis aussi, une par une, ce que le script ne peut pas vérifier :
   qrp, aucune mauvaise réponse ne ferait une bonne réponse de trop ;
 - chaque transposition est fausse pour le sujet de la question, et son explication dit à
   quoi elle s'applique vraiment ;
-- aucune notion n'est testée deux fois, ni dans ce cours ni dans les autres JSON du thème ;
+- aucune notion n'est testée deux fois dans ce cours ;
 - l'étage suit les critères (Base / Consolidation / Expert), aucune notion n'est testée à
   deux étages, et chaque question Expert croise bien au moins deux chapitres ;
 - chaque point clé d'une question ouverte est une seule idée, cochable sans hésiter ;
 - une même valeur est cohérente d'une question à l'autre.
-
-Pour produire l'index des JSON d'un thème (anti-doublon), voici `index.py` :
-
-    python3 index.py data/cardio-*.json > index-cardio.txt
-
-```python
-import json, sys, os
-# Index compact des questions déjà faites : une ligne par question.
-# python3 index.py data/cardio-*.json > index-cardio.txt
-for jf in sys.argv[1:]:
-    d = json.load(open(jf, encoding="utf8"))
-    nom = os.path.basename(jf)
-    if "annales" in d:
-        blocs = [(s.get("annee", "") + (" s" + str(s["session"]) if "session" in s else ""), s.get("questions", [])) for s in d["annales"]]
-    else:
-        blocs = [((c.get("meta") or {}).get("titre", ""), c.get("questions", [])) for c in d.get("chapitres", [])]
-    for titre, qs in blocs:
-        for q in qs:
-            bonnes = [str(p.get("reponse", "")) for p in (q.get("bonnes") or q.get("items") or [])]
-            print(" | ".join([nom, titre, str(q.get("id")), str(q.get("type")), str(q.get("niveau", "")), str(q.get("question", "")), " ; ".join(bonnes)]))
-```
 
 ## Dans ta réponse
 - La sortie complète du script.
@@ -486,8 +454,6 @@ for jf in sys.argv[1:]:
   mise à jour).
 - Par chapitre : nombre de questions, par étage (Base, Consolidation, Expert) et par type
   (dont définitions).
-- Les notions non reprises parce qu'elles étaient déjà testées dans un autre cours, avec
-  les propositions que tu suggères d'y ajouter.
 - Les points du cours volontairement évités (étiquettes, écarts signalés).
 - Pour une mise à jour : les éléments qui ont reçu un nouvel id (ancien → nouveau), et
   pour un JSON antérieur à la v2.0 les questions supprimées et les qroc de définition

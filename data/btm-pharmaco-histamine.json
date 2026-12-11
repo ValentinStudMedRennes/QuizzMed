@@ -12,327 +12,13 @@
   "chapitres": [
     {
       "meta": {
-        "titre": "Rappels sur l'histamine"
-      },
-      "questions": [
-        {
-          "id": "btm-pharmaco-histamine-004",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "D'où provient essentiellement l'histamine de l'organisme ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "provient donc essentiellement de la décarboxylation de l'histidine"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "De la décarboxylation de l'histidine.",
-              "explication": "L'apport alimentaire est faible : l'histamine est surtout synthétisée par décarboxylation de l'histidine."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "De l'apport alimentaire.",
-              "explication": "L'histamine est faiblement apportée par l'alimentation."
-            },
-            {
-              "id": "c",
-              "reponse": "De l'hydroxylation du tryptophane.",
-              "explication": "C'est la voie de synthèse de la sérotonine."
-            },
-            {
-              "id": "d",
-              "reponse": "De la décarboxylation de la DOPA.",
-              "explication": "C'est la voie de synthèse de la dopamine."
-            },
-            {
-              "id": "e",
-              "reponse": "De la dégradation de la sérotonine.",
-              "explication": "Aucun lien : l'histamine dérive de l'histidine."
-            },
-            {
-              "id": "f",
-              "reponse": "De l'hydroxylation de la tyrosine.",
-              "explication": "C'est la première étape de la synthèse des catécholamines."
-            }
-          ]
-        },
-        {
-          "id": "btm-pharmaco-histamine-005",
-          "type": "qrp",
-          "nb_bonnes": 3,
-          "niveau": "modere",
-          "question": "Quels types cellulaires contiennent de l'histamine ? (3 réponses attendues)",
-          "cours": {
-            "surligner": "On retrouve l'histamine dans 4 types cellulaires"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Les neurones histaminergiques.",
-              "explication": "Un des 4 types cellulaires du cours ; l'histamine y est libérée par un potentiel d'action."
-            },
-            {
-              "id": "b",
-              "reponse": "Les cellules entérochromaffines.",
-              "explication": "Un des 4 types cellulaires du cours ; l'histamine y est libérée sous l'effet de la gastrine."
-            },
-            {
-              "id": "c",
-              "reponse": "Les mastocytes.",
-              "explication": "Un des 4 types cellulaires du cours ; libération après liaison antigène-anticorps."
-            },
-            {
-              "id": "d",
-              "reponse": "Les polynucléaires basophiles.",
-              "explication": "Un des 4 types cellulaires du cours ; libération après liaison antigène-anticorps."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
-              "reponse": "Les cellules pariétales gastriques.",
-              "explication": "Elles portent les récepteurs H2 mais ne produisent pas l'histamine : elles sécrètent les protons."
-            },
-            {
-              "id": "f",
-              "reponse": "Les hépatocytes.",
-              "explication": "Ils ne font pas partie des 4 types cellulaires contenant de l'histamine."
-            },
-            {
-              "id": "g",
-              "reponse": "Les lymphocytes B.",
-              "explication": "Ils produisent les anticorps (IgE), pas l'histamine."
-            },
-            {
-              "id": "h",
-              "reponse": "Les cellules endothéliales.",
-              "explication": "Elles portent des récepteurs H1 : ce sont des cibles, pas des sources d'histamine."
-            },
-            {
-              "id": "i",
-              "reponse": "Les fibroblastes.",
-              "explication": "Ils ne font pas partie des 4 types cellulaires contenant de l'histamine."
-            }
-          ]
-        },
-        {
-          "id": "btm-pharmaco-histamine-006",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant la libération de l'histamine, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "la liaison d'un antigène à un anticorps"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Dans les neurones histaminergiques, l'histamine est libérée à la suite d'un potentiel d'action.",
-              "explication": "Stimulus de libération propre aux neurones."
-            },
-            {
-              "id": "b",
-              "reponse": "Dans les cellules entérochromaffines, la libération d'histamine est déclenchée par la gastrine.",
-              "explication": "La gastrine stimule les cellules entérochromaffin-like de l'estomac."
-            },
-            {
-              "id": "c",
-              "reponse": "Dans les mastocytes, la libération d'histamine fait suite à la liaison d'un antigène à un anticorps.",
-              "explication": "Mécanisme de l'allergie, commun aux mastocytes et aux basophiles."
-            },
-            {
-              "id": "d",
-              "reponse": "Dans les polynucléaires basophiles, la libération d'histamine fait suite à la liaison d'un antigène à un anticorps.",
-              "explication": "Même stimulus que pour les mastocytes."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "e",
-              "reponse": "Dans les mastocytes, la libération d'histamine est déclenchée par la gastrine.",
-              "explication": "La gastrine agit sur les cellules entérochromaffines ; les mastocytes répondent à la liaison antigène-anticorps."
-            },
-            {
-              "id": "f",
-              "reponse": "Dans les neurones histaminergiques, la libération d'histamine fait suite à la liaison d'un antigène à un anticorps.",
-              "explication": "Les neurones libèrent l'histamine après un potentiel d'action."
-            },
-            {
-              "id": "g",
-              "reponse": "Dans les cellules entérochromaffines, la libération d'histamine fait suite à un potentiel d'action.",
-              "explication": "C'est la gastrine qui déclenche la libération dans ces cellules."
-            },
-            {
-              "id": "h",
-              "reponse": "La gastrine inhibe la libération d'histamine par les cellules entérochromaffines.",
-              "explication": "Elle la stimule."
-            },
-            {
-              "id": "i",
-              "reponse": "Les polynucléaires basophiles libèrent l'histamine sous l'effet de la gastrine.",
-              "explication": "Les basophiles répondent à la liaison antigène-anticorps."
-            }
-          ]
-        },
-        {
-          "id": "btm-pharmaco-histamine-007",
-          "type": "qcm",
-          "niveau": "modere",
-          "question": "Concernant les effets de l'histamine via les récepteurs H1, quelles propositions sont exactes ?",
-          "cours": {
-            "surligner": "bronchoconstriction et augmentation de la motilité intestinale"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Au niveau du cœur, la stimulation H1 diminue la conduction.",
-              "explication": "Cœur : H1 → diminution de la conduction ; H2 → augmentation du rythme et de la contraction."
-            },
-            {
-              "id": "b",
-              "reponse": "La stimulation H1 entraîne une bronchoconstriction.",
-              "explication": "Effet H1 sur les muscles lisses."
-            },
-            {
-              "id": "c",
-              "reponse": "La stimulation H1 augmente la motilité intestinale.",
-              "explication": "Effet H1 sur les muscles lisses."
-            },
-            {
-              "id": "d",
-              "reponse": "La stimulation H1 des nerfs périphériques provoque prurit et douleur.",
-              "explication": "Nerfs périphériques : H1 → prurit, douleur."
-            },
-            {
-              "id": "e",
-              "reponse": "Au niveau cérébral, la stimulation H1 favorise la veille.",
-              "explication": "Cerveau : H1 → veille, nausées et vomissements."
-            },
-            {
-              "id": "f",
-              "reponse": "La stimulation H1 augmente la sécrétion salivaire.",
-              "explication": "Glandes exocrines : H1 → sécrétion salivaire."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "g",
-              "reponse": "La stimulation H1 entraîne une bronchodilatation.",
-              "explication": "Elle entraîne une bronchoconstriction."
-            },
-            {
-              "id": "h",
-              "reponse": "La stimulation H1 augmente la sécrétion d'acide gastrique.",
-              "explication": "La sécrétion gastrique dépend des récepteurs H2."
-            },
-            {
-              "id": "i",
-              "reponse": "Au niveau du cœur, la stimulation H1 augmente le rythme et la contraction.",
-              "explication": "Ce sont des effets H2 ; H1 diminue la conduction."
-            },
-            {
-              "id": "j",
-              "reponse": "La stimulation H1 entraîne une vasoconstriction.",
-              "explication": "H1 et H2 entraînent une vasodilatation."
-            },
-            {
-              "id": "k",
-              "reponse": "Au niveau cérébral, la stimulation H1 favorise le sommeil.",
-              "explication": "Elle favorise la veille, d'où l'effet sédatif des anti-H1 qui passent la BHE."
-            },
-            {
-              "id": "l",
-              "reponse": "La stimulation H1 diminue la perméabilité vasculaire.",
-              "explication": "Elle l'augmente."
-            }
-          ]
-        },
-        {
-          "id": "btm-pharmaco-histamine-008",
-          "type": "qrp",
-          "nb_bonnes": 2,
-          "niveau": "modere",
-          "question": "Quels effets de l'histamine passent par les récepteurs H2 ? (2 réponses attendues)",
-          "cours": {
-            "surligner": "augmentation de la sécrétion gastrique"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "L'augmentation de la sécrétion gastrique.",
-              "explication": "Glandes exocrines : H2 → augmentation de la sécrétion gastrique."
-            },
-            {
-              "id": "b",
-              "reponse": "L'augmentation du rythme cardiaque.",
-              "explication": "Cœur : H2 → augmentation du rythme et de la contraction."
-            },
-            {
-              "id": "c",
-              "reponse": "L'augmentation de la contraction cardiaque.",
-              "explication": "Cœur : H2 → augmentation du rythme et de la contraction."
-            },
-            {
-              "id": "d",
-              "reponse": "La vasodilatation.",
-              "explication": "Vaisseaux : H1 et H2 → vasodilatation."
-            },
-            {
-              "id": "e",
-              "reponse": "L'augmentation de la perméabilité vasculaire.",
-              "explication": "Vaisseaux : H1 et H2 → augmentation de la perméabilité."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "f",
-              "reponse": "La bronchoconstriction.",
-              "explication": "Effet H1 sur les muscles lisses."
-            },
-            {
-              "id": "g",
-              "reponse": "Le prurit.",
-              "explication": "Effet H1 sur les nerfs périphériques."
-            },
-            {
-              "id": "h",
-              "reponse": "Le maintien de l'état de veille.",
-              "explication": "Effet H1 cérébral."
-            },
-            {
-              "id": "i",
-              "reponse": "Les nausées et vomissements.",
-              "explication": "Effet H1 cérébral."
-            },
-            {
-              "id": "j",
-              "reponse": "La diminution de la conduction cardiaque.",
-              "explication": "Effet H1 cardiaque."
-            },
-            {
-              "id": "k",
-              "reponse": "L'augmentation de la sécrétion salivaire.",
-              "explication": "Effet H1 sur les glandes exocrines."
-            },
-            {
-              "id": "l",
-              "reponse": "L'augmentation de la motilité intestinale.",
-              "explication": "Effet H1 sur les muscles lisses."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "meta": {
         "titre": "Médicaments du système histaminergique et bétahistine"
       },
       "questions": [
         {
           "id": "btm-pharmaco-histamine-010",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant la classification des médicaments du système histaminergique, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "on retrouve un seul histaminomimétique, dont la seule indication"
@@ -400,7 +86,7 @@
         {
           "id": "btm-pharmaco-histamine-011",
           "type": "qcu",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Par quel effet principal la bétahistine facilite-t-elle la transmission histaminergique ? (une seule réponse attendue)",
           "cours": {
             "surligner": "facilite la transmission histaminergique"
@@ -719,7 +405,7 @@
         {
           "id": "btm-pharmaco-histamine-018",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant les antihistaminiques H1 de première génération, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "Étant lipophiles, ces molécules sont capables"
@@ -1214,7 +900,7 @@
         {
           "id": "btm-pharmaco-histamine-028",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant les caractéristiques des antihistaminiques H1 de deuxième génération, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "moins métabolisées par le foie"
@@ -1571,49 +1257,6 @@
               "explication": "Ils passent peu la BHE ; l'insomnie relève de la première génération."
             }
           ]
-        },
-        {
-          "id": "btm-pharmaco-histamine-033",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Dans la rhinite allergique, sur quel symptôme les antihistaminiques H1 de deuxième génération ont-ils peu d'effet ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "peu d'effet sur l'obstruction nasale"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "L'obstruction nasale.",
-              "explication": "Les essais cliniques montrent peu d'effet sur ce symptôme."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Le prurit oculaire.",
-              "explication": "Ils sont efficaces sur le prurit oculaire."
-            },
-            {
-              "id": "c",
-              "reponse": "Le larmoiement.",
-              "explication": "Ils sont efficaces sur le larmoiement."
-            },
-            {
-              "id": "d",
-              "reponse": "La rhinorrhée.",
-              "explication": "Ils sont efficaces sur la rhinorrhée."
-            },
-            {
-              "id": "e",
-              "reponse": "Les démangeaisons des dermatoses allergiques.",
-              "explication": "Ils les diminuent."
-            },
-            {
-              "id": "f",
-              "reponse": "L'érythème des dermatoses allergiques.",
-              "explication": "Ils le diminuent."
-            }
-          ]
         }
       ]
     },
@@ -1625,7 +1268,7 @@
         {
           "id": "btm-pharmaco-histamine-036",
           "type": "qcm",
-          "niveau": "modere",
+          "niveau": "facile",
           "question": "Concernant le mécanisme et l'usage des antihistaminiques H2, quelles propositions sont exactes ?",
           "cours": {
             "surligner": "diminuent la sécrétion d'acide gastrique"
@@ -1692,49 +1335,6 @@
               "id": "l",
               "reponse": "L'histamine inhibe la libération de protons par les cellules pariétales.",
               "explication": "Elle la stimule via les récepteurs H2."
-            }
-          ]
-        },
-        {
-          "id": "btm-pharmaco-histamine-037",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Sur quelles cellules les antihistaminiques H2 bloquent-ils les récepteurs responsables de la sécrétion acide ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "la libération de protons par les cellules pariétales"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "Les cellules pariétales gastriques.",
-              "explication": "Elles portent les récepteurs H2 et libèrent les protons."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "Les cellules entérochromaffin-like.",
-              "explication": "Elles libèrent l'histamine sous l'effet de la gastrine."
-            },
-            {
-              "id": "c",
-              "reponse": "Les mastocytes.",
-              "explication": "Ils libèrent l'histamine dans l'allergie."
-            },
-            {
-              "id": "d",
-              "reponse": "Les polynucléaires basophiles.",
-              "explication": "Ils libèrent l'histamine dans l'allergie."
-            },
-            {
-              "id": "e",
-              "reponse": "Les neurones histaminergiques.",
-              "explication": "Ils libèrent l'histamine au niveau central."
-            },
-            {
-              "id": "f",
-              "reponse": "Les hépatocytes.",
-              "explication": "Ils n'interviennent pas dans la sécrétion acide."
             }
           ]
         },
@@ -1808,49 +1408,6 @@
               "id": "l",
               "reponse": "Le cromoglycate de sodium inhibe l'histidine décarboxylase.",
               "explication": "C'est le mécanisme de la tritoqualine."
-            }
-          ]
-        },
-        {
-          "id": "btm-pharmaco-histamine-039",
-          "type": "qcu",
-          "niveau": "modere",
-          "question": "Par quel mécanisme la tritoqualine diminuait-elle les effets de l'histamine ? (une seule réponse attendue)",
-          "cours": {
-            "surligner": "en inhibant l'histidine décarboxylase"
-          },
-          "bonnes": [
-            {
-              "id": "a",
-              "reponse": "En inhibant l'histidine décarboxylase.",
-              "explication": "Elle diminuait la synthèse d'histamine."
-            }
-          ],
-          "mauvaises": [
-            {
-              "id": "b",
-              "reponse": "En bloquant les récepteurs H1.",
-              "explication": "C'est le mécanisme des anti-H1."
-            },
-            {
-              "id": "c",
-              "reponse": "En bloquant les récepteurs H2.",
-              "explication": "C'est le mécanisme des anti-H2."
-            },
-            {
-              "id": "d",
-              "reponse": "En diminuant la libération d'histamine par les mastocytes.",
-              "explication": "C'est le mécanisme du cromoglycate de sodium."
-            },
-            {
-              "id": "e",
-              "reponse": "En bloquant les récepteurs H3 présynaptiques.",
-              "explication": "C'est surtout le mécanisme de la bétahistine."
-            },
-            {
-              "id": "f",
-              "reponse": "En inhibant la pompe à protons des cellules pariétales.",
-              "explication": "C'est le mécanisme des IPP."
             }
           ]
         },

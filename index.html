@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>QCM de révision</title>
-<link rel="stylesheet" href="style.css?v=38">
+<link rel="stylesheet" href="style.css?v=40">
 </head>
 <body>
 <main>
@@ -14,6 +14,7 @@
 <p class="sub" id="sub">Choisis ce que tu veux réviser, puis lance un QCM aléatoire.</p>
 <button class="alt progbtn hidden" id="progbtn" aria-haspopup="dialog">📋 Programme des cours</button>
 <button class="alt progbtn hidden" id="statbtn" aria-haspopup="dialog">📊 Suivi des révisions</button>
+<button class="alt progbtn hidden" id="notbtn" aria-haspopup="dialog">🧠 Notions à connaître</button>
 <div id="load" class="hint">Chargement des questions…</div>
 
 <section id="setup" class="split">
@@ -114,6 +115,14 @@
 <div id="statbody"></div>
 </aside>
 
-<script src="script.js?v=38"></script>
+<div id="notbg" class="hidden"></div>
+<aside id="notv" class="hidden" role="dialog" aria-modal="true" aria-labelledby="nottitle">
+<div class="phead"><strong id="nottitle">Notions à connaître</strong><button id="notclose" aria-label="Fermer les notions">×</button></div>
+<div class="hint ptip" id="nottip"></div>
+<div id="notwarn" class="hint ptip hidden" style="color:var(--ko)"></div>
+<div id="notbody"></div>
+</aside>
+
+<script src="script.js?v=40"></script>
 </body>
 </html>

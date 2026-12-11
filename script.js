@@ -231,6 +231,11 @@ async function init(){
     for(const f of Array.isArray(idx.programme)?idx.programme:[]){   // programmes d’UE (facultatifs)
       try{const p=parseProg(await getJSON(f),baseName(f),warns);if(p&&p.cours.length)prog.push(p)}catch(err){warns.push(err.message)}
     }
+    for(const f of Array.isArray(idx.notions)?idx.notions:[]){   // notions à connaître (facultatives)
+      try{const n=parseNotions(await getJSON(f),baseName(f),warns);if(n)notions.push(n)}catch(err){warns.push(err.message)}
+    }
+    const nid=new Map();notions.forEach(f=>notIds(f).forEach(id=>nid.set(id,(nid.get(id)||0)+1)));
+    const nd=[...nid].filter(([,k])=>k>1).map(([id])=>id);if(nd.length)warns.push(nd.length+" id de notions en double (ex. « "+nd[0]+" ») : leurs cases se mélangent");
     for(const f of idx.data.filter(f=>typeof f==="string").sort((a,b)=>a.localeCompare(b))){
       try{const raw=await getJSON(f);files.push(Object.assign(raw&&Array.isArray(raw.annales)?parseAnnales(raw,baseName(f),warns):parseFile(raw,baseName(f),warns),{file:baseName(f)}))}catch(err){warns.push(err.message)}   // { meta, annales } : fichier d’annales ; sinon JSON de cours
     }
@@ -239,7 +244,7 @@ async function init(){
     const dup=new Map();ids.forEach((l,id)=>{if(l.length<2)return;const k=[...new Set(l)].join(", ");dup.set(k,[...(dup.get(k)||[]),id])});   // regroupés par fichiers concernés
     dup.forEach((l,k)=>warns.push((l.length>1?l.length+" id de questions en double":"id « "+l[0]+" » en double")+" ("+k+(l.length>1?" ; ex. « "+l[0]+" »":"")+") : leur suivi se mélange, demande un nouvel id pour l’une des questions"));
     warns.push(...pathWarns);
-    await loadStats(warns);
+    await loadStats(warns);await loadNotOk(warns);
   }catch(e){
     $("load").style.color="var(--ko)";
     $("load").textContent="Impossible de charger les données : "+e.message+". En local, lance python3 serve.py (pas python3 -m http.server, ni le fichier ouvert directement), puis ouvre http://localhost:8000.";
@@ -327,8 +332,7 @@ function showProgBtn(on){   // le bouton n’apparaît que sur l’accueil, et s
 const STATS_URL="mes-stats";
 const LEVELS=["J0","J1","J3","J7","J15","J30"],DAYS=[0,1,3,7,15,30],TOP=LEVELS.length-1;
 const LV_NAMES=["jamais vue","à revoir après 1 jour","après 3 jours","après 7 jours","après 15 jours","après 30 jours"];
-const RANK=[1,0,2,3,4,5];   // priorité du tirage par niveau : J1 (ratées) d’abord, puis J0 (jamais vues), puis J3, J7…
-const REEVAL=0.2;           // part du QCM (à partir de 4 questions) prise dans des niveaux plus hauts, pour les réévaluer
+const RANK=[1,0,2,3,4,5];   // priorité stricte du tirage par niveau : J1 (ratées) d’abord, puis J0 (jamais vues), puis J3, J7… dues ; un niveau ne passe qu’une fois le précédent épuisé
 let stats=null;             // null : pas de suivi (site en ligne ou fichier illisible)
 const openSt=new Set();     // thèmes, sections et cours dépliés dans le volet de suivi (tout est replié au départ)
 const dayStr=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
@@ -372,15 +376,11 @@ function know(){   // « Je la connais » : la question monte d’un niveau (J0 
   if(q.answered){q.pushed=[n,s.niveau];show();return}   // après réponse : vue, ratee et props gardent la réponse donnée ; score inchangé
   q.known=[n,s.niveau];next();
 }
-function srsPick(qs,nq){   // tirage : d’abord les questions à faire aujourd’hui par niveau (J1, J0, J3…), puis les plus proches de leur date ; ~20 % réservés à des niveaux plus hauts
+function srsPick(qs,nq){   // tirage strict : questions à faire aujourd’hui par niveau (J1, puis J0, puis J3, J7… dues), puis seulement s’il en manque les plus proches de leur date ; ordre final mélangé
   const mix=favor?wshuffle:shuffle,rank=q=>RANK[lvl(q)];
   const due=mix(qs.filter(isDue)).sort((a,b)=>rank(a)-rank(b));
   const later=mix(qs.filter(q=>!isDue(q))).sort((a,b)=>String(stOf(a).prochaine).localeCompare(String(stOf(b).prochaine)));
-  const order=[...due,...later],r=nq>=4?Math.round(nq*REEVAL):0;
-  const main=order.slice(0,nq-r),rest=order.slice(nq-r),hi=Math.max(0,...main.map(lvl));
-  const extra=mix(rest.filter(q=>lvl(q)>hi)).slice(0,r);   // réévaluation : questions d’un niveau au-dessus de tout le reste du QCM
-  extra.push(...rest.filter(q=>!extra.includes(q)).slice(0,r-extra.length));   // pas assez de niveaux plus hauts : on complète dans l’ordre
-  return shuffle([...main,...extra]);
+  return shuffle([...due,...later].slice(0,nq));
 }
 function lvCounts(chs){   // nombre de questions par niveau (filtres actifs compris), à revoir aujourd’hui, total
   const qs=chs.flatMap(qlist),n=LEVELS.map(()=>0);
@@ -418,13 +418,85 @@ function renderStats(){   // volet : thème › section › cours › chapitre, 
     });
   });
   t.append(tb);$("statbody").innerHTML="";$("statbody").append(t);
-  $("stattip").textContent="Couleur d’une ligne : niveau moyen de ses questions. Une bonne réponse fait monter la question d’un niveau, une erreur la fait redescendre (révisée en avance, seule une erreur compte). Le QCM prend d’abord les questions à revoir aujourd’hui (J1, puis les jamais vues J0, puis J3, J7…), plus quelques questions de niveau plus haut pour les réévaluer."+(filtersOn()?" Les filtres actifs sont pris en compte.":"");
+  $("stattip").textContent="Couleur d’une ligne : niveau moyen de ses questions. Une bonne réponse fait monter la question d’un niveau, une erreur la fait redescendre (révisée en avance, seule une erreur compte). Le QCM prend d’abord les questions à revoir aujourd’hui (J1, puis les jamais vues J0, puis J3, J7… à revoir), dans cet ordre strict : un niveau ne passe qu’une fois le précédent épuisé."+(filtersOn()?" Les filtres actifs sont pris en compte.":"");
 }
 function openStats(){renderStats();$("stat").classList.remove("hidden");$("statbg").classList.remove("hidden");$("statclose").focus()}
 function closeStats(){if($("stat").classList.contains("hidden"))return;$("stat").classList.add("hidden");$("statbg").classList.add("hidden");if(!$("statbtn").classList.contains("hidden"))$("statbtn").focus()}
 function showStatBtn(on){   // bouton sur l’accueil seulement, et seulement si le suivi est actif (serve.py)
   $("statbtn").classList.toggle("hidden",!on||!stats);
   if(stats){const c=lvCounts(allChaps());$("statbtn").textContent="📊 Suivi des révisions · "+c.review+" à revoir · "+c.n[0]+" nouvelle"+(c.n[0]>1?"s":"")}
+}
+
+// ----- Notions à connaître (notions/*.json, tirées des résumés) : une case « comprise » par notion -----
+// Format : { "meta": { theme, section, titre, cours, resume, version }, "chapitres": [ { "titre", "notions": [ { "id", "notion", "contenu", "associe": ["…"] } ] } ] }
+// En local, serve.py lit et complète mes-notions.json : { "notions": { "id de notion": { "ok": true, "date": "2026-12-11" } } }. En ligne : lecture seule.
+const NOT_URL="mes-notions";
+let notions=[];                 // [{theme, section, titre, chapitres:[{titre, notions:[{id, notion, contenu, associe}]}]}]
+let notOk=null;                 // null : pas d’enregistrement (site en ligne ou fichier illisible) ; sinon { id: { ok, date } }
+const openN=new Set();          // thèmes et cours dépliés dans le volet des notions (tout est replié au départ)
+let notCnt=[];                  // compteurs affichés : [{el, ids}], remis à jour à chaque case cochée
+function parseNotions(raw,file,warns){
+  const str=v=>typeof v==="string"&&v.trim()?v.trim():"",m=raw&&raw.meta||{};
+  if(!raw||!Array.isArray(raw.chapitres)){warns.push("« "+file+" » : notions non reconnues (attendu : { \"meta\", \"chapitres\": [ … ] })");return null}
+  let sansId=0;
+  const chapitres=raw.chapitres.map(c=>({titre:str(c&&c.titre),notions:(c&&Array.isArray(c.notions)?c.notions:[]).filter(n=>{if(n&&str(n.id)&&str(n.notion))return true;sansId++;return false})
+    .map(n=>({id:str(n.id),notion:str(n.notion),contenu:str(n.contenu),associe:(Array.isArray(n.associe)?n.associe:[]).map(str).filter(Boolean)}))})).filter(c=>c.notions.length);
+  if(sansId)warns.push("« "+file+" » : "+sansId+" notion(s) sans id ou sans titre, ignorée(s)");
+  return chapitres.length?{theme:str(m.theme)||"Autres",section:str(m.section),titre:str(m.titre)||file.replace(/\.json$/i,""),chapitres}:null;
+}
+async function loadNotOk(warns){   // comme loadStats : 404 = site en ligne, lecture seule
+  let r;try{r=await fetch(NOT_URL,{cache:"no-store"})}catch(e){return}
+  if(!r.ok){if(r.status!==404)try{warns.push("Notions comprises non enregistrées : "+((await r.json()).erreur||"erreur "+r.status))}catch(e){};return}
+  try{const d=await r.json();notOk=d&&typeof d.notions==="object"&&d.notions?d.notions:{}}catch(e){}
+}
+function saveNot(id,entry){
+  const w=$("notwarn");
+  fetch(NOT_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({[id]:entry})})
+    .then(async r=>{if(!r.ok)throw new Error((await r.json().catch(()=>({}))).erreur||"erreur "+r.status);w.classList.add("hidden")})
+    .catch(e=>{w.textContent="⚠ Case non enregistrée dans mes-notions.json ("+e.message+"). serve.py est-il toujours lancé ?";w.classList.remove("hidden")});
+}
+const isOk=id=>!!(notOk&&notOk[id]&&notOk[id].ok===true);
+const notIds=x=>(x.chapitres||[x]).flatMap(c=>c.notions?c.notions.map(n=>n.id):[]);
+function cntSpan(ids){const s=document.createElement("span");s.className="ncnt";notCnt.push({el:s,ids});return s}
+function updNotCnt(){
+  notCnt.forEach(({el,ids})=>{const k=ids.filter(isOk).length;el.textContent=notOk?k+" / "+ids.length:ids.length+" notion"+(ids.length>1?"s":"");el.classList.toggle("full",!!notOk&&k===ids.length)});   // en ligne : nombre de notions seulement
+  showNotBtn(!$("notbtn").classList.contains("hidden"));
+}
+function renderNotions(){   // thème › cours (section) › chapitre › notions, avec une case par notion
+  const box=$("notbody"),themesN=[...new Set(notions.map(f=>f.theme))];notCnt=[];box.innerHTML="";
+  const tog=(key,label,ids,depth,sub)=>{   // ligne repliable avec compteur
+    const o=openN.has(key),b=document.createElement("button");b.className="stog ntog d"+depth;b.setAttribute("aria-expanded",String(o));
+    b.append((o?"▾ ":"▸ ")+label);if(sub){const s=document.createElement("small");s.textContent=sub;b.append(s)}b.append(cntSpan(ids));
+    b.onclick=()=>{o?openN.delete(key):openN.add(key);renderNotions()};box.append(b);return o;
+  };
+  themesN.forEach(t=>{
+    const fs=notions.filter(f=>f.theme===t);if(!tog("t:"+t,t,fs.flatMap(notIds),0))return;
+    fs.forEach(f=>{
+      if(!tog("f:"+t+"/"+f.titre,f.titre,notIds(f),1,f.section))return;
+      f.chapitres.forEach(c=>{
+        const h=document.createElement("h4");h.className="nchap";h.append(c.titre||"Sans titre",cntSpan(notIds(c)));box.append(h);
+        c.notions.forEach(n=>{
+          const l=document.createElement("label");l.className="nrow";
+          const cb=document.createElement("input");cb.type="checkbox";cb.checked=isOk(n.id);cb.disabled=!notOk;
+          cb.setAttribute("aria-label","Comprise : "+n.notion);
+          cb.onchange=()=>{const e={ok:cb.checked,date:today()};notOk[n.id]=e;saveNot(n.id,e);l.classList.toggle("ok",cb.checked);updNotCnt()};
+          const d=document.createElement("div"),b=document.createElement("b");b.textContent=n.notion;d.append(b);
+          if(n.contenu){const p=document.createElement("div");p.textContent=n.contenu;d.append(p)}
+          if(n.associe.length){const u=document.createElement("ul");n.associe.forEach(a=>{const li=document.createElement("li");li.textContent=a;u.append(li)});d.append(u)}
+          l.classList.toggle("ok",cb.checked);l.append(cb,d);box.append(l);
+        });
+      });
+    });
+  });
+  updNotCnt();
+  $("nottip").textContent=notOk?"Coche une notion quand tu la sais : elle est enregistrée dans mes-notions.json. Tu peux la décocher à tout moment.":"Lecture seule : pour cocher les notions comprises, lance le site en local (python3 serve.py).";
+}
+function openNot(){renderNotions();$("notv").classList.remove("hidden");$("notbg").classList.remove("hidden");$("notclose").focus()}
+function closeNot(){if($("notv").classList.contains("hidden"))return;$("notv").classList.add("hidden");$("notbg").classList.add("hidden");if(!$("notbtn").classList.contains("hidden"))$("notbtn").focus()}
+function showNotBtn(on){   // bouton sur l’accueil seulement, et seulement s’il y a des notions
+  const ids=notions.flatMap(notIds);
+  $("notbtn").classList.toggle("hidden",!on||!ids.length);
+  $("notbtn").textContent="🧠 Notions à connaître · "+(notOk?ids.filter(isOk).length+" / "+ids.length+" comprises":ids.length);
 }
 
 // ----- Accueil : arbre thèmes › sections › chapitres + panneau « Ton QCM » -----
@@ -587,7 +659,7 @@ function updateStart(){
 }
 function showSetup(){
   $("setup").classList.remove("hidden");$("quiz").classList.add("hidden");$("end").classList.add("hidden");$("sub").classList.remove("hidden");
-  $("curtheme").textContent="";$("curdesc").textContent="";$("err").textContent="";showProgBtn(true);showStatBtn(true);renderTree();
+  $("curtheme").textContent="";$("curdesc").textContent="";$("err").textContent="";showProgBtn(true);showStatBtn(true);showNotBtn(true);renderTree();
 }
 function quizLabel(cs){   // ex. « Thème : Appareil respiratoire (Histologie) » ou « Thèmes : A · B »
   const parts=[];
@@ -676,7 +748,7 @@ function start(){
     const nq=Math.max(1,Math.min(+$("nq").value||5,qs.length));
     quiz=(stats?srsPick(qs,nq):(favor?wshuffle(qs):shuffle(qs)).slice(0,nq)).map(q=>build(q));   // suivi actif : répétition espacée
   }
-  i=0;$("err").textContent="";closeCourse();closeProg();closeStats();showProgBtn(false);showStatBtn(false);$("statwarn").classList.add("hidden");
+  i=0;$("err").textContent="";closeCourse();closeProg();closeStats();closeNot();showProgBtn(false);showStatBtn(false);showNotBtn(false);$("statwarn").classList.add("hidden");
   $("curtheme").textContent=whole?"Sujet d’annales : "+whole.ann+" · "+whole.titre+(discOff.size?" · "+discLabel():""):quizLabel(current)+filterLabel();$("curdesc").textContent="";$("sub").classList.add("hidden");
   $("setup").classList.add("hidden");$("end").classList.add("hidden");$("quiz").classList.remove("hidden");
   show();
@@ -978,7 +1050,8 @@ document.addEventListener("keydown",e=>{   // clavier : ← → pages, + − zoo
 });
 $("progbtn").onclick=openProg;$("progclose").onclick=closeProg;$("progbg").onclick=closeProg;
 $("statbtn").onclick=openStats;$("statclose").onclick=closeStats;$("statbg").onclick=closeStats;
-document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeProg();closeStats()}});
+$("notbtn").onclick=openNot;$("notclose").onclick=closeNot;$("notbg").onclick=closeNot;
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeProg();closeStats();closeNot()}});
 $("cprev").onclick=()=>showPage(cv.page-1);
 $("cnext").onclick=()=>showPage(cv.page+1);
 init();
