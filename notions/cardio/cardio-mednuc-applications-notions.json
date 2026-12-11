@@ -1,0 +1,211 @@
+{
+ "meta": {
+  "theme": "Appareil cardio-vasculaire",
+  "section": "Médecine nucléaire",
+  "titre": "Applications de la médecine nucléaire en cardiologie",
+  "cours": "cardio-mednuc-applications.pdf",
+  "resume": "cardio-mednuc-applications-resume.pdf",
+  "version": "6.3"
+ },
+ "chapitres": [
+  {
+   "titre": "1. La médecine nucléaire",
+   "notions": [
+    {
+     "id": "n-8g3ef4ty",
+     "notion": "Médicament radiopharmaceutique",
+     "contenu": "MRP = vecteur (guide vers la cible) + traceur (radio-isotope détecté)",
+     "associe": [
+      "Cibles : perfusion, inflammation, amyloïde, innervation",
+      "Production : réacteur / cyclotron, ou générateur dans le service"
+     ]
+    },
+    {
+     "id": "n-xjvm77bu",
+     "notion": "Émission et transmission",
+     "contenu": "Médecine nucléaire = imagerie d'émission (source dans le patient), fonctionnelle ; radiologie = transmission (RX), anatomique",
+     "associe": [
+      "Caméra + TDM ou IRM = imagerie hybride"
+     ]
+    },
+    {
+     "id": "n-eo7kocgg",
+     "notion": "Scintigraphie (TEMP / SPECT)",
+     "contenu": "Gamma-caméra ; MRP émettant 1 photon gamma par désintégration (99mTc)",
+     "associe": [
+      "Caméra cardio-dédiée : détecteurs au plus près du cœur",
+      "Cardio = 48 % de la scintigraphie"
+     ]
+    },
+    {
+     "id": "n-7cngksxh",
+     "notion": "TEP-TDM",
+     "contenu": "MRP émetteur de positon → annihilation → 2 photons opposés ; plus sensible, meilleure résolution, toujours couplée au TDM",
+     "associe": [
+      "Total body : 1 à 6 min au lieu de 20 min"
+     ]
+    },
+    {
+     "id": "n-cnjrbne9",
+     "notion": "Traceurs usuels",
+     "contenu": "Scintigraphie : 99mTc (générateur, labo chaud) ; TEP : 18F-FDG (≈ 89-90 % des TEP, cyclotron)",
+     "associe": [
+      "Moyen mnémotechnique : glucose pour la TEP, technétium pour la scintigraphie"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Imagerie de la perfusion myocardique",
+   "notions": [
+    {
+     "id": "n-pd449i0d",
+     "notion": "Territoires coronaires",
+     "contenu": "IVA → antérieur ; CX → latéral ; CD → inférieur",
+     "associe": [
+      "VG 8-12 mm (haute pression), VD 3-5 mm",
+      "RVP = CD dans 80 %"
+     ]
+    },
+    {
+     "id": "n-0trs5t40",
+     "notion": "Réserve coronaire",
+     "contenu": "Débit maximal (stress) / débit basal (repos) ; à l'effort, débit × 3 au minimum (× 6 chez le sportif)",
+     "associe": [
+      "Sténose → ischémie d'effort → angor d'effort",
+      "Occlusion aiguë = IDM (rupture de plaque instable)"
+     ]
+    },
+    {
+     "id": "n-qpxs3hn2",
+     "notion": "Seuils de Gould",
+     "contenu": "Sténose retentissante à l'effort si ≥ 40-50 %, au repos si ≥ 80 %",
+     "associe": []
+    },
+    {
+     "id": "n-mwl02157",
+     "notion": "Cascade de l'ischémie",
+     "contenu": "Perfusion → diastole → systole → ECG → angor : la 1re anomalie est le défaut de perfusion à l'effort",
+     "associe": [
+      "C'est elle qu'on cherche à dépister"
+     ]
+    },
+    {
+     "id": "n-sey2t9mc",
+     "notion": "Épreuve d'effort",
+     "contenu": "Effort physiologique valide si > 85 % de la FMT (220 − âge), maximal si > 95 %",
+     "associe": [
+      "Stress mixte si risque de FMT < 85 % (bêtabloquant, incapacité)",
+      "Pharmacologique seul si incapacité totale ou BBG : dipyridamole, régadénoson (vasodilatateurs) ; dobutamine (inotrope, écho)"
+     ]
+    },
+    {
+     "id": "n-l37ml7nh",
+     "notion": "Thallium 201",
+     "contenu": "Analogue du K+ (pompe Na+/K+), cyclotron, 73 h, irradiant, redistribution",
+     "associe": [
+      "Historique : remplaçant si pénurie de 99mTc"
+     ]
+    },
+    {
+     "id": "n-g784enc7",
+     "notion": "Traceurs technétiés",
+     "contenu": "Sestamibi, tétrofosmine : cation lipophile, blocage mitochondrial, 6 h, gamma 140 keV, pas de redistribution",
+     "associe": [
+      "Routine : disponibles, moins irradiants, générateur",
+      "Fixation ∝ perfusion au moment de l'injection, pas de l'acquisition"
+     ]
+    },
+    {
+     "id": "n-6ulgqgr6",
+     "notion": "Précision diagnostique",
+     "contenu": "TEP 90,8 % > SPECT 70,9 % ; test d'effort seul : Se 60 %, Sp 70 %",
+     "associe": []
+    },
+    {
+     "id": "n-p8edayn4",
+     "notion": "Post-traitement",
+     "contenu": "Coupes petit axe (SA), grand axe vertical (VLA) et horizontal (HLA) ; gating ECG → cinétique et FEVG",
+     "associe": [
+      "Seul le VG est vu ; 17 segments AHA"
+     ]
+    },
+    {
+     "id": "n-d608xuzx",
+     "notion": "Interprétation",
+     "contenu": "Ischémie = défaut au stress, normal au repos (réversible) ; nécrose = défaut au stress et au repos (irréversible)",
+     "associe": [
+      "Stress normal → pas d'imagerie de repos ; stress anormal → repos obligatoire, dose × 3",
+      "Septum plus court que la paroi latérale = normal (septum basal membraneux)"
+     ]
+    },
+    {
+     "id": "n-rlu49706",
+     "notion": "Indications de la scintigraphie de perfusion",
+     "contenu": "Dépistage selon la probabilité pré-test (symptômes, FDRCV multiples, avant chirurgie à haut risque) ; suivi de la cardiopathie ischémique",
+     "associe": [
+      "Contrôle : 2 ans après une scinti normale ; 5 ans après PAC, 2 ans après stent"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Autres applications",
+   "notions": [
+    {
+     "id": "n-4fvjxwwv",
+     "notion": "Angioscintigraphie cavitaire",
+     "contenu": "Mesure de la FEVG par marquage du pool sanguin (albumine-99mTc ou GR marqués) ; FEVG = (VTD − VTS) / VTD",
+     "associe": [
+      "OAG 45°, gating ECG sur 500 cycles, 10 min",
+      "Reproductible, non opérateur-dépendante",
+      "Indication : surveillance des traitements cardio-toxiques (oncologie)"
+     ]
+    },
+    {
+     "id": "n-0ordxul5",
+     "notion": "TEP-FDG : viabilité",
+     "contenu": "Mismatch (FDG +, perfusion −) = myocarde viable (hibernation) → revasculariser ; match (FDG −, perfusion −) = nécrose",
+     "associe": [
+      "Préparation : jeûne 6-12 h puis charge en glucose → pic d'insuline"
+     ]
+    },
+    {
+     "id": "n-ipq8tfou",
+     "notion": "TEP-FDG : inflammation",
+     "contenu": "Macrophages captent le FDG : endocardite sur valve prothétique, sarcoïdose cardiaque",
+     "associe": [
+      "Préparation inverse : éteindre le glucose (jeûne > 12 h + régime pauvre en sucres, riche en graisses 24 h)"
+     ]
+    },
+    {
+     "id": "n-1mow64i2",
+     "notion": "Amylose cardiaque",
+     "contenu": "ATTR (mutée ou sauvage) ou AL (chaînes légères, urgence thérapeutique) ; IC avec hypertrophie par infiltration",
+     "associe": [
+      "Fonctionnement restrictif (≠ CMH génétique)",
+      "Pré-TAVI : 16 %"
+     ]
+    },
+    {
+     "id": "n-zfvirxnx",
+     "notion": "Scintigraphie osseuse et amylose",
+     "contenu": "Bisphosphonates-99mTc : fixation cardiaque constante et intense dans l'ATTR, inconstante et faible dans l'AL",
+     "associe": [
+      "Perugini grades 0-3 : grade 0 exclut ; grade 2-3 = ATTR",
+      "Biologie négative + grade 2-3 → ATTR sans biopsie"
+     ]
+    },
+    {
+     "id": "n-6v8v185q",
+     "notion": "Scintigraphie au MIBG-123I",
+     "contenu": "MIBG capté comme la noradrénaline → innervation sympathique ; rapport H/M",
+     "associe": [
+      "Indication : pronostic de l'IC, guide la pose d'un DAI",
+      "Iode 123 : 13,2 h, 160 keV"
+     ]
+    }
+   ]
+  }
+ ]
+}

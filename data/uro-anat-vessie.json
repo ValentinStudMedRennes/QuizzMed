@@ -1,0 +1,2824 @@
+{
+  "meta": {
+    "theme": "Reins et voies urinaires",
+    "section": "Anatomie",
+    "titre": "Anatomie de la vessie et de l'urètre",
+    "description": "La vessie (situation, fixité, rapports, structure, vascularisation, innervation, continence et miction), le col vésical, l'urètre féminin, l'urètre masculin et la prostate.",
+    "version": "7.1",
+    "cours": {
+      "fichier": "uro-anat-vessie.pdf"
+    }
+  },
+  "chapitres": [
+    {
+      "meta": {
+        "titre": "Rappels : appareil urinaire et pelvis"
+      },
+      "questions": [
+        {
+          "id": "q-qr8jt1jg",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment s'organise l'appareil urinaire, et quelle partie ce cours décrit-il ?",
+          "cours": {
+            "surligner": "Il se décrit en deux étages"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'appareil urinaire produit, stocke et évacue l'urine.",
+              "explication": "Ce sont ses trois fonctions : production (reins), stockage (vessie), évacuation (urètre)."
+            },
+            {
+              "id": "b",
+              "reponse": "Le haut appareil est formé par les reins.",
+              "explication": "Les reins fabriquent l'urine : c'est l'étage haut, traité dans un autre cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Le bas appareil est formé par la vessie et l'urètre.",
+              "explication": "C'est l'étage bas, objet de ce cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Le bas appareil assure le stockage et l'évacuation de l'urine.",
+              "explication": "La vessie stocke l'urine, l'urètre l'évacue."
+            }
+          ]
+        },
+        {
+          "id": "q-4205mwm2",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quels sont les trois appareils représentés dans le contenu pelvien, chez l'homme comme chez la femme ?",
+          "cours": {
+            "surligner": "Chez la femme, le pelvis contient l'appareil urinaire"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Urinaire",
+              "synonymes": [
+                "Appareil urinaire"
+              ],
+              "explication": "Uretères, vessie et urètre."
+            },
+            {
+              "id": "b",
+              "reponse": "Génital",
+              "synonymes": [
+                "Appareil génital"
+              ],
+              "explication": "Utérus, vagin et ligament large chez la femme ; prostate et vésicules séminales chez l'homme."
+            },
+            {
+              "id": "c",
+              "reponse": "Digestif",
+              "synonymes": [
+                "Appareil digestif",
+                "Rectum"
+              ],
+              "explication": "L'appareil digestif est représenté dans le pelvis par le rectum."
+            }
+          ]
+        },
+        {
+          "id": "q-zkxgez4b",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant le pelvis et son contenu, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Le pelvis correspond au petit bassin"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le pelvis correspond au petit bassin.",
+              "explication": "Vrai : pelvis = petit bassin."
+            },
+            {
+              "id": "b",
+              "reponse": "Le pelvis est situé sous le détroit supérieur.",
+              "explication": "Vrai : le détroit supérieur sépare le grand bassin (au-dessus) du petit bassin (au-dessous)."
+            },
+            {
+              "id": "c",
+              "reponse": "Le périnée est situé sous le pelvis.",
+              "explication": "Vrai : de haut en bas, thorax, abdomen, pelvis puis périnée, qui ferme le bas du tronc."
+            },
+            {
+              "id": "d",
+              "reponse": "Chez la femme, l'utérus et le vagin font partie du contenu pelvien.",
+              "explication": "Vrai : ils forment, avec le ligament large, l'appareil génital pelvien féminin."
+            },
+            {
+              "id": "e",
+              "reponse": "Chez l'homme, la prostate et les vésicules séminales font partie du contenu pelvien.",
+              "explication": "Vrai : c'est l'appareil génital pelvien masculin."
+            },
+            {
+              "id": "f",
+              "reponse": "Le rectum fait partie du contenu pelvien chez l'homme comme chez la femme.",
+              "explication": "Vrai : il représente l'appareil digestif dans le pelvis des deux sexes."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Le pelvis correspond au grand bassin.",
+              "explication": "Faux : le grand bassin fait partie de l'abdomen ; le pelvis est le petit bassin."
+            },
+            {
+              "id": "h",
+              "reponse": "Le grand bassin est situé sous le détroit supérieur.",
+              "explication": "Faux : c'est le petit bassin (pelvis) qui est sous le détroit supérieur."
+            },
+            {
+              "id": "i",
+              "reponse": "Le périnée est situé entre l'abdomen et le pelvis.",
+              "explication": "Faux : le périnée est sous le pelvis, il ferme le bas du tronc."
+            },
+            {
+              "id": "j",
+              "reponse": "Les reins font partie du contenu pelvien.",
+              "explication": "Faux : les reins sont plaqués contre la paroi postérieure de l'abdomen ; seuls uretères, vessie et urètre sont pelviens."
+            },
+            {
+              "id": "k",
+              "reponse": "Chez la femme, aucun organe digestif n'est contenu dans le pelvis.",
+              "explication": "Faux : le rectum est pelvien dans les deux sexes."
+            },
+            {
+              "id": "l",
+              "reponse": "Chez l'homme, l'utérus masculin et le ligament large font partie du contenu pelvien.",
+              "explication": "Faux : utérus et ligament large appartiennent au contenu pelvien féminin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Vessie : généralités et situation"
+      },
+      "questions": [
+        {
+          "id": "q-55s66bd0",
+          "type": "qroc",
+          "niveau": "facile",
+          "definition": true,
+          "question": "Comment appelle-t-on la propriété de la vessie de se laisser distendre sans se contracter pendant la phase de remplissage ?",
+          "cours": {
+            "surligner": "pas de contraction pendant la phase de remplissage"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Compliance",
+              "explication": "La vessie est un réservoir compliant : il n'y a pas de contraction pendant le remplissage. C'est le premier point de la synthèse de l'enseignante."
+            }
+          ]
+        },
+        {
+          "id": "q-3uwehqjp",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant la vessie, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "La vessie est un réservoir d'urine placé entre les uretères"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La vessie est un réservoir d'urine placé entre les uretères et l'urètre.",
+              "explication": "Vrai : elle reçoit les deux uretères et se vide par l'urètre."
+            },
+            {
+              "id": "b",
+              "reponse": "La vessie est un organe sous-péritonéal.",
+              "explication": "Vrai : c'est un organe pelvien situé sous le péritoine."
+            },
+            {
+              "id": "c",
+              "reponse": "La capacité vésicale de l'adulte est comprise entre 400 mL et 1 L.",
+              "explication": "Vrai : chiffre donné par le cours et repris dans le QCM de l'enseignante."
+            },
+            {
+              "id": "d",
+              "reponse": "Vide, la vessie est piriforme.",
+              "explication": "Vrai : en forme de poire, environ 6 cm de long sur 5 cm de large."
+            },
+            {
+              "id": "e",
+              "reponse": "Chez la femme, l'utérus et le vagin sont situés directement en arrière de la vessie.",
+              "explication": "Vrai : le rectum n'est situé qu'en arrière de ces organes."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "La vessie est un organe intra-péritonéal.",
+              "explication": "Faux : elle est sous-péritonéale ; le péritoine ne recouvre que sa face supérieure."
+            },
+            {
+              "id": "g",
+              "reponse": "La vessie reçoit l'urètre et se vide par les uretères.",
+              "explication": "Faux : c'est l'inverse, elle reçoit les uretères et se vide par l'urètre."
+            },
+            {
+              "id": "h",
+              "reponse": "La capacité vésicale de l'adulte est d'environ 100 à 200 mL.",
+              "explication": "Faux : elle est de 400 mL à 1 L."
+            },
+            {
+              "id": "i",
+              "reponse": "Vide, la vessie est sphérique.",
+              "explication": "Faux : vide elle est piriforme ; c'est la vessie pleine qui devient sphérique."
+            },
+            {
+              "id": "j",
+              "reponse": "Chez la femme, le rectum est situé directement en arrière de la vessie.",
+              "explication": "Faux : l'utérus et le vagin s'interposent entre la vessie et le rectum."
+            },
+            {
+              "id": "k",
+              "reponse": "Vide, la vessie mesure environ 15 cm de long.",
+              "explication": "Faux : vide, elle mesure environ 6 cm sur 5 cm."
+            }
+          ]
+        },
+        {
+          "id": "q-mmakj2x6",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment la situation de la vessie varie-t-elle avec son remplissage ?",
+          "cours": {
+            "surligner": "à l'état de réplétion (pleine), elle devient abdomino-pelvienne"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Vide, la vessie est pelvienne.",
+              "explication": "À l'état de vacuité, elle reste dans le petit bassin."
+            },
+            {
+              "id": "b",
+              "reponse": "Pleine, la vessie devient abdomino-pelvienne.",
+              "explication": "À l'état de réplétion, elle monte au-dessus du pubis, dans l'abdomen."
+            },
+            {
+              "id": "c",
+              "reponse": "La vessie se remplit par sa face supérieure, qui se soulève.",
+              "explication": "Insistance de l'intervenant : c'est la face supérieure libre qui se distend, et non le fond vésical."
+            },
+            {
+              "id": "d",
+              "reponse": "En cas de rétention, la vessie distendue forme un globe vésical.",
+              "explication": "Le globe vésical est la vessie pleine, abdomino-pelvienne, que le patient ne peut pas vider."
+            }
+          ]
+        },
+        {
+          "id": "q-3motw39a",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la morphologie externe de la vessie vide, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "une face supérieure triangulaire, concave et mobile"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La face supérieure de la vessie est triangulaire.",
+              "explication": "Vrai : face supérieure triangulaire, concave et mobile."
+            },
+            {
+              "id": "b",
+              "reponse": "La face supérieure de la vessie vide est concave.",
+              "explication": "Vrai : elle se soulève ensuite lors du remplissage."
+            },
+            {
+              "id": "c",
+              "reponse": "La base de la vessie (fundus) est postéro-inférieure.",
+              "explication": "Vrai : base = fundus = face postéro-inférieure."
+            },
+            {
+              "id": "d",
+              "reponse": "La base de la vessie porte le trigone et reçoit les uretères.",
+              "explication": "Vrai : les orifices urétéraux sont situés sur le trigone, à la base."
+            },
+            {
+              "id": "e",
+              "reponse": "La vessie présente deux faces antéro-latérales.",
+              "explication": "Vrai : 2 faces antéro-latérales."
+            },
+            {
+              "id": "f",
+              "reponse": "Le col vésical est fixé et se continue par l'urètre.",
+              "explication": "Vrai : le col est fixe, contrairement à la face supérieure."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La face supérieure de la vessie est fixe.",
+              "explication": "Faux : c'est la seule face mobile ; c'est le col qui est fixé."
+            },
+            {
+              "id": "h",
+              "reponse": "La base de la vessie est sa face antéro-supérieure.",
+              "explication": "Faux : la base (fundus) est postéro-inférieure."
+            },
+            {
+              "id": "i",
+              "reponse": "Les uretères s'abouchent sur la face supérieure de la vessie.",
+              "explication": "Faux : ils sont reçus par la base, au niveau du trigone."
+            },
+            {
+              "id": "j",
+              "reponse": "Le col vésical est la partie la plus mobile de la vessie.",
+              "explication": "Faux : le col est fixé ; c'est la face supérieure qui est mobile."
+            },
+            {
+              "id": "k",
+              "reponse": "La vessie présente quatre faces antéro-latérales.",
+              "explication": "Faux : elle en présente deux."
+            },
+            {
+              "id": "l",
+              "reponse": "Le trigone est situé sur la face supérieure de la vessie.",
+              "explication": "Faux : le trigone est porté par la base (fundus)."
+            }
+          ]
+        },
+        {
+          "id": "q-mljunb32",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant l'hyperactivité vésicale, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "L'hyperactivité vésicale correspond à des contractions non inhibées"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'hyperactivité vésicale correspond à des contractions non inhibées de la vessie.",
+              "explication": "Vrai : le détrusor se contracte avant que la vessie soit pleine."
+            },
+            {
+              "id": "b",
+              "reponse": "L'hyperactivité vésicale peut traduire une irritation de la vessie (infection, tumeur, calcul).",
+              "explication": "Vrai : ce sont les causes citées par le cours."
+            },
+            {
+              "id": "c",
+              "reponse": "L'hyperactivité vésicale peut se manifester par une urgenturie.",
+              "explication": "Vrai : envie soudaine et difficile à retenir d'uriner."
+            },
+            {
+              "id": "d",
+              "reponse": "L'hyperactivité vésicale peut se manifester par une pollakiurie.",
+              "explication": "Vrai : symptôme cité par le cours."
+            },
+            {
+              "id": "e",
+              "reponse": "L'hyperactivité vésicale peut se manifester par une énurésie (pipi au lit).",
+              "explication": "Vrai : symptôme cité par le cours."
+            },
+            {
+              "id": "f",
+              "reponse": "Aux tests urodynamiques, l'hyperactivité vésicale donne des pics de pression pendant le remplissage.",
+              "explication": "Vrai : ce sont les contractions non inhibées ; chez le sujet normal, la pression du détrusor reste plate."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Dans l'hyperactivité vésicale, le détrusor ne se contracte que lorsque la vessie est pleine.",
+              "explication": "Faux : c'est le fonctionnement normal ; dans l'hyperactivité, il se contracte avant."
+            },
+            {
+              "id": "h",
+              "reponse": "Aux tests urodynamiques, l'hyperactivité vésicale donne une pression du détrusor plate pendant le remplissage.",
+              "explication": "Faux : c'est le tracé d'une vessie normale."
+            },
+            {
+              "id": "i",
+              "reponse": "L'hyperactivité vésicale correspond à une rétention urinaire aiguë.",
+              "explication": "Faux : la rétention urinaire aiguë est le globe vésical."
+            },
+            {
+              "id": "j",
+              "reponse": "L'hyperactivité vésicale se traduit par une voussure sus-pubienne mate à la percussion.",
+              "explication": "Faux : c'est le signe du globe vésical."
+            },
+            {
+              "id": "k",
+              "reponse": "L'hyperactivité vésicale traduit une vessie particulièrement compliante.",
+              "explication": "Faux : la compliance correspond à l'absence de contraction pendant le remplissage, l'inverse de l'hyperactivité."
+            },
+            {
+              "id": "l",
+              "reponse": "L'hyperactivité vésicale est due à une hypermobilité de l'urètre.",
+              "explication": "Faux : l'hypermobilité urétrale explique l'incontinence d'effort de la femme."
+            }
+          ]
+        },
+        {
+          "id": "q-9ozghv22",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un homme de 72 ans ne parvient plus à uriner depuis plusieurs heures. On palpe une voussure sus-pubienne. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Le globe vésical correspond à une rétention urinaire aiguë"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le tableau évoque un globe vésical, c'est-à-dire une rétention urinaire aiguë.",
+              "explication": "Vrai : le patient ne peut plus vider sa vessie, qui se distend."
+            },
+            {
+              "id": "b",
+              "reponse": "La voussure est mate à la percussion.",
+              "explication": "Vrai : la vessie distendue, pleine d'urine, est mate."
+            },
+            {
+              "id": "c",
+              "reponse": "Chez cet homme, la cause la plus probable est une hypertrophie bénigne de la prostate.",
+              "explication": "Vrai : chez l'homme, le globe est généralement dû à l'adénome de prostate qui bloque les voies urinaires."
+            },
+            {
+              "id": "d",
+              "reponse": "L'adénome de prostate se développe dans la zone intermédiaire, péri-urétrale.",
+              "explication": "Vrai : c'est le siège des adénomes selon McNeal (chapitre de la prostate)."
+            },
+            {
+              "id": "e",
+              "reponse": "La vessie distendue est abdomino-pelvienne et sa paroi antérieure répond à la paroi abdominale.",
+              "explication": "Vrai : en réplétion, la vessie monte au-dessus du pubis, au contact de la paroi abdominale (rapports antérieurs)."
+            },
+            {
+              "id": "f",
+              "reponse": "L'urine peut être évacuée par un cathéter introduit à travers la paroi abdominale au-dessus de la symphyse pubienne.",
+              "explication": "Vrai : c'est le cathétérisme sus-pubien, traitement du globe cité par le cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La voussure est tympanique à la percussion.",
+              "explication": "Faux : la vessie pleine d'urine est mate."
+            },
+            {
+              "id": "h",
+              "reponse": "L'adénome responsable se développe dans la zone périphérique de la prostate.",
+              "explication": "Faux : la zone périphérique est le siège des cancers ; l'adénome naît dans la zone intermédiaire."
+            },
+            {
+              "id": "i",
+              "reponse": "Le tableau correspond à une hyperactivité vésicale.",
+              "explication": "Faux : l'hyperactivité (contractions non inhibées) donne urgenturie et pollakiurie, pas une rétention."
+            },
+            {
+              "id": "j",
+              "reponse": "La vessie distendue reste entièrement pelvienne.",
+              "explication": "Faux : pleine, elle devient abdomino-pelvienne."
+            },
+            {
+              "id": "k",
+              "reponse": "La vessie s'est distendue en abaissant son fond vésical.",
+              "explication": "Faux : la vessie se remplit par sa face supérieure libre, qui se soulève."
+            },
+            {
+              "id": "l",
+              "reponse": "Le cathéter sus-pubien est introduit à travers le périnée.",
+              "explication": "Faux : il traverse la paroi abdominale au-dessus de la symphyse pubienne."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Vessie : fixité et plancher pelvien"
+      },
+      "questions": [
+        {
+          "id": "q-4z0ktrqt",
+          "type": "qroc",
+          "niveau": "facile",
+          "definition": true,
+          "question": "Comment appelle-t-on le ligament, reliquat du canal allantoïdien, qui relie le dôme vésical à l'ombilic ?",
+          "cours": {
+            "surligner": "reliquat du canal allantoïdien, qui reliait initialement la vessie"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ouraque",
+              "synonymes": [
+                "Ligament ombilical médian"
+              ],
+              "explication": "L'ouraque (= ligament ombilical médian) soulève le pli ombilical médian. S'il reste perméable après la naissance, l'urine s'écoule par l'ombilic."
+            }
+          ]
+        },
+        {
+          "id": "q-y3lbm91l",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment la vessie et les organes pelviens sont-ils maintenus en place, et que se passe-t-il quand ce maintien faiblit ?",
+          "cours": {
+            "surligner": "fixée sur toutes ses faces SAUF la face supérieure"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La vessie est fixée par des fascias sur toutes ses faces sauf la face supérieure.",
+              "explication": "La face supérieure reste relativement mobile, ce qui lui permet de se soulever au remplissage."
+            },
+            {
+              "id": "b",
+              "reponse": "Des ligaments participent aussi à la fixité de la vessie.",
+              "explication": "Ouraque, ligaments vésicaux antérieurs, latéraux et génito-sacraux postérieurs."
+            },
+            {
+              "id": "c",
+              "reponse": "Le plancher pelvien assure le maintien des organes pelviens.",
+              "explication": "Les organes reposent sur le plancher musculaire, comme un bateau sur l'eau, et sont retenus par leurs amarres (ligaments et fascias)."
+            },
+            {
+              "id": "d",
+              "reponse": "Le relâchement des muscles, des fascias et des ligaments du plancher pelvien peut entraîner un prolapsus.",
+              "explication": "Le prolapsus est une descente d'organes ; il peut être corrigé chirurgicalement par une prothèse de renfort."
+            }
+          ]
+        },
+        {
+          "id": "q-1fnnl9w0",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quels sont les deux muscles principaux du plan profond du plancher pelvien (diaphragme pelvien) ?",
+          "cours": {
+            "surligner": "Le plan profond comprend 2 muscles principaux"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Élévateur de l'anus",
+              "synonymes": [
+                "Releveur de l'anus"
+              ],
+              "explication": "Formé de 3 faisceaux : pubo-coccygien, pubo-rectal et ilio-coccygien."
+            },
+            {
+              "id": "b",
+              "reponse": "Ischio-coccygien",
+              "synonymes": [
+                "Coccygien"
+              ],
+              "explication": "Muscle triangulaire situé en arrière de l'élévateur de l'anus."
+            }
+          ]
+        },
+        {
+          "id": "q-rx36ts2k",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quels sont les trois muscles du plan superficiel du périnée ?",
+          "cours": {
+            "surligner": "Le plan superficiel regroupe les muscles situés autour des orifices"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Bulbo-spongieux",
+              "explication": "Autour de l'orifice vaginal chez la femme, sur le bulbe du pénis chez l'homme."
+            },
+            {
+              "id": "b",
+              "reponse": "Ischio-caverneux",
+              "explication": "Sur les corps caverneux du clitoris ou du pénis."
+            },
+            {
+              "id": "c",
+              "reponse": "Sphincter externe de l'urètre",
+              "synonymes": [
+                "Sphincter urétral externe",
+                "Sphincter strié de l'urètre"
+              ],
+              "explication": "Il assure le contrôle volontaire de la miction : on garde l'urine à volonté."
+            }
+          ]
+        },
+        {
+          "id": "q-e3gj27ym",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les moyens de fixité de la vessie et l'ouraque, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Les principaux fascias sont le fascia vésical"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le fascia vésical est inféro-latéral.",
+              "explication": "Vrai : fascia vésical (inféro-latéral), fascia rétro-vésical et fascia ombilico-prévésical sont les principaux fascias."
+            },
+            {
+              "id": "b",
+              "reponse": "Le fascia ombilico-prévésical est tendu en avant de la vessie depuis l'ombilic.",
+              "explication": "Vrai : c'est la lame représentée en avant de la vessie sur la diapositive n°12."
+            },
+            {
+              "id": "c",
+              "reponse": "Les ligaments vésicaux antérieurs sont aussi appelés ligaments pubo-prostatiques.",
+              "explication": "Vrai : ligaments vésicaux antérieurs = pubo-prostatiques."
+            },
+            {
+              "id": "d",
+              "reponse": "Les ligaments génito-sacraux sont des ligaments postérieurs de la vessie.",
+              "explication": "Vrai : ligaments génito-sacraux postérieurs."
+            },
+            {
+              "id": "e",
+              "reponse": "Un canal de l'ouraque ouvert sur toute sa longueur, de la vessie à l'ombilic, est une fistule de l'ouraque.",
+              "explication": "Vrai : l'urine s'écoule alors par l'ombilic."
+            },
+            {
+              "id": "f",
+              "reponse": "Un diverticule de l'ouraque est ouvert seulement dans la vessie.",
+              "explication": "Vrai : pathologie bénigne de l'ouraque décrite sur la diapositive n°13."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Le fascia vésical fixe la face supérieure de la vessie.",
+              "explication": "Faux : la face supérieure est la seule qui n'est pas fixée."
+            },
+            {
+              "id": "h",
+              "reponse": "Les ligaments vésicaux antérieurs sont aussi appelés ligaments génito-sacraux.",
+              "explication": "Faux : les ligaments génito-sacraux sont postérieurs ; les antérieurs sont les pubo-prostatiques."
+            },
+            {
+              "id": "i",
+              "reponse": "L'ouraque est un reliquat du métanéphros.",
+              "explication": "Faux : le métanéphros est le futur rein ; l'ouraque est un reliquat du canal allantoïdien."
+            },
+            {
+              "id": "j",
+              "reponse": "Un sinus de l'ouraque est ouvert seulement dans la vessie.",
+              "explication": "Faux : c'est le diverticule ; le sinus est ouvert seulement à l'ombilic."
+            },
+            {
+              "id": "k",
+              "reponse": "Un kyste de l'ouraque est ouvert sur toute sa longueur.",
+              "explication": "Faux : c'est la fistule ; le kyste est une poche fermée au milieu du trajet."
+            },
+            {
+              "id": "l",
+              "reponse": "Un canal de l'ouraque persistant laisse s'écouler l'urine par l'urètre.",
+              "explication": "Faux : l'urine s'écoule par l'ombilic."
+            }
+          ]
+        },
+        {
+          "id": "q-b296zc2v",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les muscles du plan profond du plancher pelvien, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "qui forme une anse autour du rectum"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le faisceau pubo-coccygien s'étend de la face postérieure du pubis au coccyx.",
+              "explication": "Vrai : faisceau de l'élévateur de l'anus."
+            },
+            {
+              "id": "b",
+              "reponse": "Le faisceau pubo-coccygien soutient le rectum et la vessie.",
+              "explication": "Vrai : rôle de soutien du faisceau pubo-coccygien."
+            },
+            {
+              "id": "c",
+              "reponse": "Le faisceau pubo-rectal forme une anse autour du rectum.",
+              "explication": "Vrai : il assure ainsi la continence anale."
+            },
+            {
+              "id": "d",
+              "reponse": "Le faisceau ilio-coccygien naît de l'arc tendineux du muscle obturateur interne.",
+              "explication": "Vrai : il va de cet arc tendineux au coccyx."
+            },
+            {
+              "id": "e",
+              "reponse": "Le muscle ischio-coccygien est triangulaire.",
+              "explication": "Vrai : muscle triangulaire situé en arrière de l'élévateur de l'anus."
+            },
+            {
+              "id": "f",
+              "reponse": "Le muscle ischio-coccygien est situé en arrière de l'élévateur de l'anus.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Le faisceau pubo-coccygien forme une anse autour du rectum.",
+              "explication": "Faux : c'est le faisceau pubo-rectal."
+            },
+            {
+              "id": "h",
+              "reponse": "Le faisceau pubo-rectal naît de l'arc tendineux du muscle obturateur interne.",
+              "explication": "Faux : c'est le faisceau ilio-coccygien."
+            },
+            {
+              "id": "i",
+              "reponse": "Le faisceau ilio-coccygien assure la continence anale.",
+              "explication": "Faux : c'est le rôle du faisceau pubo-rectal."
+            },
+            {
+              "id": "j",
+              "reponse": "Le muscle ischio-coccygien est situé en avant de l'élévateur de l'anus.",
+              "explication": "Faux : il est en arrière."
+            },
+            {
+              "id": "k",
+              "reponse": "Le muscle bulbo-spongieux appartient au plan profond du plancher pelvien.",
+              "explication": "Faux : il appartient au plan superficiel du périnée."
+            },
+            {
+              "id": "l",
+              "reponse": "L'élévateur de l'anus est formé de deux faisceaux.",
+              "explication": "Faux : il en compte trois (pubo-coccygien, pubo-rectal, ilio-coccygien)."
+            }
+          ]
+        },
+        {
+          "id": "q-mhymde6j",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les muscles du plan superficiel du périnée, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "recouvre le bulbe du pénis et aide à l'évacuation"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Chez la femme, le muscle bulbo-spongieux entoure l'orifice vaginal.",
+              "explication": "Vrai : il participe à la contraction du vagin."
+            },
+            {
+              "id": "b",
+              "reponse": "Chez la femme, le muscle ischio-caverneux recouvre le corps caverneux du clitoris.",
+              "explication": "Vrai : il participe à son érection."
+            },
+            {
+              "id": "c",
+              "reponse": "Chez l'homme, le muscle bulbo-spongieux recouvre le bulbe du pénis.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Chez l'homme, le muscle bulbo-spongieux aide à l'évacuation de l'urine et à l'éjaculation.",
+              "explication": "Vrai : rôle donné par le cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Chez l'homme, le muscle ischio-caverneux participe à l'érection.",
+              "explication": "Vrai : il recouvre les corps caverneux du pénis."
+            },
+            {
+              "id": "f",
+              "reponse": "Dans les deux sexes, le sphincter externe de l'urètre assure le contrôle volontaire de la miction.",
+              "explication": "Vrai : c'est le seul muscle volontaire de la continence urinaire."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Chez l'homme, le muscle ischio-caverneux recouvre le bulbe du pénis.",
+              "explication": "Faux : c'est le bulbo-spongieux ; l'ischio-caverneux recouvre les corps caverneux."
+            },
+            {
+              "id": "h",
+              "reponse": "Chez la femme, le muscle ischio-caverneux entoure l'orifice vaginal.",
+              "explication": "Faux : c'est le bulbo-spongieux ; l'ischio-caverneux recouvre le corps caverneux du clitoris."
+            },
+            {
+              "id": "i",
+              "reponse": "Chez l'homme, le muscle bulbo-spongieux recouvre les corps caverneux du pénis.",
+              "explication": "Faux : il recouvre le bulbe ; ce sont les ischio-caverneux qui recouvrent les corps caverneux."
+            },
+            {
+              "id": "j",
+              "reponse": "Le sphincter externe de l'urètre assure un contrôle involontaire de la miction.",
+              "explication": "Faux : son contrôle est volontaire (muscle strié)."
+            },
+            {
+              "id": "k",
+              "reponse": "Le muscle ischio-caverneux appartient au diaphragme pelvien.",
+              "explication": "Faux : le diaphragme pelvien (plan profond) comprend l'élévateur de l'anus et l'ischio-coccygien."
+            },
+            {
+              "id": "l",
+              "reponse": "Chez la femme, le muscle bulbo-spongieux participe à l'érection du clitoris.",
+              "explication": "Faux : c'est l'ischio-caverneux ; le bulbo-spongieux participe à la contraction du vagin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Vessie : rapports"
+      },
+      "questions": [
+        {
+          "id": "q-3jb2ystm",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quels sont les principaux rapports de la vessie, face par face ?",
+          "cours": {
+            "surligner": "elle répond aux anses digestives et au côlon sigmoïde"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "En haut, la vessie répond aux anses digestives et au côlon sigmoïde, par l'intermédiaire du péritoine.",
+              "explication": "La calotte vésicale est recouverte par le péritoine ; chez l'homme, attention au canal déférent tout proche."
+            },
+            {
+              "id": "b",
+              "reponse": "En avant, la vessie répond au pubis et à la symphyse pubienne.",
+              "explication": "Et, en réplétion, à la paroi abdominale."
+            },
+            {
+              "id": "c",
+              "reponse": "En avant, l'espace rétro-pubien (de Retzius) contient le plexus veineux de Santorini.",
+              "explication": "Espace situé entre le pubis et la vessie."
+            },
+            {
+              "id": "d",
+              "reponse": "En arrière, la vessie répond aux deux uretères.",
+              "explication": "Puis au vagin et à l'utérus chez la femme."
+            },
+            {
+              "id": "e",
+              "reponse": "En arrière, chez l'homme, la vessie répond au rectum et au cul-de-sac de Douglas.",
+              "explication": "Attention aussi aux canaux déférents."
+            },
+            {
+              "id": "f",
+              "reponse": "Latéralement, la vessie répond à la paroi pelvienne (obturateur interne, élévateur de l'anus).",
+              "explication": "Par l'intermédiaire des fosses paravésicales et ischio-rectales."
+            },
+            {
+              "id": "g",
+              "reponse": "En bas, le col vésical répond à la prostate chez l'homme et au diaphragme pelvien.",
+              "explication": "Le diaphragme pelvien est un rapport inférieur dans les deux sexes."
+            }
+          ]
+        },
+        {
+          "id": "q-fu71ei0k",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les rapports supérieurs et antérieurs de la vessie, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "les muscles droits de l'abdomen"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La vessie est séparée du pubis par une distance de 0,5 à 2 cm.",
+              "explication": "Vrai : distance donnée pour les rapports antérieurs."
+            },
+            {
+              "id": "b",
+              "reponse": "Quand la vessie se remplit, sa paroi antérieure entre en rapport avec la paroi abdominale.",
+              "explication": "Vrai : rapport antérieur en réplétion."
+            },
+            {
+              "id": "c",
+              "reponse": "Les muscles droits de l'abdomen sont un rapport antérieur de la vessie.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "L'aponévrose ombilico-prévésicale est un rapport antérieur de la vessie.",
+              "explication": "Vrai : elle est tendue de l'ombilic vers le bas, en avant de la vessie."
+            },
+            {
+              "id": "e",
+              "reponse": "L'apex de la vessie est en rapport avec le pli ombilical médian, soulevé par l'ouraque.",
+              "explication": "Vrai : rapport supérieur de l'apex."
+            },
+            {
+              "id": "f",
+              "reponse": "Chez l'homme, le canal déférent passe très près de la vessie en position supérieure.",
+              "explication": "Vrai : point de vigilance chirurgicale."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La vessie est séparée du pubis par une distance de 5 à 10 cm.",
+              "explication": "Faux : la distance est de 0,5 à 2 cm."
+            },
+            {
+              "id": "h",
+              "reponse": "Quand la vessie se remplit, elle s'éloigne de la paroi abdominale.",
+              "explication": "Faux : elle monte au contact de la paroi abdominale."
+            },
+            {
+              "id": "i",
+              "reponse": "La calotte vésicale est directement au contact du côlon sigmoïde, sans péritoine interposé.",
+              "explication": "Faux : la calotte est recouverte par le péritoine, par l'intermédiaire duquel elle répond aux anses et au sigmoïde."
+            },
+            {
+              "id": "j",
+              "reponse": "L'espace de Retzius est situé en arrière de la vessie.",
+              "explication": "Faux : c'est l'espace rétro-pubien, en avant de la vessie."
+            },
+            {
+              "id": "k",
+              "reponse": "Le plexus veineux de Santorini est situé dans le cul-de-sac de Douglas.",
+              "explication": "Faux : il est situé dans l'espace rétro-pubien (de Retzius)."
+            },
+            {
+              "id": "l",
+              "reponse": "L'apex de la vessie est en rapport avec le rectum.",
+              "explication": "Faux : l'apex répond au péritoine et au pli ombilical médian ; le rectum est un rapport postérieur."
+            }
+          ]
+        },
+        {
+          "id": "q-qy9j0rap",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les rapports postérieurs, inférieurs et latéraux de la vessie chez l'homme, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "La base répond au fascia rétro-vésical"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La base de la vessie répond au fascia rétro-vésical.",
+              "explication": "Vrai : rapport inférieur de la base."
+            },
+            {
+              "id": "b",
+              "reponse": "La base de la vessie répond aux conduits déférents et à leurs ampoules.",
+              "explication": "Vrai : ils convergent sur la base vésicale."
+            },
+            {
+              "id": "c",
+              "reponse": "La base de la vessie répond aux vésicules séminales.",
+              "explication": "Vrai : elles flanquent les ampoules des conduits déférents."
+            },
+            {
+              "id": "d",
+              "reponse": "La prostate est située sous la vessie, au contact du col.",
+              "explication": "Vrai : le col vésical répond à la prostate."
+            },
+            {
+              "id": "e",
+              "reponse": "Les fosses ischio-rectales s'étendent du pubis au sacrum.",
+              "explication": "Vrai : rapport latéral."
+            },
+            {
+              "id": "f",
+              "reponse": "Les vaisseaux et nerfs obturateurs sont un rapport latéral de la vessie.",
+              "explication": "Vrai : avec les branches antérieures de l'artère iliaque interne, contre la paroi pelvienne."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La prostate est située au-dessus de la vessie.",
+              "explication": "Faux : elle est sous la vessie, au contact du col."
+            },
+            {
+              "id": "h",
+              "reponse": "Les vésicules séminales sont situées en avant de la vessie.",
+              "explication": "Faux : elles sont en rapport avec la base, en arrière et en bas."
+            },
+            {
+              "id": "i",
+              "reponse": "Chez l'homme, le rectum est situé en avant de la vessie.",
+              "explication": "Faux : le rectum est en arrière, séparé de la vessie par le cul-de-sac de Douglas."
+            },
+            {
+              "id": "j",
+              "reponse": "Les fosses ischio-rectales s'étendent de l'ombilic au pubis.",
+              "explication": "Faux : elles s'étendent du pubis au sacrum."
+            },
+            {
+              "id": "k",
+              "reponse": "Les muscles droits de l'abdomen sont un rapport latéral de la vessie.",
+              "explication": "Faux : ce sont des rapports antérieurs."
+            },
+            {
+              "id": "l",
+              "reponse": "Les branches de l'artère iliaque externe longent les faces latérales de la vessie.",
+              "explication": "Faux : ce sont les branches antérieures de l'artère iliaque interne."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Vessie : morphologie interne et fonctionnement"
+      },
+      "questions": [
+        {
+          "id": "q-s2ew1axv",
+          "type": "qroc",
+          "niveau": "facile",
+          "definition": true,
+          "question": "Comment appelle-t-on le muscle lisse de la paroi vésicale, dont la contraction expulse l'urine ?",
+          "cours": {
+            "surligner": "Le détrusor est le muscle de la paroi vésicale"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Détrusor",
+              "explication": "Il se relâche pendant le remplissage et se contracte pendant la miction."
+            }
+          ]
+        },
+        {
+          "id": "q-lv41x1cr",
+          "type": "qroc",
+          "niveau": "facile",
+          "definition": true,
+          "question": "Comment appelle-t-on la région de la base vésicale comprise entre les deux orifices des uretères et l'orifice urétral interne ?",
+          "cours": {
+            "surligner": "Le trigone est situé à la base de la vessie"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Trigone",
+              "synonymes": [
+                "Trigone vésical"
+              ],
+              "explication": "Sa muqueuse est lisse et fixe, contrairement au reste de la vessie."
+            }
+          ]
+        },
+        {
+          "id": "q-3bhccwy9",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant la paroi vésicale et le détrusor, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "L'épaisseur de la paroi varie avec le remplissage"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La paroi vésicale comprend principalement une muqueuse et une musculeuse.",
+              "explication": "Vrai : la muqueuse tapisse l'intérieur, la musculeuse est le détrusor."
+            },
+            {
+              "id": "b",
+              "reponse": "La paroi d'une vessie vide mesure 8 à 15 mm d'épaisseur.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "La paroi d'une vessie pleine mesure 2 à 5 mm d'épaisseur.",
+              "explication": "Vrai : la paroi se distend et s'amincit."
+            },
+            {
+              "id": "d",
+              "reponse": "Le détrusor est fait de fibres musculaires lisses.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Le fonctionnement du détrusor est involontaire.",
+              "explication": "Vrai : muscle lisse, donc involontaire."
+            },
+            {
+              "id": "f",
+              "reponse": "Les fibres du détrusor s'organisent en trois couches.",
+              "explication": "Vrai : faisceaux longitudinaux externes, circulaires moyens et plexiformes internes."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La paroi vésicale s'épaissit pendant le remplissage.",
+              "explication": "Faux : elle s'amincit (8-15 mm vide, 2-5 mm pleine)."
+            },
+            {
+              "id": "h",
+              "reponse": "La paroi d'une vessie vide mesure 2 à 5 mm d'épaisseur.",
+              "explication": "Faux : c'est l'épaisseur de la vessie pleine."
+            },
+            {
+              "id": "i",
+              "reponse": "Le détrusor est fait de fibres musculaires striées.",
+              "explication": "Faux : ce sont des fibres lisses ; c'est le sphincter externe qui est strié."
+            },
+            {
+              "id": "j",
+              "reponse": "Le détrusor est sous contrôle volontaire.",
+              "explication": "Faux : seul le sphincter externe (strié) est volontaire."
+            },
+            {
+              "id": "k",
+              "reponse": "Le détrusor est formé d'une seule couche de fibres circulaires.",
+              "explication": "Faux : il comprend trois couches."
+            },
+            {
+              "id": "l",
+              "reponse": "La muqueuse vésicale est un épithélium cylindrique digestif.",
+              "explication": "Faux : la muqueuse vésicale est un urothélium."
+            }
+          ]
+        },
+        {
+          "id": "q-cfv2x508",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant les sphincters urinaires, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Deux sphincters participent au contrôle de la miction"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le sphincter interne de l'urètre est fait de fibres musculaires lisses.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Le fonctionnement du sphincter interne de l'urètre est involontaire.",
+              "explication": "Vrai : muscle lisse, donc involontaire."
+            },
+            {
+              "id": "c",
+              "reponse": "Le sphincter externe de l'urètre est fait de fibres musculaires striées.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Le fonctionnement du sphincter externe de l'urètre est volontaire.",
+              "explication": "Vrai : c'est le seul sphincter sous contrôle volontaire."
+            },
+            {
+              "id": "e",
+              "reponse": "Le sphincter externe de l'urètre appartient au plan superficiel du périnée.",
+              "explication": "Vrai : avec les muscles bulbo-spongieux et ischio-caverneux."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Le sphincter interne de l'urètre est fait de fibres musculaires striées.",
+              "explication": "Faux : il est lisse ; c'est le sphincter externe qui est strié."
+            },
+            {
+              "id": "g",
+              "reponse": "Le sphincter interne de l'urètre est sous contrôle volontaire.",
+              "explication": "Faux : il est involontaire."
+            },
+            {
+              "id": "h",
+              "reponse": "Le sphincter externe de l'urètre est fait de fibres musculaires lisses.",
+              "explication": "Faux : il est strié."
+            },
+            {
+              "id": "i",
+              "reponse": "Le sphincter externe de l'urètre est sous contrôle involontaire.",
+              "explication": "Faux : il est volontaire."
+            },
+            {
+              "id": "j",
+              "reponse": "Le sphincter externe de l'urètre appartient au diaphragme pelvien.",
+              "explication": "Faux : le diaphragme pelvien (plan profond) comprend l'élévateur de l'anus et l'ischio-coccygien."
+            },
+            {
+              "id": "k",
+              "reponse": "Le sphincter interne de l'urètre est innervé par le nerf pudendal.",
+              "explication": "Faux : le nerf pudendal innerve le sphincter externe, strié ; le sphincter interne reçoit une innervation autonome."
+            }
+          ]
+        },
+        {
+          "id": "q-io69933f",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Que font le détrusor et les deux sphincters pendant la phase de remplissage, puis pendant la miction ?",
+          "cours": {
+            "surligner": "Pendant la phase de remplissage (stockage), le détrusor se relâche"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Pendant le remplissage, le détrusor se relâche.",
+              "explication": "Il permet le remplissage progressif (compliance)."
+            },
+            {
+              "id": "b",
+              "reponse": "Pendant le remplissage, le sphincter interne reste contracté.",
+              "explication": "Il empêche l'évacuation de l'urine."
+            },
+            {
+              "id": "c",
+              "reponse": "Pendant le remplissage, le sphincter externe reste contracté.",
+              "explication": "Il permet de retenir volontairement les urines."
+            },
+            {
+              "id": "d",
+              "reponse": "Pendant la miction, le détrusor se contracte.",
+              "explication": "Il expulse l'urine."
+            },
+            {
+              "id": "e",
+              "reponse": "Pendant la miction, le sphincter interne se relâche.",
+              "explication": "De façon involontaire."
+            },
+            {
+              "id": "f",
+              "reponse": "Pendant la miction, le sphincter externe se relâche volontairement.",
+              "explication": "C'est la seule étape volontaire de la miction."
+            }
+          ]
+        },
+        {
+          "id": "q-1syus4wu",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "En quoi la muqueuse du trigone diffère-t-elle de celle du reste de la vessie ?",
+          "cours": {
+            "surligner": "La muqueuse du trigone est rose et lisse"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La muqueuse vésicale est un urothélium.",
+              "explication": "Elle présente deux régions aux caractéristiques différentes."
+            },
+            {
+              "id": "b",
+              "reponse": "La muqueuse du trigone reste lisse, même quand la vessie est vide.",
+              "explication": "Elle ne forme pas de plis."
+            },
+            {
+              "id": "c",
+              "reponse": "La muqueuse du trigone est fixe, fermement attachée à la musculeuse.",
+              "explication": "C'est pourquoi elle ne se plisse pas."
+            },
+            {
+              "id": "d",
+              "reponse": "Ailleurs, la muqueuse forme des plis quand la vessie est vide.",
+              "explication": "Ces plis disparaissent quand la vessie se remplit."
+            },
+            {
+              "id": "e",
+              "reponse": "Ailleurs, la muqueuse est mobile, attachée de façon lâche à la musculeuse.",
+              "explication": "Elle peut ainsi suivre la distension."
+            },
+            {
+              "id": "f",
+              "reponse": "Ailleurs, la muqueuse est richement vascularisée.",
+              "explication": "Une irritation ou une lésion de la muqueuse peut donc saigner et donner une hématurie."
+            }
+          ]
+        },
+        {
+          "id": "q-t71bt09k",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant le trigone vésical et la musculeuse, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "le pli inter-urétérique, qui relie les deux orifices urétéraux"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le pli inter-urétérique relie les deux orifices urétéraux.",
+              "explication": "Vrai : il limite le trigone en arrière."
+            },
+            {
+              "id": "b",
+              "reponse": "Les orifices urétéraux sont situés environ 2 à 3 cm en arrière du col.",
+              "explication": "Vrai : distance donnée par le cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Au trigone, le col médian est la zone de transition vers l'urètre.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La muqueuse du reste de la vessie est jaune rosée.",
+              "explication": "Vrai : celle du trigone est rose."
+            },
+            {
+              "id": "e",
+              "reponse": "Les faisceaux moyens du détrusor sont circulaires.",
+              "explication": "Vrai : faisceaux longitudinaux externes (ventral et dorsal), moyens circulaires, internes plexiformes au trigone."
+            },
+            {
+              "id": "f",
+              "reponse": "La vessie possède des récepteurs de réplétion qui détectent son degré de remplissage.",
+              "explication": "Vrai : c'est une structure « intelligente » qui adapte son fonctionnement."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Le pli inter-urétérique relie un orifice urétéral à l'orifice urétral interne.",
+              "explication": "Faux : il relie les deux orifices urétéraux entre eux."
+            },
+            {
+              "id": "h",
+              "reponse": "Les orifices urétéraux sont situés environ 10 cm en arrière du col.",
+              "explication": "Faux : environ 2 à 3 cm."
+            },
+            {
+              "id": "i",
+              "reponse": "Le trigone est situé au niveau de l'apex vésical.",
+              "explication": "Faux : il est situé à la base (fundus)."
+            },
+            {
+              "id": "j",
+              "reponse": "Les faisceaux externes du détrusor sont circulaires.",
+              "explication": "Faux : les externes sont longitudinaux ; les circulaires sont moyens."
+            },
+            {
+              "id": "k",
+              "reponse": "Les faisceaux plexiformes du détrusor sont situés au niveau de l'apex.",
+              "explication": "Faux : les faisceaux internes plexiformes sont au niveau du trigone."
+            },
+            {
+              "id": "l",
+              "reponse": "La muqueuse du trigone forme des plis quand la vessie est vide.",
+              "explication": "Faux : elle reste lisse ; ce sont les autres régions qui se plissent."
+            }
+          ]
+        },
+        {
+          "id": "q-clqjt94d",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant l'abouchement des uretères dans la vessie, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "constitue un système anti-reflux physiologique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les uretères traversent la paroi vésicale selon un trajet oblique (en sifflet).",
+              "explication": "Vrai : trajet en chicane."
+            },
+            {
+              "id": "b",
+              "reponse": "Le trajet intra-pariétal de l'uretère mesure environ 15 mm.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Le trajet intra-pariétal de l'uretère constitue un système anti-reflux physiologique.",
+              "explication": "Vrai : il empêche l'urine de remonter vers les reins."
+            },
+            {
+              "id": "d",
+              "reponse": "Quand la pression vésicale augmente, la portion intra-pariétale de l'uretère est comprimée.",
+              "explication": "Vrai : notamment lors de la contraction du détrusor pendant la miction ; le passage se ferme."
+            },
+            {
+              "id": "e",
+              "reponse": "Une implantation trop haute de l'uretère peut raccourcir son trajet dans la paroi et favoriser un reflux vésico-urétéral.",
+              "explication": "Vrai : la compression de la portion terminale devient insuffisante."
+            },
+            {
+              "id": "f",
+              "reponse": "Plus le trajet intra-mural de l'uretère est court, plus le risque de reflux augmente.",
+              "explication": "Vrai : schéma de la diapositive n°30."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Les uretères traversent la paroi vésicale perpendiculairement.",
+              "explication": "Faux : leur trajet est oblique."
+            },
+            {
+              "id": "h",
+              "reponse": "Le trajet intra-pariétal de l'uretère mesure environ 15 cm.",
+              "explication": "Faux : environ 15 mm."
+            },
+            {
+              "id": "i",
+              "reponse": "Le reflux de l'urine vers les reins est empêché par un sphincter strié entourant l'uretère.",
+              "explication": "Faux : le mécanisme anti-reflux repose sur le trajet oblique intra-pariétal, comprimé par la pression vésicale."
+            },
+            {
+              "id": "j",
+              "reponse": "La contraction du détrusor ouvre la portion intra-pariétale de l'uretère.",
+              "explication": "Faux : elle la comprime et la ferme."
+            },
+            {
+              "id": "k",
+              "reponse": "Plus le trajet intra-mural de l'uretère est long, plus le risque de reflux augmente.",
+              "explication": "Faux : c'est un trajet court qui expose au reflux."
+            },
+            {
+              "id": "l",
+              "reponse": "La constriction du col vésical empêche le reflux vésico-urétéral.",
+              "explication": "Faux : la constriction du col empêche l'éjaculation rétrograde ; le reflux est empêché par le trajet oblique de l'uretère."
+            }
+          ]
+        },
+        {
+          "id": "q-4itkp2ww",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un patient présente une hématurie. Une cystoscopie est réalisée. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Cette vascularisation explique qu'une irritation ou une lésion"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une hématurie peut traduire une atteinte veineuse trigonale.",
+              "explication": "Vrai : le plexus sous-muqueux trigonal est très développé (vascularisation)."
+            },
+            {
+              "id": "b",
+              "reponse": "Une hématurie peut traduire une simple inflammation.",
+              "explication": "Vrai : elle ne signe pas forcément un cancer (« mais pas toujours »)."
+            },
+            {
+              "id": "c",
+              "reponse": "En cystoscopie, on peut voir l'urine arriver dans la vessie par à-coups au niveau des orifices urétéraux.",
+              "explication": "Vrai : observation décrite par le cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Certaines tumeurs de vessie peuvent être retirées par résection endoscopique au cours d'une cystoscopie.",
+              "explication": "Vrai : ce qui permet aussi la biopsie."
+            },
+            {
+              "id": "e",
+              "reponse": "Un cancer de vessie peut se drainer vers les ganglions iliaques internes.",
+              "explication": "Vrai : point de vigilance de la vascularisation lymphatique."
+            },
+            {
+              "id": "f",
+              "reponse": "Un cancer de vessie peut envahir les organes de voisinage.",
+              "explication": "Vrai : point de vigilance du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Une hématurie signe toujours un cancer de vessie.",
+              "explication": "Faux : elle peut traduire une atteinte veineuse trigonale ou une inflammation."
+            },
+            {
+              "id": "h",
+              "reponse": "En cystoscopie, l'urine arrive dans la vessie de façon continue.",
+              "explication": "Faux : elle arrive par à-coups."
+            },
+            {
+              "id": "i",
+              "reponse": "La résection endoscopique d'une tumeur ne permet pas d'obtenir de biopsie.",
+              "explication": "Faux : la résection permet aussi la biopsie."
+            },
+            {
+              "id": "j",
+              "reponse": "Le drainage lymphatique de la vessie se fait principalement vers les ganglions inguinaux.",
+              "explication": "Faux : vers les chaînes iliaques externes, iliaques internes et obturatrices ; les inguinaux drainent l'urètre spongieux."
+            },
+            {
+              "id": "k",
+              "reponse": "La muqueuse vésicale saigne peu car elle est pauvre en vaisseaux.",
+              "explication": "Faux : elle est richement vascularisée, ce qui explique l'hématurie."
+            },
+            {
+              "id": "l",
+              "reponse": "Les orifices urétéraux ne sont pas visibles en cystoscopie.",
+              "explication": "Faux : on peut les observer et y voir arriver l'urine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Vessie : vascularisation"
+      },
+      "questions": [
+        {
+          "id": "q-6ukkzjsm",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant la vascularisation de la vessie, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "La vascularisation artérielle vient de l'artère iliaque interne"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La vascularisation artérielle de la vessie vient de l'artère iliaque interne.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "La vessie est vascularisée par trois pédicules artériels.",
+              "explication": "Vrai : vésicaux supérieurs, inférieurs, et vésico-génitaux latéraux et postérieurs."
+            },
+            {
+              "id": "c",
+              "reponse": "Le plexus veineux de Santorini expose à un risque de saignement lors d'une prostatectomie radicale rétro-pubienne.",
+              "explication": "Vrai : point de vigilance chirurgicale."
+            },
+            {
+              "id": "d",
+              "reponse": "Le plexus veineux sous-muqueux trigonal est très développé.",
+              "explication": "Vrai : sa lésion ou une inflammation peuvent donner une hématurie."
+            },
+            {
+              "id": "e",
+              "reponse": "La lymphe de la vessie se draine vers les chaînes iliaques externes, iliaques internes et obturatrices.",
+              "explication": "Vrai : trois chaînes."
+            },
+            {
+              "id": "f",
+              "reponse": "Chez l'homme, le col et le trigone se drainent vers le promontoire.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La vascularisation artérielle de la vessie vient de l'artère iliaque externe.",
+              "explication": "Faux : elle vient de l'artère iliaque interne."
+            },
+            {
+              "id": "h",
+              "reponse": "La vessie est vascularisée par un pédicule artériel unique.",
+              "explication": "Faux : par trois pédicules."
+            },
+            {
+              "id": "i",
+              "reponse": "Le plexus de Santorini expose à un risque de saignement lors d'une néphrectomie.",
+              "explication": "Faux : le risque concerne la prostatectomie radicale rétro-pubienne."
+            },
+            {
+              "id": "j",
+              "reponse": "Le plexus veineux sous-muqueux trigonal est grêle et peu développé.",
+              "explication": "Faux : il est très développé."
+            },
+            {
+              "id": "k",
+              "reponse": "La lymphe de la vessie se draine principalement vers les ganglions inguinaux.",
+              "explication": "Faux : les ganglions inguinaux drainent l'urètre spongieux."
+            },
+            {
+              "id": "l",
+              "reponse": "Chez l'homme, le col et le trigone se drainent vers les ganglions prostatiques.",
+              "explication": "Faux : ils se drainent vers le promontoire ; les ganglions prostatiques drainent l'urètre prostatique."
+            }
+          ]
+        },
+        {
+          "id": "q-goma4op5",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les artères de la vessie, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "les artères vésicales supérieures, issues de l'artère ombilicale"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les artères vésicales supérieures sont issues de l'artère ombilicale.",
+              "explication": "Vrai : la partie distale de l'artère ombilicale se fibrose après la naissance."
+            },
+            {
+              "id": "b",
+              "reponse": "Les artères vésicales inférieures sont issues de l'artère iliaque interne.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "L'artère du conduit déférent vascularise la base de la vessie et la prostate.",
+              "explication": "Vrai : elle est issue de l'artère iliaque interne."
+            },
+            {
+              "id": "d",
+              "reponse": "L'artère pudendale interne participe à la vascularisation de la partie inférieure et antérieure de la vessie.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Chez la femme, les artères vésicales inférieures proviennent des artères vaginales.",
+              "explication": "Vrai : pédicule inférieur féminin."
+            },
+            {
+              "id": "f",
+              "reponse": "Chez la femme, les artères vésicales antérieures proviennent des artères pudendales.",
+              "explication": "Vrai : pédicule antérieur féminin."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Les artères vésicales supérieures sont issues de l'artère pudendale interne.",
+              "explication": "Faux : elles sont issues de l'artère ombilicale."
+            },
+            {
+              "id": "h",
+              "reponse": "L'artère ombilicale reste entièrement perméable après la naissance.",
+              "explication": "Faux : sa partie distale se fibrose."
+            },
+            {
+              "id": "i",
+              "reponse": "Chez la femme, les artères vésicales inférieures proviennent des artères ombilicales.",
+              "explication": "Faux : ce sont les artères vésicales supérieures qui proviennent des ombilicales ; les inférieures viennent des vaginales."
+            },
+            {
+              "id": "j",
+              "reponse": "Chez la femme, les artères vésicales supérieures proviennent des artères vaginales.",
+              "explication": "Faux : elles proviennent des artères ombilicales."
+            },
+            {
+              "id": "k",
+              "reponse": "L'artère du conduit déférent vascularise l'apex de la vessie.",
+              "explication": "Faux : elle vascularise la base de la vessie et la prostate."
+            },
+            {
+              "id": "l",
+              "reponse": "L'artère du conduit déférent naît de l'artère iliaque externe.",
+              "explication": "Faux : elle naît de l'artère iliaque interne."
+            }
+          ]
+        },
+        {
+          "id": "q-y5bmqvdb",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un chirurgien réalise une prostatectomie radicale par voie rétro-pubienne. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Attention à la prostatectomie radicale rétro-pubienne"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le chirurgien aborde la prostate par l'espace rétro-pubien (de Retzius), en avant de la vessie.",
+              "explication": "Vrai : l'espace rétro-pubien est un rapport antérieur de la vessie."
+            },
+            {
+              "id": "b",
+              "reponse": "Le principal risque hémorragique vient du plexus veineux de Santorini.",
+              "explication": "Vrai : plexus rétro-pubien très développé."
+            },
+            {
+              "id": "c",
+              "reponse": "Le plexus de Santorini reçoit la veine dorsale du pénis.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Le plexus de Santorini se draine vers les veines pudendales internes et/ou obturatrices.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "La prostate opérée est en rapport avec le col vésical.",
+              "explication": "Vrai : le col vésical répond à la prostate (rapports inférieurs)."
+            },
+            {
+              "id": "f",
+              "reponse": "Les vésicules séminales, retirées avec la prostate, sont en rapport avec la base de la vessie.",
+              "explication": "Vrai : la base répond aux vésicules séminales et aux ampoules des conduits déférents."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Le plexus de Santorini est situé dans le cul-de-sac de Douglas.",
+              "explication": "Faux : il occupe l'espace rétro-pubien."
+            },
+            {
+              "id": "h",
+              "reponse": "Le plexus de Santorini se draine dans les veines vésicales, puis dans les veines iliaques internes.",
+              "explication": "Faux : c'est le drainage des plexus vésicaux latéraux ; Santorini se draine vers les pudendales internes et/ou obturatrices."
+            },
+            {
+              "id": "i",
+              "reponse": "Le principal risque hémorragique vient du plexus sous-muqueux trigonal.",
+              "explication": "Faux : le plexus trigonal explique l'hématurie ; le risque opératoire rétro-pubien est le plexus de Santorini."
+            },
+            {
+              "id": "j",
+              "reponse": "L'espace rétro-pubien est situé entre la vessie et le rectum.",
+              "explication": "Faux : il est situé entre le pubis et la vessie ; entre vessie et rectum se trouve le cul-de-sac de Douglas."
+            },
+            {
+              "id": "k",
+              "reponse": "La prostate est située au-dessus de la face supérieure de la vessie.",
+              "explication": "Faux : la prostate est sous la vessie, au contact du col."
+            },
+            {
+              "id": "l",
+              "reponse": "Le plexus de Santorini reçoit les veines vaginales.",
+              "explication": "Faux : il reçoit la veine dorsale du pénis ; les veines vaginales drainent le plexus vaginal chez la femme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Vessie : innervation"
+      },
+      "questions": [
+        {
+          "id": "q-rwfbscdb",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quel est le rôle de chacune des trois voies nerveuses qui contrôlent la vessie ?",
+          "cours": {
+            "surligner": "La voie sympathique correspond à la CONTINENCE"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La voie sympathique assure la continence.",
+              "explication": "Elle intervient pendant le remplissage (situation de « stress »)."
+            },
+            {
+              "id": "b",
+              "reponse": "Le sympathique contracte le sphincter lisse (récepteurs alpha).",
+              "explication": "Effet + sur le sphincter interne."
+            },
+            {
+              "id": "c",
+              "reponse": "Le sympathique relâche le détrusor (récepteurs bêta).",
+              "explication": "Effet − sur le détrusor."
+            },
+            {
+              "id": "d",
+              "reponse": "La voie parasympathique assure la miction.",
+              "explication": "Elle intervient pendant la vidange (« détente »)."
+            },
+            {
+              "id": "e",
+              "reponse": "Le parasympathique contracte le détrusor.",
+              "explication": "Il active sa contraction pour expulser l'urine."
+            },
+            {
+              "id": "f",
+              "reponse": "Le parasympathique relâche le sphincter lisse.",
+              "explication": "Il inhibe le sphincter interne."
+            },
+            {
+              "id": "g",
+              "reponse": "La voie somatique commande le sphincter strié externe.",
+              "explication": "Par le nerf pudendal ; c'est le contrôle volontaire."
+            }
+          ]
+        },
+        {
+          "id": "q-rv2mol9k",
+          "type": "qroc",
+          "niveau": "facile",
+          "question": "Quel nerf innerve le sphincter externe de l'urètre ?",
+          "cours": {
+            "surligner": "sphincter externe de l'urètre est innervé par le nerf pudendal"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Nerf pudendal",
+              "synonymes": [
+                "Pudendal"
+              ],
+              "explication": "Voie somatique : le nerf pudendal commande le muscle strié du sphincter externe, chez la femme comme chez l'homme."
+            }
+          ]
+        },
+        {
+          "id": "q-q2cwjai8",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quels nerfs transmettent les afférences sensitives (douleur, étirement) de la vessie ?",
+          "cours": {
+            "surligner": "possèdent tous des composantes afférentes"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Nerfs hypogastriques",
+              "synonymes": [
+                "Hypogastriques",
+                "Nerf hypogastrique"
+              ],
+              "explication": "Voie sympathique, avec une composante afférente."
+            },
+            {
+              "id": "b",
+              "reponse": "Nerfs splanchniques pelviens",
+              "synonymes": [
+                "Splanchniques pelviens",
+                "Nerf splanchnique pelvien"
+              ],
+              "explication": "Voie parasympathique, avec une composante afférente."
+            },
+            {
+              "id": "c",
+              "reponse": "Nerf pudendal",
+              "synonymes": [
+                "Pudendal"
+              ],
+              "explication": "Voie somatique, avec une composante afférente."
+            }
+          ]
+        },
+        {
+          "id": "q-54eaow7d",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant l'origine et le trajet des voies nerveuses de la vessie, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Elle comprend un contingent lombaire"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La voie sympathique comprend un contingent lombaire issu de T11 à L3.",
+              "explication": "Vrai : il arrive à l'angle postéro-supérieur de la vessie."
+            },
+            {
+              "id": "b",
+              "reponse": "La voie sympathique comprend aussi un contingent sacré, qui arrive à l'angle postéro-inférieur.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Les fibres sympathiques atteignent le plexus vésical par le nerf hypogastrique inférieur.",
+              "explication": "Vrai : celui-ci est innervé par les nerfs splanchniques lombaires."
+            },
+            {
+              "id": "d",
+              "reponse": "La voie parasympathique est un contingent sacré unique issu de S2 à S4.",
+              "explication": "Vrai : il arrive à l'angle postéro-inférieur."
+            },
+            {
+              "id": "e",
+              "reponse": "Les fibres parasympathiques atteignent le plexus vésical par les nerfs splanchniques pelviens.",
+              "explication": "Vrai : ils proviennent des efférences sacrées parasympathiques."
+            },
+            {
+              "id": "f",
+              "reponse": "La décision de relâcher le sphincter externe vient du cortex préfrontal.",
+              "explication": "Vrai : la commande volontaire du relâchement sphinctérien est pré-frontale."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La voie parasympathique de la vessie est issue de T11 à L3.",
+              "explication": "Faux : T11-L3 est le contingent lombaire sympathique ; le parasympathique vient de S2-S4."
+            },
+            {
+              "id": "h",
+              "reponse": "La voie sympathique de la vessie est uniquement sacrée (S2 à S4).",
+              "explication": "Faux : elle comprend un contingent lombaire (T11-L3) et un contingent sacré ; S2-S4 est l'origine du parasympathique."
+            },
+            {
+              "id": "i",
+              "reponse": "Les fibres parasympathiques atteignent la vessie par les nerfs splanchniques lombaires.",
+              "explication": "Faux : les splanchniques lombaires sont sympathiques ; le parasympathique passe par les nerfs splanchniques pelviens."
+            },
+            {
+              "id": "j",
+              "reponse": "Les fibres sympathiques atteignent la vessie par les nerfs splanchniques pelviens.",
+              "explication": "Faux : elles passent par le nerf hypogastrique inférieur ; les splanchniques pelviens sont parasympathiques."
+            },
+            {
+              "id": "k",
+              "reponse": "Le contingent parasympathique arrive à l'angle postéro-supérieur de la vessie.",
+              "explication": "Faux : il arrive à l'angle postéro-inférieur ; c'est le contingent sympathique lombaire qui arrive à l'angle postéro-supérieur."
+            },
+            {
+              "id": "l",
+              "reponse": "Le muscle lisse vésical reçoit une innervation somatique.",
+              "explication": "Faux : il reçoit une innervation autonome (plexus vésicaux) ; seul le muscle strié reçoit une innervation somatique."
+            }
+          ]
+        },
+        {
+          "id": "q-lxfu0161",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un homme stressé ne parvient pas à uriner dans des toilettes publiques, malgré une vessie pleine. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "La commande volontaire du relâchement sphinctérien est pré-frontale"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La décharge sympathique peut empêcher d'uriner dans des toilettes publiques.",
+              "explication": "Vrai : rappel du schéma « Key relationships » ; le stress active le sympathique, qui assure la continence."
+            },
+            {
+              "id": "b",
+              "reponse": "Le sympathique maintient le sphincter interne contracté par ses récepteurs alpha.",
+              "explication": "Vrai : effet + sur le sphincter lisse."
+            },
+            {
+              "id": "c",
+              "reponse": "Le sympathique inhibe la contraction du détrusor par ses récepteurs bêta.",
+              "explication": "Vrai : effet − sur le détrusor."
+            },
+            {
+              "id": "d",
+              "reponse": "Le patient ne peut pas relâcher volontairement son sphincter interne.",
+              "explication": "Vrai : le sphincter interne est lisse, donc involontaire."
+            },
+            {
+              "id": "e",
+              "reponse": "Pour uriner, il faut une contraction du détrusor commandée par le parasympathique sacré (S2 à S4).",
+              "explication": "Vrai : par les nerfs splanchniques pelviens."
+            },
+            {
+              "id": "f",
+              "reponse": "Le relâchement volontaire du sphincter externe dépend du cortex préfrontal et du nerf pudendal.",
+              "explication": "Vrai : décision préfrontale, commande somatique par le nerf pudendal."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Le blocage est dû à une activation du parasympathique.",
+              "explication": "Faux : le parasympathique (« détente ») permet la miction ; c'est le sympathique (« stress ») qui retient l'urine."
+            },
+            {
+              "id": "h",
+              "reponse": "Le patient peut relâcher volontairement son sphincter interne.",
+              "explication": "Faux : le sphincter interne, lisse, est involontaire ; seul le sphincter externe est volontaire."
+            },
+            {
+              "id": "i",
+              "reponse": "Le sympathique contracte le détrusor.",
+              "explication": "Faux : il le relâche ; c'est le parasympathique qui le contracte."
+            },
+            {
+              "id": "j",
+              "reponse": "Le nerf pudendal commande le sphincter interne.",
+              "explication": "Faux : le nerf pudendal commande le sphincter externe, strié."
+            },
+            {
+              "id": "k",
+              "reponse": "La miction nécessite la contraction du sphincter externe.",
+              "explication": "Faux : la miction nécessite le relâchement volontaire du sphincter externe."
+            },
+            {
+              "id": "l",
+              "reponse": "Le parasympathique de la vessie naît de la moelle T11 à L3.",
+              "explication": "Faux : T11-L3 est le contingent sympathique lombaire ; le parasympathique vient de S2-S4."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Col vésical"
+      },
+      "questions": [
+        {
+          "id": "q-rmg37cbg",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant le col vésical, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Le col vésical est la zone de transition"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le col vésical est la zone de transition entre la vessie et l'urètre.",
+              "explication": "Vrai : il assure le passage vésico-urétral."
+            },
+            {
+              "id": "b",
+              "reponse": "Le col vésical est orienté obliquement vers le bas et l'avant.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Les fibres circulaires de la tunique moyenne du col forment le sphincter vésical.",
+              "explication": "Vrai : c'est le rôle constricteur du col."
+            },
+            {
+              "id": "d",
+              "reponse": "Les tuniques interne et externe du col permettent sa dilatation.",
+              "explication": "Vrai : c'est le rôle dilatateur du col."
+            },
+            {
+              "id": "e",
+              "reponse": "La constriction du col vésical empêche l'éjaculation rétrograde.",
+              "explication": "Vrai : l'éjaculation rétrograde est un reflux du sperme dans la vessie."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Le col vésical est orienté vers le haut et l'arrière.",
+              "explication": "Faux : il est orienté obliquement vers le bas et l'avant."
+            },
+            {
+              "id": "g",
+              "reponse": "Le sphincter vésical est formé par les fibres de la tunique externe du col.",
+              "explication": "Faux : il est formé par les fibres circulaires de la tunique moyenne."
+            },
+            {
+              "id": "h",
+              "reponse": "La dilatation du col est assurée par la tunique moyenne.",
+              "explication": "Faux : la tunique moyenne est constrictrice ; les tuniques interne et externe sont dilatatrices."
+            },
+            {
+              "id": "i",
+              "reponse": "L'éjaculation rétrograde est un reflux de l'urine vers les uretères.",
+              "explication": "Faux : c'est un reflux du sperme dans la vessie ; le reflux de l'urine vers les uretères est le reflux vésico-urétéral."
+            },
+            {
+              "id": "j",
+              "reponse": "La dilatation du col vésical empêche l'éjaculation rétrograde.",
+              "explication": "Faux : c'est la constriction du col qui l'empêche."
+            },
+            {
+              "id": "k",
+              "reponse": "Le col vésical est la partie la plus mobile de la vessie.",
+              "explication": "Faux : le col est fixé ; seule la face supérieure est mobile."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Urètre féminin"
+      },
+      "questions": [
+        {
+          "id": "q-f4n8eg4a",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles sont les trois portions de l'urètre féminin, décrites par rapport au diaphragme ?",
+          "cours": {
+            "surligner": "L'urètre féminin comprend 3 portions"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Pelvienne",
+              "synonymes": [
+                "Supra-diaphragmatique"
+              ],
+              "explication": "Portion au-dessus du diaphragme, la plus longue (31 ± 5 mm fonctionnels)."
+            },
+            {
+              "id": "b",
+              "reponse": "Diaphragmatique",
+              "explication": "Portion qui traverse le diaphragme."
+            },
+            {
+              "id": "c",
+              "reponse": "Périnéale",
+              "synonymes": [
+                "Infra-diaphragmatique"
+              ],
+              "explication": "Portion sous le diaphragme, jusqu'à la vulve."
+            }
+          ]
+        },
+        {
+          "id": "q-s6wbgoho",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant le trajet de l'urètre féminin, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "situé entre la symphyse pubienne et le vagin"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'urètre féminin est un conduit musculaire excréteur.",
+              "explication": "Vrai : conduit urinaire musculaire excréteur."
+            },
+            {
+              "id": "b",
+              "reponse": "L'urètre féminin s'étend du col vésical à la vulve.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "L'urètre féminin est situé entre la symphyse pubienne et le vagin.",
+              "explication": "Vrai : derrière la symphyse, devant le vagin."
+            },
+            {
+              "id": "d",
+              "reponse": "L'urètre féminin est orienté obliquement vers le bas et l'avant.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "L'urètre féminin est parallèle au vagin.",
+              "explication": "Vrai : il longe le vagin."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'urètre féminin est situé en arrière du vagin.",
+              "explication": "Faux : il est en avant du vagin, entre celui-ci et la symphyse."
+            },
+            {
+              "id": "g",
+              "reponse": "L'urètre féminin s'étend du col vésical au gland.",
+              "explication": "Faux : c'est le trajet de l'urètre masculin ; l'urètre féminin se termine à la vulve."
+            },
+            {
+              "id": "h",
+              "reponse": "L'urètre féminin est orienté vers le haut et l'arrière.",
+              "explication": "Faux : il est oblique vers le bas et l'avant."
+            },
+            {
+              "id": "i",
+              "reponse": "L'urètre féminin est perpendiculaire au vagin.",
+              "explication": "Faux : il lui est parallèle."
+            },
+            {
+              "id": "j",
+              "reponse": "L'urètre féminin traverse les corps spongieux.",
+              "explication": "Faux : c'est l'urètre masculin (portion spongieuse)."
+            },
+            {
+              "id": "k",
+              "reponse": "L'urètre féminin mesure environ 18 cm.",
+              "explication": "Faux : c'est la longueur de l'urètre masculin ; l'urètre féminin mesure environ 4 cm."
+            }
+          ]
+        },
+        {
+          "id": "q-hje3xody",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Pourquoi les cystites sont-elles plus fréquentes chez la femme, et comment les prévient-on ?",
+          "cours": {
+            "surligner": "l'urètre court favorise la remontée des germes"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'urètre féminin est court (environ 4 cm).",
+              "explication": "41 ± 5 mm, contre environ 18 cm chez l'homme."
+            },
+            {
+              "id": "b",
+              "reponse": "Un urètre court favorise la remontée des germes vers la vessie.",
+              "explication": "Le plus souvent E. coli, venu de la flore digestive."
+            },
+            {
+              "id": "c",
+              "reponse": "Les cystites touchent surtout les femmes âgées.",
+              "explication": "Point de vigilance du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "La prévention repose sur les règles hygiéno-diététiques.",
+              "explication": "RHD ++ selon le cours."
+            }
+          ]
+        },
+        {
+          "id": "q-yqdoog2h",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "À quoi est due l'incontinence d'effort de la femme et comment peut-on la corriger ?",
+          "cours": {
+            "surligner": "elle est due à une hypermobilité urétrale"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'incontinence d'effort est due à une hypermobilité urétrale.",
+              "explication": "L'urètre devient mobile pendant l'effort."
+            },
+            {
+              "id": "b",
+              "reponse": "L'hypermobilité urétrale est liée au relâchement du plancher pelvien et du sphincter.",
+              "explication": "Même mécanisme de relâchement que le prolapsus."
+            },
+            {
+              "id": "c",
+              "reponse": "Elle survient souvent après une grossesse.",
+              "explication": "Mais aussi après des traumatismes ou avec des troubles trophiques."
+            },
+            {
+              "id": "d",
+              "reponse": "On peut la corriger par des bandelettes.",
+              "explication": "Bandelette posée sous l'urètre, par voie rétro-pubienne ou trans-obturatrice."
+            }
+          ]
+        },
+        {
+          "id": "q-63m2sdq2",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant la vascularisation artérielle et l'innervation de l'urètre féminin, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "la portion pelvienne reçoit les artères vaginales"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La portion pelvienne de l'urètre féminin reçoit les artères vaginales.",
+              "explication": "Vrai : vascularisation de la portion haute."
+            },
+            {
+              "id": "b",
+              "reponse": "La portion périnéale de l'urètre féminin reçoit les artères pudendales internes.",
+              "explication": "Vrai : vascularisation de la portion basse."
+            },
+            {
+              "id": "c",
+              "reponse": "Le sphincter de l'urètre féminin est commandé par le nerf pudendal.",
+              "explication": "Vrai : innervation somatique."
+            },
+            {
+              "id": "d",
+              "reponse": "L'urètre féminin reçoit une innervation végétative du plexus hypogastrique inférieur.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "La portion pelvienne de l'urètre féminin reçoit les artères pudendales internes.",
+              "explication": "Faux : les pudendales internes vascularisent la portion périnéale ; la portion pelvienne reçoit les vaginales."
+            },
+            {
+              "id": "f",
+              "reponse": "La portion périnéale de l'urètre féminin reçoit les artères vésicales supérieures.",
+              "explication": "Faux : elle reçoit les artères pudendales internes ; les vésicales supérieures vascularisent la vessie."
+            },
+            {
+              "id": "g",
+              "reponse": "Le sphincter de l'urètre féminin est commandé par les nerfs splanchniques pelviens.",
+              "explication": "Faux : il est commandé par le nerf pudendal ; les splanchniques pelviens sont parasympathiques."
+            },
+            {
+              "id": "h",
+              "reponse": "Les artères de l'urètre féminin proviennent de l'artère iliaque externe.",
+              "explication": "Faux : artères vaginales et pudendales internes, branches de l'iliaque interne."
+            },
+            {
+              "id": "i",
+              "reponse": "L'urètre féminin ne reçoit pas d'innervation végétative.",
+              "explication": "Faux : il est innervé par le plexus hypogastrique inférieur."
+            },
+            {
+              "id": "j",
+              "reponse": "La portion périnéale de l'urètre féminin reçoit les artères vaginales.",
+              "explication": "Faux : les vaginales vascularisent la portion pelvienne."
+            }
+          ]
+        },
+        {
+          "id": "q-bzeuwowq",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les dimensions et le drainage veineux et lymphatique de l'urètre féminin, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "le plexus vaginal, drainé vers les veines vaginales"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'urètre féminin mesure 41 ± 5 mm.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "L'urètre féminin a une longueur fonctionnelle de 31 ± 5 mm en position supra-diaphragmatique.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Le plexus veineux rétro-pubien de l'urètre féminin se draine vers les veines pudendales internes.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Le plexus vaginal se draine vers les veines vaginales.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Les veines bulbaires participent au drainage veineux de l'urètre féminin.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "La lymphe de l'urètre féminin se draine vers les chaînes iliaques externe et interne.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "L'urètre féminin mesure 41 ± 5 cm.",
+              "explication": "Faux : 41 ± 5 mm (environ 4 cm)."
+            },
+            {
+              "id": "h",
+              "reponse": "La portion fonctionnelle de l'urètre féminin est en position infra-diaphragmatique.",
+              "explication": "Faux : elle est supra-diaphragmatique (31 ± 5 mm)."
+            },
+            {
+              "id": "i",
+              "reponse": "Le plexus veineux rétro-pubien de l'urètre féminin se draine vers les artères pudendales internes.",
+              "explication": "Faux (erreur des notes corrigée) : il se draine vers les veines pudendales internes."
+            },
+            {
+              "id": "j",
+              "reponse": "Le plexus vaginal se draine vers les artères vaginales.",
+              "explication": "Faux (erreur des notes corrigée) : il se draine vers les veines vaginales."
+            },
+            {
+              "id": "k",
+              "reponse": "Le plexus veineux rétro-pubien de l'urètre féminin reçoit la veine dorsale du pénis.",
+              "explication": "Faux : c'est le plexus de Santorini masculin qui reçoit la veine dorsale du pénis."
+            },
+            {
+              "id": "l",
+              "reponse": "La lymphe de l'urètre féminin se draine vers les ganglions prostatiques.",
+              "explication": "Faux : les ganglions prostatiques drainent l'urètre prostatique masculin."
+            }
+          ]
+        },
+        {
+          "id": "q-hxv01gv3",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Une femme de 55 ans, qui a eu trois grossesses, perd quelques gouttes d'urine quand elle tousse ou éternue, sans envie pressante préalable. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "relâchement du plancher et du sphincter"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le tableau évoque une incontinence d'effort.",
+              "explication": "Vrai : fuites à l'effort, sans urgenturie."
+            },
+            {
+              "id": "b",
+              "reponse": "Les grossesses sont un facteur favorisant de cette incontinence.",
+              "explication": "Vrai : le relâchement survient souvent après une grossesse."
+            },
+            {
+              "id": "c",
+              "reponse": "Le relâchement du plancher pelvien peut aussi favoriser un prolapsus chez cette patiente.",
+              "explication": "Vrai : le relâchement des muscles, fascias et ligaments du plancher entraîne un prolapsus (chapitre de la fixité)."
+            },
+            {
+              "id": "d",
+              "reponse": "Le faisceau pubo-coccygien de l'élévateur de l'anus participe au soutien de la vessie.",
+              "explication": "Vrai : il soutient le rectum et la vessie."
+            },
+            {
+              "id": "e",
+              "reponse": "Le sphincter externe de l'urètre, dont dépend la retenue volontaire, est innervé par le nerf pudendal.",
+              "explication": "Vrai : voie somatique."
+            },
+            {
+              "id": "f",
+              "reponse": "Une bandelette sous-urétrale peut corriger cette incontinence.",
+              "explication": "Vrai : correction par bandelettes."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Les fuites sont dues à des contractions non inhibées du détrusor.",
+              "explication": "Faux : c'est l'hyperactivité vésicale, qui donne une urgenturie ; ici les fuites surviennent à l'effort, par hypermobilité urétrale."
+            },
+            {
+              "id": "h",
+              "reponse": "Les fuites sont dues à un canal de l'ouraque resté perméable.",
+              "explication": "Faux : un ouraque perméable laisse sortir l'urine par l'ombilic."
+            },
+            {
+              "id": "i",
+              "reponse": "Le faisceau pubo-rectal est le principal soutien de la vessie.",
+              "explication": "Faux : le pubo-rectal forme une anse autour du rectum et assure la continence anale ; c'est le pubo-coccygien qui soutient la vessie."
+            },
+            {
+              "id": "j",
+              "reponse": "Le traitement repose sur la pose d'un cathéter sus-pubien.",
+              "explication": "Faux : le cathéter sus-pubien traite le globe vésical (rétention)."
+            },
+            {
+              "id": "k",
+              "reponse": "Le sphincter interne de l'urètre, strié, permet à la patiente de retenir volontairement ses urines.",
+              "explication": "Faux : le sphincter interne est lisse et involontaire ; la retenue volontaire dépend du sphincter externe, strié."
+            },
+            {
+              "id": "l",
+              "reponse": "L'incontinence est due à une hypomobilité de l'urètre.",
+              "explication": "Faux : elle est due à une hypermobilité urétrale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Urètre masculin et prostate"
+      },
+      "questions": [
+        {
+          "id": "q-rqs28vly",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles sont les trois portions de l'urètre masculin, du col vésical au gland ?",
+          "cours": {
+            "surligner": "Il est d'abord intra-prostatique, puis membranacé"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Prostatique",
+              "synonymes": [
+                "Intra-prostatique"
+              ],
+              "explication": "Verticale, 3 cm, elle traverse la prostate."
+            },
+            {
+              "id": "b",
+              "reponse": "Membranacée",
+              "synonymes": [
+                "Diaphragmatique",
+                "Membraneuse"
+              ],
+              "explication": "2 à 3 cm, elle traverse le diaphragme uro-génital."
+            },
+            {
+              "id": "c",
+              "reponse": "Spongieuse",
+              "explication": "12 cm, dans le corps spongieux du pénis."
+            }
+          ]
+        },
+        {
+          "id": "q-x1xwy6wz",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant l'urètre masculin, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Les infections urinaires sont plus rares chez l'homme"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'urètre masculin s'étend du col vésical au gland.",
+              "explication": "Vrai : conduit urinaire musculaire excréteur."
+            },
+            {
+              "id": "b",
+              "reponse": "L'urètre masculin traverse la prostate.",
+              "explication": "Vrai : c'est sa portion prostatique."
+            },
+            {
+              "id": "c",
+              "reponse": "L'urètre masculin mesure environ 18 cm au repos.",
+              "explication": "Vrai : 3 + 2 + 12 cm, pénis flaccide."
+            },
+            {
+              "id": "d",
+              "reponse": "La portion spongieuse est la plus longue de l'urètre masculin.",
+              "explication": "Vrai : 12 cm."
+            },
+            {
+              "id": "e",
+              "reponse": "Les infections urinaires sont plus rares chez l'homme que chez la femme.",
+              "explication": "Vrai : la cystite est rare ++ chez l'homme."
+            },
+            {
+              "id": "f",
+              "reponse": "Chez l'homme, une infection urinaire peut se compliquer d'une prostatite.",
+              "explication": "Vrai : l'urètre traverse la prostate."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "L'urètre masculin mesure environ 4 cm.",
+              "explication": "Faux : c'est l'urètre féminin ; l'urètre masculin mesure environ 18 cm."
+            },
+            {
+              "id": "h",
+              "reponse": "La portion prostatique est la plus longue de l'urètre masculin.",
+              "explication": "Faux : elle mesure 3 cm ; la plus longue est la spongieuse (12 cm)."
+            },
+            {
+              "id": "i",
+              "reponse": "Les cystites sont plus fréquentes chez l'homme que chez la femme.",
+              "explication": "Faux : elles touchent surtout les femmes, en particulier âgées."
+            },
+            {
+              "id": "j",
+              "reponse": "L'urètre masculin passe en arrière de la prostate sans la traverser.",
+              "explication": "Faux : il traverse la prostate."
+            },
+            {
+              "id": "k",
+              "reponse": "L'urètre masculin s'étend du col vésical à la vulve.",
+              "explication": "Faux : c'est le trajet de l'urètre féminin."
+            },
+            {
+              "id": "l",
+              "reponse": "Chez l'homme, une infection urinaire est toujours bénigne.",
+              "explication": "Faux : plus rare, elle peut être plus compliquée (prostatite)."
+            }
+          ]
+        },
+        {
+          "id": "q-bg5hhldj",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment McNeal divise-t-il la prostate, et où naissent les adénomes et les cancers ?",
+          "cours": {
+            "surligner": "La prostate comprend 4 zones selon McNeal"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La prostate comprend quatre zones.",
+              "explication": "Antérieure, intermédiaire, périphérique et centrale."
+            },
+            {
+              "id": "b",
+              "reponse": "La zone antérieure est fibromusculaire.",
+              "explication": "Elle est en avant de l'urètre."
+            },
+            {
+              "id": "c",
+              "reponse": "La zone intermédiaire, péri-urétrale, est le siège des adénomes.",
+              "explication": "Elle est glandulaire ; l'adénome comprime l'urètre et peut donner un globe vésical."
+            },
+            {
+              "id": "d",
+              "reponse": "La zone périphérique est le siège des cancers.",
+              "explication": "Elle englobe toute la glande, en arrière et sur les côtés."
+            },
+            {
+              "id": "e",
+              "reponse": "La zone centrale englobe les canaux éjaculateurs.",
+              "explication": "Elle est conique et médiane."
+            }
+          ]
+        },
+        {
+          "id": "q-dstmhcmk",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les portions de l'urètre masculin et le sondage, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "il est difficile chez l'homme, en raison de la longueur"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La portion prostatique de l'urètre est verticale.",
+              "explication": "Vrai : longue de 3 cm."
+            },
+            {
+              "id": "b",
+              "reponse": "La portion membranacée présente une légère courbure antérieure.",
+              "explication": "Vrai : longue de 2 à 3 cm, elle traverse le diaphragme uro-génital."
+            },
+            {
+              "id": "c",
+              "reponse": "La courbure de la portion spongieuse, entre racine et corps du pénis, disparaît à l'érection.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Le sondage urinaire est difficile chez l'homme, en raison de la longueur de l'urètre.",
+              "explication": "Vrai : et de ses courbures."
+            },
+            {
+              "id": "e",
+              "reponse": "Les courbures de l'urètre masculin exposent à un risque de fausse route lors du sondage.",
+              "explication": "Vrai : point de vigilance du cours."
+            },
+            {
+              "id": "f",
+              "reponse": "Redresser le pénis aide la sonde à franchir les courbures de l'urètre.",
+              "explication": "Vrai : schéma de sondage de la diapositive n°49."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La portion prostatique de l'urètre est horizontale.",
+              "explication": "Faux : elle est verticale."
+            },
+            {
+              "id": "h",
+              "reponse": "La courbure de la portion spongieuse s'accentue à l'érection.",
+              "explication": "Faux : elle disparaît à l'érection."
+            },
+            {
+              "id": "i",
+              "reponse": "Le sondage urinaire est plus facile chez l'homme que chez la femme.",
+              "explication": "Faux : longueur et courbures le rendent difficile chez l'homme."
+            },
+            {
+              "id": "j",
+              "reponse": "La portion membranacée traverse la prostate.",
+              "explication": "Faux : c'est la portion prostatique ; la membranacée traverse le diaphragme uro-génital."
+            },
+            {
+              "id": "k",
+              "reponse": "La portion spongieuse mesure 3 cm.",
+              "explication": "Faux : elle mesure 12 cm ; 3 cm est la longueur de la portion prostatique."
+            },
+            {
+              "id": "l",
+              "reponse": "La portion prostatique présente une courbure qui disparaît à l'érection.",
+              "explication": "Faux : la portion prostatique est verticale ; c'est la courbure de la portion spongieuse qui disparaît à l'érection."
+            }
+          ]
+        },
+        {
+          "id": "q-esgxqqe9",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant le calibre et la structure de l'urètre masculin, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "muqueuse avec glandes et lacunes urétrales"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'urètre masculin a un calibre d'environ 10 mm.",
+              "explication": "Vrai, avec trois dilatations."
+            },
+            {
+              "id": "b",
+              "reponse": "Le sinus prostatique est une dilatation de l'urètre considérée comme un « réservoir spermatique ».",
+              "explication": "Vrai : 15 mm."
+            },
+            {
+              "id": "c",
+              "reponse": "La fosse naviculaire est une dilatation de l'urètre masculin.",
+              "explication": "Vrai : 12 mm, avec le sinus bulbaire (11 mm) et le sinus prostatique (15 mm)."
+            },
+            {
+              "id": "d",
+              "reponse": "La portion prostatique ne comprend qu'une muqueuse.",
+              "explication": "Vrai : épithélium urinaire et lamina propria en continuité avec le stroma prostatique."
+            },
+            {
+              "id": "e",
+              "reponse": "La musculeuse de la portion membranacée forme le sphincter.",
+              "explication": "Vrai : fine couche interne longitudinale et épaisse couche externe circulaire."
+            },
+            {
+              "id": "f",
+              "reponse": "La muqueuse de la portion spongieuse contient des glandes et des lacunes urétrales.",
+              "explication": "Vrai : sa lamina propria est en continuité avec les corps spongieux."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La musculeuse de la portion prostatique forme le sphincter.",
+              "explication": "Faux : la portion prostatique n'a qu'une muqueuse ; la musculeuse sphinctérienne est celle de la portion membranacée."
+            },
+            {
+              "id": "h",
+              "reponse": "La couche musculaire externe de la portion membranacée est fine et longitudinale.",
+              "explication": "Faux : la couche externe est épaisse et circulaire ; la fine couche longitudinale est interne."
+            },
+            {
+              "id": "i",
+              "reponse": "Le sinus bulbaire est considéré comme le « réservoir spermatique ».",
+              "explication": "Faux : c'est le sinus prostatique."
+            },
+            {
+              "id": "j",
+              "reponse": "La portion spongieuse ne comprend aucune glande.",
+              "explication": "Faux : sa muqueuse contient glandes et lacunes urétrales."
+            },
+            {
+              "id": "k",
+              "reponse": "L'urètre masculin a un calibre uniforme, sans dilatation.",
+              "explication": "Faux : il présente trois dilatations (sinus prostatique, sinus bulbaire, fosse naviculaire)."
+            },
+            {
+              "id": "l",
+              "reponse": "La fosse naviculaire est située dans la portion prostatique.",
+              "explication": "Faux : elle est située à l'extrémité de la portion spongieuse, avant le méat."
+            }
+          ]
+        },
+        {
+          "id": "q-0ti44b5b",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la vascularisation et l'innervation de l'urètre masculin, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "artères vésico-prostatiques, issues des artères vésicales inférieures"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La portion prostatique est vascularisée par les artères vésico-prostatiques, issues des artères vésicales inférieures.",
+              "explication": "Vrai : branches de l'iliaque interne."
+            },
+            {
+              "id": "b",
+              "reponse": "La portion membranacée est vascularisée par les artères rectales moyennes et vésicales inférieures.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "La portion spongieuse est vascularisée par l'artère du bulbe du pénis et les artères profonde et dorsale du pénis.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La lymphe de la portion spongieuse se draine vers les ganglions inguinaux et iliaques externes.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "L'urètre spongieux est innervé par les nerfs caverneux.",
+              "explication": "Vrai : les urètres prostatique et membranacé reçoivent les nerfs prostatiques."
+            },
+            {
+              "id": "f",
+              "reponse": "Le sphincter externe de l'urètre masculin est commandé par le nerf pudendal.",
+              "explication": "Vrai : avec une innervation végétative par le plexus hypogastrique inférieur."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La portion spongieuse est vascularisée par les artères vésicales supérieures.",
+              "explication": "Faux : elle reçoit l'artère du bulbe et les artères profonde et dorsale du pénis."
+            },
+            {
+              "id": "h",
+              "reponse": "La portion prostatique est vascularisée par les artères vaginales.",
+              "explication": "Faux : les artères vaginales vascularisent la portion pelvienne de l'urètre féminin."
+            },
+            {
+              "id": "i",
+              "reponse": "L'urètre prostatique est innervé par les nerfs caverneux.",
+              "explication": "Faux : il reçoit les nerfs prostatiques ; les nerfs caverneux innervent l'urètre spongieux."
+            },
+            {
+              "id": "j",
+              "reponse": "La lymphe de la portion prostatique se draine vers les ganglions inguinaux.",
+              "explication": "Faux : elle se draine vers les ganglions prostatiques ; les inguinaux drainent la portion spongieuse."
+            },
+            {
+              "id": "k",
+              "reponse": "Le sphincter externe de l'urètre masculin est commandé par les nerfs splanchniques pelviens.",
+              "explication": "Faux : il est commandé par le nerf pudendal."
+            },
+            {
+              "id": "l",
+              "reponse": "La lymphe de la portion spongieuse se draine vers le promontoire.",
+              "explication": "Faux : c'est le drainage du col et du trigone vésicaux chez l'homme."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

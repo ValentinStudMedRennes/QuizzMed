@@ -1,0 +1,275 @@
+{
+ "meta": {
+  "theme": "Appareil cardio-vasculaire",
+  "section": "Imagerie",
+  "titre": "Imagerie cardiaque",
+  "cours": "cardio-imag-imcard.pdf",
+  "resume": "cardio-imag-imcard-resume.pdf",
+  "version": "5.1"
+ },
+ "chapitres": [
+  {
+   "titre": "1. Introduction : techniques d'imagerie",
+   "notions": [
+    {
+     "id": "n-u1psym8n",
+     "notion": "Radiographie thoracique",
+     "contenu": "Examen le plus pratiqué et le plus difficile à interpréter ; non invasive, très peu irradiante (≈ 3 semaines d'irradiation naturelle)",
+     "associe": [
+      "Contraste naturel air / autres structures (poumon = 95 % d'air)",
+      "Incertain : sources ≈ quelques jours à 2 semaines"
+     ]
+    },
+    {
+     "id": "n-uphgm2ju",
+     "notion": "Échographie cardiaque",
+     "contenu": "ETT strictement non invasive, non irradiante ; ETO invasive (sonde dans l'œsophage)",
+     "associe": [
+      "Prolonge l'examen clinique ; efficacité dépend de la corpulence"
+     ]
+    },
+    {
+     "id": "n-2ndfjbbv",
+     "notion": "Risques du scanner",
+     "contenu": "Injection IV de PDC iodé : risque rénal (IR, diabète, HTA sévère) et surtout allergique (fréquent, peu grave)",
+     "associe": [
+      "Choc anaphylactique ≈ 1/100 000",
+      "Pas de risque d'hématome ni hépatique"
+     ]
+    },
+    {
+     "id": "n-8jvq1cey",
+     "notion": "IRM",
+     "contenu": "Imagerie dynamique, non irradiante ; PDC (gadolinium) non ionisant",
+     "associe": []
+    },
+    {
+     "id": "n-uparjzlk",
+     "notion": "Coronarographie",
+     "contenu": "Invasive : ponction radiale ou fémorale → cathéter → injection de PDC iodé à l'ostium",
+     "associe": [
+      "Risques : hématome, faux anévrisme, embolie de plaques (orteil noir, infarctus rénal, AVC), dissection coronaire, risques du PDC",
+      "Réalisée si la balance bénéfice / risque le justifie (ex. infarctus)"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Anatomie cardiaque en coupe",
+   "notions": [
+    {
+     "id": "n-pugs1lsv",
+     "notion": "Lire une coupe de scanner",
+     "contenu": "Patient vu depuis ses pieds : droite et gauche inversées, comme une radio",
+     "associe": []
+    },
+    {
+     "id": "n-eyjwtpvb",
+     "notion": "Cavités repères",
+     "contenu": "La plus antérieure = VD ; la plus postérieure = OG ; la plus à droite = OD ; la plus à gauche = VG",
+     "associe": [
+      "Piège : le VD (pas le VG) est le plus antérieur, juste sous le sternum",
+      "Cœur dirigé vers la gauche, l'avant et le bas → plans grand axe / petit axe du VG"
+     ]
+    },
+    {
+     "id": "n-8d0da85p",
+     "notion": "Gros vaisseaux",
+     "contenu": "3 troncs supra-aortiques : subclavière G (la plus à gauche), carotide commune G, TABC (→ subclavière D + carotide commune D)",
+     "associe": [
+      "VG → aorte ascendante → crosse → aorte descendante (arrière, gauche)"
+     ]
+    },
+    {
+     "id": "n-kwl0jvnz",
+     "notion": "Retour veineux",
+     "contenu": "TVBC = subclavière + jugulaire interne ; les 2 TVBC fusionnent en VCS ; VCI reçoit les 3 veines hépatiques",
+     "associe": [
+      "Veine azygos : remonte à droite jusqu'en T4/T5 → VCS ; dérivation si thrombose de la VCI",
+      "OG reçoit les 4 veines pulmonaires"
+     ]
+    },
+    {
+     "id": "n-r99i1e68",
+     "notion": "Flou du scanner classique",
+     "contenu": "Le cœur bouge → flou cinétique : valve aortique et coronaires mal vues",
+     "associe": []
+    }
+   ]
+  },
+  {
+   "titre": "3. Scanner cardiaque",
+   "notions": [
+    {
+     "id": "n-v76y7pvv",
+     "notion": "Principe du scanner cardiaque",
+     "contenu": "PDC + acquisition synchronisée à l'ECG, en télédiastole, sur plusieurs cycles → image du cœur « gelé »",
+     "associe": [
+      "Montre coronaires et valves, invisibles en scanner classique",
+      "Temps d'acquisition 15-20 s au lieu de 5 s"
+     ]
+    },
+    {
+     "id": "n-8bo7gxng",
+     "notion": "Prérequis du scanner cardiaque",
+     "contenu": "Immobilité, apnée, bras levés, voie veineuse KT 18 G, ECG de bonne qualité, FC basse et régulière",
+     "associe": [
+      "CI ou difficile si FC > 100 ou rythme irrégulier (FA, ESA/ESV), IR, allergie, insuffisance cardiaque",
+      "Prémédication possible par bêtabloquants (pas si FE < 45 %)"
+     ]
+    },
+    {
+     "id": "n-03js2khz",
+     "notion": "Télédiastole",
+     "contenu": "≈ 75 % de l'intervalle R-R : immobilité relative (≈ 0,1 s), juste avant la contraction suivante",
+     "associe": [
+      "Rythme lent et régulier → télédiastole plus longue, moins de PDC et de RX"
+     ]
+    },
+    {
+     "id": "n-95l7f3l7",
+     "notion": "Gating rétrospectif et prospectif",
+     "contenu": "Rétrospectif : RX en continu, si FC > 65 OU irrégulier, plus irradiant ; prospectif (step and shoot) : télédiastole seule, si FC < 65 ET régulier",
+     "associe": [
+      "Rétrospectif = filet de sécurité (reconstruction à toute phase)",
+      "Seuil 65 du gating ≠ CI à FC > 100"
+     ]
+    },
+    {
+     "id": "n-lqkd19fw",
+     "notion": "Résolution temporelle",
+     "contenu": "Temps d'acquisition d'une image = rotation / 2 = 330 / 2 = 165 ms ; bi-tube : 83 ms",
+     "associe": [
+      "Piège : ce n'est pas un nombre d'images par unité de temps",
+      "Bi-tube : 90° suffisent (÷ 2 par rapport au mono-tube)"
+     ]
+    },
+    {
+     "id": "n-uo9dqjbb",
+     "notion": "Produit de contraste et voxels",
+     "contenu": "Cavités droites et AP opacifiées en 15 s, OG, VG, aorte en 20-25 s ; voxels isotropes ≈ 0,6 mm → MPR",
+     "associe": [
+      "Bolus 50-120 mL à 3-5 mL/s poussé par du sérum",
+      "Aorte opacifiée ≈ 300 UH"
+     ]
+    },
+    {
+     "id": "n-6oszc14v",
+     "notion": "Coupes de référence",
+     "contenu": "Grand axe 2 cavités (sagittal oblique), grand axe 4 cavités (2e obliquité), petit axe (VG en cercle) ; coupe 3 cavités : aorte, OG, VG",
+     "associe": [
+      "Septum convexe vers le VD, inversé si HTAP"
+     ]
+    },
+    {
+     "id": "n-dpqggi28",
+     "notion": "Parois du VG et artères",
+     "contenu": "4 parois : inférieure, antérieure, septale, latérale ; septum → IVA, paroi inférieure → CD, paroi latérale → Cx",
+     "associe": [
+      "95 % des maladies cardiaques = VG ; 3 étages : basal, médio-ventriculaire, apical",
+      "Paroi infarcie : fine, akinétique → artère occluse identifiable",
+      "Dominance droite 85 %, gauche 10-15 %"
+     ]
+    },
+    {
+     "id": "n-qgizjxfk",
+     "notion": "Anatomie coronaire",
+     "contenu": "Coronaire G → IVA (diagonales, septales) + Cx (marginales, paroi latérale) ; CD dans le sillon atrio-ventriculaire D → IVP",
+     "associe": [
+      "MIP pour voir la CD entière sur une image"
+     ]
+    },
+    {
+     "id": "n-wflyppct",
+     "notion": "Performances du coroscanner",
+     "contenu": "Excellente VPN (97-99 %) : scanner normal = pas de coronaropathie",
+     "associe": [
+      "Coronarographie : meilleure résolution spatiale, nécessaire si angioplastie ou infarctus"
+     ]
+    },
+    {
+     "id": "n-2yiv3zwv",
+     "notion": "Indications du coroscanner",
+     "contenu": "Coronaropathie à risque faible ou intermédiaire (test d'ischémie douteux), doute sur le tronc commun, perméabilité des pontages, bilan pré-TAVI",
+     "associe": [
+      "Aussi : échec ou refus de coronarographie, cardiopathies congénitales, thrombus, anévrisme, péricarde"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Radiographie thoracique",
+   "notions": [
+    {
+     "id": "n-k17w7z72",
+     "notion": "4 critères de qualité",
+     "contenu": "Face stricte ; inspiration maximale (5e arc antérieur D au-dessus de la coupole) ; pénétration (vaisseaux visibles derrière le cœur) ; omoplates dégagées",
+     "associe": [
+      "Face stricte : épineuses au centre de la clarté trachéale",
+      "Hors cours : sources ≥ 6 arcs antérieurs"
+     ]
+    },
+    {
+     "id": "n-n8ahxy9q",
+     "notion": "Incidences et vocabulaire",
+     "contenu": "Clarté = noir, radiotransparent ; opacité = blanc, radio-opaque ; debout postéro-antérieur, couché antéro-postérieur (cœur plus grand)",
+     "associe": [
+      "Poche à air gastrique = niveau hydroaérique physiologique"
+     ]
+    },
+    {
+     "id": "n-4do252a3",
+     "notion": "Lois de la radiographie",
+     "contenu": "Incidence tangentielle : ligne visible seulement si le rayon est tangent à l'interface ; sommation : lésions masquées sans tangence",
+     "associe": []
+    },
+    {
+     "id": "n-3d0bek5i",
+     "notion": "Arcs du médiastin",
+     "contenu": "Gauche : arc inférieur = VG, arc moyen = tronc AP, arc supérieur = bouton aortique ; droit : OD, VCS",
+     "associe": [
+      "Incertain : 2 ou 3 arcs droits selon les sources",
+      "Lignes médiastinales non constantes (bouton azygos 98 %)"
+     ]
+    },
+    {
+     "id": "n-i8oghovc",
+     "notion": "Index cardiothoracique",
+     "contenu": "ICT = plus grand diamètre cardiaque / thoracique ; > 0,5 = cardiomégalie",
+     "associe": [
+      "Diapo : normal < 0,60 ; notes et sources : < 0,5 debout, ≈ 0,6 couché"
+     ]
+    },
+    {
+     "id": "n-wjqgim26",
+     "notion": "Radios pathologiques",
+     "contenu": "OAP : gros cœur + poumons opaques (urgence) ; épanchement péricardique : gros cœur + poumons clairs",
+     "associe": [
+      "Hernie hiatale : niveau hydroaérique rétrocardiaque"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. IRM cardiaque",
+   "notions": [
+    {
+     "id": "n-bf52u08n",
+     "notion": "Précautions de l'IRM",
+     "contenu": "Aimant supraconducteur : aucun métal, brancard amagnétique",
+     "associe": []
+    },
+    {
+     "id": "n-qcp6vkmq",
+     "notion": "IRM et fonction cardiaque",
+     "contenu": "Gold standard de la fonction cardiaque ; résolution temporelle 40 ms → 25 images par cycle",
+     "associe": [
+      "FE normale 65 % ; FE = (VTD − VTS) / VTD",
+      "Visualise infarctus et myocardite",
+      "Scanner = morphologie ; IRM = fonction (mesure)"
+     ]
+    }
+   ]
+  }
+ ]
+}

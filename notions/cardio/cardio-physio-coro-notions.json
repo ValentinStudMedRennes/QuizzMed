@@ -1,0 +1,220 @@
+{
+ "meta": {
+  "theme": "Appareil cardio-vasculaire",
+  "section": "Physiologie",
+  "titre": "Circulation coronaire",
+  "cours": "cardio-physio-coro.pdf",
+  "resume": "cardio-physio-coro-resume.pdf",
+  "version": "6.3"
+ },
+ "chapitres": [
+  {
+   "titre": "1. Généralités",
+   "notions": [
+    {
+     "id": "n-kbj0r4br",
+     "notion": "Organisation des artères coronaires",
+     "contenu": "3 étages : artères épicardiques → artérioles intramyocardiques → capillaires sous-endocardiques",
+     "associe": [
+      "Coronaire G = tronc commun → IVA + circonflexe ; coronaire D entre auricule D et VD",
+      "Exploration : coronarographie"
+     ]
+    },
+    {
+     "id": "n-fy236i3f",
+     "notion": "Circulation terminale",
+     "contenu": "Peu d'anastomoses → occlusion = nécrose de tout le territoire",
+     "associe": [
+      "Ischémie chronique → collatéralité → infarctus un peu moins grave"
+     ]
+    },
+    {
+     "id": "n-egjx7qar",
+     "notion": "Veines coronaires",
+     "contenu": "Réseau G → sinus coronaire → OD ; réseau D → directement dans l'OD",
+     "associe": []
+    },
+    {
+     "id": "n-15hhqfb0",
+     "notion": "Particularités fonctionnelles du cœur",
+     "contenu": "Vascularisation du VG surtout diastolique (artères écrasées en systole) ; métabolisme élevé sans réserve en O2, forte extraction",
+     "associe": [
+      "Pas dû à la valve aortique ; vrai seulement pour le VG",
+      "Arrêt de la vascularisation → nécrose rapide (au-delà de 6-12 h : très grave)"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Résistances et débit coronaires",
+   "notions": [
+    {
+     "id": "n-xog8o3m0",
+     "notion": "Conductance et résistance",
+     "contenu": "Artères épicardiques = conductance (5 % des résistances) ; intramyocardiques = résistance (95 %)",
+     "associe": [
+      "Pression de perfusion coronaire = PA systémique"
+     ]
+    },
+    {
+     "id": "n-dsqwd044",
+     "notion": "Composantes des résistances",
+     "contenu": "R1 viscosité, R2 vasomotricité, R3 compression myocardique (VG > VD > oreillettes)",
+     "associe": [
+      "Épicarde R1 + R2 ; endocarde R1 + R2 + R3 → gradient transmural"
+     ]
+    },
+    {
+     "id": "n-wultzeub",
+     "notion": "Débit de la coronaire gauche",
+     "contenu": "Chute en systole (écrasement intramyocardique), maximal en protodiastole : le sous-endocarde est perfusé en diastole",
+     "associe": []
+    },
+    {
+     "id": "n-oml7f4ds",
+     "notion": "Débit de la coronaire droite",
+     "contenu": "Débit en systole ET en diastole : pression VD basse → moins de compression",
+     "associe": [
+      "Tachycardie (↓ diastole) pénalise surtout le VG"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Consommation d'O2 myocardique",
+   "notions": [
+    {
+     "id": "n-sbsjoivb",
+     "notion": "Répartition de la MVO2",
+     "contenu": "Travail cardiaque externe 85 %, métabolisme de base 10 %, activation de la contraction 5 %",
+     "associe": [
+      "Travail externe : FC, tension intramyocardique (reflétée par la PA), contractilité",
+      "MVO2 (myocarde) ≠ VO2 (organisme)"
+     ]
+    },
+    {
+     "id": "n-4zbfd8yg",
+     "notion": "FC, déterminant majeur de la MVO2",
+     "contenu": "MVO2 ≈ FC × PA = FC² × VES × RPT : petite ↑ FC → grosse ↑ MVO2",
+     "associe": [
+      "↓ FC (bêtabloquants) = ↓ MVO2"
+     ]
+    },
+    {
+     "id": "n-8rhcawtr",
+     "notion": "Extraction de l'O2",
+     "contenu": "Le cœur extrait 70 % de l'O2 → D(A-V)O2 la plus forte, peu adaptable ; ↑ apports surtout par ↑ débit coronaire",
+     "associe": [
+      "MVO2 = Q coronaire × D(A-V)O2",
+      "Q = ΔP / R : adaptation par la vasomotricité"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Régulation de la circulation coronaire",
+   "notions": [
+    {
+     "id": "n-6o45553c",
+     "notion": "Autorégulation",
+     "contenu": "Débit stable entre 50 et 130 mmHg de pression",
+     "associe": [
+      "Régulations : métabolique (endothéliale +++), nerveuse, mécanique (PAo < 70 mmHg)"
+     ]
+    },
+    {
+     "id": "n-0uvvmiia",
+     "notion": "Réserve coronaire",
+     "contenu": "(Qmax − Qrepos) / Qrepos ; vasodilatation maximale → débit de repos × 3-6",
+     "associe": [
+      "Piège : la courbe autorégulée n'est pas la réserve"
+     ]
+    },
+    {
+     "id": "n-axf53s8p",
+     "notion": "Facteurs mécaniques",
+     "contenu": "PAo = facteur le plus important (débit varie dans le même sens) ; tension intramyocardique ; FC (varie aux dépens de la diastole)",
+     "associe": [
+      "À 75 bpm : systole 0,27 s, diastole 0,53 s",
+      "Tachycardie compensée par vasodilatation métabolique"
+     ]
+    },
+    {
+     "id": "n-bezcqi2n",
+     "notion": "Facteurs nerveux",
+     "contenu": "Récepteurs β → vasodilatation ; récepteurs α → vasoconstriction",
+     "associe": []
+    },
+    {
+     "id": "n-sg2sdiha",
+     "notion": "Facteurs métaboliques",
+     "contenu": "Métabolites vasoactifs → hyperhémie réactionnelle : CO2, acide lactique, H+, histamine, prostaglandines, adénosine",
+     "associe": [
+      "Parallélisme métabolisme / débit"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Insuffisance coronaire",
+   "notions": [
+    {
+     "id": "n-aj70v04r",
+     "notion": "Balance apports / demandes en O2",
+     "contenu": "Demande : contractilité, FC, pression et volume VG ; apports : hémoglobine + flux coronaire (diastole, pression de perfusion, résistance)",
+     "associe": [
+      "Anémie → ↓ apports"
+     ]
+    },
+    {
+     "id": "n-12lnufxp",
+     "notion": "Insuffisance coronaire",
+     "contenu": "Déficit d'apport en O2 par rapport à la demande ; cause la plus fréquente : sténose des artères épicardiques",
+     "associe": [
+      "Ischémie surtout sous-endocardique en aval de la sténose",
+      "Atteinte microcirculatoire : plus dure à traiter, moins grave"
+     ]
+    },
+    {
+     "id": "n-y2nnjuvc",
+     "notion": "Cascade ischémique",
+     "contenu": "Relaxation VG → contractilité → ↑ pressions de remplissage → ECG → douleur angineuse",
+     "associe": [
+      "Ischémie d'abord indolore ; imagerie = détection la plus précoce"
+     ]
+    },
+    {
+     "id": "n-t7eos80w",
+     "notion": "Perturbations de l'ischémie",
+     "contenu": "Métaboliques : anaérobie, acidose, ↓ ATP ; hémodynamiques : ↓ débit → ↓ PA → tachycardie aggravatrice",
+     "associe": [
+      "Marqueur : troponine (CPK et myoglobine ne se font presque plus)"
+     ]
+    },
+    {
+     "id": "n-efi8au6n",
+     "notion": "Signes ECG",
+     "contenu": "Segment ST et onde T = ischémie-lésion ; onde Q = nécrose",
+     "associe": []
+    },
+    {
+     "id": "n-jlb7n78w",
+     "notion": "Douleur angineuse",
+     "contenu": "Rétrosternale, en barre, constrictive, irradiant mâchoire, épaules, bras ; due aux métabolites anaérobies",
+     "associe": [
+      "Infarctus inférieur → douleur épigastrique possible"
+     ]
+    },
+    {
+     "id": "n-e87zx4ao",
+     "notion": "Traitement anti-angineux",
+     "contenu": "↑ apports et ↓ besoins en O2, surtout en ↓ la FC : bêtabloquants (1re intention), bradycardisant sélectif",
+     "associe": [
+      "Bêtabloquant : ↓ FC et ↓ contractilité",
+      "Aussi : revascularisation, statines, antiagrégants"
+     ]
+    }
+   ]
+  }
+ ]
+}

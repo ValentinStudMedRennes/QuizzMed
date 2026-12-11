@@ -1,0 +1,194 @@
+{
+ "meta": {
+  "theme": "Appareil cardio-vasculaire",
+  "section": "Physiologie",
+  "titre": "Consommation d'oxygène (V'O2)",
+  "cours": "cardio-physio-vo2.pdf",
+  "resume": "cardio-physio-vo2-resume.pdf",
+  "version": "6.0"
+ },
+ "chapitres": [
+  {
+   "titre": "1. Définition",
+   "notions": [
+    {
+     "id": "n-c18xrnml",
+     "notion": "Définition de la V'O2",
+     "contenu": "Volume d'O2 prélevé (ventilation), transporté (sang) et utilisé (mitochondries) par unité de temps, en L/min",
+     "associe": [
+      "Reflet du processus énergétique aérobie (oxydations cellulaires)",
+      "Aérobie présente dès le début de l'effort, prépondérante après 1-3 min"
+     ]
+    },
+    {
+     "id": "n-5pmmjvnx",
+     "notion": "Chaîne de transport de l'O2",
+     "contenu": "Central : poumons (V'E = FR × Vt, diffusion) et circulation (Qc = FC × VES) ; périphérique : muscle, extraction = C(a-v)O2",
+     "associe": [
+      "Un système atteint est souvent compensé"
+     ]
+    },
+    {
+     "id": "n-4km2xfvm",
+     "notion": "Anaérobiose et aérobiose",
+     "contenu": "Anaérobiose (sarcoplasme) : glucose → pyruvate → lactate, sans O2 ; aérobiose (mitochondrie) : acétyl-CoA → Krebs → chaîne respiratoire, seule voie qui consomme l'O2",
+     "associe": []
+    },
+    {
+     "id": "n-743aesna",
+     "notion": "Filières énergétiques",
+     "contenu": "Anaérobie alactique (ATP + PCr) : puissance ≈ 6-8 s ; anaérobie lactique : ≈ 20-50 s ; puissance aérobie max ≈ 7 min ; capacité aérobie > 7 min",
+     "associe": [
+      "Capacité alactique ≈ 20-25 s ; lactique ≈ 3 min"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Mesure de la V'O2",
+   "notions": [
+    {
+     "id": "n-mtc791b7",
+     "notion": "Calcul de la V'O2",
+     "contenu": "V'O2 = V'E × (FiO2 − FeO2) ; FiO2 connue (21 %) → mesurer V'E et FeO2",
+     "associe": [
+      "V'O2 = bon marqueur pronostique"
+     ]
+    },
+    {
+     "id": "n-l7b4pcdi",
+     "notion": "Conditions STPD et BTPS",
+     "contenu": "STPD : 0 °C, 760 mmHg, gaz sec ; BTPS : 37 °C, pression ambiante, saturé",
+     "associe": []
+    },
+    {
+     "id": "n-i9u4ta31",
+     "notion": "Technique de mesure",
+     "contenu": "Pneumotachographie en circuit ouvert, analyse cycle à cycle : masque → turbine (débit) + analyseur O2/CO2",
+     "associe": [
+      "Toujours étalonner débitmètre et analyseurs"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. V'O2 et exercice musculaire",
+   "notions": [
+    {
+     "id": "n-gprnoaf6",
+     "notion": "Types d'exercice",
+     "contenu": "Rectangulaire : charge constante (sous-maximal ou maximal) ; triangulaire : charge croissante jusqu'à épuisement → V'O2max",
+     "associe": [
+      "V'O2 dépend de la masse musculaire engagée (jambes > bras)"
+     ]
+    },
+    {
+     "id": "n-i3vdpl2y",
+     "notion": "Dette d'O2",
+     "contenu": "Exercice rectangulaire : début couvert par l'anaérobie (déficit en O2), remboursé après l'arrêt",
+     "associe": [
+      "Dette = reconstitution PCr/ATP + élimination du lactate",
+      "Plateau après quelques minutes (≈ 2 L/min à 150 W)"
+     ]
+    },
+    {
+     "id": "n-9al63fj5",
+     "notion": "Plateau de V'O2max",
+     "contenu": "↑ V'O2 < 150 mL/min malgré ↑ de charge > 20 W ou > 1 km/h → V'O2max",
+     "associe": [
+      "PMA au début du plateau ; arrêt à la PMT (> PMA)",
+      "Plateau rarement atteint chez les sujets peu conditionnés"
+     ]
+    },
+    {
+     "id": "n-s25ijaa0",
+     "notion": "Valeurs prédites",
+     "contenu": "Dépendent du sexe, de l'âge et du poids ; chez l'obèse, utiliser plutôt la taille",
+     "associe": [
+      "Les machines surestiment les valeurs attendues chez l'obèse"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. V'O2max et variations physiologiques",
+   "notions": [
+    {
+     "id": "n-2c5446r3",
+     "notion": "Génétique",
+     "contenu": "25 % de la variabilité de la V'O2max initiale (débit cardiaque, enzymes du cycle de Krebs)",
+     "associe": [
+      "Réponse à l'entraînement inégale"
+     ]
+    },
+    {
+     "id": "n-lz5ny2fv",
+     "notion": "Sexe",
+     "contenu": "↓ 10-20 % chez la femme pubère rapportée au poids ; équivalente rapportée à la masse musculaire",
+     "associe": []
+    },
+    {
+     "id": "n-x6w1anbl",
+     "notion": "Âge",
+     "contenu": "↑ avant 20 ans, stable de 20 à 30 ans, ↓ 10 % / 10 ans après 30 ans",
+     "associe": [
+      "Baisse 3 fois plus rapide chez le sujet âgé qui arrête le sport"
+     ]
+    },
+    {
+     "id": "n-v9eu9ju1",
+     "notion": "Entraînement",
+     "contenu": "≥ 30 min, plusieurs fois par semaine, ≥ 75 % FC max → ↑ V'O2max de 10-20 %, maximum à 6 mois",
+     "associe": [
+      "Meilleur rendement, récupération plus rapide",
+      "Désentraînement : ↓ 40 % après 15 j d'alitement"
+     ]
+    },
+    {
+     "id": "n-a853emed",
+     "notion": "Altitude",
+     "contenu": "↓ PO2 → V'O2max ↓ 1,5-3,5 % / 300 m ; l'acclimatation améliore sans normaliser",
+     "associe": [
+      "↓ DC max en hypoxie prolongée (VES stable)",
+      "≈ 15 mL/min/kg au sommet de l'Everest contre 50 au niveau de la mer"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Facteurs limitants de la V'O2max",
+   "notions": [
+    {
+     "id": "n-528qdeib",
+     "notion": "Ventilation",
+     "contenu": "V'E repos 8 L/min, fin d'effort 150-200 L/min ; non limitante chez le sain (réserve 20-30 %), sauf athlète de haut niveau",
+     "associe": [
+      "Ventilation max théorique = VEMS × 35"
+     ]
+    },
+    {
+     "id": "n-n1nq91jj",
+     "notion": "Diffusion alvéolo-capillaire",
+     "contenu": "Possible hypoxémie d'effort (légère désaturation) ; exploration par gaz du sang à l'effort",
+     "associe": []
+    },
+    {
+     "id": "n-d9ot2yt2",
+     "notion": "Équation de Fick",
+     "contenu": "V'O2 = FC × VES × Da-vO2",
+     "associe": [
+      "DC repos 5 L/min, effort jusqu'à 25 L/min"
+     ]
+    },
+    {
+     "id": "n-5kusjmsa",
+     "notion": "Facteur limitant selon le sujet",
+     "contenu": "Débit cardiaque = principal facteur limitant chez le sportif ; extraction musculaire chez le sédentaire",
+     "associe": [
+      "Entraînement → ↑ capillarisation et extraction d'O2"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,7 +1,8 @@
-# Prompt de génération de cours — Version v7.0 (10/12/2026)
+# Prompt de génération de cours — Version v7.1 (11/12/2026)
 # Rappel : incrémenter la version à chaque modification de ce prompt (voir "Journal des versions").
 
-Tu vas m'aider à retravailler des notes de cours en générant 2 fichiers PDF.
+Tu vas m'aider à retravailler des notes de cours en générant 2 fichiers PDF, puis un
+fichier JSON des notions à connaître tiré du résumé.
 
 ## Fichiers fournis
 Je te joins toujours deux fichiers :
@@ -12,16 +13,21 @@ Je te joins toujours deux fichiers :
 Je t'indique au début de mon message le thème, la section et le nom court du cours
 (ex : « Thème : Appareil cardio-vasculaire — Section : Physiologie — Cours : VO2 »).
 Si je ne l'indique pas, choisis-les toi-même et précise-les dans ta réponse.
-Si les diapositives couvrent plusieurs cours, génère une paire de fichiers par cours.
+Si les diapositives couvrent plusieurs cours, génère les 3 fichiers pour chaque cours.
+**Notions seules** : si je te joins seulement un résumé déjà généré (« …-resume.pdf »),
+avec éventuellement l'ancien fichier de notions, ne génère que le fichier 3 (voir
+« Fichier 3 »), à partir de ce résumé. Les deux PDF ne changent pas.
 S'il manque les diapositives ou les notes, signale-le, travaille avec ce qui est
 fourni et indique le manque dans la ligne "Sources" des métadonnées.
 
 ## Nom des fichiers
-Les deux fichiers partagent un nom de base "<thème>-<section>-<cours>", en abréviations
+Les trois fichiers partagent un nom de base "<thème>-<section>-<cours>", en abréviations
 courtes, en minuscules, sans accents ni espaces (ex : cardio-physio-vo2).
 - Fichier 1 : "<nom de base>-resume.pdf".
 - Fichier 2 : "<nom de base>.pdf".
-Le fichier JSON de QCM généré ensuite portera le même nom de base.
+- Fichier 3 : "<nom de base>-notions.json" (jamais "<nom de base>.json" : ce nom est celui
+  du JSON de QCM, dans `data/`, qu'il écraserait).
+Le fichier JSON de QCM généré ensuite (conversation QCM) portera le même nom de base.
 
 ## Version du prompt et métadonnées
 - La version de ce prompt figure sur sa 1re ligne (format vMAJEUR.MINEUR).
@@ -198,7 +204,74 @@ passage surligné).
 - Ne fais figurer ni le nom du professeur, ni celui des auteurs des notes, ni le
   numéro d'unité d'enseignement. Traite le document comme un cours tiré d'un livre.
 
-## Règles communes aux deux fichiers
+## Fichier 3 : Notions à connaître (JSON)
+But : la liste de tout ce qu'il faut savoir du cours, une notion par ligne, que je coche
+sur le site quand je la sais (volet « 🧠 Notions à connaître » : barre « % compris » par
+cours et par chapitre).
+- **Source : le résumé (fichier 1), une fois terminé** : relis son texte final
+  (pdftotext) et tire les notions de chaque chapitre. Rien qui ne soit pas dans le
+  résumé ; tout ce que le résumé donne à savoir doit s'y retrouver (seuils, valeurs,
+  classements, mécanismes, effets, contre-indications, pièges).
+- **Une notion = une information précise et vérifiable**, avec ce qui va avec. Exemple :
+  « Définition de l'HTA » → contenu « PAS > 140 mmHg ou PAD > 90 mmHg (les 2 ne sont pas
+  nécessaires) » → associé « Constatée lors de 3 consultations sur 3 à 6 mois ». Pas
+  une notion par mot-clé, pas un paragraphe entier non plus : ce que je peux dire
+  « je le sais » ou « je ne le sais pas ».
+  - `notion` : titre court (2 à 8 mots), sans phrase.
+  - `contenu` : l'essentiel à savoir, une ligne ou deux, style télégraphique du résumé
+    (abréviations, flèches, =>). Les chiffres exactement comme dans le résumé (> n'est
+    pas ≥).
+  - `associe` : 0 à 5 informations liées (conditions, exceptions, exemples, piège à
+    éviter) ; liste vide `[]` s'il n'y en a pas.
+  - En général 3 à 10 notions par chapitre ; pas deux notions qui disent la même chose.
+  - Les encadrés « Pièges / points corrigés » et « À ne pas confondre » ne font pas de
+    notions à part : chaque piège va dans `associe` de la notion qu'il concerne. Les
+    tableaux comparatifs non plus : ils redisent les chapitres. Une notion de synthèse
+    seulement pour ce qu'ils ajoutent (ex. « Kaliémie par classe »).
+- **Chapitres** : ceux du résumé, dans le même ordre, avec le même titre numéroté
+  (« 1. HTA et hémodynamique »). Un chapitre sans notion est omis.
+- **Exclus** : [Non abordé cette année], [Non évalué : culture générale], ce que le
+  cours dit « à ne pas apprendre », [Explication tirée du web]. [Hors cours] et
+  [Incertain] : seulement dans `associe`, en commençant par « Hors cours : » ou
+  « Incertain : ».
+- **Format** (UTF-8, indentation 1, `ensure_ascii` désactivé) :
+
+```json
+{
+ "meta": {
+  "theme": "Appareil cardio-vasculaire",
+  "section": "Pharmacologie",
+  "titre": "Pharmacologie des antihypertenseurs",
+  "cours": "cardio-pharmaco-aht.pdf",
+  "resume": "cardio-pharmaco-aht-resume.pdf",
+  "version": "7.1"
+ },
+ "chapitres": [
+  { "titre": "1. HTA et hémodynamique",
+    "notions": [
+     { "id": "n-k3f9x2ab", "notion": "Définition de l'HTA",
+       "contenu": "PAS > 140 mmHg ou PAD > 90 mmHg (les 2 ne sont pas nécessaires)",
+       "associe": ["Constatée lors de 3 consultations sur 3 à 6 mois (moins si HTA sévère)"] }
+    ] }
+ ]
+}
+```
+
+  - `theme`, `section`, `titre` : ceux du cours (les mêmes que le JSON de QCM, pour que
+    le site les range ensemble). `version` : la version du prompt inscrite dans le résumé.
+  - Pas de champ « ok » : le site l'enregistre à part (`mes-notions.json`), pour qu'une
+    nouvelle version du fichier ne l'efface pas.
+- **Identifiants** : `id` = « n- » + 8 caractères tirés au hasard parmi a-z et 0-9,
+  attribués par du code (jamais inventés à la main), uniques dans le fichier. Ils sont
+  la clé de mes coches : une fois livrés, ils ne changent plus. Pour une nouvelle
+  version (notions seules, ou cours régénéré), je joins l'ancien fichier de notions :
+  garde l'`id` de chaque notion dont le sens ne change pas (même si tu la reformules
+  ou la déplaces), nouvel `id` pour une notion nouvelle ou dont le sens change, jamais
+  un ancien `id` réutilisé pour autre chose.
+- **Où le déposer** (à rappeler dans ta réponse) : `notions/<dossier>/`, avec le même
+  sous-dossier que le PDF dans `cours/` (ex. `notions/cardio/`), jamais dans `data/`.
+
+## Règles communes aux deux PDF
 - Rédaction : écris le contenu des diapositives et des notes directement, comme le
   texte d'un livre. Les diapositives ne sont jamais le sujet de la phrase : pas de
   « les diapositives décrivent / citent / précisent… », ni de « (diapositive n°X) »
@@ -287,16 +360,29 @@ passage surligné).
   chaque groupe de 4 mots dans l'extraction pdftotext).
 - Rappelle que le fichier 2 ne doit plus être régénéré une fois les QCM créés (s'il l'est,
   passe à une version majeure : la conversation QCM met alors le JSON à jour).
+- Fichier 3 : vérifie par du code que le JSON se relit, que chaque `id` a la forme
+  « n- » + 8 caractères a-z0-9 et est unique, que `notion` et `contenu` ne sont jamais
+  vides, que les titres des chapitres sont ceux du résumé, et que chaque nombre de
+  `contenu` et de `associe` figure dans l'extraction pdftotext du résumé (sinon,
+  corrige). Avec un ancien fichier joint, liste les `id` gardés, nouveaux et retirés.
+- Dans ta réponse, pour le fichier 3 : nombre de notions par chapitre et au total,
+  passages laissés de côté (non abordés, à ne pas apprendre), et le dossier où le
+  déposer.
 
 ## Journal des versions
 Règle :
 - MAJEUR (passage à X.0, ex. 4.3 → 5.0) : la modification change radicalement la
   structure d'un fichier généré, en particulier tout ce qui peut décaler la
   pagination du fichier 2 et donc les renvois des QCM (ex. nouvelle section ou
-  ajout de figures dans la version complète, ajout ou suppression d'un fichier).
+  ajout de figures dans la version complète, ajout ou suppression d'un PDF).
 - MINEUR (passage à X.Y, ex. 4.3 → 4.4) : la modification ne change pas radicalement
   la structure (ajustement de forme ou de contenu, reformulation, ajout ou
-  modification d'une partie du résumé).
+  modification d'une partie du résumé, ajout ou changement du fichier de notions).
+- v7.1 (11/12/2026) : fichier 3 « <nom de base>-notions.json » : notions à connaître
+  tirées du résumé (une information précise par notion, contenu + infos associées),
+  identifiants « n- » fixes, gardés d'une version à l'autre ; mode « notions seules »
+  à partir d'un résumé existant ; vérifications à la livraison. Mineur : les deux PDF
+  ne changent pas (ni pagination ni renvois des QCM).
 - v7.0 (10/12/2026) : pyramide dans chaque chapitre du fichier 2 (« ★ L'essentiel » en
   tête, reformulé ; « → Liens » en fin) ; plan cliquable, signets, titres collés à leur
   contenu ; passages non abordés en gris clair ; carte du cours en page 1 du résumé ;

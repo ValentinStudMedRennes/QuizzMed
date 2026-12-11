@@ -1,0 +1,323 @@
+{
+ "meta": {
+  "theme": "Appareil cardio-vasculaire",
+  "section": "Physiologie",
+  "titre": "L'électrocardiogramme : dérivations, tracé normal, axe, hypertrophies et blocs de branche",
+  "cours": "cardio-physio-ecg.pdf",
+  "resume": "cardio-physio-ecg-resume.pdf",
+  "version": "6.0"
+ },
+ "chapitres": [
+  {
+   "titre": "1. Rappels sur le potentiel d'action",
+   "notions": [
+    {
+     "id": "n-fkt93ovs",
+     "notion": "Potentiel d'équilibre",
+     "contenu": "Voltage où gradients chimique et électrique se compensent ; K⁺ −90 mV, Na⁺ +70, Ca²⁺ +100, Cl⁻ −50 mV",
+     "associe": [
+      "Équation de Nernst",
+      "Cardiomyocyte = « pile au K⁺ » ; K⁺ 140 / 5 mM (int / ext)"
+     ]
+    },
+    {
+     "id": "n-16x551x5",
+     "notion": "Phases du potentiel d'action",
+     "contenu": "Cardiomyocyte : 5 phases (0 montée, 1 petite descente, 2 plateau, 3 descente, 4 attente) ; cellule nodale : 3 phases (0, 3, 4)",
+     "associe": [
+      "Phase 1 redescend vers 0 mV"
+     ]
+    },
+    {
+     "id": "n-yt0zcwfw",
+     "notion": "Dépolarisation des cellules nodales",
+     "contenu": "Repos −60 mV ; canal HCN → courant If (Na⁺) → −55 mV → ICaT → −40 mV → ICaL → +10 mV",
+     "associe": [
+      "Dépolarisation spontanée"
+     ]
+    },
+    {
+     "id": "n-wp126j0v",
+     "notion": "Dépolarisation des cardiomyocytes",
+     "contenu": "Repos −90 mV → −70 mV (ions venus par les gap junctions) → INa → +10 mV → Ito → plateau (IKr/IKs sortants + ICaL entrant)",
+     "associe": [
+      "Disque intercalaire = gap junctions + desmosomes",
+      "Pas d'automatisme : activés par les cellules nodales"
+     ]
+    },
+    {
+     "id": "n-u3h3zuoi",
+     "notion": "Couplage excitation-contraction",
+     "contenu": "Ca²⁺ entré → RyR2 du réticulum sarcoplasmique → libération massive (CICR) → ponts actine-myosine",
+     "associe": [
+      "L'activité électrique précède la contraction",
+      "Ca²⁺ recapté par SERCA2a"
+     ]
+    },
+    {
+     "id": "n-3awpqdh6",
+     "notion": "Périodes réfractaires",
+     "contenu": "Absolue : tous les canaux Na⁺ inactivés ; relative : une partie fermés (grande énergie nécessaire) → cœur intétanisable",
+     "associe": []
+    },
+    {
+     "id": "n-fa5xmgwv",
+     "notion": "Système nerveux autonome et nœud sinusal",
+     "contenu": "Sympathique : β1 → AMPc ↑ → If ↑ → pente ↑ ; parasympathique : M2 (acétylcholine) → AMPc ↓ → If ↓ + courant K⁺ → repos plus négatif",
+     "associe": []
+    }
+   ]
+  },
+  {
+   "titre": "2. Du cœur à l'ECG : les dérivations",
+   "notions": [
+    {
+     "id": "n-eyvnlr4l",
+     "notion": "Voies de conduction",
+     "contenu": "Nœud sinusal → atriums → nœud AV → His → branches D et G (hémibranches antéro-supérieure et postéro-inférieure) → Purkinje",
+     "associe": [
+      "Onde de dépolarisation vers l'électrode + → déflexion positive"
+     ]
+    },
+    {
+     "id": "n-18b7gb98",
+     "notion": "Électrodes des membres",
+     "contenu": "Bras D rouge, bras G jaune, jambe G vert, jambe D noir (référence)",
+     "associe": [
+      "12 dérivations, 10 fils"
+     ]
+    },
+    {
+     "id": "n-v9rb6utf",
+     "notion": "Dérivations périphériques",
+     "contenu": "Bipolaires : DI (bras G–bras D), DII (jambe G–bras D), DIII (bras G–jambe G) ; unipolaires : aVR, aVL, aVF",
+     "associe": [
+      "aVL latéral haut ; aVR haut-droite ; aVF bas"
+     ]
+    },
+    {
+     "id": "n-a00pyynd",
+     "notion": "Dérivations précordiales",
+     "contenu": "V1 4e EIC bord D du sternum ; V2 4e EIC bord G ; V3 entre V2 et V4 ; V4 5e EIC médio-claviculaire ; V5 axillaire antérieure ; V6 axillaire moyenne",
+     "associe": [
+      "Pôle − = Wilson Central Terminal",
+      "V3 à mi-distance V2-V4, pas sur la ligne médiane"
+     ]
+    },
+    {
+     "id": "n-jcwqb54f",
+     "notion": "Territoires ECG",
+     "contenu": "DI, aVL latéral haut ; DII, DIII, aVF inférieur ; V1-V2 antérieur ; V3 septal ; V4 apical ; V5-V6 latéral bas",
+     "associe": [
+      "Sus-ST inférieur → coronaire droite (pas DI) ; V1-V4 → IVA ; latéral → circonflexe"
+     ]
+    },
+    {
+     "id": "n-prc28v00",
+     "notion": "Règles de lecture",
+     "contenu": "Onde qui s'approche = positive, qui fuit = négative, perpendiculaire = isoélectrique ; aVR toujours négative",
+     "associe": [
+      "aVR = contrôle des électrodes"
+     ]
+    },
+    {
+     "id": "n-qfz9g939",
+     "notion": "Papier ECG",
+     "contenu": "25 mm/s : grand carreau = 200 ms, petit = 40 ms ; 10 mm/mV",
+     "associe": [
+      "Créneau à 5 mm/mV → tracé faussement écrasé"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. L'ECG normal",
+   "notions": [
+    {
+     "id": "n-ldufasgr",
+     "notion": "Complexe P-QRS-T",
+     "contenu": "P = dépolarisation atriale ; QRS = dépolarisation ventriculaire ; ST + T = repolarisation ventriculaire",
+     "associe": [
+      "Repolarisation atriale masquée par le QRS",
+      "Petite onde Q = activation septale, absente en V1"
+     ]
+    },
+    {
+     "id": "n-lroirku1",
+     "notion": "Séquence d'activation",
+     "contenu": "Vecteurs : 1 septal (G → D), 2 parois libres (VG dominant), 3 bases ; V1 petit r grand S, V6 grand R, transition V3-V4",
+     "associe": []
+    },
+    {
+     "id": "n-bplip96k",
+     "notion": "Repolarisation ventriculaire",
+     "contenu": "Dépolarisation endocarde → épicarde ; repolarisation épicarde → endocarde → T de même sens que le QRS",
+     "associe": []
+    },
+    {
+     "id": "n-gndzopj4",
+     "notion": "Valeurs normales",
+     "contenu": "PR 120-200 ms ; QRS 80 ms ; QT corrigé selon la fréquence (QTc)",
+     "associe": [
+      "PR = délai atrio-ventriculaire = remplissage du ventricule"
+     ]
+    },
+    {
+     "id": "n-l4ifddk2",
+     "notion": "Remplissage ventriculaire",
+     "contenu": "Passif 80 % + actif (contraction atriale) 20 % ; fibrillation atriale → −20 % de débit",
+     "associe": [
+      "Systole : début QRS → fin T"
+     ]
+    },
+    {
+     "id": "n-69d6vb1l",
+     "notion": "Rythme sinusal",
+     "contenu": "1 P avant chaque QRS ; P positive en DII, DIII, aVF et en DI, aVL",
+     "associe": [
+      "P négative en inférieur mais positive en DI, aVL = rythme du sinus coronaire"
+     ]
+    },
+    {
+     "id": "n-8889wmp5",
+     "notion": "Segment ST et onde T",
+     "contenu": "ST isoélectrique ; sus-décalage = coronaire complètement bouchée ; sous-décalage = partiellement",
+     "associe": [
+      "T positives partout sauf aVR",
+      "Q larges, absence de R de V1 à V4 = séquelle d'infarctus"
+     ]
+    },
+    {
+     "id": "n-z4ke5h4b",
+     "notion": "Fréquence cardiaque",
+     "contenu": "FC = 300 / nombre de grands carreaux : 300, 150, 100, 75, 60, 50",
+     "associe": [
+      "Microvoltage : graisse, épanchement péricardique",
+      "Tachycardie extrême → remplissage ↓ → perte de connaissance"
+     ]
+    },
+    {
+     "id": "n-ccpd73ed",
+     "notion": "Lecture systématique",
+     "contenu": "FC → P → PR → QRS (largeur, axe, transition, Q, HVG) → ST → T → QT",
+     "associe": []
+    }
+   ]
+  },
+  {
+   "titre": "4. L'axe du QRS",
+   "notions": [
+    {
+     "id": "n-20r8hijy",
+     "notion": "Angles des dérivations",
+     "contenu": "DI 0°, DII +60°, aVF +90°, DIII +120°, aVL −30°, aVR −150°",
+     "associe": []
+    },
+    {
+     "id": "n-qgpskpqx",
+     "notion": "Valeurs de l'axe",
+     "contenu": "Normal −30° à +90° (≈ +60°) ; gauche −30° à −90° ; droit +90° à 180° ; indéterminé −90° à 180°",
+     "associe": [
+      "Axe indéterminé → d'abord suspecter une inversion d'électrodes"
+     ]
+    },
+    {
+     "id": "n-gs3axt7z",
+     "notion": "Détermination de l'axe",
+     "contenu": "Perpendiculaire à la dérivation isoélectrique, ou entre 2 dérivations à projection maximale égale",
+     "associe": [
+      "Ex. DIII isoélectrique → +30°"
+     ]
+    },
+    {
+     "id": "n-kdmo8cor",
+     "notion": "Méthode rapide DI / aVF",
+     "contenu": "DI + / aVF + normal ; + / − gauche ; − / + droit ; − / − indéterminé",
+     "associe": []
+    }
+   ]
+  },
+  {
+   "titre": "5. Les hypertrophies",
+   "notions": [
+    {
+     "id": "n-yyfq0ljy",
+     "notion": "Hypertrophies atriales",
+     "contenu": "HAD : amplitude ↑ de P en DII, durée normale ; HAG : durée ↑, P bifide en DII",
+     "associe": [
+      "HAG : P biphasique +/− en V2"
+     ]
+    },
+    {
+     "id": "n-v7m9qwqc",
+     "notion": "Surcharges du VG",
+     "contenu": "Systolique (pression : rétrécissement aortique, HTA) → hypertrophie pariétale ; diastolique (volume : insuffisance aortique) → dilatation",
+     "associe": []
+    },
+    {
+     "id": "n-659mfqbe",
+     "notion": "Indice de Sokolow",
+     "contenu": "S V1 + R V5 > 35 mm = HVG",
+     "associe": []
+    },
+    {
+     "id": "n-dq6kup52",
+     "notion": "Repolarisation dans l'HVG",
+     "contenu": "Systolique : ST ↓ + T négatives asymétriques en V4-V6 (fréquent) ; diastolique : T amples symétriques (rare)",
+     "associe": [
+      "T négatives aussi dans la cardiomyopathie hypertrophique"
+     ]
+    },
+    {
+     "id": "n-dotxemgm",
+     "notion": "HVD",
+     "contenu": "HTAP, rétrécissement pulmonaire ; déviation axiale droite, V1 : grande R (R/S > 1) ou aspect de BBD",
+     "associe": [
+      "Beaucoup moins fréquente que l'HVG"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Les blocs de branche",
+   "notions": [
+    {
+     "id": "n-fcz4onln",
+     "notion": "Bloc de branche",
+     "contenu": "QRS > 120 ms : complet ; 80-120 ms : incomplet ; le ventricule bloqué est activé en retard, de proche en proche",
+     "associe": []
+    },
+    {
+     "id": "n-72mhn5mm",
+     "notion": "Hémiblocs",
+     "contenu": "HBAG = déviation axiale gauche (fréquent, sans gravité) ; HBPG = déviation axiale droite",
+     "associe": [
+      "QRS fins : axe G = HBAG, axe D = HBPG"
+     ]
+    },
+    {
+     "id": "n-zbmj0pc5",
+     "notion": "Bloc de branche gauche",
+     "contenu": "V1 négatif (QS / rS) ; V6 positif large crocheté ; T opposée au QRS",
+     "associe": []
+    },
+    {
+     "id": "n-6kjmqk4d",
+     "notion": "Bloc de branche droit",
+     "contenu": "V1-V2 : rSR' (« M ») ; V5-V6 : RS avec S large",
+     "associe": [
+      "BBD + axe gauche = + HBAG ; + axe droit = + HBPG → grave"
+     ]
+    },
+    {
+     "id": "n-0bon9xjt",
+     "notion": "Démarche diagnostique",
+     "contenu": "QRS large → V1 positif = BBD, négatif = BBG → V6 miroir de V1 → DI ressemble à V6",
+     "associe": [
+      "Sinon : trouble conductif intraventriculaire indéterminé"
+     ]
+    }
+   ]
+  }
+ ]
+}

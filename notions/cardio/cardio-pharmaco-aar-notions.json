@@ -1,0 +1,324 @@
+{
+ "meta": {
+  "theme": "Appareil cardio-vasculaire",
+  "section": "Pharmacologie",
+  "titre": "Pharmacologie des antiarythmiques",
+  "cours": "cardio-pharmaco-aar.pdf",
+  "resume": "cardio-pharmaco-aar-resume.pdf",
+  "version": "6.3"
+ },
+ "chapitres": [
+  {
+   "titre": "1. Rappels physiologiques",
+   "notions": [
+    {
+     "id": "n-k915ygpu",
+     "notion": "Propriétés du tissu cardiaque",
+     "contenu": "Automatisme (dépolarisation lente spontanée), excitabilité (dépolarisation brutale au seuil), conduction, repolarisation",
+     "associe": [
+      "Il faut être au moins en partie repolarisé pour être à nouveau excitable"
+     ]
+    },
+    {
+     "id": "n-hor8lx0n",
+     "notion": "Potentiel de membrane",
+     "contenu": "Repos polarisé (IC − / EC +), −90 à −50 mV ; pompe Na⁺/K⁺ ATPase : 3 Na⁺ sortent, 2 K⁺ entrent",
+     "associe": [
+      "Na⁺ 140 / 15 mmol/L (EC / IC) ; K⁺ IC ≈ 140 mmol/L selon les références",
+      "Échangeur Na⁺/Ca²⁺ : 3 Na⁺ pour 1 Ca²⁺"
+     ]
+    },
+    {
+     "id": "n-rweqycno",
+     "notion": "Phases du potentiel d'action",
+     "contenu": "0 : entrée Na⁺ rapide ; 1 : repolarisation initiale ; 2 : plateau (Ca²⁺) → contraction ; 3 : sortie K⁺ ; 4 : diastole, ddl",
+     "associe": [
+      "Durée du PA ≈ 200 ms"
+     ]
+    },
+    {
+     "id": "n-2f66f51k",
+     "notion": "Périodes réfractaires",
+     "contenu": "Absolue : toute stimulation ignorée (phase 0 → 3, début QRS → sommet de T) ; relative : hypoexcitabilité",
+     "associe": [
+      "Endocarde dépolarisé avant l'épicarde mais repolarisé après → onde T positive"
+     ]
+    },
+    {
+     "id": "n-okynq999",
+     "notion": "Conduction et ECG",
+     "contenu": "NS → NAV (ralentit, seule connexion A-V) → His → Purkinje ; P = oreillettes, PQ = NAV-His, QRS = ventricules, T = relaxation",
+     "associe": [
+      "Réponse lente (automatiques) : NS, NAV ; réponse rapide : myocytes, Purkinje"
+     ]
+    },
+    {
+     "id": "n-pd5x14hf",
+     "notion": "Inotrope, chronotrope, dromotrope, bathmotrope",
+     "contenu": "Inotrope = force de contraction ; chronotrope = rythme ; dromotrope = conduction ; bathmotrope = excitabilité",
+     "associe": []
+    }
+   ]
+  },
+  {
+   "titre": "2. Arythmies et antiarythmiques : généralités",
+   "notions": [
+    {
+     "id": "n-4k296pd6",
+     "notion": "Arythmies",
+     "contenu": "Irrégularité du rythme par modification des transferts ioniques ; supraventriculaires (FA, troubles de conduction) ou ventriculaires (ESV, FV)",
+     "associe": []
+    },
+    {
+     "id": "n-1dx2wmyx",
+     "notion": "Antiarythmiques",
+     "contenu": "Objectif : ↓ mortalité liée aux troubles du rythme ; index thérapeutique étroit → EI graves voire mortels",
+     "associe": [
+      "500-750 k patients en FA en France"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Classification de Vaughan-Williams",
+   "notions": [
+    {
+     "id": "n-501ls8d2",
+     "notion": "Les 5 classes",
+     "contenu": "I : Na⁺ (phase 0) ; II : β-bloquants (phase 4) ; III : K⁺ (phase 3) ; IV : Ca²⁺ (phase 2) ; V : digoxine (Na⁺/K⁺ ATPase)",
+     "associe": [
+      "Classées selon le site d'action sur le PA"
+     ]
+    },
+    {
+     "id": "n-jb70vyxn",
+     "notion": "Molécules par classe",
+     "contenu": "Ia quinidine, disopyramide ; Ib lidocaïne ; Ic flécaïnide, propafénone, cibenzoline ; III amiodarone, sotalol ; IV vérapamil, diltiazem",
+     "associe": [
+      "Classe II : propranolol, timolol, sotalol = non sélectifs sans ASI (le cours dit « cardiosélectifs »)"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Classe I — inhibiteurs des canaux Na⁺",
+   "notions": [
+    {
+     "id": "n-i7kcyvbo",
+     "notion": "Sous-classes de la classe I",
+     "contenu": "Ia : cinétique intermédiaire, puissance moyenne ; Ib : rapide, faible ; Ic : lente, élevée",
+     "associe": [
+      "Flécaïnide = principal représentant"
+     ]
+    },
+    {
+     "id": "n-9a6u7fra",
+     "notion": "Effets de la classe I",
+     "contenu": "↓ vitesse de conduction (↓ Vmax), ↓ excitabilité, ↓ automaticité ; ECG : ↑ QRS ± PR ; I− D− B−",
+     "associe": [
+      "Ia bloque aussi K⁺ (propriété de classe III) → ↑↑ QT ; pas l'Ic",
+      "Ic bloque l'échangeur Na/Ca → inotrope −"
+     ]
+    },
+    {
+     "id": "n-oh7n1yfx",
+     "notion": "Effet sur le PA selon la sous-classe",
+     "contenu": "Ib raccourcit le PA (QT ↓) ; Ia l'allonge (QT ↑) ; Ic ne le change pas (QRS ↑↑↑)",
+     "associe": [
+      "Ib : arythmies ventriculaires graves (IDM)"
+     ]
+    },
+    {
+     "id": "n-mbzusuen",
+     "notion": "Effets indésirables de la classe I",
+     "contenu": "Ic : flutter, FA ; Ia : BAV et torsades de pointes (QT long) ; ventriculaires : ESV, TV, FV",
+     "associe": [
+      "Effets amplifiés chez le coronarien",
+      "CI de Ia et Ic : IDM, IC, maladie du sinus, BAV"
+     ]
+    },
+    {
+     "id": "n-mabfsftc",
+     "notion": "Interactions de la classe I",
+     "contenu": "Métabolisme hépatique (CYP450) → pas d'adaptation à la fonction rénale ; quinidine + digoxine → ↓ élimination rénale de la digoxine",
+     "associe": [
+      "Quinidine inhibe les CYP450",
+      "Addition d'EI : inotropes −, torsadogènes, hypokaliémiants, bradycardisants"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Classe II — β-bloquants",
+   "notions": [
+    {
+     "id": "n-77u0ssp6",
+     "notion": "Classement des β-bloquants",
+     "contenu": "Non sélectifs sans ASI : propranolol, sotalol, timolol… ; avec ASI : pindolol… ; cardiosélectifs sans ASI : aténolol, bisoprolol… ; avec ASI : acébutolol, céliprolol",
+     "associe": [
+      "Cardiosélectif (β1) → moins d'EI périphériques",
+      "ASI : légère activité agoniste"
+     ]
+    },
+    {
+     "id": "n-4zc6ho27",
+     "notion": "Effets des β-bloquants",
+     "contenu": "Action en phase 4 : ↓ pente de ddl, ↓ automatisme sinusal, ralentissement nodal ; ECG : ↑ PR, ↓ FC, QT et QRS inchangés",
+     "associe": [
+      "Les 4 négatifs : I− C− D− B−"
+     ]
+    },
+    {
+     "id": "n-tn3qxxy9",
+     "notion": "Indications des β-bloquants",
+     "contenu": "HTA, angor stable, troubles du rythme, post-IDM (↓ mortalité), IC, migraine, prévention de la rupture de varices œsophagiennes",
+     "associe": []
+    },
+    {
+     "id": "n-0lit3sth",
+     "notion": "Effets indésirables des β-bloquants",
+     "contenu": "Raynaud, fatigue, cauchemars (propranolol passe la BHE), hypoglycémie chez le diabétique",
+     "associe": [
+      "Effet rebond à l'arrêt (tachycardie, HTA, mort subite du coronarien) → arrêt progressif"
+     ]
+    },
+    {
+     "id": "n-13xv0s60",
+     "notion": "Contre-indications des β-bloquants",
+     "contenu": "Asthme / BPCO, bradycardie, hypotension, BAV, angor de Prinzmetal, Raynaud, phéochromocytome non traité",
+     "associe": [
+      "IC = à la fois indication et CI"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Classe III — inhibiteurs des canaux K⁺",
+   "notions": [
+    {
+     "id": "n-kavjk71k",
+     "notion": "Mécanisme de la classe III",
+     "contenu": "Blocage K⁺ (allonge la phase 3) + ↓ pente de ddl ; ↑ durée du PA ; ECG : ↑ QTc ; C− D−",
+     "associe": [
+      "Molécules : amiodarone (iodée), sotalol, dronédarone",
+      "↑ périodes réfractaires des cellules à réponse rapide"
+     ]
+    },
+    {
+     "id": "n-elspe00a",
+     "notion": "Pharmacocinétique de l'amiodarone",
+     "contenu": "t½ = 20-100 j : dose de charge 600 mg × 3/j pendant 8-10 j, puis 100-400 mg/j ; effet rémanent 1 mois",
+     "associe": [
+      "Pas un médicament d'urgence (lenteur d'action)",
+      "CYP3A4 : adaptation hépatique, pas rénale"
+     ]
+    },
+    {
+     "id": "n-yc3na51u",
+     "notion": "Indications de la classe III",
+     "contenu": "Réduction flutter / FA, TSV et TV, prévention de la FV (coronarien, FEVG altérée), WPW",
+     "associe": []
+    },
+    {
+     "id": "n-ihbchvvx",
+     "notion": "Torsades de pointes",
+     "contenu": "↑↑ QTc → post-potentiels dépolarisants précoces → tachyarythmie, surtout si hypokaliémie ou bradycardie",
+     "associe": [
+      "Torsadogènes : AAR Ia, érythromycine, hydroxyzine"
+     ]
+    },
+    {
+     "id": "n-q4q29unq",
+     "notion": "Effets indésirables de l'amiodarone",
+     "contenu": "Pneumopathie interstitielle (10 %, dose cumulée), dysthyroïdie (iode), phototoxicité, troubles neuro",
+     "associe": [
+      "Thyroïde : ↑ T4, ↓ T3, surtout subclinique"
+     ]
+    },
+    {
+     "id": "n-mi35vxx1",
+     "notion": "Contre-indications de la classe III",
+     "contenu": "Bradycardie sinusale, BSA, BAV ; hyperthyroïdie ; autres torsadogènes ; grossesse, allaitement, enfant < 3 ans",
+     "associe": []
+    },
+    {
+     "id": "n-txkkolxj",
+     "notion": "Interactions de l'amiodarone",
+     "contenu": "Inhibiteurs : azolés, macrolides, ritonavir, pamplemousse ; inducteurs : rifampicine, carbamazépine, phénobarbital, phénytoïne, millepertuis",
+     "associe": [
+      "Aussi : torsadogènes, hypokaliémiants (diurétiques, corticoïdes), bradycardisants"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Classe IV — inhibiteurs calciques",
+   "notions": [
+    {
+     "id": "n-extaoqka",
+     "notion": "Mécanisme de la classe IV",
+     "contenu": "Vérapamil, diltiazem : ↓ flux calcique entrant (canaux L), plateau (phase 2) ; ECG : ↑ PR, ↓ FC ; I− C− D−",
+     "associe": [
+      "↑ périodes réfractaires des cellules à réponse lente"
+     ]
+    },
+    {
+     "id": "n-ch0i5x8n",
+     "notion": "Indications et pharmacocinétique",
+     "contenu": "Tachycardies jonctionnelles paroxystiques, troubles supraventriculaires, angor, HTA ; t½ courte → formes LP",
+     "associe": [
+      "Inhibiteurs puissants du CYP3A4/5 → surdosage des autres médicaments"
+     ]
+    },
+    {
+     "id": "n-54etywen",
+     "notion": "EI et CI de la classe IV",
+     "contenu": "Troubles de conduction, IC, bradycardie ; vasodilatation (flushes, céphalées, œdèmes) ; CI : BAV 2e-3e degré, insuffisance VG",
+     "associe": []
+    }
+   ]
+  },
+  {
+   "titre": "8. « Classe V » — autres antiarythmiques",
+   "notions": [
+    {
+     "id": "n-60i73ieg",
+     "notion": "Mécanisme de la digoxine",
+     "contenu": "Inhibe la Na⁺/K⁺ ATPase → ↑ Ca²⁺ IC ; I+ B+ C− D− (seule molécule inotrope +)",
+     "associe": [
+      "ECG : cupule digitalique, ↓ QT"
+     ]
+    },
+    {
+     "id": "n-ca09bjfg",
+     "notion": "Indications et pharmacocinétique de la digoxine",
+     "contenu": "FA et flutter à réponse ventriculaire rapide ; marge étroite, élimination rénale → adapter (sujet âgé)",
+     "associe": [
+      "Grand Vd → dialyse inefficace"
+     ]
+    },
+    {
+     "id": "n-0kjhflny",
+     "notion": "Surdosage digitalique",
+     "contenu": "Nausées-vomissements (1ers signes), ESV, dyschromatopsie (jaune), vertiges, troubles psychiques",
+     "associe": [
+      "CI : BAV, WPW, CMH, hypoK, hyperCa, Ca IV, IR"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "9. À retenir",
+   "notions": [
+    {
+     "id": "n-lsk6agtn",
+     "notion": "ECG selon la classe",
+     "contenu": "I → QRS ↑ ; II et IV → PR ↑, FC ↓ ; III → QTc ↑ ; digoxine → cupule, QT ↓",
+     "associe": [
+      "EI et CI découlent des mécanismes ; surveillance : dosages, ECG, EI"
+     ]
+    }
+   ]
+  }
+ ]
+}

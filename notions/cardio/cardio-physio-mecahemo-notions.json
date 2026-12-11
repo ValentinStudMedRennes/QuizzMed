@@ -1,0 +1,218 @@
+{
+ "meta": {
+  "theme": "Appareil cardio-vasculaire",
+  "section": "Physiologie",
+  "titre": "Mécanique cardiaque et hémodynamique cardiovasculaire",
+  "cours": "cardio-physio-mecahemo.pdf",
+  "resume": "cardio-physio-mecahemo-resume.pdf",
+  "version": "2.0"
+ },
+ "chapitres": [
+  {
+   "titre": "I. La fibre cardiaque",
+   "notions": [
+    {
+     "id": "n-oceufycg",
+     "notion": "Cellules cardiaques",
+     "contenu": "99 % de cellules contractiles (contractilité, distensibilité) ; 1 % de cellules nodales (excitabilité, automatisme, conduction, pas de contractilité)",
+     "associe": []
+    },
+    {
+     "id": "n-kdb5rkcp",
+     "notion": "Complexe contractile",
+     "contenu": "Actine (filaments fins), myosine (épais), tropomyosine, troponines C (calcium), T (tropomyosine), I (inhibition)",
+     "associe": [
+      "Troponine circulante = marqueur de souffrance cardiaque (SCA, myocardite)",
+      "Cœur : diade (1 tubule T + 1 citerne) ; muscle squelettique : triade"
+     ]
+    },
+    {
+     "id": "n-4y0cdu7s",
+     "notion": "Couplage excitation-contraction",
+     "contenu": "PA → canaux Ca²⁺ voltage-dépendants → RyR du RS → libération massive de Ca²⁺ → troponine C → contraction",
+     "associe": [
+      "Dépolarisation → contraction ; repolarisation → relaxation",
+      "Rôle majeur de l'ATP et du Ca²⁺"
+     ]
+    },
+    {
+     "id": "n-5f6po3rw",
+     "notion": "Relaxation de la fibre",
+     "contenu": "Ca²⁺ restocké par la Ca-ATPase du RS et expulsé par l'échangeur Na/Ca ; gradient Na entretenu par la Na/K-ATPase",
+     "associe": [
+      "Bonne pompe = bonne contraction ET bonne relaxation"
+     ]
+    },
+    {
+     "id": "n-xfdvnan7",
+     "notion": "Cycle des ponts actine-myosine",
+     "contenu": "Mise sous tension (hydrolyse de l'ATP) → pont actine-myosine → glissement sans raccourcissement des filaments → relargage du Ca²⁺",
+     "associe": [
+      "Nouvelle ATP → détachement de la tête"
+     ]
+    },
+    {
+     "id": "n-jh2av0pp",
+     "notion": "Myocarde et muscle squelettique",
+     "contenu": "PA ≈ 250 ms (squelettique ≈ 10 ms) ; période réfractaire longue → pas de tétanos → protège le remplissage",
+     "associe": []
+    },
+    {
+     "id": "n-jfsw6ihb",
+     "notion": "Loi de Frank-Starling (fibre)",
+     "contenu": "Plus la fibre est étirée (précharge), plus la tension est forte, sans ↑ de vitesse : plus fort, pas plus vite",
+     "associe": [
+      "Limite : au-delà, le ressort casse"
+     ]
+    },
+    {
+     "id": "n-k7pgutkr",
+     "notion": "Relation force-vitesse",
+     "contenu": "↑ charge → ↓ vitesse ; Vmax (charge nulle) = contractilité",
+     "associe": [
+      "Dépend du nombre de ponts et de leur vitesse de recyclage"
+     ]
+    },
+    {
+     "id": "n-m2659yuq",
+     "notion": "Système nerveux autonome et contraction",
+     "contenu": "Parasympathique : oreillettes surtout, chronotrope − ; sympathique + adrénaline : oreillettes ET ventricules, inotrope +, lusitrope +, chronotrope +",
+     "associe": [
+      "β1 → AMPc → canaux Ca²⁺ ouverts plus longtemps (inotropisme) ; phospholamban → ↑ Ca-ATPase (lusitropisme)"
+     ]
+    },
+    {
+     "id": "n-sibo13tg",
+     "notion": "Matrice extracellulaire",
+     "contenu": "Riche en collagène de type 1 ; vieillissement → ↑ collagène → rigidité, ↓ relaxation",
+     "associe": []
+    }
+   ]
+  },
+  {
+   "titre": "II. Le cœur entier",
+   "notions": [
+    {
+     "id": "n-m3jy4qon",
+     "notion": "Cycle cardiaque",
+     "contenu": "Diastole = relaxation → remplissage ; systole = contraction → éjection ; au repos 1/3 systole, 2/3 diastole",
+     "associe": [
+      "Valves passives : ouverture si P amont > P aval",
+      "Systole auriculaire avant la systole ventriculaire"
+     ]
+    },
+    {
+     "id": "n-120ink3e",
+     "notion": "Boucle pression-volume du VG",
+     "contenu": "Relaxation isovolumique (FA → OM) → remplissage → contraction isovolumique (FM → OA) → éjection (OA → FA)",
+     "associe": [
+      "VTS 40 mL, VTD 120 mL ; PTS 120 mmHg, PTD 15 mmHg",
+      "Valve aortique s'ouvre quand P VG > P aortique diastolique (≈ 80 mmHg)"
+     ]
+    },
+    {
+     "id": "n-9krv5rla",
+     "notion": "Remplissage ventriculaire",
+     "contenu": "Passif 70 % + actif 30 % (systole auriculaire) ; perte de la systole auriculaire → perte ≈ 30 % du remplissage",
+     "associe": [
+      "VES = VTD − VTS"
+     ]
+    },
+    {
+     "id": "n-jl5jxrer",
+     "notion": "Travail cardiaque",
+     "contenu": "Travail externe = aire de la boucle P-V ; ↑ si ↑ PA, volume, FC",
+     "associe": []
+    },
+    {
+     "id": "n-julk8iqu",
+     "notion": "Précharge et postcharge",
+     "contenu": "Précharge = facteurs du VTD (volume sanguin + compliance), max en fin de diastole ; postcharge = pression aortique, max en début de systole",
+     "associe": [
+      "La postcharge est indépendante de la contractilité"
+     ]
+    },
+    {
+     "id": "n-yjsrvgqj",
+     "notion": "Bruits du cœur",
+     "contenu": "B1 ≈ fermeture mitrale ; B2 ≈ fermeture aortique",
+     "associe": [
+      "Hors cours : B1 = mitrale + tricuspide ; B2 = aortique + pulmonaire",
+      "Effet « serpillère » : torsion par l'orientation des fibres"
+     ]
+    },
+    {
+     "id": "n-wfwafty8",
+     "notion": "Loi de Starling du cœur entier",
+     "contenu": "Le cœur adapte sa force à son remplissage → VES ajusté battement à battement ; précharge-dépendance puis plateau",
+     "associe": [
+      "Régulation intrinsèque (Starling) ≠ extrinsèque (inotropie : hormones, SN, médicaments)"
+     ]
+    },
+    {
+     "id": "n-acnmfim7",
+     "notion": "Contractilité et pente Emax",
+     "contenu": "Emax : cœur sain 3 mmHg/mL ; pathologique 1,5",
+     "associe": []
+    },
+    {
+     "id": "n-plucn6yb",
+     "notion": "Lusitropisme",
+     "contenu": "Relaxation / compliance : cœur très compliant → gros VTD sans ↑ de pression ; peu compliant → la pression monte vite",
+     "associe": []
+    },
+    {
+     "id": "n-wkw6poxj",
+     "notion": "Débit cardiaque",
+     "contenu": "DC = FC × VES ; repos 5-6 L/min ; index cardiaque H 3,5, F 3,2 L/min/m²",
+     "associe": [
+      "DC gauche = DC droit"
+     ]
+    },
+    {
+     "id": "n-lkicfzsf",
+     "notion": "Fraction d'éjection",
+     "contenu": "FE = (VTD − VTS) / VTD ; normale 55-60 % ; insuffisance cardiaque si FE VG < 50 % (cours)",
+     "associe": [
+      "FE ≠ contractilité : la FE dépend des charges",
+      "Fuite mitrale : FE ↑, une FE « normale » y est anormale"
+     ]
+    },
+    {
+     "id": "n-u6a5ql1z",
+     "notion": "Déterminants du VES",
+     "contenu": "VTS ← contractilité + postcharge ; VTD ← précharge (volémie) + compliance",
+     "associe": [
+      "↑ VTD par le retour veineux : veinoconstriction, pompe musculaire, pompe respiratoire"
+     ]
+    },
+    {
+     "id": "n-7jwwbe38",
+     "notion": "Fréquence cardiaque et cycle",
+     "contenu": "À 75 bpm : systole 0,27 s + diastole 0,53 s = 0,8 s ; ↑ FC raccourcit surtout la diastole",
+     "associe": [
+      "≈ 50/50 à 150 bpm",
+      "FC ↓ par le parasympathique, ↑ par le sympathique"
+     ]
+    },
+    {
+     "id": "n-7ufr0ymt",
+     "notion": "Haute et basse pression",
+     "contenu": "Haute pression : VG, artères, artérioles ; basse pression : capillaires, veines, cœur D, poumon → le sang est surtout dans les veines",
+     "associe": [
+      "VD : mêmes volumes que le VG, PTS 25, PTD 4 mmHg"
+     ]
+    },
+    {
+     "id": "n-gs8n58k9",
+     "notion": "Pression et vitesse dans les vaisseaux",
+     "contenu": "Chute de pression surtout dans les artérioles ; vitesse : aorte 20-25 cm/s, capillaires 0,03-0,05 cm/s",
+     "associe": [
+      "Section : aorte 4 cm², capillaires 2500-3000 cm²",
+      "Système pulsatile amorti par l'élasticité"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -457,24 +457,38 @@ function saveNot(id,entry){
 }
 const isOk=id=>!!(notOk&&notOk[id]&&notOk[id].ok===true);
 const notIds=x=>(x.chapitres||[x]).flatMap(c=>c.notions?c.notions.map(n=>n.id):[]);
-function cntSpan(ids){const s=document.createElement("span");s.className="ncnt";notCnt.push({el:s,ids});return s}
+const NPCT=[[25,0],[50,1],[75,2],[100,4]];   // % compris → couleur : jusqu’à 25 % rouge, 50 % orange, 75 % jaune, au-delà vert (couleurs --l0, --l1, --l2, --l4 du suivi)
+function cntSpan(ids){   // compteur « k / n » + barre « % compris » (barre seulement en local, quand on peut cocher)
+  const w=document.createElement("span");w.className="nprog";
+  const s=document.createElement("span");s.className="ncnt";w.append(s);
+  let f=null;if(notOk){const b=document.createElement("span");b.className="nbar";b.setAttribute("aria-hidden","true");f=document.createElement("i");b.append(f);w.prepend(b)}
+  notCnt.push({el:s,bar:f,ids});return w;
+}
 function updNotCnt(){
-  notCnt.forEach(({el,ids})=>{const k=ids.filter(isOk).length;el.textContent=notOk?k+" / "+ids.length:ids.length+" notion"+(ids.length>1?"s":"");el.classList.toggle("full",!!notOk&&k===ids.length)});   // en ligne : nombre de notions seulement
+  notCnt.forEach(({el,bar,ids})=>{
+    const k=ids.filter(isOk).length,pc=ids.length?Math.round(k/ids.length*100):0;
+    el.textContent=notOk?k+" / "+ids.length:ids.length+" notion"+(ids.length>1?"s":"");el.classList.toggle("full",!!notOk&&k===ids.length);   // en ligne : nombre de notions seulement
+    if(bar){bar.style.width=pc+"%";bar.className="l"+NPCT.find(([m])=>pc<=m)[1];bar.parentNode.title=pc+" % compris"}
+  });
   showNotBtn(!$("notbtn").classList.contains("hidden"));
 }
-function renderNotions(){   // thème › cours (section) › chapitre › notions, avec une case par notion
+function notGroup(parent,key,label,ids,depth,sub){   // groupe repliable : en-tête + contenu, ouvert ou fermé sans redessiner le volet (animation en CSS)
+  const g=document.createElement("div");g.className="ngrp d"+depth+(openN.has(key)?" open":"");
+  const b=document.createElement("button");b.className="stog ntog";b.setAttribute("aria-expanded",String(openN.has(key)));
+  const t=document.createElement("span");t.className="nlab";t.append(label);if(sub){const s=document.createElement("small");s.textContent=sub;t.append(s)}
+  b.append(t,cntSpan(ids));
+  const body=document.createElement("div");body.className="nbody";const inner=document.createElement("div");body.append(inner);
+  b.onclick=()=>{const o=!openN.has(key);o?openN.add(key):openN.delete(key);g.classList.toggle("open",o);b.setAttribute("aria-expanded",String(o))};
+  g.append(b,body);parent.append(g);return inner;
+}
+function renderNotions(){   // thème › cours (section) › chapitre › notions, chacun pliable ; une case par notion ; dessiné une fois à l’ouverture du volet
   const box=$("notbody"),themesN=[...new Set(notions.map(f=>f.theme))];notCnt=[];box.innerHTML="";
-  const tog=(key,label,ids,depth,sub)=>{   // ligne repliable avec compteur
-    const o=openN.has(key),b=document.createElement("button");b.className="stog ntog d"+depth;b.setAttribute("aria-expanded",String(o));
-    b.append((o?"▾ ":"▸ ")+label);if(sub){const s=document.createElement("small");s.textContent=sub;b.append(s)}b.append(cntSpan(ids));
-    b.onclick=()=>{o?openN.delete(key):openN.add(key);renderNotions()};box.append(b);return o;
-  };
   themesN.forEach(t=>{
-    const fs=notions.filter(f=>f.theme===t);if(!tog("t:"+t,t,fs.flatMap(notIds),0))return;
+    const fs=notions.filter(f=>f.theme===t),tin=notGroup(box,"t:"+t,t,fs.flatMap(notIds),0);
     fs.forEach(f=>{
-      if(!tog("f:"+t+"/"+f.titre,f.titre,notIds(f),1,f.section))return;
+      const fin=notGroup(tin,"f:"+t+"/"+f.titre,f.titre,notIds(f),1,f.section);
       f.chapitres.forEach(c=>{
-        const h=document.createElement("h4");h.className="nchap";h.append(c.titre||"Sans titre",cntSpan(notIds(c)));box.append(h);
+        const cin=notGroup(fin,"c:"+t+"/"+f.titre+"/"+c.titre,c.titre||"Sans titre",notIds(c),2);   // chapitre pliable, avec ses notions
         c.notions.forEach(n=>{
           const l=document.createElement("label");l.className="nrow";
           const cb=document.createElement("input");cb.type="checkbox";cb.checked=isOk(n.id);cb.disabled=!notOk;
@@ -483,13 +497,13 @@ function renderNotions(){   // thème › cours (section) › chapitre › notio
           const d=document.createElement("div"),b=document.createElement("b");b.textContent=n.notion;d.append(b);
           if(n.contenu){const p=document.createElement("div");p.textContent=n.contenu;d.append(p)}
           if(n.associe.length){const u=document.createElement("ul");n.associe.forEach(a=>{const li=document.createElement("li");li.textContent=a;u.append(li)});d.append(u)}
-          l.classList.toggle("ok",cb.checked);l.append(cb,d);box.append(l);
+          l.classList.toggle("ok",cb.checked);l.append(cb,d);cin.append(l);
         });
       });
     });
   });
   updNotCnt();
-  $("nottip").textContent=notOk?"Coche une notion quand tu la sais : elle est enregistrée dans mes-notions.json. Tu peux la décocher à tout moment.":"Lecture seule : pour cocher les notions comprises, lance le site en local (python3 serve.py).";
+  $("nottip").textContent=notOk?"Coche une notion quand tu la sais : elle est enregistrée dans mes-notions.json. Barres : part des notions comprises (rouge jusqu’à 25 %, orange jusqu’à 50 %, jaune jusqu’à 75 %, vert au-delà).":"Lecture seule : pour cocher les notions comprises, lance le site en local (python3 serve.py).";
 }
 function openNot(){renderNotions();$("notv").classList.remove("hidden");$("notbg").classList.remove("hidden");$("notclose").focus()}
 function closeNot(){if($("notv").classList.contains("hidden"))return;$("notv").classList.add("hidden");$("notbg").classList.add("hidden");if(!$("notbtn").classList.contains("hidden"))$("notbtn").focus()}

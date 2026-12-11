@@ -1,0 +1,248 @@
+{
+ "meta": {
+  "theme": "Appareil cardio-vasculaire",
+  "section": "Physiologie",
+  "titre": "Régulation de la pression artérielle",
+  "cours": "cardio-physio-regpa.pdf",
+  "resume": "cardio-physio-regpa-resume.pdf",
+  "version": "6.3"
+ },
+ "chapitres": [
+  {
+   "titre": "1. Définition de la PA",
+   "notions": [
+    {
+     "id": "n-ochtt3b7",
+     "notion": "Pression artérielle",
+     "contenu": "Force appliquée par le sang sur la paroi vasculaire ; variable régulée, stable et suffisante pour perfuser les organes",
+     "associe": [
+      "3 acteurs : pompe (cœur), conduits (vaisseaux), fluide (sang)"
+     ]
+    },
+    {
+     "id": "n-d3nay45g",
+     "notion": "Pression artérielle moyenne",
+     "contenu": "PAM = (PAS + 2 × PAD) / 3 : meilleur reflet de la perfusion des organes",
+     "associe": [
+      "Fémorale vs aorte : PAS plus haute, PAD et PAM plus basses"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Mesure de la PA",
+   "notions": [
+    {
+     "id": "n-z4657dtk",
+     "notion": "Mesure directe",
+     "contenu": "La plus précise : invasive, continue, par cathéter artériel (radiale, fémorale) ; donne PAS, PAD, PAM",
+     "associe": [
+      "Réanimation, anesthésie générale",
+      "Risques : hémorragie, thrombose, infection"
+     ]
+    },
+    {
+     "id": "n-sr390w36",
+     "notion": "Mesure au brassard",
+     "contenu": "Artère humérale : apparition des bruits = PAS, disparition = PAD",
+     "associe": [
+      "Tensiomètre électronique recommandé"
+     ]
+    },
+    {
+     "id": "n-3110kwhf",
+     "notion": "Pesanteur et PA",
+     "contenu": "Debout : −44 mmHg à la tête, +88 mmHg aux pieds par rapport au couché ; mesurer assis ou couché",
+     "associe": [
+      "Brassard de bras préféré au poignet"
+     ]
+    },
+    {
+     "id": "n-kmori7z8",
+     "notion": "Valeurs normales",
+     "contenu": "PA normale 120/70 ; PAS 90-140, PAD < 90 ; PAM 80-100 mmHg, surtout > 70",
+     "associe": [
+      "HTA ≥ 140/90 au cabinet"
+     ]
+    },
+    {
+     "id": "n-7sujiz5v",
+     "notion": "Pression pulsée",
+     "contenu": "PP = PAS − PAD ; dépend du VES et de la compliance ; artères rigides (âge) : PAS ↑, PAD ↓, PP ↑",
+     "associe": [
+      "Marqueur du vieillissement artériel et facteur de risque CV",
+      "Amplification (PP périphérique > centrale) perdue chez le sujet âgé"
+     ]
+    },
+    {
+     "id": "n-szehc1pb",
+     "notion": "Effet Windkessel",
+     "contenu": "L'énergie stockée par l'élasticité artérielle en systole est restituée en diastole → débit continu dans les artères distales",
+     "associe": [
+      "PAM chute surtout dans les artérioles"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Régulation de la PA",
+   "notions": [
+    {
+     "id": "n-9nbgzlyr",
+     "notion": "Équation de la PAM",
+     "contenu": "PAM = Qc × RPT, avec Qc = FC × VES ; 3 facteurs : débit cardiaque, résistances, volémie",
+     "associe": [
+      "Traitements de l'HTA : vasodilatateurs, ↓ FC, ↓ volémie"
+     ]
+    },
+    {
+     "id": "n-bw8cd7te",
+     "notion": "Mesures ambulatoires",
+     "contenu": "Automesure : 3 mesures matin + 3 soir × 3 jours = 18 mesures ; MAPA 24 h : 1 mesure / 30 min à 1 h",
+     "associe": [
+      "HTA « blouse blanche » en consultation"
+     ]
+    },
+    {
+     "id": "n-ym7tqqw5",
+     "notion": "Déterminants du VES",
+     "contenu": "VTD ← compliance (passive) + précharge ; VTS ← contractilité (active) + postcharge",
+     "associe": [
+      "Précharge → Frank-Starling",
+      "Postcharge ↑ dans l'HTA et le rétrécissement aortique"
+     ]
+    },
+    {
+     "id": "n-v4e4geug",
+     "notion": "Résistances vasculaires",
+     "contenu": "Poiseuille : R = k/r⁴ → petite variation de rayon = grande variation de résistance",
+     "associe": [
+      "Viscosité ↑ si hématocrite ↑ ou déshydratation"
+     ]
+    },
+    {
+     "id": "n-ky4ftias",
+     "notion": "Vasomotricité et récepteurs",
+     "contenu": "Rein : α1 ≫ β2 → vasoconstriction ; muscle squelettique : β2 ≫ α1 → vasodilatation sous sympathique",
+     "associe": [
+      "Tonus basal = myogène ; tonus de repos = basal + sympathique"
+     ]
+    },
+    {
+     "id": "n-v0yro3cu",
+     "notion": "Délais des systèmes de régulation",
+     "contenu": "Barorécepteurs 5-15 s → vasomotricité 10-30 min → rénine-angiotensine 30-180 min → aldostérone 3-5 j → rein / volémie 6-8 j",
+     "associe": []
+    },
+    {
+     "id": "n-dre3glqd",
+     "notion": "Baroréflexe",
+     "contenu": "Barorécepteurs → nerf sinusal, nerf aortique → centres du tronc cérébral → vague, sympathique → cœur et vaisseaux",
+     "associe": [
+      "PA ↑ → ↑ parasympathique, ↓ sympathique → ↓ FC, ↓ contractilité, vasodilatation"
+     ]
+    },
+    {
+     "id": "n-m3pri82j",
+     "notion": "Barorécepteurs",
+     "contenu": "Haute pression (sinus carotidien, crosse aortique) : sensibles à ↑ étirement ; basse pression (OD, veines caves, artères pulmonaires) : à ↓ étirement",
+     "associe": [
+      "Sensibilité 50-180 mmHg ; l'HTA crée un nouveau point d'équilibre"
+     ]
+    },
+    {
+     "id": "n-n482wg43",
+     "notion": "Parasympathique cardiaque",
+     "contenu": "Préganglionnaire long ; ACh sur récepteurs M2 des nœuds sinusal et AV ; pas de vaisseaux ; chronotrope − et inotrope −",
+     "associe": [
+      "Atropine = antagoniste muscarinique → lève le frein vagal"
+     ]
+    },
+    {
+     "id": "n-2uzgbl3z",
+     "notion": "Sympathique et catécholamines",
+     "contenu": "Préganglionnaire court ; NA ; α1 vasoconstriction, β2 vasodilatation, β1 cœur",
+     "associe": [
+      "Médullosurrénale : adrénaline 80 % (α = β), NA (α > β)",
+      "Chronotrope + : β2 selon le cours, β1 selon les sources"
+     ]
+    },
+    {
+     "id": "n-83akbzc5",
+     "notion": "Orthostatisme",
+     "contenu": "Séquestration sanguine → moindre stimulation des barorécepteurs → tachycardie + vasoconstriction",
+     "associe": []
+    },
+    {
+     "id": "n-i2datul7",
+     "notion": "Syncope vagale et manœuvres vagales",
+     "contenu": "Syncope : ↑ parasympathique → bradycardie, hypotension → allonger, jambes levées ; Valsalva, massage sinocarotidien → ↓ FC",
+     "associe": [
+      "Massage sinocarotidien jamais bilatéral, pas si sténose"
+     ]
+    },
+    {
+     "id": "n-jlr4xril",
+     "notion": "Chémorécepteurs",
+     "contenu": "Hypoxie, hypercapnie → tachycardie + hyperventilation → PA ↑ ; hypocapnie → PA ↓",
+     "associe": [
+      "Intubation d'un hypercapnique → hypotension"
+     ]
+    },
+    {
+     "id": "n-0tfkr8cf",
+     "notion": "Endothélium",
+     "contenu": "Glande endocrine : balance entre vasoconstricteurs (endothéline) et vasodilatateurs ; altéré → réponse inadaptée",
+     "associe": [
+      "Endothéline : vasoconstriction, prolifération, fibrose"
+     ]
+    },
+    {
+     "id": "n-j1qrh4uo",
+     "notion": "SRAA et régulation à long terme",
+     "contenu": "Angiotensinogène (foie) → rénine (rein) → Ang I → enzyme de conversion (poumon) → Ang II → aldostérone",
+     "associe": [
+      "Ang II : vasoconstriction, active le sympathique, hypertrophie cardiaque",
+      "Aldostérone : rétention hydrosodée, excrétion de K⁺ → hypokaliémie si excès"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Applications cliniques",
+   "notions": [
+    {
+     "id": "n-se4itlsb",
+     "notion": "Les chocs",
+     "contenu": "Débit sanguin inadéquat dans les tissus : hypovolémique, cardiogénique, vasculaire (vasodilatation), obstructif",
+     "associe": []
+    },
+    {
+     "id": "n-4rcqfams",
+     "notion": "Seuils de l'HTA",
+     "contenu": "Consultation ≥ 140/90 ; MAPA 24 h ≥ 130/80, éveil ≥ 135/85 ; automesure ≥ 135/85",
+     "associe": [
+      "HTA = facteur de risque CV",
+      "Blouse blanche (cabinet ↑) ≠ HTA masquée (ambulatoire ↑)"
+     ]
+    },
+    {
+     "id": "n-dfsat8lh",
+     "notion": "Conséquences de l'HTA",
+     "contenu": "AVC, maladies CV, HVG, microalbuminurie, rétinopathie ; risque CV × 2 par +20/10 mmHg",
+     "associe": [
+      "1re cause de mortalité mondiale"
+     ]
+    },
+    {
+     "id": "n-j8oo720m",
+     "notion": "HTA essentielle et secondaire",
+     "contenu": "Essentielle 95 %, secondaire 5 % ; hypokaliémie, insuffisance rénale, protéinurie → chercher une HTA secondaire",
+     "associe": [
+      "Bilan : iono, créatinine, BU, glycémie, lipides, ECG"
+     ]
+    }
+   ]
+  }
+ ]
+}
