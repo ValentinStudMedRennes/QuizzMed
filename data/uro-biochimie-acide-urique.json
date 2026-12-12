@@ -1,0 +1,1836 @@
+{
+  "meta": {
+    "theme": "Reins et voies urinaires",
+    "section": "Biochimie",
+    "titre": "Métabolisme de l'acide urique",
+    "description": "Synthèse, recyclage et dégradation des purines jusqu'à l'acide urique, et maladies du métabolisme des purines (goutte, Lesch-Nyhan, hypo-uricémies, déficits immunitaires).",
+    "version": "6.3",
+    "cours": {
+      "fichier": "uro-biochimie-acide-urique.pdf"
+    }
+  },
+  "chapitres": [
+    {
+      "meta": {
+        "titre": "Purines et pyrimidines"
+      },
+      "questions": [
+        {
+          "id": "q-l432sk5g",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant l'acide urique, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "l'urée, déchet du métabolisme des protéines"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'acide urique est le produit terminal de la dégradation des bases puriques.",
+              "explication": "Vrai : c'est le produit terminal du métabolisme des purines."
+            },
+            {
+              "id": "b",
+              "reponse": "L'acide urique est normalement éliminé dans les urines.",
+              "explication": "Vrai : c'est un déchet retrouvé dans les urines."
+            },
+            {
+              "id": "c",
+              "reponse": "En excès, l'acide urique peut cristalliser dans le rein et provoquer des lithiases.",
+              "explication": "Vrai : c'est la lithiase urique."
+            },
+            {
+              "id": "d",
+              "reponse": "En excès, l'acide urique peut se déposer dans les articulations et sous la peau.",
+              "explication": "Vrai : c'est la goutte (arthrite, tophus)."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "L'acide urique est le déchet du métabolisme des protéines.",
+              "explication": "Faux : c'est l'urée ; il ne faut pas confondre urée et acide urique."
+            },
+            {
+              "id": "f",
+              "reponse": "L'acide urique est le produit de dégradation des bases pyrimidiques.",
+              "explication": "Faux : il provient de la dégradation des bases puriques."
+            },
+            {
+              "id": "g",
+              "reponse": "L'acide urique et l'urée désignent la même molécule.",
+              "explication": "Faux : l'urée vient des protéines, l'acide urique des purines."
+            },
+            {
+              "id": "h",
+              "reponse": "L'acide urique est la seule cause de lithiase urinaire.",
+              "explication": "Faux : c'est une cause de lithiase, mais pas la seule."
+            },
+            {
+              "id": "i",
+              "reponse": "L'acide urique est un précurseur de la biosynthèse de novo des purines.",
+              "explication": "Faux : c'est un produit de dégradation terminal, il n'est pas recyclé en nucléotides."
+            },
+            {
+              "id": "j",
+              "reponse": "L'acide urique est produit par le cycle de l'urée.",
+              "explication": "Faux : le cycle de l'urée produit l'urée ; l'acide urique vient de la xanthine, par la xanthine oxydase."
+            }
+          ]
+        },
+        {
+          "id": "q-ttn3sx4n",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles sont les deux bases dérivées du noyau purine qui entrent dans la composition des acides nucléiques ?",
+          "cours": {
+            "surligner": "Ses bases dérivées sont l'adénine"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Adénine",
+              "explication": "L'adénine est la 6-amino-purine."
+            },
+            {
+              "id": "b",
+              "reponse": "Guanine",
+              "explication": "La guanine est la 2-amino-6-hydroxy-purine."
+            }
+          ]
+        },
+        {
+          "id": "q-b1q4xrma",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la structure des bases puriques et pyrimidiques, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "D'autres bases dérivées du noyau purine sont à retenir"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'hypoxanthine est la 6-hydroxy-purine.",
+              "explication": "Vrai : un seul OH, en position 6."
+            },
+            {
+              "id": "b",
+              "reponse": "La xanthine est la 2,6-di-hydroxy-purine.",
+              "explication": "Vrai : OH en positions 2 et 6."
+            },
+            {
+              "id": "c",
+              "reponse": "L'acide urique est la 2,6,8-tri-hydroxy-purine.",
+              "explication": "Vrai : OH en positions 2, 6 et 8."
+            },
+            {
+              "id": "d",
+              "reponse": "La thymine est le 5-méthyl-uracile.",
+              "explication": "Vrai : uracile portant un CH₃ en position 5."
+            },
+            {
+              "id": "e",
+              "reponse": "Le noyau pyrimidine est un cycle unique à 6 atomes dont 2 atomes d'azote.",
+              "explication": "Vrai : azotes en positions 1 et 3."
+            },
+            {
+              "id": "f",
+              "reponse": "La guanine est la 2-amino-6-hydroxy-purine.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La xanthine est la 6-hydroxy-purine.",
+              "explication": "Faux : c'est l'hypoxanthine ; la xanthine porte deux OH (2 et 6)."
+            },
+            {
+              "id": "h",
+              "reponse": "L'acide urique est la 2,6-di-hydroxy-purine.",
+              "explication": "Faux : c'est la xanthine ; l'acide urique porte trois OH (2, 6, 8)."
+            },
+            {
+              "id": "i",
+              "reponse": "L'adénine est la 2-amino-6-hydroxy-purine.",
+              "explication": "Faux : c'est la guanine ; l'adénine est la 6-amino-purine."
+            },
+            {
+              "id": "j",
+              "reponse": "La thymine est une base purique.",
+              "explication": "Faux : c'est une base pyrimidique, comme la cytosine et l'uracile."
+            },
+            {
+              "id": "k",
+              "reponse": "Le noyau pyrimidine est formé de deux cycles accolés.",
+              "explication": "Faux : c'est le noyau purine ; la pyrimidine n'a qu'un cycle."
+            },
+            {
+              "id": "l",
+              "reponse": "La cytosine est la 2,4-di-hydroxy-pyrimidine.",
+              "explication": "Faux : c'est l'uracile ; la cytosine est la 2-hydroxy-4-amino-pyrimidine."
+            },
+            {
+              "id": "m",
+              "reponse": "L'hypoxanthine est une base pyrimidique.",
+              "explication": "Faux : elle dérive du noyau purine."
+            }
+          ]
+        },
+        {
+          "id": "q-sbm228pu",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Qu'est-ce qui distingue un nucléoside d'un nucléotide ?",
+          "cours": {
+            "surligner": "Un nucléotide est un nucléoside phosphorylé"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Un nucléoside associe une base (purique ou pyrimidique) et un pentose.",
+              "explication": "C'est la base combinée la plus simple : base + sucre."
+            },
+            {
+              "id": "b",
+              "reponse": "Un nucléotide est un nucléoside phosphorylé.",
+              "explication": "Nucléoside + phosphate = nucléotide."
+            },
+            {
+              "id": "c",
+              "reponse": "Le nucléotide porte 1, 2 ou 3 phosphates sur un OH du pentose.",
+              "explication": "D'où les nucléotides mono-, di- et triphosphates, comme l'ATP."
+            }
+          ]
+        },
+        {
+          "id": "q-7cc8rpa9",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment les cellules s'approvisionnent-elles en purines et en pyrimidines ?",
+          "cours": {
+            "surligner": "L'approvisionnement se fait selon un double mécanisme"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Par la voie d'épargne, qui recycle les bases libres.",
+              "explication": "Elle récupère les éléments issus de la dégradation de nos propres cellules."
+            },
+            {
+              "id": "b",
+              "reponse": "Par la biosynthèse de novo, à partir de précurseurs.",
+              "explication": "Elle fabrique des nucléotides et consomme de l'énergie."
+            },
+            {
+              "id": "c",
+              "reponse": "La voie d'épargne est la voie la plus utilisée.",
+              "explication": "La biosynthèse de novo, coûteuse, ne fait que la compléter."
+            },
+            {
+              "id": "d",
+              "reponse": "L'apport alimentaire est facultatif.",
+              "explication": "L'apport endogène peut suffire."
+            }
+          ]
+        },
+        {
+          "id": "q-28gforap",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les rôles biologiques des purines et des pyrimidines, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "seconds messagers des voies de signalisation cellulaire"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'ATP est la forme de mise en réserve de l'énergie.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "L'AMPc et le GMPc sont des seconds messagers.",
+              "explication": "Vrai : ce sont des médiateurs métaboliques des voies de signalisation."
+            },
+            {
+              "id": "c",
+              "reponse": "Le coenzyme A contient de l'adénosine.",
+              "explication": "Vrai : exemple de coenzyme à composant purique."
+            },
+            {
+              "id": "d",
+              "reponse": "Les nucléotides puriques peuvent être des effecteurs allostériques de leur propre synthèse.",
+              "explication": "Vrai : par rétro-inhibition ou stimulation."
+            },
+            {
+              "id": "e",
+              "reponse": "Des analogues de ces bases entrent dans la composition d'antirétroviraux.",
+              "explication": "Vrai : par exemple contre le VIH."
+            },
+            {
+              "id": "f",
+              "reponse": "Les anomalies métaboliques congénitales du métabolisme des purines sont nombreuses.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "L'AMPc est la principale forme de mise en réserve de l'énergie.",
+              "explication": "Faux : c'est l'ATP ; l'AMPc est un second messager."
+            },
+            {
+              "id": "h",
+              "reponse": "Le coenzyme A contient de la guanosine.",
+              "explication": "Faux : il contient de l'adénosine."
+            },
+            {
+              "id": "i",
+              "reponse": "Les nucléotides puriques exercent sur leur propre synthèse une action uniquement stimulante.",
+              "explication": "Faux : ils peuvent l'inhiber (rétro-inhibition) ou la stimuler."
+            },
+            {
+              "id": "j",
+              "reponse": "Les anomalies congénitales du métabolisme des purines sont exceptionnelles.",
+              "explication": "Faux : le cours les dit nombreuses."
+            },
+            {
+              "id": "k",
+              "reponse": "Les pyrimidines sont des constituants de l'ARN uniquement.",
+              "explication": "Faux : la thymine et la cytosine entrent dans l'ADN."
+            },
+            {
+              "id": "l",
+              "reponse": "Purines et pyrimidines sont des constituants des protéines.",
+              "explication": "Faux : elles constituent les acides nucléiques ; les protéines sont faites d'acides aminés."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Biosynthèse des ribonucléotides puriques"
+      },
+      "questions": [
+        {
+          "id": "q-cvdsdd38",
+          "type": "qroc",
+          "niveau": "facile",
+          "question": "Quel nucléotide est le précurseur commun de l'AMP et du GMP dans la biosynthèse de novo des purines ?",
+          "cours": {
+            "surligner": "est le précurseur commun qui donne"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "IMP",
+              "synonymes": [
+                "Acide inosinique",
+                "Inosine monophosphate"
+              ],
+              "explication": "Le tronc commun aboutit à l'IMP, qui donne ensuite la branche adénylique (AMP → ATP) et la branche guanylique (GMP → GTP)."
+            }
+          ]
+        },
+        {
+          "id": "q-w9rlrxn6",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la biosynthèse de novo des ribonucléotides puriques, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Voie à localisation hépatique prépondérante"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Elle a lieu principalement dans le foie.",
+              "explication": "Vrai : localisation hépatique prépondérante."
+            },
+            {
+              "id": "b",
+              "reponse": "Elle se déroule dans le cytosol.",
+              "explication": "Vrai : cytosol de l'hépatocyte."
+            },
+            {
+              "id": "c",
+              "reponse": "Elle consomme de l'énergie.",
+              "explication": "Vrai : d'où l'intérêt de la voie d'épargne."
+            },
+            {
+              "id": "d",
+              "reponse": "Elle produit directement des nucléotides.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Son tronc commun passe par le PRPP puis l'AIR.",
+              "explication": "Vrai : ribose-5-phosphate → PRPP → AIR → IMP."
+            },
+            {
+              "id": "f",
+              "reponse": "La synthèse des ribonucléotides précède celle des désoxyribonucléotides correspondants.",
+              "explication": "Vrai : les désoxyribonucléotides sont obtenus à partir des ribonucléosides diphosphates."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Elle se déroule dans la mitochondrie.",
+              "explication": "Faux : c'est une voie cytosolique."
+            },
+            {
+              "id": "h",
+              "reponse": "Elle a lieu principalement dans le rein.",
+              "explication": "Faux : sa localisation est surtout hépatique."
+            },
+            {
+              "id": "i",
+              "reponse": "Elle est peu coûteuse en énergie.",
+              "explication": "Faux : elle consomme de l'énergie, contrairement au recyclage par la voie d'épargne."
+            },
+            {
+              "id": "j",
+              "reponse": "Elle produit d'abord des bases libres, phosphorylées ensuite.",
+              "explication": "Faux : elle produit directement des nucléotides ; ce sont les voies d'épargne qui partent des bases libres."
+            },
+            {
+              "id": "k",
+              "reponse": "La synthèse des désoxyribonucléotides précède celle des ribonucléotides.",
+              "explication": "Faux : c'est l'inverse."
+            },
+            {
+              "id": "l",
+              "reponse": "Le tronc commun part de l'acide urique.",
+              "explication": "Faux : il part de l'α-D-ribose-5-phosphate ; l'acide urique est un produit terminal."
+            },
+            {
+              "id": "m",
+              "reponse": "Dans la voie de novo, l'IMP est formé à partir de l'AMP.",
+              "explication": "Faux : l'IMP est formé par le tronc commun et donne l'AMP et le GMP."
+            }
+          ]
+        },
+        {
+          "id": "q-hehdt4q3",
+          "type": "qroc",
+          "niveau": "facile",
+          "question": "Quelle enzyme catalyse la réaction limitante du tronc commun de la biosynthèse de novo des purines ?",
+          "cours": {
+            "surligner": "La PRPP amido-transférase catalyse une réaction limitante"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "PRPP amido-transférase",
+              "explication": "C'est le « robinet d'entrée » de la voie (étape PRPP → AIR), freiné par les nucléotides puriques."
+            }
+          ]
+        },
+        {
+          "id": "q-6db87yg9",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la régulation de la biosynthèse de novo des ribonucléotides puriques, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Un excès d'ATP active la synthèse du GMP"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La PRPP amido-transférase est inhibée par l'AMP, l'ADP et l'ATP.",
+              "explication": "Vrai : rétrocontrôle négatif par les nucléotides adényliques."
+            },
+            {
+              "id": "b",
+              "reponse": "La PRPP amido-transférase est inhibée par le GMP, le GDP et le GTP.",
+              "explication": "Vrai : rétrocontrôle négatif par les nucléotides guanyliques."
+            },
+            {
+              "id": "c",
+              "reponse": "Le contrôle du tronc commun règle l'abondance absolue des nucléotides puriques.",
+              "explication": "Vrai : il ne distingue pas les deux branches."
+            },
+            {
+              "id": "d",
+              "reponse": "Un excès d'ATP active la synthèse du GMP.",
+              "explication": "Vrai : régulation croisée."
+            },
+            {
+              "id": "e",
+              "reponse": "Un excès de GTP active la synthèse de l'AMP.",
+              "explication": "Vrai : régulation croisée."
+            },
+            {
+              "id": "f",
+              "reponse": "L'AMP et le GMP inhibent chacun leur propre production à partir de l'IMP.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "g",
+              "reponse": "Le second niveau de régulation équilibre l'abondance relative de l'ATP et du GTP.",
+              "explication": "Vrai : l'ADN contient à peu près autant de A que de G ; un déséquilibre favoriserait les erreurs."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Un excès d'ATP active la synthèse de l'AMP.",
+              "explication": "Faux : l'excès d'ATP active la voie guanylique (GMP)."
+            },
+            {
+              "id": "i",
+              "reponse": "Un excès de GTP active la synthèse du GMP.",
+              "explication": "Faux : l'excès de GTP active la voie adénylique (AMP)."
+            },
+            {
+              "id": "j",
+              "reponse": "La PRPP amido-transférase est activée par les nucléotides puriques.",
+              "explication": "Faux : elle est inhibée par rétrocontrôle négatif."
+            },
+            {
+              "id": "k",
+              "reponse": "Le contrôle du tronc commun règle l'abondance relative de l'ATP et du GTP.",
+              "explication": "Faux : il règle l'abondance absolue ; l'abondance relative dépend du second niveau."
+            },
+            {
+              "id": "l",
+              "reponse": "L'AMP inhibe la formation du GMP à partir de l'IMP.",
+              "explication": "Faux : l'AMP inhibe sa propre formation ; c'est l'ATP qui agit sur la branche guanylique, et pour l'activer."
+            },
+            {
+              "id": "m",
+              "reponse": "Seuls les nucléotides adényliques freinent la PRPP amido-transférase.",
+              "explication": "Faux : les nucléotides guanyliques la freinent aussi."
+            }
+          ]
+        },
+        {
+          "id": "q-x4lr7lij",
+          "type": "qroc",
+          "niveau": "facile",
+          "question": "Quelle maladie héréditaire est due au déficit en HGPRT (hypoxanthine guanine phospho ribosyl transférase) ?",
+          "cours": {
+            "surligner": "Son déficit héréditaire est la maladie de Lesch-Nyhan"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Lesch-Nyhan",
+              "synonymes": [
+                "Maladie de Lesch-Nyhan",
+                "Syndrome de Lesch-Nyhan"
+              ],
+              "explication": "Le déficit de cette enzyme de la voie d'épargne cause la maladie (ou syndrome) de Lesch-Nyhan."
+            }
+          ]
+        },
+        {
+          "id": "q-e2eeq2o0",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la voie d'épargne des purines, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "récupère des bases puriques pour refaire des ribonucléotides"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Elle refait des ribonucléotides sans resynthétiser le noyau purine.",
+              "explication": "Vrai : elle récupère des bases déjà formées."
+            },
+            {
+              "id": "b",
+              "reponse": "En un temps, une base purique réagit avec le PRPP pour donner un ribonucléotide et du pyrophosphate.",
+              "explication": "Vrai : réaction des purine phospho ribosyl transférases."
+            },
+            {
+              "id": "c",
+              "reponse": "L'APRT transforme l'adénine en AMP.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "L'HGPRT transforme l'hypoxanthine en IMP.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "L'HGPRT transforme la guanine en GMP.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "En deux temps, la purine nucléoside phosphorylase associe la base au ribose-1-phosphate.",
+              "explication": "Vrai : elle forme un nucléoside (inosine, guanosine)."
+            },
+            {
+              "id": "g",
+              "reponse": "En deux temps, la purine nucléoside kinase phosphoryle le nucléoside grâce à l'ATP.",
+              "explication": "Vrai : elle donne le nucléotide monophosphate (IMP, GMP)."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "L'APRT transforme la guanine en GMP.",
+              "explication": "Faux : c'est l'HGPRT ; l'APRT agit sur l'adénine."
+            },
+            {
+              "id": "i",
+              "reponse": "L'HGPRT transforme l'adénine en AMP.",
+              "explication": "Faux : c'est l'APRT."
+            },
+            {
+              "id": "j",
+              "reponse": "L'HGPRT transforme l'hypoxanthine en xanthine.",
+              "explication": "Faux : c'est la xanthine oxydase, dans le catabolisme ; l'HGPRT donne l'IMP."
+            },
+            {
+              "id": "k",
+              "reponse": "La voie en deux temps utilise le PRPP lors de sa première étape.",
+              "explication": "Faux : elle utilise le ribose-1-phosphate ; le PRPP sert à la voie en un temps."
+            },
+            {
+              "id": "l",
+              "reponse": "La purine nucléoside kinase transforme la base en nucléoside.",
+              "explication": "Faux : c'est la purine nucléoside phosphorylase ; la kinase phosphoryle le nucléoside."
+            },
+            {
+              "id": "m",
+              "reponse": "La voie d'épargne resynthétise le noyau purine à partir de précurseurs simples.",
+              "explication": "Faux : c'est la biosynthèse de novo."
+            },
+            {
+              "id": "n",
+              "reponse": "La voie d'épargne est plus coûteuse en énergie que la biosynthèse de novo.",
+              "explication": "Faux : c'est la voie de novo qui est consommatrice d'énergie."
+            }
+          ]
+        },
+        {
+          "id": "q-0lo37asj",
+          "type": "qcu",
+          "niveau": "facile",
+          "question": "Quelle proportion des purines libres la voie d'épargne récupère-t-elle ? (une seule réponse attendue)",
+          "cours": {
+            "surligner": "Efficacité de la voie d'épargne : récupération"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "90 %",
+              "explication": "Vrai : la voie d'épargne récupère 90 % des purines libres."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "b",
+              "reponse": "10 %",
+              "explication": "Faux : la récupération est de 90 %."
+            },
+            {
+              "id": "c",
+              "reponse": "25 %",
+              "explication": "Faux : la récupération est de 90 %."
+            },
+            {
+              "id": "d",
+              "reponse": "50 %",
+              "explication": "Faux : la récupération est de 90 %."
+            },
+            {
+              "id": "e",
+              "reponse": "70 %",
+              "explication": "Faux : la récupération est de 90 %."
+            },
+            {
+              "id": "f",
+              "reponse": "100 %",
+              "explication": "Faux : la récupération est de 90 % ; une partie est dégradée en acide urique."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Biosynthèse des désoxyribonucléotides"
+      },
+      "questions": [
+        {
+          "id": "q-ry7x9zuj",
+          "type": "qroc",
+          "niveau": "facile",
+          "question": "Quelle enzyme retire le groupement OH en 2' du ribose pour former les désoxyribonucléotides ?",
+          "cours": {
+            "surligner": "La ribonucléoside diphosphate réductase retire le OH"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ribonucléoside diphosphate réductase",
+              "explication": "Elle transforme le ribonucléoside diphosphate en 2'-désoxy-ribonucléoside diphosphate, brique de l'ADN."
+            }
+          ]
+        },
+        {
+          "id": "q-j90uumnu",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la biosynthèse des désoxyribonucléotides puriques, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "la dépendance énergétique de la fabrication de l'ADN"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Elle part du ribonucléoside diphosphate.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Elle consiste en une réduction en 2' du ribose.",
+              "explication": "Vrai : on retire le OH en 2'."
+            },
+            {
+              "id": "c",
+              "reponse": "La thiorédoxine réduite porte deux groupements SH (forme di-thiol).",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La thiorédoxine oxydée porte un pont disulfure S–S.",
+              "explication": "Vrai : on passe de la forme réduite à la forme oxydée par perte de 2 H."
+            },
+            {
+              "id": "e",
+              "reponse": "La thiorédoxine réductase régénère la thiorédoxine réduite grâce au NADPH, H⁺.",
+              "explication": "Vrai : la thiorédoxine peut ainsi resservir."
+            },
+            {
+              "id": "f",
+              "reponse": "La fabrication de l'ADN dépend d'un apport d'énergie.",
+              "explication": "Vrai : point sur lequel l'intervenant insiste (dépendance au NADPH, H⁺)."
+            },
+            {
+              "id": "g",
+              "reponse": "Le pentose de l'ADN ne porte pas de OH en 2'.",
+              "explication": "Vrai : c'est le β-D-2-désoxy-ribofuranose."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Elle part du ribonucléoside monophosphate.",
+              "explication": "Faux : elle part du ribonucléoside diphosphate."
+            },
+            {
+              "id": "i",
+              "reponse": "Elle consiste en une réduction en 3' du ribose.",
+              "explication": "Faux : la réduction porte sur le carbone 2'."
+            },
+            {
+              "id": "j",
+              "reponse": "La thiorédoxine réduite porte un pont disulfure S–S.",
+              "explication": "Faux : c'est la forme oxydée ; la forme réduite porte deux SH."
+            },
+            {
+              "id": "k",
+              "reponse": "Le coenzyme du complexe enzymatique est le NADH, H⁺.",
+              "explication": "Faux : c'est le NADPH, H⁺."
+            },
+            {
+              "id": "l",
+              "reponse": "La ribonucléoside diphosphate réductase régénère la thiorédoxine réduite.",
+              "explication": "Faux : c'est la thiorédoxine réductase ; la ribonucléoside diphosphate réductase oxyde la thiorédoxine."
+            },
+            {
+              "id": "m",
+              "reponse": "La synthèse des désoxyribonucléotides précède celle des ribonucléotides correspondants.",
+              "explication": "Faux : les ribonucléotides sont synthétisés d'abord."
+            },
+            {
+              "id": "n",
+              "reponse": "Le pentose de l'ARN est le 2-désoxy-ribose.",
+              "explication": "Faux : l'ARN contient le ribose ; le 2-désoxy-ribose est celui de l'ADN."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Catabolisme des nucléotides puriques"
+      },
+      "questions": [
+        {
+          "id": "q-b4gqs8ki",
+          "type": "qroc",
+          "niveau": "facile",
+          "question": "Quelle enzyme transforme l'hypoxanthine en xanthine, puis la xanthine en acide urique ?",
+          "cours": {
+            "surligner": "La xanthine oxydase est le passage obligé"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Xanthine oxydase",
+              "synonymes": [
+                "XO"
+              ],
+              "explication": "Enzyme clé et terminale du catabolisme des purines : passage obligé de la formation de l'acide urique."
+            }
+          ]
+        },
+        {
+          "id": "q-wbg2l18h",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Dans quel ordre les nucléotides puriques sont-ils dégradés jusqu'à l'acide urique ?",
+          "cours": {
+            "surligner": "Deux étapes sont communes"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "1. La 5'-nucléotidase transforme les nucléotides en nucléosides.",
+              "explication": "AMP, IMP et GMP donnent l'adénosine, l'inosine et la guanosine."
+            },
+            {
+              "id": "b",
+              "reponse": "2. La purine nucléoside phosphorylase libère les bases.",
+              "explication": "Les nucléosides donnent l'adénine, l'hypoxanthine et la guanine."
+            },
+            {
+              "id": "c",
+              "reponse": "3. Les bases convergent vers la xanthine.",
+              "explication": "L'hypoxanthine (par la xanthine oxydase) et la guanine (par la guanase) donnent la xanthine."
+            },
+            {
+              "id": "d",
+              "reponse": "4. La xanthine oxydase transforme la xanthine en acide urique.",
+              "explication": "C'est le nœud terminal du schéma."
+            }
+          ]
+        },
+        {
+          "id": "q-d9f5e99p",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les enzymes du catabolisme des nucléotides puriques, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "L'AMP est transformé en IMP par l'AMP désaminase"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'AMP désaminase transforme l'AMP en IMP.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "L'adénosine désaminase transforme l'adénosine en inosine.",
+              "explication": "Vrai : c'est l'ADA, en cause dans un déficit immunitaire."
+            },
+            {
+              "id": "c",
+              "reponse": "L'adénase transforme l'adénine en hypoxanthine.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La guanase transforme la guanine en xanthine.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Les réactions de la xanthine oxydase consomment de l'O₂ et produisent du H₂O₂.",
+              "explication": "Vrai : chacune consomme H₂O + O₂ et produit du peroxyde d'hydrogène."
+            },
+            {
+              "id": "f",
+              "reponse": "La purine nucléoside phosphorylase agit sur les nucléosides.",
+              "explication": "Vrai : elle transforme les nucléosides en bases."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La guanase transforme la guanine en hypoxanthine.",
+              "explication": "Faux : la guanase donne la xanthine ; c'est l'adénase qui donne l'hypoxanthine (à partir de l'adénine)."
+            },
+            {
+              "id": "h",
+              "reponse": "L'adénosine désaminase transforme l'adénine en hypoxanthine.",
+              "explication": "Faux : c'est l'adénase ; l'ADA agit sur l'adénosine."
+            },
+            {
+              "id": "i",
+              "reponse": "La xanthine oxydase transforme la guanine en xanthine.",
+              "explication": "Faux : c'est la guanase."
+            },
+            {
+              "id": "j",
+              "reponse": "La 5'-nucléotidase transforme les nucléosides en bases libres.",
+              "explication": "Faux : c'est la purine nucléoside phosphorylase ; la 5'-nucléotidase transforme les nucléotides en nucléosides."
+            },
+            {
+              "id": "k",
+              "reponse": "La purine nucléoside phosphorylase agit sur les nucléotides.",
+              "explication": "Faux : elle agit sur les nucléosides (erreur des notes : « nucléotides phosphorylases »)."
+            },
+            {
+              "id": "l",
+              "reponse": "L'adénase transforme l'adénosine en inosine.",
+              "explication": "Faux : c'est l'adénosine désaminase."
+            },
+            {
+              "id": "m",
+              "reponse": "La purine nucléoside phosphorylase transforme l'inosine en xanthine.",
+              "explication": "Faux : elle transforme l'inosine en hypoxanthine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Anomalies du métabolisme des purines"
+      },
+      "questions": [
+        {
+          "id": "q-gkvb0kx5",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles sont les trois formes cliniques de la goutte commune ?",
+          "cours": {
+            "surligner": "La goutte commune est la plus fréquente en clinique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Crise de goutte aiguë",
+              "synonymes": [
+                "Goutte aiguë",
+                "Crise aiguë"
+              ],
+              "explication": "Arthrite aiguë, typiquement du gros orteil."
+            },
+            {
+              "id": "b",
+              "reponse": "Goutte latente",
+              "explication": "Douleurs épisodiques, résolutives entre les crises."
+            },
+            {
+              "id": "c",
+              "reponse": "Goutte chronique tophacée",
+              "synonymes": [
+                "Goutte tophacée"
+              ],
+              "explication": "Rhumatisme goutteux, lithiase urique et tophus."
+            }
+          ]
+        },
+        {
+          "id": "q-yt5d6vh8",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les valeurs de référence de l'uricémie et de l'uraturie, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "valeurs de référence de l'uricémie"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'uricémie de référence de l'homme est de 330 ± 60 µmol/l.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "L'uricémie de référence de la femme est de 270 ± 60 µmol/l.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Le ± 60 µmol/l correspond à la variation physiologique.",
+              "explication": "Vrai : ce n'est pas l'incertitude de mesure."
+            },
+            {
+              "id": "d",
+              "reponse": "L'uraturie n'a pas de valeur normale fixe.",
+              "explication": "Vrai : elle dépend de l'hydratation."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "L'uricémie de référence de l'homme est de 270 ± 60 µmol/l.",
+              "explication": "Faux : c'est la valeur de la femme ; l'homme est à 330 ± 60 µmol/l."
+            },
+            {
+              "id": "f",
+              "reponse": "L'uricémie de référence de la femme est de 330 ± 60 µmol/l.",
+              "explication": "Faux : c'est la valeur de l'homme ; la femme est à 270 ± 60 µmol/l."
+            },
+            {
+              "id": "g",
+              "reponse": "Le ± 60 µmol/l correspond à l'incertitude de mesure.",
+              "explication": "Faux : c'est la variation physiologique."
+            },
+            {
+              "id": "h",
+              "reponse": "L'uricémie de référence de l'homme est de 330 ± 60 mmol/l.",
+              "explication": "Faux : l'unité est la µmol/l."
+            },
+            {
+              "id": "i",
+              "reponse": "L'uricémie de référence est la même chez l'homme et chez la femme.",
+              "explication": "Faux : elle est plus élevée chez l'homme."
+            },
+            {
+              "id": "j",
+              "reponse": "L'uraturie normale est fixe, quelle que soit l'hydratation.",
+              "explication": "Faux : elle dépend de l'hydratation."
+            }
+          ]
+        },
+        {
+          "id": "q-429di5tv",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la goutte commune, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "cristaux d'urate de sodium dans l'articulation"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La crise aiguë touche typiquement l'articulation métatarso-phalangienne du gros orteil.",
+              "explication": "Vrai : hallux rouge, gonflé, très douloureux."
+            },
+            {
+              "id": "b",
+              "reponse": "L'articulation atteinte contient des cristaux d'urate de sodium.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "L'inflammation est entretenue par la destruction des globules blancs qui phagocytent les cristaux.",
+              "explication": "Vrai : arthrite microcristalline."
+            },
+            {
+              "id": "d",
+              "reponse": "Les tophus sont des dépôts d'urate sous la peau, en regard des articulations.",
+              "explication": "Vrai : signe de goutte chronique tophacée."
+            },
+            {
+              "id": "e",
+              "reponse": "L'hyperuraturie est inconstante.",
+              "explication": "Vrai : elle peut se compliquer de lithiase urique."
+            },
+            {
+              "id": "f",
+              "reponse": "La production de novo d'acide urique y dépasse son élimination urinaire.",
+              "explication": "Vrai : production (+++) > excrétion (+)."
+            },
+            {
+              "id": "g",
+              "reponse": "Une alimentation trop riche favorise la goutte.",
+              "explication": "Vrai : c'est une pathologie des pays développés."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "La crise de goutte est une arthrite infectieuse.",
+              "explication": "Faux : c'est une arthrite microcristalline, non infectieuse."
+            },
+            {
+              "id": "i",
+              "reponse": "Les cristaux articulaires de la goutte sont des cristaux de xanthine.",
+              "explication": "Faux : ce sont des cristaux d'urate de sodium ; la xanthine donne des lithiases xanthinuriques en cas de xanthinurie."
+            },
+            {
+              "id": "j",
+              "reponse": "Les tophus sont des dépôts de cholestérol sous la peau.",
+              "explication": "Faux : ce sont des dépôts d'urate."
+            },
+            {
+              "id": "k",
+              "reponse": "L'hyperuraturie est constante dans la goutte.",
+              "explication": "Faux : elle est inconstante."
+            },
+            {
+              "id": "l",
+              "reponse": "Le traitement de fond peut être arrêté entre les crises.",
+              "explication": "Faux : dans la goutte latente, il ne doit pas être arrêté entre les crises."
+            },
+            {
+              "id": "m",
+              "reponse": "La goutte est surtout une pathologie des pays où l'alimentation est pauvre.",
+              "explication": "Faux : c'est une pathologie de pays développés, liée à une alimentation trop riche."
+            },
+            {
+              "id": "n",
+              "reponse": "Le mécanisme dominant de la goutte commune est un défaut d'excrétion urinaire.",
+              "explication": "Faux : la production de novo prédomine (+++) sur l'excrétion (+)."
+            }
+          ]
+        },
+        {
+          "id": "q-b505xd7r",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Sur quels leviers reposent les traitements hypo-uricémiants ?",
+          "cours": {
+            "surligner": "Traitements hypo-uricémiants : conseils diététiques"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Réduire les apports en purines (éviter viandes et abats).",
+              "explication": "Régime alimentaire pauvre en purines."
+            },
+            {
+              "id": "b",
+              "reponse": "Augmenter les apports hydriques, de préférence en eaux alcalines.",
+              "explication": "Conseils diététiques qui favorisent l'élimination et limitent la cristallisation."
+            },
+            {
+              "id": "c",
+              "reponse": "Augmenter l'élimination urinaire par les uricosuriques.",
+              "explication": "Ils inhibent la réabsorption tubulaire de l'acide urique."
+            },
+            {
+              "id": "d",
+              "reponse": "Bloquer en amont la synthèse par les inhibiteurs de l'uricosynthèse (allopurinol).",
+              "explication": "Ils empêchent la xanthine oxydase de former l'acide urique."
+            },
+            {
+              "id": "e",
+              "reponse": "Détruire en aval l'acide urique par les uricolytiques (urate oxydase).",
+              "explication": "Ces enzymes dégradent l'acide urique formé."
+            }
+          ]
+        },
+        {
+          "id": "q-dfv0fav5",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les médicaments de la goutte, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "L'allopurinol est un analogue structural de l'hypoxanthine"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La colchicine traite la crise douloureuse.",
+              "explication": "Vrai : elle freine les globules blancs et l'auto-entretien de l'inflammation."
+            },
+            {
+              "id": "b",
+              "reponse": "La colchicine est un traitement symptomatique.",
+              "explication": "Vrai : elle n'abaisse pas l'uricémie."
+            },
+            {
+              "id": "c",
+              "reponse": "L'allopurinol est un analogue structural de l'hypoxanthine.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La xanthine oxydase transforme l'allopurinol en alloxanthine.",
+              "explication": "Vrai : l'alloxanthine bloque ensuite la formation d'acide urique."
+            },
+            {
+              "id": "e",
+              "reponse": "Sous allopurinol, l'hypoxanthine et la xanthine s'accumulent en amont.",
+              "explication": "Vrai : elles sont plus solubles et éliminées dans les urines (un moindre mal)."
+            },
+            {
+              "id": "f",
+              "reponse": "Les uricosuriques inhibent la réabsorption tubulaire de l'acide urique.",
+              "explication": "Vrai : ils augmentent son élimination urinaire."
+            },
+            {
+              "id": "g",
+              "reponse": "Les uricolytiques sont des enzymes qui dégradent l'acide urique.",
+              "explication": "Vrai : uricase (urate oxydase)."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "La colchicine est un inhibiteur de l'uricosynthèse.",
+              "explication": "Faux : c'est l'allopurinol ; la colchicine agit sur l'inflammation."
+            },
+            {
+              "id": "i",
+              "reponse": "L'allopurinol est un analogue structural de l'acide urique.",
+              "explication": "Faux : c'est un analogue de l'hypoxanthine."
+            },
+            {
+              "id": "j",
+              "reponse": "L'allopurinol est une enzyme qui dégrade l'acide urique.",
+              "explication": "Faux : c'est un inhibiteur de la xanthine oxydase ; l'enzyme qui dégrade l'acide urique est l'urate oxydase."
+            },
+            {
+              "id": "k",
+              "reponse": "Les uricosuriques augmentent la réabsorption tubulaire de l'acide urique.",
+              "explication": "Faux : ils l'inhibent."
+            },
+            {
+              "id": "l",
+              "reponse": "L'acide urique est réabsorbé par la voie d'épargne.",
+              "explication": "Faux : sa réabsorption est tubulaire rénale ; la voie d'épargne recycle les bases puriques dans les cellules."
+            },
+            {
+              "id": "m",
+              "reponse": "La xanthine est moins soluble que l'acide urique.",
+              "explication": "Faux : l'hypoxanthine et la xanthine sont plus solubles et précipitent beaucoup moins."
+            },
+            {
+              "id": "n",
+              "reponse": "Les uricolytiques inhibent la xanthine oxydase.",
+              "explication": "Faux : ce sont les inhibiteurs de l'uricosynthèse (allopurinol) ; les uricolytiques dégradent l'acide urique déjà formé."
+            }
+          ]
+        },
+        {
+          "id": "q-fldhju19",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant le syndrome de Lesch-Nyhan, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "touchant presque exclusivement les garçons"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Il touche presque exclusivement les garçons.",
+              "explication": "Vrai : transmission récessive liée à l'X."
+            },
+            {
+              "id": "b",
+              "reponse": "Il est dû à une atteinte du gène HPRT1, situé sur le chromosome X.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Les femmes porteuses de la mutation sont conductrices.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Le nouveau-né est normal à la naissance.",
+              "explication": "Vrai : le placenta a éliminé les molécules toxiques pendant la grossesse."
+            },
+            {
+              "id": "e",
+              "reponse": "Il associe une atteinte neurologique pyramidale et extrapyramidale.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "Il comporte une tendance compulsive à l'automutilation.",
+              "explication": "Vrai : morsures des lèvres, de la langue, des doigts."
+            },
+            {
+              "id": "g",
+              "reponse": "Une hyperuricémie chez un petit enfant doit faire évoquer ce syndrome.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "h",
+              "reponse": "Les nombreuses mutations du gène expliquent des formes plus ou moins graves.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "Sa transmission est autosomique récessive.",
+              "explication": "Faux : elle est récessive liée à l'X ; l'autosomique récessive est celle de la xanthinurie ou des déficits en ADA et en PNP."
+            },
+            {
+              "id": "j",
+              "reponse": "Il touche surtout les filles.",
+              "explication": "Faux : les garçons, qui n'ont qu'un X, sont atteints."
+            },
+            {
+              "id": "k",
+              "reponse": "Les signes neurologiques sont présents dès la naissance.",
+              "explication": "Faux : l'enfant est normal à la naissance ; retard et hypotonie apparaissent en quelques mois."
+            },
+            {
+              "id": "l",
+              "reponse": "Il s'accompagne d'une hypo-uricémie.",
+              "explication": "Faux : il donne une hyperuricémie ; l'hypo-uricémie se voit par exemple dans le déficit en PNP."
+            },
+            {
+              "id": "m",
+              "reponse": "Il possède un marqueur biochimique spécifique.",
+              "explication": "Faux : il n'y a pas de marqueur biochimique réellement spécifique."
+            },
+            {
+              "id": "n",
+              "reponse": "Son gène est situé sur le chromosome 14.",
+              "explication": "Faux : c'est le gène du déficit en PNP ; HPRT1 est sur l'X."
+            },
+            {
+              "id": "o",
+              "reponse": "Il est dû à un déficit en APRT.",
+              "explication": "Faux : c'est un déficit en HGPRT."
+            }
+          ]
+        },
+        {
+          "id": "q-29bha9gu",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un garçon de 2 ans atteint du syndrome de Lesch-Nyhan présente une hyperuricémie. Quelles propositions expliquent cette hyperuricémie ?",
+          "cours": {
+            "surligner": "levée de l'inhibition de la PRPP amido-transférase"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'hypoxanthine n'est plus recyclée en IMP.",
+              "explication": "Vrai : c'est la réaction de l'HGPRT, déficitaire."
+            },
+            {
+              "id": "b",
+              "reponse": "La guanine n'est plus recyclée en GMP.",
+              "explication": "Vrai : c'est l'autre réaction de l'HGPRT."
+            },
+            {
+              "id": "c",
+              "reponse": "L'hypoxanthine et la guanine non recyclées sont dégradées en acide urique.",
+              "explication": "Vrai : via la xanthine, par la xanthine oxydase."
+            },
+            {
+              "id": "d",
+              "reponse": "Le défaut d'IMP et de GMP recyclés lève l'inhibition de la PRPP amido-transférase.",
+              "explication": "Vrai : le tronc commun n'est plus freiné par les nucléotides puriques."
+            },
+            {
+              "id": "e",
+              "reponse": "La biosynthèse de novo des purines est accrue.",
+              "explication": "Vrai : conséquence de la levée de l'inhibition du tronc commun ; davantage de purines finissent en acide urique."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'activité de l'HGPRT est excessive.",
+              "explication": "Faux : c'est un déficit d'activité de l'HGPRT."
+            },
+            {
+              "id": "g",
+              "reponse": "La xanthine oxydase est inhibée.",
+              "explication": "Faux : son inhibition (allopurinol, xanthinurie) fait baisser l'uricémie."
+            },
+            {
+              "id": "h",
+              "reponse": "La réabsorption tubulaire de l'acide urique est diminuée.",
+              "explication": "Faux : ce mécanisme donne une hypo-uricémie d'origine rénale."
+            },
+            {
+              "id": "i",
+              "reponse": "La PRPP amido-transférase est davantage inhibée par l'excès d'IMP et de GMP.",
+              "explication": "Faux : il y a défaut d'IMP et de GMP recyclés, donc levée de l'inhibition."
+            },
+            {
+              "id": "j",
+              "reponse": "La purine nucléoside phosphorylase est déficitaire.",
+              "explication": "Faux : ce déficit donne une hypo-uricémie et un déficit immunitaire."
+            },
+            {
+              "id": "k",
+              "reponse": "La biosynthèse de novo des purines est bloquée.",
+              "explication": "Faux : elle est au contraire accélérée."
+            }
+          ]
+        },
+        {
+          "id": "q-oetlc1wn",
+          "type": "qcu",
+          "niveau": "facile",
+          "question": "Sous quel seuil d'uricémie parle-t-on d'hypo-uricémie ? (une seule réponse attendue)",
+          "cours": {
+            "surligner": "Uricémie inférieure à"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "120 µmol/l",
+              "explication": "Vrai : l'hypo-uricémie est une uricémie inférieure à 120 µmol/l."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "b",
+              "reponse": "30 µmol/l",
+              "explication": "Faux : le seuil est de 120 µmol/l."
+            },
+            {
+              "id": "c",
+              "reponse": "60 µmol/l",
+              "explication": "Faux : le seuil est de 120 µmol/l."
+            },
+            {
+              "id": "d",
+              "reponse": "270 µmol/l",
+              "explication": "Faux : c'est l'uricémie de référence de la femme."
+            },
+            {
+              "id": "e",
+              "reponse": "330 µmol/l",
+              "explication": "Faux : c'est l'uricémie de référence de l'homme."
+            },
+            {
+              "id": "f",
+              "reponse": "120 mmol/l",
+              "explication": "Faux : l'unité est la µmol/l."
+            }
+          ]
+        },
+        {
+          "id": "q-s73pwl98",
+          "type": "qroc",
+          "niveau": "facile",
+          "question": "Quel médicament est la cause la plus fréquente d'hypo-uricémie ?",
+          "cours": {
+            "surligner": "cause la plus fréquente des hypo-uricémies"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Allopurinol",
+              "synonymes": [
+                "Zyloric"
+              ],
+              "explication": "Il inhibe la xanthine oxydase ; il faut le connaître pour ne pas évoquer à tort une maladie héréditaire rare."
+            }
+          ]
+        },
+        {
+          "id": "q-y89b8xxn",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les causes d'hypo-uricémie, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Xanthinurie par déficit en xanthine oxydase"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La xanthinurie héréditaire est due à un déficit en xanthine oxydase.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "La xanthinurie héréditaire se transmet sur le mode autosomique récessif.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "La xanthinurie est le plus souvent asymptomatique.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La xanthinurie expose à une lithiase xanthinurique.",
+              "explication": "Vrai : le risque est plus faible qu'avec l'acide urique."
+            },
+            {
+              "id": "e",
+              "reponse": "Le diagnostic de xanthinurie repose sur l'activité de la xanthine oxydase dans une biopsie hépatique ou intestinale.",
+              "explication": "Vrai (ou par recherche de mutations)."
+            },
+            {
+              "id": "f",
+              "reponse": "Le déficit combiné en xanthine oxydase et sulfite oxydase est lié à la carence d'un cofacteur à molybdène.",
+              "explication": "Vrai : il donne une encéphalopathie (convulsions néonatales, luxation du cristallin)."
+            },
+            {
+              "id": "g",
+              "reponse": "Une insuffisance hépatocellulaire grave peut entraîner une hypo-uricémie.",
+              "explication": "Vrai : la xanthine oxydase a un métabolisme hépatique."
+            },
+            {
+              "id": "h",
+              "reponse": "Les tubulopathies proximales peuvent entraîner une hypo-uricémie.",
+              "explication": "Vrai : par défaut de réabsorption rénale de l'acide urique."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "La xanthinurie héréditaire se transmet sur le mode récessif lié à l'X.",
+              "explication": "Faux : c'est le mode du syndrome de Lesch-Nyhan ; la xanthinurie est autosomique récessive."
+            },
+            {
+              "id": "j",
+              "reponse": "Le risque de lithiase est plus élevé dans la xanthinurie qu'avec l'acide urique.",
+              "explication": "Faux : il est plus faible."
+            },
+            {
+              "id": "k",
+              "reponse": "Le diagnostic de xanthinurie repose sur l'activité de la xanthine oxydase dans les hématies.",
+              "explication": "Faux : on la mesure sur une biopsie hépatique ou intestinale ; les hématies servent au dosage de l'ADA et de la PNP."
+            },
+            {
+              "id": "l",
+              "reponse": "Le déficit combiné en xanthine oxydase et sulfite oxydase est le plus souvent asymptomatique.",
+              "explication": "Faux : il donne une encéphalopathie ; c'est la xanthinurie isolée qui est souvent asymptomatique."
+            },
+            {
+              "id": "m",
+              "reponse": "L'hypo-uricémie est en elle-même une anomalie grave.",
+              "explication": "Faux : elle n'est pas grave en elle-même, mais sa cause peut l'être."
+            },
+            {
+              "id": "n",
+              "reponse": "Les causes héréditaires sont les causes les plus fréquentes d'hypo-uricémie.",
+              "explication": "Faux : les causes acquises sont les plus fréquentes, en tête l'allopurinol."
+            },
+            {
+              "id": "o",
+              "reponse": "L'hypo-uricémie donne habituellement des signes cliniques propres.",
+              "explication": "Faux : c'est une anomalie biologique de découverte souvent fortuite."
+            },
+            {
+              "id": "p",
+              "reponse": "Une insuffisance hépatocellulaire grave entraîne une hyperuricémie.",
+              "explication": "Faux : elle entraîne une hypo-uricémie."
+            }
+          ]
+        },
+        {
+          "id": "q-8ptqlazo",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Une hypo-uricémie est découverte fortuitement chez un adulte. Quelles propositions sont exactes pour orienter le diagnostic ?",
+          "cours": {
+            "surligner": "entraînent une fuite urinaire avec hypo-uricémie d'origine rénale"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Il faut d'abord rechercher un traitement par allopurinol.",
+              "explication": "Vrai : c'est la cause la plus fréquente, par inhibition de la xanthine oxydase."
+            },
+            {
+              "id": "b",
+              "reponse": "Une uraturie basse avec une excrétion urinaire élevée de xanthine oriente vers un défaut de production par déficit en xanthine oxydase.",
+              "explication": "Vrai : tableau de la xanthinurie (hypo-uraturie, xanthine et hypoxanthine urinaires élevées)."
+            },
+            {
+              "id": "c",
+              "reponse": "Une uraturie élevée oriente vers un défaut de réabsorption tubulaire de l'acide urique.",
+              "explication": "Vrai : dans les causes rénales, l'acide urique fuit dans les urines."
+            },
+            {
+              "id": "d",
+              "reponse": "Sous allopurinol, l'hypoxanthine et la xanthine s'accumulent en amont de l'enzyme bloquée.",
+              "explication": "Vrai : même logique que la xanthinurie héréditaire, d'où le risque de confusion."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "Une uraturie basse oriente vers une tubulopathie proximale.",
+              "explication": "Faux : dans les causes rénales, l'élimination urinaire de l'acide urique est augmentée."
+            },
+            {
+              "id": "f",
+              "reponse": "Toute hypo-uricémie s'accompagne d'une baisse de l'acide urique urinaire.",
+              "explication": "Faux : c'est vrai pour les défauts de production, pas pour les causes rénales."
+            },
+            {
+              "id": "g",
+              "reponse": "Un déficit en HGPRT peut expliquer cette hypo-uricémie.",
+              "explication": "Faux : il donne une hyperuricémie (syndrome de Lesch-Nyhan)."
+            },
+            {
+              "id": "h",
+              "reponse": "Dans la xanthinurie, l'excrétion urinaire de xanthine est diminuée.",
+              "explication": "Faux : elle est élevée, car la xanthine n'est plus transformée en acide urique."
+            },
+            {
+              "id": "i",
+              "reponse": "Un excès d'apport alimentaire en purines peut expliquer cette hypo-uricémie.",
+              "explication": "Faux : un apport riche en purines favorise l'hyperuricémie et la goutte."
+            },
+            {
+              "id": "j",
+              "reponse": "L'allopurinol fait baisser l'uricémie en augmentant la réabsorption tubulaire.",
+              "explication": "Faux : il inhibe la xanthine oxydase ; ce sont les uricosuriques qui agissent sur le tubule, en inhibant la réabsorption."
+            }
+          ]
+        },
+        {
+          "id": "q-1pvtsdyx",
+          "type": "qroc",
+          "niveau": "facile",
+          "question": "Le déficit de quelle enzyme du catabolisme des purines entraîne une immunodéficience combinée sévère (« enfants bulles ») ?",
+          "cours": {
+            "surligner": "associée à une immunodéficience combinée sévère"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Adénosine désaminase",
+              "synonymes": [
+                "ADA"
+              ],
+              "explication": "Le déficit en ADA atteint l'immunité humorale (B) et cellulaire (T)."
+            }
+          ]
+        },
+        {
+          "id": "q-7t09xuvs",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant le déficit en adénosine désaminase (ADA), quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "toxicité du désoxyATP et diminution de la synthèse"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Il atteint l'immunité humorale et l'immunité cellulaire.",
+              "explication": "Vrai : lymphocytes B et T."
+            },
+            {
+              "id": "b",
+              "reponse": "Sa transmission est autosomique récessive.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Les infections récurrentes débutent dès les premières semaines ou les premiers mois de vie.",
+              "explication": "Vrai : une fois épuisés les anticorps transmis par la mère."
+            },
+            {
+              "id": "d",
+              "reponse": "Il entraîne une accumulation plasmatique d'adénosine et de désoxyadénosine.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Le dATP accumulé est toxique et diminue la synthèse de l'ADN.",
+              "explication": "Vrai : ce qui touche les cellules lymphoïdes, qui se multiplient beaucoup."
+            },
+            {
+              "id": "f",
+              "reponse": "L'activité ADA est diminuée dans les hématies.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "g",
+              "reponse": "Il s'accompagne d'une lymphopénie B et T majeure.",
+              "explication": "Vrai, avec une hypo- ou agammaglobulinémie."
+            },
+            {
+              "id": "h",
+              "reponse": "L'immunodéficience combinée sévère fait désormais partie du dépistage néonatal.",
+              "explication": "Vrai (dit à l'oral) : on peut traiter avant les infections graves."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "Il n'atteint que l'immunité cellulaire.",
+              "explication": "Faux : c'est le déficit en PNP ; le déficit en ADA atteint aussi l'immunité humorale."
+            },
+            {
+              "id": "j",
+              "reponse": "Sa transmission est récessive liée à l'X.",
+              "explication": "Faux : c'est le mode du syndrome de Lesch-Nyhan."
+            },
+            {
+              "id": "k",
+              "reponse": "Il perturbe la conversion de l'inosine en hypoxanthine.",
+              "explication": "Faux : c'est la réaction de la PNP ; l'ADA convertit l'adénosine en inosine."
+            },
+            {
+              "id": "l",
+              "reponse": "Il entraîne une diminution du dATP lymphocytaire.",
+              "explication": "Faux : le dATP s'accumule (ainsi que l'ATP et l'AMPc)."
+            },
+            {
+              "id": "m",
+              "reponse": "Les infections débutent typiquement à l'adolescence.",
+              "explication": "Faux : elles débutent dès les premières semaines ou mois de vie."
+            },
+            {
+              "id": "n",
+              "reponse": "Le déficit en ADA est diagnostiqué par l'activité de l'enzyme sur une biopsie hépatique.",
+              "explication": "Faux : l'activité ADA se mesure dans les hématies ; la biopsie hépatique sert au diagnostic de la xanthinurie."
+            },
+            {
+              "id": "o",
+              "reponse": "Il entraîne une hyperglobulinémie.",
+              "explication": "Faux : il entraîne une hypo- ou agammaglobulinémie."
+            }
+          ]
+        },
+        {
+          "id": "q-ultmetei",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un enfant de 3 ans présente un retard mental, des infections récurrentes, une hypo-uricémie et une excrétion urinaire accrue de nucléosides. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "La PNP catalyse la phosphorolyse de l'inosine"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le tableau évoque un déficit en purine nucléoside phosphorylase (PNP).",
+              "explication": "Vrai : hypo-uricémie, nucléosides urinaires, retard mental et infections chez un enfant de 8 mois à 6 ans."
+            },
+            {
+              "id": "b",
+              "reponse": "L'enzyme déficitaire transforme normalement l'inosine et la guanosine en hypoxanthine et guanine.",
+              "explication": "Vrai : phosphorolyse avec libération de ribose-1-phosphate."
+            },
+            {
+              "id": "c",
+              "reponse": "L'hypo-uricémie s'explique par un défaut de formation des bases dégradées en acide urique.",
+              "explication": "Vrai : sans PNP, les nucléosides ne donnent plus les bases qui aboutissent à l'acide urique."
+            },
+            {
+              "id": "d",
+              "reponse": "Le déficit immunitaire porte sur l'immunité cellulaire (lymphocytes T).",
+              "explication": "Vrai : seulement l'immunité T."
+            },
+            {
+              "id": "e",
+              "reponse": "La transmission est autosomique récessive.",
+              "explication": "Vrai : gène sur le chromosome 14."
+            },
+            {
+              "id": "f",
+              "reponse": "Le diagnostic se confirme par la baisse de l'activité PNP dans les hématies.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Le tableau évoque un syndrome de Lesch-Nyhan.",
+              "explication": "Faux : le Lesch-Nyhan donne une hyperuricémie, pas d'infections."
+            },
+            {
+              "id": "h",
+              "reponse": "Le tableau évoque une xanthinurie héréditaire.",
+              "explication": "Faux : elle donne une hypo-uricémie mais pas d'infections ni d'excrétion de nucléosides ; c'est la xanthine qui est éliminée."
+            },
+            {
+              "id": "i",
+              "reponse": "Le déficit immunitaire touche à la fois les lymphocytes B et T.",
+              "explication": "Faux : c'est le déficit en ADA ; le déficit en PNP ne touche que l'immunité T."
+            },
+            {
+              "id": "j",
+              "reponse": "L'enzyme déficitaire transforme normalement l'adénosine en inosine.",
+              "explication": "Faux : c'est l'adénosine désaminase."
+            },
+            {
+              "id": "k",
+              "reponse": "Le gène en cause est porté par le chromosome X.",
+              "explication": "Faux : c'est HPRT1 (Lesch-Nyhan) ; le gène de la PNP est sur le chromosome 14."
+            },
+            {
+              "id": "l",
+              "reponse": "Ce déficit est la première maladie héréditaire traitée par thérapie génique.",
+              "explication": "Faux : c'est le déficit en ADA (1990), et non le déficit en PNP."
+            },
+            {
+              "id": "m",
+              "reponse": "L'hypo-uricémie s'explique par une inhibition de la xanthine oxydase.",
+              "explication": "Faux : la xanthine oxydase est normale ; le défaut se situe plus haut, au passage nucléoside → base."
+            }
+          ]
+        },
+        {
+          "id": "q-wfk9uqsg",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un patient reçoit une chimiothérapie pour une leucémie aiguë. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Rasburicase dans les hémopathies"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La destruction massive de cellules libère beaucoup de bases puriques.",
+              "explication": "Vrai : l'ADN libéré est dégradé jusqu'à l'acide urique."
+            },
+            {
+              "id": "b",
+              "reponse": "Il est exposé à des dépôts d'acide urique.",
+              "explication": "Vrai : d'où un traitement hypo-uricémiant préventif."
+            },
+            {
+              "id": "c",
+              "reponse": "La rasburicase est utilisée contre la toxicité rénale de l'hyperuricémie lors des lyses tumorales.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La rasburicase est une urate oxydase, de la classe des uricolytiques.",
+              "explication": "Vrai : elle dégrade l'acide urique déjà formé."
+            },
+            {
+              "id": "e",
+              "reponse": "Sous rasburicase, l'enzyme continue de dégrader l'acide urique dans le tube de prélèvement.",
+              "explication": "Vrai : l'uricémie mesurée peut être effondrée, proche de 0."
+            },
+            {
+              "id": "f",
+              "reponse": "Sous rasburicase, une hypo-uricémie est attendue et n'évoque pas une maladie héréditaire.",
+              "explication": "Vrai : c'est une cause acquise d'hypo-uricémie."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "L'allopurinol est l'enzyme qui continue de dégrader l'acide urique dans le tube.",
+              "explication": "Faux : l'allopurinol n'est pas une enzyme ; c'est l'urate oxydase (rasburicase)."
+            },
+            {
+              "id": "h",
+              "reponse": "La rasburicase inhibe la xanthine oxydase.",
+              "explication": "Faux : c'est le mode d'action de l'allopurinol ; la rasburicase dégrade l'acide urique."
+            },
+            {
+              "id": "i",
+              "reponse": "La rasburicase est un uricosurique.",
+              "explication": "Faux : c'est un uricolytique ; les uricosuriques inhibent la réabsorption tubulaire."
+            },
+            {
+              "id": "j",
+              "reponse": "La lyse cellulaire libère surtout de l'urée, issue de l'ADN.",
+              "explication": "Faux : l'ADN libère des bases puriques dégradées en acide urique ; l'urée vient des protéines."
+            },
+            {
+              "id": "k",
+              "reponse": "Une uricémie proche de 0 sous rasburicase doit faire évoquer une xanthinurie héréditaire.",
+              "explication": "Faux : c'est l'effet attendu du traitement, y compris dans le tube."
+            },
+            {
+              "id": "l",
+              "reponse": "La colchicine est le traitement préventif de l'hyperuricémie de lyse.",
+              "explication": "Faux : la colchicine traite la crise douloureuse ; elle n'abaisse pas l'uricémie."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

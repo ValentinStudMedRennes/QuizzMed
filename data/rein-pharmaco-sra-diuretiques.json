@@ -1,0 +1,3130 @@
+{
+  "meta": {
+    "theme": "Reins et voies urinaires",
+    "section": "Pharmacologie",
+    "titre": "Pharmacologie du système rénine-angiotensine et des diurétiques",
+    "description": "Régulation de la pression artérielle, stratégie de traitement de l'HTA, IEC, ARA II, inhibiteurs de la rénine et les trois classes de diurétiques, avec leurs interactions.",
+    "version": "6.3",
+    "cours": {
+      "fichier": "rein-pharmaco-sra-diuretiques.pdf"
+    }
+  },
+  "chapitres": [
+    {
+      "meta": {
+        "titre": "HTA : rappels et complications"
+      },
+      "questions": [
+        {
+          "id": "q-ei3pxj1s",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quels sont les mécanismes à l'origine de l'HTA essentielle ?",
+          "cours": {
+            "surligner": "rigidification des parois artérielles, favorisée surtout par l'âge"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Un défaut d'excrétion du sodium.",
+              "explication": "C'est le premier mécanisme de l'HTA essentielle : le Na⁺ est mal éliminé par le rein."
+            },
+            {
+              "id": "b",
+              "reponse": "L'eau suit le sodium : il en résulte une rétention d'eau et une hypervolémie.",
+              "explication": "La rétention de Na⁺ entraîne celle de l'eau, donc une augmentation de la volémie qui élève la PA."
+            },
+            {
+              "id": "c",
+              "reponse": "Une rigidification des parois artérielles, favorisée surtout par l'âge.",
+              "explication": "C'est le second mécanisme : les artères rigides augmentent la pression."
+            }
+          ]
+        },
+        {
+          "id": "q-z8o5nna1",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant l'HTA de l'adulte, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "PAS supérieure à 140 mmHg"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'HTA essentielle (primaire) représente 90 % des cas chez l'adulte.",
+              "explication": "Les HTA secondaires ne représentent que 10 % des cas."
+            },
+            {
+              "id": "b",
+              "reponse": "L'HTA est définie par une PAS supérieure à 140 mmHg et/ou une PAD supérieure à 90 mmHg.",
+              "explication": "Ce sont les seuils donnés par le cours."
+            },
+            {
+              "id": "c",
+              "reponse": "La consommation de sel, la surcharge pondérale, la sédentarité, le tabac et le stress sont des facteurs aggravants.",
+              "explication": "Ce sont les facteurs environnementaux liés au mode de vie, qui jouent un rôle majeur."
+            },
+            {
+              "id": "d",
+              "reponse": "Il existe une corrélation positive entre le niveau de PA et la survenue de maladies cardiovasculaires.",
+              "explication": "Plus la PA est élevée, plus le risque cardiovasculaire augmente."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "L'HTA secondaire représente 90 % des cas chez l'adulte.",
+              "explication": "Faux : c'est l'HTA essentielle qui représente 90 % des cas ; l'HTA secondaire en représente 10 %."
+            },
+            {
+              "id": "f",
+              "reponse": "L'HTA est définie par une PAS supérieure à 160 mmHg.",
+              "explication": "Faux : le seuil de PAS est 140 mmHg."
+            },
+            {
+              "id": "g",
+              "reponse": "L'HTA est définie par une PAD supérieure à 100 mmHg.",
+              "explication": "Faux : le seuil de PAD est 90 mmHg."
+            },
+            {
+              "id": "h",
+              "reponse": "L'HTA essentielle s'accompagne d'une hypovolémie.",
+              "explication": "Faux : la rétention de Na⁺ et d'eau entraîne une hypervolémie."
+            },
+            {
+              "id": "i",
+              "reponse": "Le niveau de PA n'a pas de lien avec le risque cardiovasculaire.",
+              "explication": "Faux : la corrélation entre PA et maladies cardiovasculaires est positive."
+            },
+            {
+              "id": "j",
+              "reponse": "L'HTA essentielle est due à un excès d'excrétion du sodium.",
+              "explication": "Faux : c'est un défaut d'excrétion du sodium."
+            }
+          ]
+        },
+        {
+          "id": "q-w0lf0i85",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles sont les complications de l'HTA citées dans le cours ?",
+          "cours": {
+            "surligner": "Les complications sont multiples"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Insuffisance cardiaque",
+              "synonymes": [
+                "IC"
+              ],
+              "explication": "Complication cardiaque de l'HTA."
+            },
+            {
+              "id": "b",
+              "reponse": "Maladies coronariennes",
+              "synonymes": [
+                "Maladie coronarienne",
+                "Coronaropathie"
+              ],
+              "explication": "Angine de poitrine et infarctus du myocarde."
+            },
+            {
+              "id": "c",
+              "reponse": "Accident vasculaire cérébral",
+              "synonymes": [
+                "AVC"
+              ],
+              "explication": "Ischémique ou hémorragique."
+            },
+            {
+              "id": "d",
+              "reponse": "Néphropathie hypertensive",
+              "synonymes": [
+                "Insuffisance rénale chronique"
+              ],
+              "explication": "Elle évolue vers l'insuffisance rénale chronique."
+            },
+            {
+              "id": "e",
+              "reponse": "Rétinopathie hypertensive",
+              "synonymes": [
+                "Rétinopathie"
+              ],
+              "explication": "Atteinte de la rétine liée à l'HTA."
+            }
+          ]
+        },
+        {
+          "id": "q-0t46pgp1",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant le risque de complication de l'HTA, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Le risque de complication dépend de plusieurs éléments"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Il augmente avec les valeurs de la pression artérielle.",
+              "explication": "Plus la PA augmente, plus le risque cardiovasculaire augmente."
+            },
+            {
+              "id": "b",
+              "reponse": "Il dépend de l'atteinte des organes cibles.",
+              "explication": "C'est un des éléments du risque listés par le cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Il est plus élevé en cas de diabète préexistant.",
+              "explication": "La préexistence d'un risque cardiovasculaire (atteinte cardiovasculaire, diabète, IRC) l'augmente."
+            },
+            {
+              "id": "d",
+              "reponse": "Il est plus élevé en cas d'insuffisance rénale chronique préexistante.",
+              "explication": "L'IRC fait partie des risques cardiovasculaires préexistants."
+            },
+            {
+              "id": "e",
+              "reponse": "Il repose sur une évaluation du risque cardiovasculaire global.",
+              "explication": "C'est le dernier élément cité par le cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Il est indépendant des valeurs de la pression artérielle.",
+              "explication": "Faux : il augmente avec les valeurs de la PA."
+            },
+            {
+              "id": "g",
+              "reponse": "Il ne dépend que de la pression artérielle diastolique.",
+              "explication": "Faux : il dépend des valeurs de PA, de l'atteinte des organes cibles et du risque cardiovasculaire préexistant."
+            },
+            {
+              "id": "h",
+              "reponse": "Le diabète n'influence pas le risque de complication.",
+              "explication": "Faux : le diabète est un risque cardiovasculaire préexistant qui l'augmente."
+            },
+            {
+              "id": "i",
+              "reponse": "L'atteinte des organes cibles n'est pas prise en compte.",
+              "explication": "Faux : c'est un des éléments du risque."
+            },
+            {
+              "id": "j",
+              "reponse": "La rigidité artérielle diminue avec l'âge.",
+              "explication": "Faux : la rigidification des parois artérielles est favorisée par l'âge."
+            },
+            {
+              "id": "k",
+              "reponse": "La sédentarité est un facteur protecteur.",
+              "explication": "Faux : c'est un facteur aggravant lié au mode de vie."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Régulation de la pression artérielle"
+      },
+      "questions": [
+        {
+          "id": "q-mj827e0g",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quels sont les trois systèmes de régulation de la pression artérielle, du plus rapide au plus lent ?",
+          "cours": {
+            "surligner": "Trois systèmes régulent la pression artérielle"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "1. Le système sympathique, à court terme.",
+              "explication": "Régulation nerveuse : réponse de l'ordre de la milliseconde, effets brefs."
+            },
+            {
+              "id": "b",
+              "reponse": "2. Le système rénine-angiotensine-aldostérone, à moyen terme.",
+              "explication": "Régulation hormonale : réponse en heures ou jours, effets de longue durée."
+            },
+            {
+              "id": "c",
+              "reponse": "3. Le système arginine-vasopressine, à long terme.",
+              "explication": "Régulation hormonale : réponse en jours ou mois, effets de longue durée."
+            }
+          ]
+        },
+        {
+          "id": "q-ewcc17yb",
+          "type": "qroc",
+          "niveau": "facile",
+          "question": "La pression artérielle est égale au débit cardiaque multiplié par quel facteur ?",
+          "cours": {
+            "surligner": "c'est surtout la résistance périphérique totale qui est en jeu"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Résistances périphériques totales",
+              "synonymes": [
+                "RPT",
+                "Résistance périphérique totale"
+              ],
+              "explication": "PA = débit cardiaque × résistances périphériques totales ; c'est surtout la RPT qui est en jeu dans ce cours."
+            }
+          ]
+        },
+        {
+          "id": "q-gb8v51jk",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les barorécepteurs de la régulation sympathique, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Elle dépend des barorécepteurs carotidiens et aortiques"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ce sont des cellules neuronales sensibles à l'étirement de la paroi des vaisseaux.",
+              "explication": "C'est leur définition dans le cours."
+            },
+            {
+              "id": "b",
+              "reponse": "Ils sont situés dans la couche musculaire des vaisseaux.",
+              "explication": "Le schéma les place dans le muscle lisse de la média."
+            },
+            {
+              "id": "c",
+              "reponse": "Les barorécepteurs carotidiens transmettent l'information par le nerf de Hering.",
+              "explication": "Nerf de Hering : carotidiens."
+            },
+            {
+              "id": "d",
+              "reponse": "Les barorécepteurs aortiques transmettent l'information par le nerf de Cyon.",
+              "explication": "Nerf de Cyon : aortiques."
+            },
+            {
+              "id": "e",
+              "reponse": "L'information est transmise au bulbe rachidien.",
+              "explication": "Le bulbe renvoie une réponse au cœur et aux vaisseaux."
+            },
+            {
+              "id": "f",
+              "reponse": "La réponse est rapide, de l'ordre de la milliseconde.",
+              "explication": "C'est une régulation nerveuse à court terme."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Les barorécepteurs carotidiens transmettent l'information par le nerf de Cyon.",
+              "explication": "Faux : le nerf de Cyon porte l'information des barorécepteurs aortiques ; les carotidiens passent par le nerf de Hering."
+            },
+            {
+              "id": "h",
+              "reponse": "Les barorécepteurs sont sensibles à la concentration plasmatique de sodium.",
+              "explication": "Faux : ils sont sensibles à l'étirement de la paroi."
+            },
+            {
+              "id": "i",
+              "reponse": "Les barorécepteurs sont situés dans l'adventice.",
+              "explication": "Faux : ils sont dans la couche musculaire (média)."
+            },
+            {
+              "id": "j",
+              "reponse": "La régulation sympathique est de type hormonal.",
+              "explication": "Faux : elle est de type nerveux ; les régulations hormonales sont le SRAA et la vasopressine."
+            },
+            {
+              "id": "k",
+              "reponse": "Les effets de la régulation sympathique sont de longue durée.",
+              "explication": "Faux : ils sont de courte durée ; ce sont le SRAA et la vasopressine qui ont des effets prolongés."
+            },
+            {
+              "id": "l",
+              "reponse": "L'information est transmise à l'hypophyse.",
+              "explication": "Faux : elle est transmise au bulbe rachidien ; l'hypophyse sécrète la vasopressine."
+            }
+          ]
+        },
+        {
+          "id": "q-xpjv6wds",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "En réponse à une hypertension détectée par les barorécepteurs, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "le système parasympathique est stimulé et provoque le relâchement"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le système sympathique est inhibé.",
+              "explication": "Le bulbe hypostimule le sympathique (récepteurs β cardiaques)."
+            },
+            {
+              "id": "b",
+              "reponse": "Le système parasympathique est stimulé, via les récepteurs muscariniques.",
+              "explication": "Il relâche les cellules cardiaques."
+            },
+            {
+              "id": "c",
+              "reponse": "Les fibres vasomotrices sont inhibées.",
+              "explication": "Ce qui relâche la résistance périphérique."
+            },
+            {
+              "id": "d",
+              "reponse": "La fréquence cardiaque et le débit cardiaque diminuent.",
+              "explication": "Baisse de la FC et du volume d'éjection, donc du débit."
+            },
+            {
+              "id": "e",
+              "reponse": "Une vasodilatation diminue la résistance périphérique.",
+              "explication": "D'où une baisse globale de la tension artérielle."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Le système sympathique est stimulé.",
+              "explication": "Faux : c'est la réponse à une hypotension."
+            },
+            {
+              "id": "g",
+              "reponse": "Le système parasympathique est inhibé.",
+              "explication": "Faux : c'est la réponse à une hypotension."
+            },
+            {
+              "id": "h",
+              "reponse": "Une vasoconstriction augmente la résistance périphérique via les récepteurs α.",
+              "explication": "Faux : c'est la réponse à une hypotension."
+            },
+            {
+              "id": "i",
+              "reponse": "Le volume d'éjection augmente.",
+              "explication": "Faux : il diminue en cas d'hypertension ; il augmente en cas d'hypotension."
+            },
+            {
+              "id": "j",
+              "reponse": "La réponse passe par la sécrétion d'aldostérone.",
+              "explication": "Faux : l'aldostérone appartient au SRAA, régulation hormonale à moyen terme."
+            },
+            {
+              "id": "k",
+              "reponse": "La réponse met plusieurs heures à s'installer.",
+              "explication": "Faux : la régulation sympathique répond en millisecondes ; ce délai est celui du SRAA."
+            }
+          ]
+        },
+        {
+          "id": "q-kjxdzkf5",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Décrivez la cascade du système rénine-angiotensine-aldostérone et ses effets.",
+          "cours": {
+            "surligner": "La rénine catalyse la transformation de l'angiotensinogène"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La rénine est sécrétée par le rein.",
+              "explication": "Sa sécrétion est déclenchée via des mécanorécepteurs des vaisseaux rénaux."
+            },
+            {
+              "id": "b",
+              "reponse": "La rénine transforme l'angiotensinogène, d'origine hépatique, en angiotensine I.",
+              "explication": "Première étape de la cascade."
+            },
+            {
+              "id": "c",
+              "reponse": "L'enzyme de conversion transforme l'angiotensine I en angiotensine II.",
+              "explication": "Étape bloquée par les IEC."
+            },
+            {
+              "id": "d",
+              "reponse": "L'angiotensine II provoque une vasoconstriction.",
+              "explication": "Elle augmente la résistance périphérique."
+            },
+            {
+              "id": "e",
+              "reponse": "L'angiotensine II stimule la sécrétion d'aldostérone.",
+              "explication": "Par ses récepteurs, notamment au niveau surrénalien."
+            },
+            {
+              "id": "f",
+              "reponse": "L'aldostérone augmente la rétention de sodium et d'eau.",
+              "explication": "D'où une hausse de la volémie et de la tension artérielle."
+            }
+          ]
+        },
+        {
+          "id": "q-98u815bs",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant l'angiotensine II, l'aldostérone et l'enzyme de conversion, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "L'aldostérone n'agit en réalité que sur le sodium"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'aldostérone n'agit en réalité que sur le sodium ; l'eau suit le sodium.",
+              "explication": "« L'aldostérone retient l'eau » est un raccourci volontaire (dit à l'oral)."
+            },
+            {
+              "id": "b",
+              "reponse": "L'enzyme de conversion dégrade la bradykinine en une forme inactive.",
+              "explication": "Elle n'agit pas seulement sur l'angiotensine."
+            },
+            {
+              "id": "c",
+              "reponse": "La bradykinine est notamment responsable de la toux.",
+              "explication": "C'est ce qui explique la toux sous IEC."
+            },
+            {
+              "id": "d",
+              "reponse": "L'angiotensine II stimule la libération de noradrénaline.",
+              "explication": "C'est une de ses trois branches d'action, avec la vasoconstriction et l'aldostérone."
+            },
+            {
+              "id": "e",
+              "reponse": "Le SRAA est une régulation hormonale dont la réponse s'installe en heures ou en jours.",
+              "explication": "Régulation à moyen terme, effets de longue durée."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'enzyme de conversion active la bradykinine.",
+              "explication": "Faux : elle la rend inactive."
+            },
+            {
+              "id": "g",
+              "reponse": "La rénine transforme l'angiotensine I en angiotensine II.",
+              "explication": "Faux : c'est le rôle de l'enzyme de conversion ; la rénine agit sur l'angiotensinogène."
+            },
+            {
+              "id": "h",
+              "reponse": "L'angiotensinogène est d'origine rénale.",
+              "explication": "Faux : il est d'origine hépatique ; c'est la rénine qui vient du rein."
+            },
+            {
+              "id": "i",
+              "reponse": "L'aldostérone diminue la réabsorption de sodium.",
+              "explication": "Faux : elle augmente la rétention de sodium."
+            },
+            {
+              "id": "j",
+              "reponse": "L'angiotensine II provoque une vasodilatation.",
+              "explication": "Faux : elle provoque une vasoconstriction ; la vasodilatation est inhibée dans la cascade."
+            },
+            {
+              "id": "k",
+              "reponse": "Le SRAA est une régulation nerveuse.",
+              "explication": "Faux : c'est la régulation sympathique qui est nerveuse."
+            }
+          ]
+        },
+        {
+          "id": "q-a8erf0ka",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant l'arginine-vasopressine, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "les récepteurs V2, rénaux, qui augmentent la rétention"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Elle est aussi appelée hormone antidiurétique (ADH).",
+              "explication": "AVP = ADH."
+            },
+            {
+              "id": "b",
+              "reponse": "Elle est sécrétée par l'hypophyse en cas d'hypotension.",
+              "explication": "Elle augmente alors la tension artérielle."
+            },
+            {
+              "id": "c",
+              "reponse": "Les récepteurs V1 sont vasculaires et favorisent la vasoconstriction.",
+              "explication": "Ils réactivent la résistance périphérique."
+            },
+            {
+              "id": "d",
+              "reponse": "Les récepteurs V2 sont rénaux et augmentent la rétention de Na⁺ et d'eau.",
+              "explication": "D'où une hausse de la volémie."
+            },
+            {
+              "id": "e",
+              "reponse": "Elle assure la régulation à long terme de la pression artérielle.",
+              "explication": "Réponse en jours ou mois."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Les récepteurs V1 sont rénaux.",
+              "explication": "Faux : les V1 sont vasculaires ; les rénaux sont les V2."
+            },
+            {
+              "id": "g",
+              "reponse": "Les récepteurs V2 sont vasculaires et favorisent la vasoconstriction.",
+              "explication": "Faux : c'est le rôle des V1 ; les V2 sont rénaux."
+            },
+            {
+              "id": "h",
+              "reponse": "Elle est sécrétée par la surrénale.",
+              "explication": "Faux : elle est sécrétée par l'hypophyse ; la surrénale sécrète l'aldostérone."
+            },
+            {
+              "id": "i",
+              "reponse": "Elle est sécrétée en cas d'hypertension pour faire baisser la PA.",
+              "explication": "Faux : elle est sécrétée en cas d'hypotension et augmente la PA."
+            },
+            {
+              "id": "j",
+              "reponse": "Elle diminue la réabsorption rénale d'eau.",
+              "explication": "Faux : elle augmente la rétention d'eau."
+            },
+            {
+              "id": "k",
+              "reponse": "Elle assure la régulation à court terme de la pression artérielle.",
+              "explication": "Faux : c'est le rôle du système sympathique ; la vasopressine agit à long terme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Stratégie de traitement de l'HTA"
+      },
+      "questions": [
+        {
+          "id": "q-zrz6k73l",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quelle est la stratégie médicamenteuse de première intention recommandée dans l'HTA ?",
+          "cours": {
+            "surligner": "bithérapie antihypertensive à faible dose"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une bithérapie d'emblée.",
+              "explication": "Une monothérapie ne suffit pas à réduire la morbidité cardiovasculaire dans le cas habituel."
+            },
+            {
+              "id": "b",
+              "reponse": "À faible dose.",
+              "explication": "Bithérapie antihypertensive à faible dose."
+            },
+            {
+              "id": "c",
+              "reponse": "De deux classes différentes.",
+              "explication": "L'une agissant sur le SRA, l'autre en dehors."
+            },
+            {
+              "id": "d",
+              "reponse": "Un IEC ou un ARA II, associé à un inhibiteur calcique ou à un diurétique.",
+              "explication": "C'est l'association recommandée en première intention."
+            },
+            {
+              "id": "e",
+              "reponse": "De préférence en association fixe dans un seul comprimé.",
+              "explication": "Pour faciliter l'observance chez des patients sans symptôme."
+            },
+            {
+              "id": "f",
+              "reponse": "Avec évaluation de l'effet au bout de 1 à 3 mois.",
+              "explication": "C'est le délai de réévaluation recommandé."
+            },
+            {
+              "id": "g",
+              "reponse": "Associée aux mesures hygiéno-diététiques.",
+              "explication": "La modification du mode de vie accompagne le traitement pharmacologique."
+            }
+          ]
+        },
+        {
+          "id": "q-hg5aj99q",
+          "type": "qrp",
+          "nb_bonnes": 2,
+          "niveau": "modere",
+          "question": "Quelles associations sont recommandées en première intention dans l'HTA ? (2 réponses attendues)",
+          "cours": {
+            "surligner": "La première intention est une bithérapie associant un IEC"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "IEC + inhibiteur calcique",
+              "explication": "Bloqueur du SRA + inhibiteur calcique : association de première intention."
+            },
+            {
+              "id": "b",
+              "reponse": "ARA II + inhibiteur calcique",
+              "explication": "Bloqueur du SRA + inhibiteur calcique : association de première intention."
+            },
+            {
+              "id": "c",
+              "reponse": "IEC + diurétique thiazidique",
+              "explication": "Bloqueur du SRA + diurétique : association de première intention."
+            },
+            {
+              "id": "d",
+              "reponse": "ARA II + diurétique thiazidique",
+              "explication": "Bloqueur du SRA + diurétique : association de première intention."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "IEC + ARA II",
+              "explication": "Faux : les deux ont les mêmes effets, qui s'additionnent ; aucun avantage à les associer, au contraire."
+            },
+            {
+              "id": "f",
+              "reponse": "β-bloquant + inhibiteur calcique",
+              "explication": "Faux : les β-bloquants sont réservés à des indications particulières (post-IDM, insuffisance cardiaque, angor)."
+            },
+            {
+              "id": "g",
+              "reponse": "β-bloquant + diurétique thiazidique",
+              "explication": "Faux : les β-bloquants sont réservés à des indications particulières."
+            },
+            {
+              "id": "h",
+              "reponse": "Diurétique thiazidique + diurétique de l'anse",
+              "explication": "Faux : association non recommandée ; deux hypokaliémiants de surcroît."
+            },
+            {
+              "id": "i",
+              "reponse": "ARA II + inhibiteur de la rénine",
+              "explication": "Faux : addition d'effets (hypotension, hyperkaliémie) ; l'aliskirène a en outre été retiré du marché."
+            },
+            {
+              "id": "j",
+              "reponse": "Spironolactone + diurétique thiazidique",
+              "explication": "Faux : la spironolactone n'intervient qu'en cas d'HTA résistante, après la trithérapie."
+            }
+          ]
+        },
+        {
+          "id": "q-g0r175xw",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la monothérapie et les β-bloquants dans l'HTA, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "On n'ajoute un β-bloquant que s'il existe une indication"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La monothérapie est préférée chez le patient âgé et fragile.",
+              "explication": "Situation où une monothérapie se discute."
+            },
+            {
+              "id": "b",
+              "reponse": "La monothérapie est préférée en cas de risque d'hypotension orthostatique.",
+              "explication": "Pour éviter une chute au lever."
+            },
+            {
+              "id": "c",
+              "reponse": "On n'ajoute un β-bloquant qu'en cas d'indication cardiovasculaire concomitante.",
+              "explication": "Par exemple une angine de poitrine."
+            },
+            {
+              "id": "d",
+              "reponse": "Un β-bloquant peut être ajouté en post-infarctus ou en cas d'insuffisance cardiaque.",
+              "explication": "Ce sont des indications impératives des β-bloquants."
+            },
+            {
+              "id": "e",
+              "reponse": "Un β-bloquant peut être ajouté chez un patient très tachycarde.",
+              "explication": "Indication citée par le cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "La monothérapie est préférée chez le patient jeune sans comorbidité.",
+              "explication": "Faux : dans le cas habituel, un traitement unique est trop peu efficace, d'où la bithérapie."
+            },
+            {
+              "id": "g",
+              "reponse": "Une monothérapie suffit à réduire la morbidité cardiovasculaire dans l'HTA isolée.",
+              "explication": "Faux : c'est la bithérapie qui a montré un bénéfice sur la morbi-mortalité."
+            },
+            {
+              "id": "h",
+              "reponse": "Les β-bloquants font partie de la bithérapie de première intention de l'HTA isolée.",
+              "explication": "Faux : la première intention associe IEC ou ARA II à un inhibiteur calcique ou un diurétique."
+            },
+            {
+              "id": "i",
+              "reponse": "Un β-bloquant est indiqué en remplacement d'un IEC responsable de toux.",
+              "explication": "Faux : sans indication cardiologique, on passe à un ARA II."
+            },
+            {
+              "id": "j",
+              "reponse": "On ne peut ajouter un β-bloquant qu'après échec de la trithérapie.",
+              "explication": "Faux : il peut être ajouté à toute étape en cas d'indication impérative."
+            }
+          ]
+        },
+        {
+          "id": "q-sy7z6ncl",
+          "type": "qcu",
+          "niveau": "modere",
+          "question": "Chez un patient dont l'HTA reste non contrôlée sous bithérapie ARA II + inhibiteur calcique malgré une augmentation de posologie, quelle est la conduite à tenir ? (une seule réponse attendue)",
+          "cours": {
+            "surligner": "n'est pas contrôlée par une bithérapie, on ajoute un diurétique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ajouter un diurétique thiazidique (trithérapie).",
+              "explication": "Recommandation : IEC ou ARA II + inhibiteur calcique + diurétique."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "b",
+              "reponse": "Ajouter un IEC à l'ARA II.",
+              "explication": "Faux : associer deux bloqueurs du SRA n'apporte aucun avantage."
+            },
+            {
+              "id": "c",
+              "reponse": "Remplacer l'ARA II par un diurétique thiazidique.",
+              "explication": "Faux : on ajoute le diurétique, on ne remplace pas."
+            },
+            {
+              "id": "d",
+              "reponse": "Diminuer la posologie des antihypertenseurs.",
+              "explication": "Faux : l'HTA n'est pas contrôlée."
+            },
+            {
+              "id": "e",
+              "reponse": "Maintenir le traitement sans modification.",
+              "explication": "Faux : l'objectif tensionnel n'est pas atteint."
+            },
+            {
+              "id": "f",
+              "reponse": "Ajouter d'emblée de la spironolactone.",
+              "explication": "Faux : la spironolactone intervient en cas d'HTA résistante, après la trithérapie."
+            },
+            {
+              "id": "g",
+              "reponse": "Ajouter un β-bloquant en l'absence d'indication cardiologique.",
+              "explication": "Faux : le β-bloquant demande une indication impérative."
+            }
+          ]
+        },
+        {
+          "id": "q-n5v3ckjw",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant l'HTA résistante, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "L'HTA résistante est une HTA non contrôlée malgré"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "C'est une HTA non contrôlée malgré une hygiène de vie adaptée et une trithérapie à doses optimales.",
+              "explication": "C'est sa définition."
+            },
+            {
+              "id": "b",
+              "reponse": "Une mauvaise observance doit être recherchée.",
+              "explication": "Un oubli de prise est fréquent ; il faut vérifier l'adhésion."
+            },
+            {
+              "id": "c",
+              "reponse": "La réglisse, le tabac et l'alcool sont des substances hypertensives à rechercher.",
+              "explication": "Facteurs de résistance à aborder avec le patient."
+            },
+            {
+              "id": "d",
+              "reponse": "Des apports sodés excessifs peuvent dépasser les capacités d'élimination des diurétiques.",
+              "explication": "C'est un facteur de résistance."
+            },
+            {
+              "id": "e",
+              "reponse": "Le syndrome d'apnées-hypopnées obstructives du sommeil est souvent associé.",
+              "explication": "Facteur de résistance cité par le cours."
+            },
+            {
+              "id": "f",
+              "reponse": "L'ajout de spironolactone est recommandé (quadrithérapie).",
+              "explication": "Une fois utilisées les trois classes les plus efficaces, il reste la spironolactone."
+            },
+            {
+              "id": "g",
+              "reponse": "Le patient peut être adressé à une unité spécialisée de l'hypertension.",
+              "explication": "C'est une des trois options face à une HTA résistante."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Elle se définit par une HTA non contrôlée sous bithérapie.",
+              "explication": "Faux : la définition exige une trithérapie à doses optimales."
+            },
+            {
+              "id": "i",
+              "reponse": "La quatrième molécule ajoutée est un second bloqueur du SRA.",
+              "explication": "Faux : on ajoute la spironolactone ; l'association IEC + ARA II n'est pas recommandée."
+            },
+            {
+              "id": "j",
+              "reponse": "La réglisse fait baisser la pression artérielle.",
+              "explication": "Faux : c'est une substance hypertensive."
+            },
+            {
+              "id": "k",
+              "reponse": "L'alcool n'a aucun effet sur l'équilibre tensionnel.",
+              "explication": "Faux : il modifie par dilution les concentrations et les courants ioniques."
+            },
+            {
+              "id": "l",
+              "reponse": "Une HTA non contrôlée signe toujours une HTA réellement résistante.",
+              "explication": "Faux : une mauvaise observance est fréquente et doit être vérifiée."
+            },
+            {
+              "id": "m",
+              "reponse": "La spironolactone ajoutée aggrave l'hypokaliémie des thiazidiques.",
+              "explication": "Faux : épargneur de potassium, elle compense l'hypokaliémie."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Inhibiteurs de l'enzyme de conversion"
+      },
+      "questions": [
+        {
+          "id": "q-mh39yor4",
+          "type": "qroc",
+          "niveau": "facile",
+          "question": "Par quel suffixe se termine le nom des inhibiteurs de l'enzyme de conversion ?",
+          "cours": {
+            "surligner": "Le nom de toutes ces molécules se termine par"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "-pril",
+              "explication": "Ex. : captopril, ramipril, périndopril. C'est ce qu'il faut retenir ; le tableau n'est pas à apprendre."
+            }
+          ]
+        },
+        {
+          "id": "q-vxz2q1or",
+          "type": "qroc",
+          "niveau": "facile",
+          "definition": true,
+          "question": "Comment appelle-t-on un effet d'un médicament, toujours négatif, qui altère l'état du patient ?",
+          "cours": {
+            "surligner": "Il faut parler d'effets indésirables, toujours négatifs"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Effet indésirable",
+              "synonymes": [
+                "Effets indésirables",
+                "EIM"
+              ],
+              "explication": "Les enseignants insistent : on ne parle pas d'« effet secondaire », qui est un deuxième effet pouvant être bénéfique."
+            }
+          ]
+        },
+        {
+          "id": "q-llof4q12",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quelles sont les conséquences de l'inhibition de l'enzyme de conversion ?",
+          "cours": {
+            "surligner": "En inhibant l'enzyme de conversion, on bloque à la fois"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La formation d'angiotensine II diminue.",
+              "explication": "Le passage de l'angiotensine I à l'angiotensine II est bloqué."
+            },
+            {
+              "id": "b",
+              "reponse": "La bradykinine n'est plus dégradée et s'accumule.",
+              "explication": "L'enzyme de conversion inactive normalement la bradykinine."
+            },
+            {
+              "id": "c",
+              "reponse": "La vasoconstriction diminue.",
+              "explication": "Moins d'angiotensine II, donc moins de vasoconstriction."
+            },
+            {
+              "id": "d",
+              "reponse": "La sécrétion d'aldostérone diminue.",
+              "explication": "Avec baisse de la réabsorption de Na⁺ et de l'excrétion de K⁺."
+            },
+            {
+              "id": "e",
+              "reponse": "La rétention hydrosodée et la volémie diminuent.",
+              "explication": "Moins de Na⁺ et d'eau retenus."
+            },
+            {
+              "id": "f",
+              "reponse": "La pression artérielle diminue.",
+              "explication": "Résultat final du blocage."
+            }
+          ]
+        },
+        {
+          "id": "q-r0iq4x0h",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets physiologiques et cliniques des IEC, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "diminution de la résistance artérielle périphérique sans modification"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ils diminuent la résistance artérielle périphérique sans modifier la fréquence cardiaque.",
+              "explication": "D'où leur intérêt dans l'HTA."
+            },
+            {
+              "id": "b",
+              "reponse": "Ils diminuent la postcharge, d'où leur intérêt dans l'insuffisance cardiaque.",
+              "explication": "Effet physiologique cité par le cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Ils diminuent le débit de filtration glomérulaire par vasodilatation de l'artériole efférente.",
+              "explication": "D'où leur intérêt dans les néphropathies diabétiques protéinuriques."
+            },
+            {
+              "id": "d",
+              "reponse": "Leur effet hypotenseur est réel mais modeste chez le sujet sain à apport sodé normal.",
+              "explication": "Effet clinique cité par le cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Leur effet hypotenseur est immédiat et soutenu en cas d'activité rénine plasmatique élevée.",
+              "explication": "Insuffisants cardiaques, sujets sous natriurétiques, hypertendus essentiels."
+            },
+            {
+              "id": "f",
+              "reponse": "Ils réduisent la mortalité en période post-infarctus immédiate.",
+              "explication": "Ainsi que le risque cardiovasculaire (IDM, AVC, décès)."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Ils entraînent une tachycardie réflexe.",
+              "explication": "Faux : ils ne modifient pas la fréquence cardiaque."
+            },
+            {
+              "id": "h",
+              "reponse": "Ils provoquent une vasodilatation de l'artériole afférente.",
+              "explication": "Faux : la vasodilatation porte sur l'artériole efférente."
+            },
+            {
+              "id": "i",
+              "reponse": "Ils augmentent le débit de filtration glomérulaire.",
+              "explication": "Faux : ils le diminuent."
+            },
+            {
+              "id": "j",
+              "reponse": "Leur effet hypotenseur est majeur chez le sujet sain normotendu.",
+              "explication": "Faux : il est modeste chez le sujet sain à apport sodé normal."
+            },
+            {
+              "id": "k",
+              "reponse": "Leur effet hypotenseur est faible en cas d'activité rénine élevée.",
+              "explication": "Faux : il est immédiat et soutenu dans ce cas."
+            },
+            {
+              "id": "l",
+              "reponse": "Ils augmentent la sécrétion de vasopressine.",
+              "explication": "Faux : ils la diminuent."
+            }
+          ]
+        },
+        {
+          "id": "q-2v6roqkr",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la pharmacocinétique et les indications des IEC, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Presque tous les IEC sont éliminés par voie rénale"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Presque tous les IEC sont éliminés par voie rénale.",
+              "explication": "Le cours insiste : attention aux insuffisants rénaux."
+            },
+            {
+              "id": "b",
+              "reponse": "La plupart des IEC sont des prodrogues.",
+              "explication": "Ils sont transformés en substance active dans l'organisme."
+            },
+            {
+              "id": "c",
+              "reponse": "Le captopril n'est pas une prodrogue.",
+              "explication": "Le tableau montre que captopril et lisinopril ne sont pas des prodrogues."
+            },
+            {
+              "id": "d",
+              "reponse": "Tous les IEC sont indiqués dans l'HTA.",
+              "explication": "Certains le sont aussi dans l'insuffisance cardiaque et le post-infarctus."
+            },
+            {
+              "id": "e",
+              "reponse": "Très peu d'IEC sont indiqués dans la néphropathie diabétique.",
+              "explication": "Seulement deux : captopril et lisinopril."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Tous les IEC sont des prodrogues.",
+              "explication": "Faux : le captopril et le lisinopril n'en sont pas (erreur de la prise de notes)."
+            },
+            {
+              "id": "g",
+              "reponse": "Les IEC sont majoritairement éliminés par voie hépatique.",
+              "explication": "Faux : presque tous sont éliminés par voie rénale."
+            },
+            {
+              "id": "h",
+              "reponse": "Les IEC ne demandent aucune précaution chez l'insuffisant rénal.",
+              "explication": "Faux : leur élimination rénale impose la prudence."
+            },
+            {
+              "id": "i",
+              "reponse": "Aucun IEC n'est indiqué dans l'insuffisance cardiaque.",
+              "explication": "Faux : certains le sont."
+            },
+            {
+              "id": "j",
+              "reponse": "Le lisinopril est une prodrogue.",
+              "explication": "Faux : comme le captopril, il n'en est pas une."
+            },
+            {
+              "id": "k",
+              "reponse": "Tous les IEC sont indiqués dans la néphropathie diabétique.",
+              "explication": "Faux : seulement le captopril et le lisinopril."
+            }
+          ]
+        },
+        {
+          "id": "q-hck5zl70",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets indésirables des IEC liés à l'accumulation de bradykinine, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Certains sont liés à l'accumulation de bradykinine"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La toux est sèche.",
+              "explication": "Elle touche 5 à 20 % des patients."
+            },
+            {
+              "id": "b",
+              "reponse": "La toux débute entre 1 semaine et 6 mois après l'initiation.",
+              "explication": "Délai cité par le cours."
+            },
+            {
+              "id": "c",
+              "reponse": "La toux disparaît dans les 4 jours suivant l'arrêt du traitement.",
+              "explication": "Délai cité par le cours."
+            },
+            {
+              "id": "d",
+              "reponse": "L'œdème angioneurotique est rare mais grave.",
+              "explication": "0,1 à 0,5 % des patients, comparable à un œdème de Quincke."
+            },
+            {
+              "id": "e",
+              "reponse": "L'œdème angioneurotique est plus fréquent chez les patients mélanodermes.",
+              "explication": "Patients à peau foncée."
+            },
+            {
+              "id": "f",
+              "reponse": "L'œdème angioneurotique impose une contre-indication à vie.",
+              "explication": "Conduite à tenir citée par le cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La toux est grasse et productive.",
+              "explication": "Faux : c'est une toux sèche."
+            },
+            {
+              "id": "h",
+              "reponse": "La toux est liée à une diminution de la bradykinine.",
+              "explication": "Faux : elle est liée à son accumulation, l'enzyme de conversion ne la dégradant plus."
+            },
+            {
+              "id": "i",
+              "reponse": "Diminuer la posologie de l'IEC suffit à faire disparaître la toux.",
+              "explication": "Faux : la bradykinine continue de s'accumuler ; il faut arrêter l'IEC."
+            },
+            {
+              "id": "j",
+              "reponse": "La toux persiste plusieurs mois après l'arrêt de l'IEC.",
+              "explication": "Faux : elle disparaît dans les 4 jours."
+            },
+            {
+              "id": "k",
+              "reponse": "L'œdème angioneurotique est plus fréquent chez les patients à peau claire.",
+              "explication": "Faux : il est plus fréquent chez les mélanodermes."
+            },
+            {
+              "id": "l",
+              "reponse": "L'IEC peut être repris après résolution de l'œdème angioneurotique.",
+              "explication": "Faux : la contre-indication est définitive."
+            }
+          ]
+        },
+        {
+          "id": "q-6ccpcr3q",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les autres effets indésirables des IEC, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "les IEC sont contre-indiqués en cas de sténose bilatérale"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une hypotension orthostatique peut survenir dès la première dose.",
+              "explication": "Chute brutale de la PA en cas d'hyperactivité préalable du SRA."
+            },
+            {
+              "id": "b",
+              "reponse": "Ils peuvent provoquer une hyperkaliémie.",
+              "explication": "Surtout en cas d'insuffisance rénale ou d'association à un diurétique épargneur de potassium."
+            },
+            {
+              "id": "c",
+              "reponse": "Ils peuvent provoquer une insuffisance rénale aiguë, réversible si la prise en charge est adaptée.",
+              "explication": "Favorisée par déplétion hydrosodée, comédications, produits de contraste iodés."
+            },
+            {
+              "id": "d",
+              "reponse": "Ils sont contre-indiqués en cas de sténose bilatérale des artères rénales.",
+              "explication": "Contre-indication citée par le cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Ils sont contre-indiqués pendant la grossesse.",
+              "explication": "Fœtotoxicité : oligoamnios, RCIU, mort fœtale."
+            },
+            {
+              "id": "f",
+              "reponse": "Ils peuvent provoquer une neutropénie ou une agranulocytose.",
+              "explication": "Effet rare imposant surveillance et arrêt."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Ils provoquent une hypokaliémie.",
+              "explication": "Faux : ils sont hyperkaliémiants ; l'hypokaliémie est l'effet des thiazidiques et des diurétiques de l'anse."
+            },
+            {
+              "id": "h",
+              "reponse": "L'insuffisance rénale aiguë sous IEC est toujours irréversible.",
+              "explication": "Faux : elle est réversible si la prise en charge est adaptée."
+            },
+            {
+              "id": "i",
+              "reponse": "Le risque d'hyperkaliémie augmente avec les diurétiques de l'anse.",
+              "explication": "Faux : il augmente avec les diurétiques épargneurs de potassium ; ceux de l'anse sont hypokaliémiants."
+            },
+            {
+              "id": "j",
+              "reponse": "Ils peuvent être poursuivis pendant la grossesse.",
+              "explication": "Faux : ils sont fœtotoxiques et contre-indiqués."
+            },
+            {
+              "id": "k",
+              "reponse": "Ils provoquent une gynécomastie.",
+              "explication": "Faux : c'est un effet hormonal de la spironolactone."
+            },
+            {
+              "id": "l",
+              "reponse": "Ils exposent à un cancer de la peau non mélanome.",
+              "explication": "Faux : c'est un effet de l'hydrochlorothiazide."
+            }
+          ]
+        },
+        {
+          "id": "q-p26cnuca",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les interactions médicamenteuses des IEC, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Une interaction pharmacodynamique associe deux médicaments aux effets semblables"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une interaction pharmacodynamique associe deux médicaments aux effets semblables, dont les effets indésirables s'additionnent.",
+              "explication": "Définition du cours."
+            },
+            {
+              "id": "b",
+              "reponse": "Une interaction pharmacocinétique modifie l'absorption, la distribution, le métabolisme ou l'élimination du médicament.",
+              "explication": "C'est l'action de l'organisme sur le médicament (ADME)."
+            },
+            {
+              "id": "c",
+              "reponse": "L'association à un ARA II expose à l'hypotension et à l'hyperkaliémie.",
+              "explication": "Addition des effets."
+            },
+            {
+              "id": "d",
+              "reponse": "L'association aux sels de potassium expose à l'hyperkaliémie.",
+              "explication": "Addition des effets."
+            },
+            {
+              "id": "e",
+              "reponse": "L'association aux AINS expose à l'insuffisance rénale aiguë.",
+              "explication": "Addition des effets."
+            },
+            {
+              "id": "f",
+              "reponse": "L'association aux diurétiques thiazidiques ou de l'anse expose à l'hypotension et à l'insuffisance rénale aiguë.",
+              "explication": "Addition des effets."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Une interaction pharmacodynamique correspond à une modification de l'élimination du médicament.",
+              "explication": "Faux : c'est la définition d'une interaction pharmacocinétique."
+            },
+            {
+              "id": "h",
+              "reponse": "L'association aux diurétiques épargneurs de potassium expose à l'hypokaliémie.",
+              "explication": "Faux : elle expose à l'hyperkaliémie."
+            },
+            {
+              "id": "i",
+              "reponse": "L'association aux AINS potentialise la protection rénale des IEC.",
+              "explication": "Faux : elle expose à l'insuffisance rénale aiguë."
+            },
+            {
+              "id": "j",
+              "reponse": "L'association à un ARA II diminue le risque d'hyperkaliémie.",
+              "explication": "Faux : elle l'augmente."
+            },
+            {
+              "id": "k",
+              "reponse": "L'association aux diurétiques thiazidiques expose à une poussée hypertensive.",
+              "explication": "Faux : elle expose à l'hypotension."
+            }
+          ]
+        },
+        {
+          "id": "q-swl0z4nr",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un patient traité par IEC + inhibiteur calcique se plaint, au bout de 2 semaines, d'une « bronchite » : il est apyrétique, l'auscultation est normale. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "changer l'IEC pour un ARA II"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Il s'agit probablement d'une toux sèche, effet indésirable fréquent des IEC.",
+              "explication": "Apyrexie et auscultation normale orientent vers la toux sous IEC."
+            },
+            {
+              "id": "b",
+              "reponse": "Une déclaration de pharmacovigilance doit être faite, même pour un effet connu.",
+              "explication": "Elle alimente les statistiques de fréquence et peut faire réexaminer le rapport bénéfice/risque."
+            },
+            {
+              "id": "c",
+              "reponse": "L'IEC doit être remplacé par un ARA II.",
+              "explication": "Les ARA II n'interfèrent pas avec la dégradation de la bradykinine."
+            },
+            {
+              "id": "d",
+              "reponse": "Sous ARA II, le risque de toux est très réduit.",
+              "explication": "Très peu d'effets liés à l'accumulation de bradykinine."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "Il faut diminuer la posologie de l'IEC.",
+              "explication": "Faux : la bradykinine continue de s'accumuler."
+            },
+            {
+              "id": "f",
+              "reponse": "Il faut prescrire un antitussif antihistaminique et poursuivre l'IEC.",
+              "explication": "Faux : la conduite est l'arrêt de l'IEC."
+            },
+            {
+              "id": "g",
+              "reponse": "Il faut remplacer l'IEC par un β-bloquant cardiosélectif.",
+              "explication": "Faux : le β-bloquant demande une indication cardiologique, absente ici."
+            },
+            {
+              "id": "h",
+              "reponse": "La déclaration de pharmacovigilance est inutile pour un effet déjà connu.",
+              "explication": "Faux : elle reste utile (fréquence, populations hétérogènes, effets rares)."
+            },
+            {
+              "id": "i",
+              "reponse": "Il faut associer un ARA II à l'IEC.",
+              "explication": "Faux : l'association n'apporte aucun avantage et la toux persisterait."
+            },
+            {
+              "id": "j",
+              "reponse": "La toux apparue à 2 semaines exclut un effet de l'IEC.",
+              "explication": "Faux : la toux débute entre 1 semaine et 6 mois après l'initiation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "ARA II et inhibiteurs de la rénine"
+      },
+      "questions": [
+        {
+          "id": "q-c960djlg",
+          "type": "qroc",
+          "niveau": "facile",
+          "question": "Par quel suffixe se termine le nom des antagonistes des récepteurs de l'angiotensine II ?",
+          "cours": {
+            "surligner": "Le nom des ARA II se termine par"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "-sartan",
+              "explication": "Ex. : losartan, valsartan, candésartan."
+            }
+          ]
+        },
+        {
+          "id": "q-qkwub6eu",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant le mécanisme d'action des ARA II, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Les ARA II bloquent spécifiquement l'action de l'angiotensine II"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ils bloquent l'action de l'angiotensine II sur ses récepteurs.",
+              "explication": "Par compétition, au niveau du récepteur."
+            },
+            {
+              "id": "b",
+              "reponse": "Ils n'empêchent pas la production d'angiotensine II.",
+              "explication": "L'enzyme de conversion fonctionne normalement."
+            },
+            {
+              "id": "c",
+              "reponse": "Ils n'interfèrent pas avec la dégradation de la bradykinine.",
+              "explication": "D'où un risque de toux réduit par rapport aux IEC."
+            },
+            {
+              "id": "d",
+              "reponse": "Ils diminuent la volémie, la rétention hydrosodée et la pression artérielle.",
+              "explication": "Les effets de l'angiotensine II sont empêchés."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "Ils inhibent l'enzyme de conversion.",
+              "explication": "Faux : c'est le mécanisme des IEC."
+            },
+            {
+              "id": "f",
+              "reponse": "Ils inhibent directement la rénine.",
+              "explication": "Faux : c'est le mécanisme de l'aliskirène."
+            },
+            {
+              "id": "g",
+              "reponse": "Ils empêchent la formation d'angiotensine I.",
+              "explication": "Faux : c'est l'effet de l'inhibition de la rénine."
+            },
+            {
+              "id": "h",
+              "reponse": "Ils augmentent l'accumulation de bradykinine.",
+              "explication": "Faux : c'est l'effet des IEC."
+            },
+            {
+              "id": "i",
+              "reponse": "Ils augmentent la sécrétion d'aldostérone.",
+              "explication": "Faux : ils en bloquent la stimulation par l'angiotensine II."
+            }
+          ]
+        },
+        {
+          "id": "q-jx95zie9",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les propriétés des ARA II comparées à celles des IEC, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "lente dissociation du complexe ARA II"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ils sont des antagonistes compétitifs des récepteurs AT1.",
+              "explication": "Antagonisme irréversible en présence d'angiotensine II."
+            },
+            {
+              "id": "b",
+              "reponse": "La lente dissociation du complexe ARA II / AT1 est un avantage en cas d'oubli de prise.",
+              "explication": "L'effet persiste."
+            },
+            {
+              "id": "c",
+              "reponse": "Ils réduisent l'activation des récepteurs AT1 plus efficacement que les IEC.",
+              "explication": "Différence citée par le cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Ils permettent l'activation des récepteurs AT2 par l'angiotensine.",
+              "explication": "Récepteurs cardioprotecteurs."
+            },
+            {
+              "id": "e",
+              "reponse": "Les récepteurs AT2 ont des effets antiprolifératif, vasodilatateur et antihypertenseur.",
+              "explication": "Ainsi qu'un effet pro-apoptotique."
+            },
+            {
+              "id": "f",
+              "reponse": "Les ARA II font globalement moins bien que les IEC.",
+              "explication": "Point de vigilance du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Les ARA II font globalement mieux que les IEC.",
+              "explication": "Faux : ils font globalement moins bien."
+            },
+            {
+              "id": "h",
+              "reponse": "Le complexe ARA II / AT1 se dissocie rapidement.",
+              "explication": "Faux : la dissociation est lente."
+            },
+            {
+              "id": "i",
+              "reponse": "Les récepteurs AT2 sont vasoconstricteurs.",
+              "explication": "Faux : ils sont vasodilatateurs et cardioprotecteurs."
+            },
+            {
+              "id": "j",
+              "reponse": "Les ARA II bloquent les récepteurs AT2.",
+              "explication": "Faux : ils bloquent les AT1 et laissent les AT2 être activés."
+            },
+            {
+              "id": "k",
+              "reponse": "Associer un IEC et un ARA II renforce le bénéfice cardiovasculaire.",
+              "explication": "Faux : aucun avantage à les associer, au contraire."
+            },
+            {
+              "id": "l",
+              "reponse": "Les ARA II augmentent la fréquence cardiaque.",
+              "explication": "Faux : ils ne la modifient pas."
+            }
+          ]
+        },
+        {
+          "id": "q-g1hwyggz",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les variations des éléments du SRA sous IEC et sous ARA II, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Comparaison des effets des IEC et des ARA II"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Sous IEC, l'angiotensine II diminue.",
+              "explication": "Sa formation est bloquée."
+            },
+            {
+              "id": "b",
+              "reponse": "Sous ARA II, l'angiotensine II augmente.",
+              "explication": "Sa production n'est pas bloquée et ses récepteurs sont occupés."
+            },
+            {
+              "id": "c",
+              "reponse": "Sous IEC, la bradykinine augmente.",
+              "explication": "Elle n'est plus dégradée."
+            },
+            {
+              "id": "d",
+              "reponse": "Sous ARA II, la bradykinine est inchangée.",
+              "explication": "L'enzyme de conversion fonctionne."
+            },
+            {
+              "id": "e",
+              "reponse": "La rénine augmente sous IEC comme sous ARA II.",
+              "explication": "Le tableau indique ↑ pour les deux."
+            },
+            {
+              "id": "f",
+              "reponse": "L'angiotensine I augmente sous IEC comme sous ARA II.",
+              "explication": "Le tableau indique ↑ pour les deux."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Sous IEC, l'angiotensine II augmente.",
+              "explication": "Faux : elle diminue sous IEC ; elle augmente sous ARA II."
+            },
+            {
+              "id": "h",
+              "reponse": "Sous ARA II, l'angiotensine II diminue.",
+              "explication": "Faux : elle augmente ; c'est sous IEC qu'elle diminue."
+            },
+            {
+              "id": "i",
+              "reponse": "Sous ARA II, la bradykinine augmente.",
+              "explication": "Faux : elle est inchangée ; c'est sous IEC qu'elle augmente."
+            },
+            {
+              "id": "j",
+              "reponse": "Sous IEC, la bradykinine diminue.",
+              "explication": "Faux : elle augmente."
+            },
+            {
+              "id": "k",
+              "reponse": "Sous IEC, la rénine diminue.",
+              "explication": "Faux : elle augmente."
+            },
+            {
+              "id": "l",
+              "reponse": "Sous ARA II, la rénine diminue.",
+              "explication": "Faux : elle augmente."
+            }
+          ]
+        },
+        {
+          "id": "q-nq13ejuu",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la pharmacocinétique et les effets indésirables des ARA II, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "entéropathies graves, surtout avec l'olmésartan"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Certains ARA II sont des prodrogues, comme le losartan.",
+              "explication": "Candésartan, losartan et olmésartan sont des prodrogues."
+            },
+            {
+              "id": "b",
+              "reponse": "Leur excrétion rénale impose la prudence chez l'insuffisant rénal.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Leurs indications sont presque uniquement l'HTA.",
+              "explication": "Peu l'insuffisance cardiaque, quasi pas le post-infarctus ni la néphropathie."
+            },
+            {
+              "id": "d",
+              "reponse": "Ils peuvent provoquer des entéropathies graves, surtout avec l'olmésartan.",
+              "explication": "Diarrhées sévères, imprévisibles, survenant des mois voire des années après l'initiation."
+            },
+            {
+              "id": "e",
+              "reponse": "Ils exposent à l'hypotension, à l'hyperkaliémie et à l'insuffisance rénale aiguë.",
+              "explication": "Mêmes effets que les IEC."
+            },
+            {
+              "id": "f",
+              "reponse": "Ils sont contre-indiqués pendant la grossesse.",
+              "explication": "Fœtotoxicité."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Tous les ARA II sont des prodrogues.",
+              "explication": "Faux : seuls certains le sont (candésartan, losartan, olmésartan)."
+            },
+            {
+              "id": "h",
+              "reponse": "Ils provoquent une toux sèche chez 5 à 20 % des patients.",
+              "explication": "Faux : c'est la fréquence sous IEC ; les ARA II ont très peu d'effets liés à la bradykinine."
+            },
+            {
+              "id": "i",
+              "reponse": "Les entéropathies sous olmésartan surviennent dans les jours suivant l'initiation.",
+              "explication": "Faux : elles surviennent des mois voire des années après."
+            },
+            {
+              "id": "j",
+              "reponse": "Ils provoquent une hypokaliémie.",
+              "explication": "Faux : ils exposent à l'hyperkaliémie."
+            },
+            {
+              "id": "k",
+              "reponse": "Ils sont surtout indiqués en post-infarctus récent.",
+              "explication": "Faux : leurs indications sont presque uniquement l'HTA."
+            },
+            {
+              "id": "l",
+              "reponse": "Ils peuvent être poursuivis pendant la grossesse.",
+              "explication": "Faux : contre-indication."
+            }
+          ]
+        },
+        {
+          "id": "q-zbwenlep",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un patient sous ARA II + inhibiteur calcique se traite par ibuprofène pour des lombalgies. Il décrit des urines foncées ; sa créatinine est à 295 µmol/L et son DFG à 19 mL/min. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Les AINS provoquent une vasoconstriction de l'artériole afférente"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Il s'agit d'une insuffisance rénale aiguë sévère.",
+              "explication": "Créatinine très élevée, DFG effondré."
+            },
+            {
+              "id": "b",
+              "reponse": "L'examen à demander en priorité devant ces symptômes est un bilan de la fonction rénale.",
+              "explication": "Urines foncées, douleur sus-pubienne et lombalgie évoquent une IRA."
+            },
+            {
+              "id": "c",
+              "reponse": "Les AINS provoquent une vasoconstriction de l'artériole afférente.",
+              "explication": "Moins de sang entre dans le glomérule."
+            },
+            {
+              "id": "d",
+              "reponse": "Les ARA II provoquent une vasodilatation de l'artériole efférente.",
+              "explication": "Le sang sort plus facilement du glomérule."
+            },
+            {
+              "id": "e",
+              "reponse": "L'association fait chuter la pression capillaire glomérulaire et le DFG.",
+              "explication": "C'est une interaction par addition des effets."
+            },
+            {
+              "id": "f",
+              "reponse": "La déshydratation, notamment l'été, favorise aussi ce type d'insuffisance rénale aiguë.",
+              "explication": "Elle diminue la volémie."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Les AINS provoquent une vasodilatation de l'artériole afférente.",
+              "explication": "Faux : ils provoquent une vasoconstriction de l'artériole afférente."
+            },
+            {
+              "id": "h",
+              "reponse": "Les ARA II provoquent une vasoconstriction de l'artériole efférente.",
+              "explication": "Faux : ils provoquent une vasodilatation de l'efférente."
+            },
+            {
+              "id": "i",
+              "reponse": "C'est une interaction pharmacocinétique.",
+              "explication": "Faux : c'est une interaction pharmacodynamique par addition des effets."
+            },
+            {
+              "id": "j",
+              "reponse": "L'examen prioritaire est une IRM du rachis.",
+              "explication": "Faux : les signes évoquent une IRA ; il faut un bilan de la fonction rénale."
+            },
+            {
+              "id": "k",
+              "reponse": "Le même risque n'existerait pas sous IEC.",
+              "explication": "Faux : l'interaction IEC + AINS expose aussi à l'insuffisance rénale aiguë."
+            },
+            {
+              "id": "l",
+              "reponse": "L'hyperkaliémie est le principal argument du diagnostic ici.",
+              "explication": "Faux : la kaliémie est normale (3,9 mmol/L) ; ce sont la créatinine et le DFG qui sont anormaux."
+            }
+          ]
+        },
+        {
+          "id": "q-k88yqwos",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant l'aliskirène, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "L'aliskirène bloque l'étape la plus en amont du SRAA"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Il inhibe directement la rénine.",
+              "explication": "C'est l'étape la plus en amont du SRAA."
+            },
+            {
+              "id": "b",
+              "reponse": "Il empêche la formation d'angiotensine I.",
+              "explication": "Et donc toute la cascade jusqu'à l'angiotensine II."
+            },
+            {
+              "id": "c",
+              "reponse": "Il n'interfère pas avec le métabolisme de la bradykinine.",
+              "explication": "Ce qui limite la toux."
+            },
+            {
+              "id": "d",
+              "reponse": "Il n'était indiqué que dans l'HTA après échec des autres classes.",
+              "explication": "SMR faible, ASMR absente."
+            },
+            {
+              "id": "e",
+              "reponse": "Il provoque fréquemment des diarrhées.",
+              "explication": "En plus des effets indésirables des IEC et ARA II."
+            },
+            {
+              "id": "f",
+              "reponse": "Les inhibiteurs de la rénine ont été retirés du marché.",
+              "explication": "Point dit à l'oral."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Il inhibe l'enzyme de conversion.",
+              "explication": "Faux : c'est le mécanisme des IEC."
+            },
+            {
+              "id": "h",
+              "reponse": "Il bloque les récepteurs AT1.",
+              "explication": "Faux : c'est le mécanisme des ARA II."
+            },
+            {
+              "id": "i",
+              "reponse": "Il provoque une accumulation de bradykinine responsable de toux fréquente.",
+              "explication": "Faux : il n'interfère pas avec la bradykinine."
+            },
+            {
+              "id": "j",
+              "reponse": "C'était un traitement de première intention de l'HTA.",
+              "explication": "Faux : il n'était indiqué qu'après échec des autres classes."
+            },
+            {
+              "id": "k",
+              "reponse": "Son ASMR était importante.",
+              "explication": "Faux : SMR faible, ASMR absente."
+            },
+            {
+              "id": "l",
+              "reponse": "Il est toujours largement prescrit.",
+              "explication": "Faux : les inhibiteurs de la rénine ont été retirés du marché."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Diurétiques thiazidiques"
+      },
+      "questions": [
+        {
+          "id": "q-qnp7t8bw",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quelles sont les trois classes de diurétiques, leur site d'action et leur effet sur la kaliémie ?",
+          "cours": {
+            "surligner": "Les diurétiques, aussi appelés natriurétiques, ont tous pour but"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les diurétiques thiazidiques agissent sur le tube contourné distal.",
+              "explication": "Inhibition du cotransporteur NaCl."
+            },
+            {
+              "id": "b",
+              "reponse": "Les diurétiques thiazidiques sont hypokaliémiants.",
+              "explication": "Fuite de K⁺ dans le tube collecteur."
+            },
+            {
+              "id": "c",
+              "reponse": "Les diurétiques de l'anse agissent sur la branche ascendante de l'anse de Henlé.",
+              "explication": "Inhibition du cotransporteur Na⁺/K⁺/2Cl⁻."
+            },
+            {
+              "id": "d",
+              "reponse": "Les diurétiques de l'anse sont hypokaliémiants.",
+              "explication": "Comme les thiazidiques."
+            },
+            {
+              "id": "e",
+              "reponse": "Les diurétiques épargneurs de potassium agissent sur le tube contourné distal et le tube collecteur.",
+              "explication": "Inhibition du récepteur de l'aldostérone."
+            },
+            {
+              "id": "f",
+              "reponse": "Les diurétiques épargneurs de potassium sont hyperkaliémiants.",
+              "explication": "Le K⁺ est retenu dans le sang."
+            }
+          ]
+        },
+        {
+          "id": "q-cpke1zmv",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles sont les trois molécules de diurétiques thiazidiques citées dans le cours ?",
+          "cours": {
+            "surligner": "Trois molécules sont très utilisées"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Hydrochlorothiazide",
+              "synonymes": [
+                "HCTZ"
+              ],
+              "explication": "Esidrex®, la plus utilisée."
+            },
+            {
+              "id": "b",
+              "reponse": "Chlortalidone",
+              "explication": "Ténorétic®."
+            },
+            {
+              "id": "c",
+              "reponse": "Indapamide",
+              "explication": "Fludex®."
+            }
+          ]
+        },
+        {
+          "id": "q-xx2hm88w",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant le mécanisme d'action des diurétiques thiazidiques, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Le diurétique thiazidique se fixe sur ce cotransporteur"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ils bloquent le cotransporteur NaCl du tube contourné distal.",
+              "explication": "Le Na⁺ et le Cl⁻ restent dans l'urine, l'eau suit."
+            },
+            {
+              "id": "b",
+              "reponse": "Leur effet hypokaliémiant vient de la réabsorption de Na⁺ par ENaC dans le tube collecteur, au prix d'une sécrétion de K⁺.",
+              "explication": "Une partie du Na⁺ resté dans la lumière est réabsorbée contre K⁺ et H⁺."
+            },
+            {
+              "id": "c",
+              "reponse": "Ils entraînent une hypocalciurie.",
+              "explication": "Le calcium est réabsorbé."
+            },
+            {
+              "id": "d",
+              "reponse": "Ils rendent les urines acides.",
+              "explication": "Par la sécrétion de protons."
+            },
+            {
+              "id": "e",
+              "reponse": "Les urines acides peuvent favoriser la formation de cristaux d'acide urique.",
+              "explication": "Surtout avec des médicaments cristalluriques."
+            },
+            {
+              "id": "f",
+              "reponse": "Ils entraînent une hyperkaliurie et une hypernatriurie avec un volume urinaire élevé.",
+              "explication": "Composition des urines déduite du mécanisme."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Ils bloquent le cotransporteur Na⁺/K⁺/2Cl⁻.",
+              "explication": "Faux : c'est la cible des diurétiques de l'anse."
+            },
+            {
+              "id": "h",
+              "reponse": "Ils agissent sur le tube contourné proximal.",
+              "explication": "Faux : ils agissent sur le tube contourné distal (« TCP » est une erreur de titre)."
+            },
+            {
+              "id": "i",
+              "reponse": "Ils entraînent une hypercalciurie.",
+              "explication": "Faux : c'est l'effet des diurétiques de l'anse ; les thiazidiques donnent une hypocalciurie."
+            },
+            {
+              "id": "j",
+              "reponse": "Ils rendent les urines alcalines.",
+              "explication": "Faux : les urines sont acides."
+            },
+            {
+              "id": "k",
+              "reponse": "Ils entraînent une hypokaliurie.",
+              "explication": "Faux : ils entraînent une hyperkaliurie (fuite de K⁺)."
+            },
+            {
+              "id": "l",
+              "reponse": "Ils bloquent le récepteur de l'aldostérone.",
+              "explication": "Faux : c'est le mécanisme des épargneurs de potassium."
+            }
+          ]
+        },
+        {
+          "id": "q-l6hcbkhk",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets indésirables des diurétiques thiazidiques, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Les effets indésirables découlent des variations ioniques urinaires"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Hypokaliémie, avec risque de torsades de pointes.",
+              "explication": "Trouble du rythme favorisé par l'hypokaliémie."
+            },
+            {
+              "id": "b",
+              "reponse": "Hyponatrémie, avec risque de déshydratation.",
+              "explication": "Évoluant vers hypovolémie, insuffisance rénale fonctionnelle et hypotension."
+            },
+            {
+              "id": "c",
+              "reponse": "Hypercalcémie, avec risque de troubles du rythme.",
+              "explication": "Ils diminuent l'élimination urinaire du calcium."
+            },
+            {
+              "id": "d",
+              "reponse": "Alcalose métabolique.",
+              "explication": "Effet indésirable cité par le cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Hyperglycémie par diminution de l'insulinosécrétion.",
+              "explication": "L'hypokaliémie peut rapidement diminuer l'insuline."
+            },
+            {
+              "id": "f",
+              "reponse": "Hypertriglycéridémie, hypercholestérolémie et hyperuricémie.",
+              "explication": "Troubles métaboliques non liés à la dose ni à la durée."
+            },
+            {
+              "id": "g",
+              "reponse": "Cancer de la peau non mélanome avec l'hydrochlorothiazide.",
+              "explication": "D'où l'insistance sur la surveillance cutanée."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Hypocalcémie.",
+              "explication": "Faux : les thiazidiques entraînent une hypercalcémie (erreur de la prise de notes) ; l'hypocalcémie est l'effet des diurétiques de l'anse."
+            },
+            {
+              "id": "i",
+              "reponse": "Acidose métabolique.",
+              "explication": "Faux : c'est une alcalose métabolique."
+            },
+            {
+              "id": "j",
+              "reponse": "Hyperkaliémie.",
+              "explication": "Faux : ils sont hypokaliémiants ; l'hyperkaliémie est l'effet des épargneurs de potassium."
+            },
+            {
+              "id": "k",
+              "reponse": "Hypoglycémie.",
+              "explication": "Faux : ils exposent à l'hyperglycémie."
+            },
+            {
+              "id": "l",
+              "reponse": "Mélanome cutané sous hydrochlorothiazide.",
+              "explication": "Faux : il s'agit de cancers de la peau non mélanomes."
+            },
+            {
+              "id": "m",
+              "reponse": "Hyperammoniémie.",
+              "explication": "Faux : c'est un effet du furosémide, qui perturbe le cycle de l'urée."
+            },
+            {
+              "id": "n",
+              "reponse": "Gynécomastie.",
+              "explication": "Faux : c'est un effet hormonal de la spironolactone."
+            }
+          ]
+        },
+        {
+          "id": "q-xsnp7ng9",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les contre-indications et la surveillance d'un diurétique thiazidique, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "On évite de prescrire un diurétique thiazidique en cas de"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ils sont contre-indiqués en cas d'hypokaliémie, d'hyponatrémie ou d'hypercalcémie.",
+              "explication": "Les contre-indications découlent des effets indésirables."
+            },
+            {
+              "id": "b",
+              "reponse": "Ils sont contre-indiqués en cas d'insuffisance rénale sévère (DFG inférieur à 40 mL/min).",
+              "explication": "Ainsi qu'en cas d'hypovolémie ou de déshydratation."
+            },
+            {
+              "id": "c",
+              "reponse": "Ils sont contre-indiqués en cas d'hypersensibilité aux sulfamides.",
+              "explication": "Ce sont des sulfamides."
+            },
+            {
+              "id": "d",
+              "reponse": "Ils sont contre-indiqués pendant la grossesse.",
+              "explication": "Baisse de la volémie maternelle et du débit utéroplacentaire."
+            },
+            {
+              "id": "e",
+              "reponse": "La surveillance comprend un ECG.",
+              "explication": "Toute modification de la kaliémie peut provoquer des troubles du rythme."
+            },
+            {
+              "id": "f",
+              "reponse": "La surveillance comprend le poids, une perte de poids pouvant traduire une déshydratation.",
+              "explication": "Marqueur de perte d'eau."
+            },
+            {
+              "id": "g",
+              "reponse": "La surveillance comprend l'examen des lésions cutanées.",
+              "explication": "Allergie aux sulfamides et cancer cutané sous HCTZ."
+            },
+            {
+              "id": "h",
+              "reponse": "La surveillance biologique comprend ionogramme, fonction rénale, bilan lipidique et glycémie.",
+              "explication": "Équilibre hydroélectrolytique, IRA fonctionnelle, troubles métaboliques."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "Ils sont contre-indiqués en cas d'hyperkaliémie.",
+              "explication": "Faux : c'est une contre-indication des épargneurs de potassium ; les thiazidiques sont hypokaliémiants."
+            },
+            {
+              "id": "j",
+              "reponse": "Ils sont contre-indiqués seulement si le DFG est inférieur à 15 mL/min.",
+              "explication": "Faux : le seuil est 40 mL/min."
+            },
+            {
+              "id": "k",
+              "reponse": "Ils peuvent être prescrits sans précaution pendant la grossesse.",
+              "explication": "Faux : ils sont contre-indiqués."
+            },
+            {
+              "id": "l",
+              "reponse": "Une prise de poids traduit une déshydratation.",
+              "explication": "Faux : c'est une perte de poids qui traduit une déshydratation."
+            },
+            {
+              "id": "m",
+              "reponse": "La surveillance de l'ammoniémie est systématique.",
+              "explication": "Faux : l'hyperammoniémie concerne le furosémide."
+            },
+            {
+              "id": "n",
+              "reponse": "L'ECG est inutile car ils ne modifient pas la kaliémie.",
+              "explication": "Faux : ils sont hypokaliémiants."
+            }
+          ]
+        },
+        {
+          "id": "q-paexv0t5",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Concernant le risque allergique des diurétiques, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Toutes trois contiennent un groupement sulfamide"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les thiazidiques contiennent un groupement sulfamide et sont très allergisants.",
+              "explication": "Risque d'hypersensibilité avec rash cutané."
+            },
+            {
+              "id": "b",
+              "reponse": "Le risque allergique est lié à la présence d'atomes de soufre.",
+              "explication": "L'hydrochlorothiazide en possède deux."
+            },
+            {
+              "id": "c",
+              "reponse": "Les diurétiques de l'anse contiennent aussi des groupements sulfamides.",
+              "explication": "Furosémide, bumétanide, pirétanide."
+            },
+            {
+              "id": "d",
+              "reponse": "Un patient allergique aux thiazidiques a de fortes chances de réagir aux diurétiques de l'anse.",
+              "explication": "Même groupement sulfamide."
+            },
+            {
+              "id": "e",
+              "reponse": "La spironolactone n'est pas un sulfamide : son risque allergique est moindre.",
+              "explication": "Pas d'atome de soufre pourvoyeur d'allergie."
+            },
+            {
+              "id": "f",
+              "reponse": "Les diurétiques ont peu d'allergies croisées avec les sulfamides antibiotiques ou hypoglycémiants.",
+              "explication": "Point du cours sur les interactions."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La spironolactone est un sulfamide très allergisant.",
+              "explication": "Faux : ce n'est pas un sulfamide."
+            },
+            {
+              "id": "h",
+              "reponse": "Le furosémide est dépourvu de groupement sulfamide.",
+              "explication": "Faux : les diurétiques de l'anse contiennent des sulfamides."
+            },
+            {
+              "id": "i",
+              "reponse": "L'allergie aux thiazidiques n'expose à aucune réaction avec les diurétiques de l'anse.",
+              "explication": "Faux : le risque de réaction croisée est fort."
+            },
+            {
+              "id": "j",
+              "reponse": "Les diurétiques ont de fortes allergies croisées avec les sulfamides antibiotiques.",
+              "explication": "Faux : elles sont peu fréquentes."
+            },
+            {
+              "id": "k",
+              "reponse": "L'allergie aux thiazidiques se manifeste typiquement par une toux sèche.",
+              "explication": "Faux : elle se manifeste par des rashs cutanés ; la toux sèche est l'effet des IEC."
+            },
+            {
+              "id": "l",
+              "reponse": "Le risque allergique d'une molécule est indépendant de sa composition chimique.",
+              "explication": "Faux : il augmente avec la présence d'un atome de soufre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Diurétiques de l'anse"
+      },
+      "questions": [
+        {
+          "id": "q-al6otxpu",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles sont les trois molécules de diurétiques de l'anse citées dans le cours ?",
+          "cours": {
+            "surligner": "Trois molécules : le furosémide (principal représentant)"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Furosémide",
+              "explication": "Principal représentant."
+            },
+            {
+              "id": "b",
+              "reponse": "Bumétanide",
+              "explication": "Diurétique de l'anse."
+            },
+            {
+              "id": "c",
+              "reponse": "Pirétanide",
+              "explication": "Diurétique de l'anse."
+            }
+          ]
+        },
+        {
+          "id": "q-al9ve677",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant le mécanisme d'action des diurétiques de l'anse, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "ce gradient entraîne le calcium passivement vers le sang"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ils inhibent le cotransporteur Na⁺/K⁺/2Cl⁻ de la branche ascendante de l'anse de Henlé.",
+              "explication": "Les ions restent dans l'urine."
+            },
+            {
+              "id": "b",
+              "reponse": "Normalement, le recyclage du K⁺ vers l'urine crée un gradient électrique positif côté urinaire.",
+              "explication": "Négatif côté vasculaire."
+            },
+            {
+              "id": "c",
+              "reponse": "Ce gradient entraîne passivement le calcium vers le sang.",
+              "explication": "Réabsorption paracellulaire du calcium."
+            },
+            {
+              "id": "d",
+              "reponse": "En bloquant le cotransporteur, ils font disparaître le gradient et entraînent une hypercalciurie.",
+              "explication": "Le calcium reste dans l'urine."
+            },
+            {
+              "id": "e",
+              "reponse": "Ils sont les diurétiques les plus efficaces, agissant sur 15 à 25 % du Na⁺ filtré.",
+              "explication": "D'où un volume urinaire fortement augmenté."
+            },
+            {
+              "id": "f",
+              "reponse": "Ils entraînent une hyperkaliurie et une baisse du pH urinaire.",
+              "explication": "Composition des urines déduite du mécanisme."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Ils inhibent le cotransporteur NaCl du tube contourné distal.",
+              "explication": "Faux : c'est le mécanisme des thiazidiques."
+            },
+            {
+              "id": "h",
+              "reponse": "Ils entraînent une hypocalciurie.",
+              "explication": "Faux : c'est l'effet des thiazidiques ; l'anse donne une hypercalciurie."
+            },
+            {
+              "id": "i",
+              "reponse": "Ils agissent sur la branche descendante de l'anse de Henlé.",
+              "explication": "Faux : ils agissent sur la branche ascendante."
+            },
+            {
+              "id": "j",
+              "reponse": "Le calcium est réabsorbé par un transporteur actif inhibé directement par le furosémide.",
+              "explication": "Faux : le calcium passe passivement grâce au gradient électrique."
+            },
+            {
+              "id": "k",
+              "reponse": "Ils augmentent le pH urinaire.",
+              "explication": "Faux : le pH urinaire diminue."
+            },
+            {
+              "id": "l",
+              "reponse": "Ils bloquent le récepteur de l'aldostérone.",
+              "explication": "Faux : c'est le mécanisme des épargneurs de potassium."
+            }
+          ]
+        },
+        {
+          "id": "q-jyppj983",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant l'utilisation du furosémide, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "son effet est intense, rapide et bref"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Son effet est intense, rapide et bref.",
+              "explication": "Deux à trois heures après la prise, il n'y a plus d'effet."
+            },
+            {
+              "id": "b",
+              "reponse": "Il est réservé aux situations qui exigent un effet rapide et puissant, comme l'œdème aigu du poumon.",
+              "explication": "Ou une volémie très importante."
+            },
+            {
+              "id": "c",
+              "reponse": "Sa forme intraveineuse est réservée aux situations d'urgence.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Il n'est pas un traitement de première intention de l'HTA.",
+              "explication": "L'HTA demande un effet de longue durée."
+            },
+            {
+              "id": "e",
+              "reponse": "Il est indiqué dans les œdèmes d'origine cardiaque, rénale ou hépatique.",
+              "explication": "Insuffisance cardiaque congestive, OAP, IRC, ascite cirrhotique."
+            },
+            {
+              "id": "f",
+              "reponse": "Il est indiqué dans l'hyperkaliémie et l'hypercalcémie.",
+              "explication": "Il augmente l'élimination urinaire du K⁺ et du Ca²⁺."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Son effet dure environ 24 heures, ce qui en fait un traitement de fond de l'HTA.",
+              "explication": "Faux : son effet est bref et il n'est pas de première intention dans l'HTA."
+            },
+            {
+              "id": "h",
+              "reponse": "Il est indiqué dans l'hypokaliémie.",
+              "explication": "Faux : il est hypokaliémiant ; il est indiqué dans l'hyperkaliémie."
+            },
+            {
+              "id": "i",
+              "reponse": "Il est indiqué dans l'hypocalcémie.",
+              "explication": "Faux : il provoque une hypocalciémie ; il est indiqué dans l'hypercalcémie."
+            },
+            {
+              "id": "j",
+              "reponse": "Il est le diurétique le moins efficace.",
+              "explication": "Faux : les diurétiques de l'anse sont les plus efficaces."
+            },
+            {
+              "id": "k",
+              "reponse": "Il est indiqué dans l'hyperaldostéronisme.",
+              "explication": "Faux : c'est une indication des épargneurs de potassium."
+            },
+            {
+              "id": "l",
+              "reponse": "Il est le traitement de première intention de la bithérapie dans l'HTA.",
+              "explication": "Faux : la bithérapie associe IEC ou ARA II à un inhibiteur calcique ou un diurétique thiazidique."
+            }
+          ]
+        },
+        {
+          "id": "q-x3kbeyrs",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets indésirables des diurétiques de l'anse, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "le furosémide perturbe le cycle de l'urée"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Hypokaliémie, avec allongement du QT et torsades de pointes.",
+              "explication": "Effet hypokaliémiant."
+            },
+            {
+              "id": "b",
+              "reponse": "Hyperammoniémie, car le furosémide perturbe le cycle de l'urée.",
+              "explication": "Accumulation d'ammonium aux complications très graves."
+            },
+            {
+              "id": "c",
+              "reponse": "Hypocalcémie, avec spasmes, paresthésies et tétanie.",
+              "explication": "Conséquence de l'hypercalciurie."
+            },
+            {
+              "id": "d",
+              "reponse": "Hyperglycémie par diminution de l'insuline.",
+              "explication": "Comme sous thiazidiques."
+            },
+            {
+              "id": "e",
+              "reponse": "Alcalose métabolique.",
+              "explication": "Effet indésirable cité par le cours."
+            },
+            {
+              "id": "f",
+              "reponse": "Hypovolémie avec insuffisance rénale fonctionnelle et hypotension.",
+              "explication": "Volume urinaire très augmenté, déshydratation."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Hypercalcémie.",
+              "explication": "Faux : c'est l'effet des thiazidiques ; l'anse donne une hypocalcémie."
+            },
+            {
+              "id": "h",
+              "reponse": "Hyperkaliémie.",
+              "explication": "Faux : ils sont hypokaliémiants."
+            },
+            {
+              "id": "i",
+              "reponse": "Acidose métabolique.",
+              "explication": "Faux : c'est une alcalose métabolique."
+            },
+            {
+              "id": "j",
+              "reponse": "Hypoglycémie.",
+              "explication": "Faux : ils exposent à l'hyperglycémie."
+            },
+            {
+              "id": "k",
+              "reponse": "Gynécomastie.",
+              "explication": "Faux : effet hormonal de la spironolactone."
+            },
+            {
+              "id": "l",
+              "reponse": "Toux sèche par accumulation de bradykinine.",
+              "explication": "Faux : c'est l'effet des IEC."
+            }
+          ]
+        },
+        {
+          "id": "q-yh3k5f0q",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les contre-indications des diurétiques de l'anse, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "encéphalopathie hépatique associée à une hyperammoniémie"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Encéphalopathie hépatique associée à une hyperammoniémie.",
+              "explication": "Le foie abîmé élimine mal l'ammonium, que le furosémide fait s'accumuler."
+            },
+            {
+              "id": "b",
+              "reponse": "Hypokaliémie sévère préexistante.",
+              "explication": "Ils sont hypokaliémiants."
+            },
+            {
+              "id": "c",
+              "reponse": "Hyponatrémie sévère, hypovolémie et déshydratation.",
+              "explication": "Contre-indications découlant des effets indésirables."
+            },
+            {
+              "id": "d",
+              "reponse": "Hypersensibilité aux sulfamides.",
+              "explication": "Ce sont des sulfamides."
+            },
+            {
+              "id": "e",
+              "reponse": "Grossesse.",
+              "explication": "Baisse de la volémie maternelle et du débit utéroplacentaire."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Hyperkaliémie.",
+              "explication": "Faux : c'est une indication des diurétiques de l'anse."
+            },
+            {
+              "id": "g",
+              "reponse": "Hypercalcémie.",
+              "explication": "Faux : c'est une indication des diurétiques de l'anse."
+            },
+            {
+              "id": "h",
+              "reponse": "Œdème aigu du poumon.",
+              "explication": "Faux : c'est une indication, avec un effet rapide et puissant."
+            },
+            {
+              "id": "i",
+              "reponse": "Ascite cirrhotique sans encéphalopathie.",
+              "explication": "Faux : l'ascite cirrhotique fait partie des indications."
+            },
+            {
+              "id": "j",
+              "reponse": "Insuffisance cardiaque congestive.",
+              "explication": "Faux : c'est une indication."
+            }
+          ]
+        },
+        {
+          "id": "q-ko051rn4",
+          "type": "qcu",
+          "niveau": "difficile",
+          "question": "Chez un patient hypertendu présentant une hypercalcémie, quel diurétique est indiqué ? (une seule réponse attendue)",
+          "cours": {
+            "surligner": "Les diurétiques de l'anse sont les plus efficaces"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Furosémide",
+              "explication": "Diurétique de l'anse : il entraîne une hypercalciurie et est indiqué dans l'hypercalcémie."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "b",
+              "reponse": "Hydrochlorothiazide",
+              "explication": "Faux : thiazidique, il entraîne une hypercalcémie ; l'hypercalcémie est une contre-indication."
+            },
+            {
+              "id": "c",
+              "reponse": "Indapamide",
+              "explication": "Faux : thiazidique, contre-indiqué en cas d'hypercalcémie."
+            },
+            {
+              "id": "d",
+              "reponse": "Chlortalidone",
+              "explication": "Faux : thiazidique, contre-indiqué en cas d'hypercalcémie."
+            },
+            {
+              "id": "e",
+              "reponse": "Spironolactone",
+              "explication": "Faux : l'hypercalcémie ne fait pas partie de ses indications (HTA, œdèmes, hyperaldostéronisme)."
+            },
+            {
+              "id": "f",
+              "reponse": "Amiloride",
+              "explication": "Faux : pseudo-anti-aldostérone, sans indication dans l'hypercalcémie."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Diurétiques épargneurs de potassium"
+      },
+      "questions": [
+        {
+          "id": "q-b6m6s2yu",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quels sont les trois antagonistes spécifiques de l'aldostérone cités dans le cours ?",
+          "cours": {
+            "surligner": "Ils se répartissent en deux groupes"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Spironolactone",
+              "explication": "Aldactone®, principal représentant."
+            },
+            {
+              "id": "b",
+              "reponse": "Éplérénone",
+              "explication": "Inspra®."
+            },
+            {
+              "id": "c",
+              "reponse": "Canrénoate de potassium",
+              "synonymes": [
+                "Canrénoate"
+              ],
+              "explication": "Soludactone®."
+            }
+          ]
+        },
+        {
+          "id": "q-5gytijij",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment la spironolactone exerce-t-elle son effet diurétique ?",
+          "cours": {
+            "surligner": "La spironolactone a une analogie structurelle avec l'aldostérone"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Elle a une analogie structurelle avec l'aldostérone.",
+              "explication": "D'où sa fixation sur le récepteur de l'aldostérone."
+            },
+            {
+              "id": "b",
+              "reponse": "Elle se fixe sur le récepteur de l'aldostérone sans entraîner d'effet.",
+              "explication": "Effet « anti-aldostérone »."
+            },
+            {
+              "id": "c",
+              "reponse": "Elle empêche le fonctionnement de l'échangeur sodium/potassium dépendant de l'aldostérone.",
+              "explication": "Échangeur 3 Na⁺ / 2 K⁺ du TCD et du tube collecteur."
+            },
+            {
+              "id": "d",
+              "reponse": "Le sodium est éliminé dans l'urine, l'eau le suit.",
+              "explication": "Hypernatriurie, volume urinaire élevé."
+            },
+            {
+              "id": "e",
+              "reponse": "Le potassium est retenu dans le sang : elle est hyperkaliémiante.",
+              "explication": "D'où le nom d'épargneur de potassium."
+            }
+          ]
+        },
+        {
+          "id": "q-mecvruu0",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les indications, effets indésirables et contre-indications de la spironolactone, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "effets hormonaux, réversibles à l'arrêt"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Elle est indiquée dans l'hyperaldostéronisme.",
+              "explication": "Ainsi que dans l'HTA et les œdèmes cardiaques ou hépatiques."
+            },
+            {
+              "id": "b",
+              "reponse": "Elle expose à une hyperkaliémie avec troubles du rythme.",
+              "explication": "Effet hyperkaliémiant."
+            },
+            {
+              "id": "c",
+              "reponse": "Elle peut entraîner une gynécomastie et une impuissance chez l'homme.",
+              "explication": "Stimulation des récepteurs de la progestérone et des androgènes."
+            },
+            {
+              "id": "d",
+              "reponse": "Elle peut entraîner des troubles des règles, une galactorrhée et un hirsutisme chez la femme.",
+              "explication": "Effets hormonaux."
+            },
+            {
+              "id": "e",
+              "reponse": "Ses effets hormonaux sont réversibles à l'arrêt.",
+              "explication": "Point du cours."
+            },
+            {
+              "id": "f",
+              "reponse": "Elle est contre-indiquée en cas d'hyperkaliémie préexistante.",
+              "explication": "Les contre-indications découlent des effets indésirables."
+            },
+            {
+              "id": "g",
+              "reponse": "Elle est contre-indiquée en cas d'insuffisance rénale sévère (DFG inférieur à 40 mL/min).",
+              "explication": "Ainsi qu'en cas d'hypovolémie ou de déshydratation."
+            },
+            {
+              "id": "h",
+              "reponse": "Elle est contre-indiquée pendant la grossesse.",
+              "explication": "Risque d'ischémie fœtoplacentaire."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "Ses effets hormonaux sont irréversibles.",
+              "explication": "Faux : ils sont réversibles à l'arrêt."
+            },
+            {
+              "id": "j",
+              "reponse": "Elle expose à une hypokaliémie.",
+              "explication": "Faux : elle est hyperkaliémiante."
+            },
+            {
+              "id": "k",
+              "reponse": "Elle est indiquée dans l'hyperkaliémie.",
+              "explication": "Faux : c'est une indication des diurétiques de l'anse ; l'hyperkaliémie contre-indique la spironolactone."
+            },
+            {
+              "id": "l",
+              "reponse": "Elle expose à une hypercalcémie.",
+              "explication": "Faux : c'est l'effet des thiazidiques."
+            },
+            {
+              "id": "m",
+              "reponse": "Elle est contre-indiquée en cas d'hypersensibilité aux sulfamides car c'est un sulfamide.",
+              "explication": "Faux : ce n'est pas un sulfamide."
+            },
+            {
+              "id": "n",
+              "reponse": "Elle expose à une hyperammoniémie.",
+              "explication": "Faux : c'est l'effet du furosémide."
+            },
+            {
+              "id": "o",
+              "reponse": "Elle peut être poursuivie pendant la grossesse.",
+              "explication": "Faux : contre-indication."
+            }
+          ]
+        },
+        {
+          "id": "q-hiyyaeln",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la classification des diurétiques épargneurs de potassium, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Les diurétiques épargneurs de potassium agissent à deux endroits"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ils agissent sur le tube contourné distal et sur le tube collecteur.",
+              "explication": "Deux sites d'action."
+            },
+            {
+              "id": "b",
+              "reponse": "L'amiloride est un diurétique pseudo-anti-aldostérone.",
+              "explication": "Avec le triamtérène."
+            },
+            {
+              "id": "c",
+              "reponse": "Le triamtérène est un diurétique pseudo-anti-aldostérone.",
+              "explication": "Avec l'amiloride."
+            },
+            {
+              "id": "d",
+              "reponse": "L'éplérénone est un antagoniste spécifique de l'aldostérone.",
+              "explication": "Avec la spironolactone et le canrénoate de potassium."
+            },
+            {
+              "id": "e",
+              "reponse": "Ils sont appelés épargneurs de potassium car le K⁺ reste dans le sang.",
+              "explication": "Et non épargneurs de sodium."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Ils sont appelés épargneurs de sodium.",
+              "explication": "Faux : ce sont des épargneurs de potassium (erreur de la prise de notes)."
+            },
+            {
+              "id": "g",
+              "reponse": "L'amiloride est un antagoniste spécifique de l'aldostérone.",
+              "explication": "Faux : c'est un pseudo-anti-aldostérone."
+            },
+            {
+              "id": "h",
+              "reponse": "L'éplérénone est un diurétique pseudo-anti-aldostérone.",
+              "explication": "Faux : c'est un antagoniste spécifique de l'aldostérone."
+            },
+            {
+              "id": "i",
+              "reponse": "Ils agissent sur la branche ascendante de l'anse de Henlé.",
+              "explication": "Faux : c'est le site des diurétiques de l'anse."
+            },
+            {
+              "id": "j",
+              "reponse": "Ils agissent uniquement sur le tube contourné proximal.",
+              "explication": "Faux : ils agissent sur le TCD et le tube collecteur."
+            },
+            {
+              "id": "k",
+              "reponse": "L'indapamide est un épargneur de potassium.",
+              "explication": "Faux : c'est un thiazidique."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Interactions médicamenteuses et recommandations"
+      },
+      "questions": [
+        {
+          "id": "q-p0knvqjm",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les interactions communes aux diurétiques, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Si l'on associe 2 diurétiques, il faut associer"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Si l'on associe deux diurétiques, il faut associer un hypokaliémiant et un hyperkaliémiant.",
+              "explication": "Pour équilibrer la kaliémie."
+            },
+            {
+              "id": "b",
+              "reponse": "L'association de la spironolactone à un IEC ou un ARA II expose à l'hyperkaliémie.",
+              "explication": "Trois médicaments hyperkaliémiants s'additionnent."
+            },
+            {
+              "id": "c",
+              "reponse": "La ciclosporine et le tacrolimus font partie des médicaments à risque pour la kaliémie.",
+              "explication": "Traitements de la greffe cités par le cours."
+            },
+            {
+              "id": "d",
+              "reponse": "La carbamazépine modifie la natrémie.",
+              "explication": "Risque d'hyponatrémie additionnel."
+            },
+            {
+              "id": "e",
+              "reponse": "Les aminosides et les AINS sont des médicaments néphrotoxiques à associer avec prudence.",
+              "explication": "Risque d'insuffisance rénale fonctionnelle."
+            },
+            {
+              "id": "f",
+              "reponse": "L'association aux autres antihypertenseurs expose à l'hypotension.",
+              "explication": "Addition des effets."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Si l'on associe deux diurétiques, il faut associer deux hypokaliémiants.",
+              "explication": "Faux : un hypokaliémiant et un hyperkaliémiant."
+            },
+            {
+              "id": "h",
+              "reponse": "L'association de la spironolactone à un IEC expose à l'hypokaliémie.",
+              "explication": "Faux : elle expose à l'hyperkaliémie."
+            },
+            {
+              "id": "i",
+              "reponse": "La carbamazépine modifie surtout la kaliémie.",
+              "explication": "Faux : le cours la cite pour la natrémie."
+            },
+            {
+              "id": "j",
+              "reponse": "Les AINS protègent le rein des patients sous diurétiques.",
+              "explication": "Faux : ils sont néphrotoxiques."
+            },
+            {
+              "id": "k",
+              "reponse": "L'association d'un diurétique au potassium est sans risque pour la kaliémie.",
+              "explication": "Faux : le potassium fait partie des médicaments à risque."
+            }
+          ]
+        },
+        {
+          "id": "q-3hglu1u1",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant l'association des diurétiques au lithium, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Les diurétiques modifient le transport du lithium"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "C'est une interaction pharmacocinétique.",
+              "explication": "Elle porte sur l'élimination du lithium."
+            },
+            {
+              "id": "b",
+              "reponse": "En cas de perte accrue de Na⁺, le rein réabsorbe davantage un autre cation, le Li⁺.",
+              "explication": "Mécanisme de l'interaction."
+            },
+            {
+              "id": "c",
+              "reponse": "La lithiémie augmente, avec un risque de surdosage.",
+              "explication": "Intoxication aiguë au lithium."
+            },
+            {
+              "id": "d",
+              "reponse": "Le surdosage en lithium met en jeu le pronostic vital.",
+              "explication": "Le cours insiste sur ce risque."
+            },
+            {
+              "id": "e",
+              "reponse": "L'association lithium–antihypertenseurs est déconseillée ; si elle est faite, on surveille la lithiémie.",
+              "explication": "Conduite à tenir."
+            },
+            {
+              "id": "f",
+              "reponse": "Le même risque existe avec les IEC et les ARA II.",
+              "explication": "Leur interaction avec le lithium est aussi pharmacocinétique."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "C'est une interaction pharmacodynamique.",
+              "explication": "Faux : c'est une interaction pharmacocinétique."
+            },
+            {
+              "id": "h",
+              "reponse": "Les diurétiques diminuent la réabsorption rénale du lithium.",
+              "explication": "Faux : ils l'augmentent."
+            },
+            {
+              "id": "i",
+              "reponse": "La lithiémie diminue sous diurétique, avec un risque d'inefficacité.",
+              "explication": "Faux : elle augmente, avec un risque de surdosage."
+            },
+            {
+              "id": "j",
+              "reponse": "Aucune surveillance n'est nécessaire si l'association est faite.",
+              "explication": "Faux : il faut surveiller la lithiémie."
+            },
+            {
+              "id": "k",
+              "reponse": "Le lithium est indiqué dans l'épilepsie.",
+              "explication": "Faux : il est indiqué dans le trouble bipolaire."
+            },
+            {
+              "id": "l",
+              "reponse": "Les IEC et les ARA II n'interagissent pas avec le lithium.",
+              "explication": "Faux : ils augmentent aussi sa réabsorption."
+            }
+          ]
+        },
+        {
+          "id": "q-gte8li0u",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un patient hypertendu équilibré sous quadrithérapie incluant la spironolactone consulte pour des lombalgies. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "il existe une interaction entre la spironolactone et la prednisone"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le paracétamol est l'antalgique de première intention.",
+              "explication": "Pas de néphrotoxicité ni d'interaction avec le traitement."
+            },
+            {
+              "id": "b",
+              "reponse": "Le diclofénac est à éviter car il augmente le risque de néphrotoxicité.",
+              "explication": "AINS : risque d'insuffisance rénale aiguë."
+            },
+            {
+              "id": "c",
+              "reponse": "La prednisone est à éviter car elle stimule les récepteurs de l'aldostérone.",
+              "explication": "Corticoïde : rétention sodée et HTA."
+            },
+            {
+              "id": "d",
+              "reponse": "La prednisone empêche la spironolactone de se fixer sur son récepteur.",
+              "explication": "Défaut d'action de la spironolactone."
+            },
+            {
+              "id": "e",
+              "reponse": "L'interaction spironolactone–prednisone est pharmacodynamique.",
+              "explication": "C'est l'effet du médicament sur l'organisme qui est modifié."
+            },
+            {
+              "id": "f",
+              "reponse": "Le néfopam et la codéine sont envisageables en deuxième intention.",
+              "explication": "Un peu forts, avec un risque de dépendance."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "L'interaction spironolactone–prednisone est pharmacocinétique.",
+              "explication": "Faux : elle est pharmacodynamique."
+            },
+            {
+              "id": "h",
+              "reponse": "La prednisone potentialise l'effet de la spironolactone.",
+              "explication": "Faux : elle détruit l'équilibre d'action de la spironolactone."
+            },
+            {
+              "id": "i",
+              "reponse": "La prednisone diminue la réabsorption de sodium.",
+              "explication": "Faux : elle stimule la réabsorption de sodium et l'excrétion de potassium."
+            },
+            {
+              "id": "j",
+              "reponse": "Le diclofénac est l'antalgique de première intention.",
+              "explication": "Faux : AINS néphrotoxique ; le paracétamol est de première intention."
+            },
+            {
+              "id": "k",
+              "reponse": "La codéine est indiquée en première intention dans les lombalgies.",
+              "explication": "Faux : seulement en deuxième intention."
+            },
+            {
+              "id": "l",
+              "reponse": "La spironolactone a une structure sans rapport avec celle des corticoïdes.",
+              "explication": "Faux : aldostérone, prednisone et spironolactone sont structurellement apparentées."
+            }
+          ]
+        },
+        {
+          "id": "q-41xz8isy",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Selon les recommandations de la Société française d'hypertension artérielle, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "réaliser une consultation d'annonce de l'HTA"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Avant de débuter le traitement, il faut confirmer le diagnostic.",
+              "explication": "Par une MAPA, qui évite l'effet blouse blanche."
+            },
+            {
+              "id": "b",
+              "reponse": "Le bilan initial comprend la recherche des facteurs de risque, un bilan biologique et un ECG.",
+              "explication": "Avant le traitement."
+            },
+            {
+              "id": "c",
+              "reponse": "Une consultation d'annonce de l'HTA est recommandée.",
+              "explication": "Les patients comprennent souvent mal qu'il s'agit d'une vraie maladie."
+            },
+            {
+              "id": "d",
+              "reponse": "L'objectif du plan de soins initial est le contrôle de l'HTA à 6 mois.",
+              "explication": "Plan de soins initial."
+            },
+            {
+              "id": "e",
+              "reponse": "Si l'HTA n'est pas contrôlée à 6 mois, il faut s'assurer de la bonne observance.",
+              "explication": "Plan de soins à long terme."
+            },
+            {
+              "id": "f",
+              "reponse": "Si l'HTA est contrôlée, les visites sont espacées tous les 3 à 6 mois.",
+              "explication": "Avec suivi des comorbidités, des effets indésirables et bilan biologique."
+            },
+            {
+              "id": "g",
+              "reponse": "L'automesure tensionnelle fait partie du suivi à long terme.",
+              "explication": "Plan de soins à long terme."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Le traitement est débuté dès la première mesure élevée au cabinet, sans confirmation.",
+              "explication": "Faux : il faut d'abord confirmer le diagnostic."
+            },
+            {
+              "id": "i",
+              "reponse": "La MAPA est inutile pour confirmer le diagnostic.",
+              "explication": "Faux : elle confirme l'HTA et évite l'effet blouse blanche."
+            },
+            {
+              "id": "j",
+              "reponse": "L'objectif du plan de soins initial est le contrôle de l'HTA à 2 ans.",
+              "explication": "Faux : l'objectif est fixé à 6 mois."
+            },
+            {
+              "id": "k",
+              "reponse": "Une HTA contrôlée impose des visites mensuelles à vie.",
+              "explication": "Faux : les visites sont espacées tous les 3 à 6 mois."
+            },
+            {
+              "id": "l",
+              "reponse": "La consultation d'annonce est réservée aux HTA compliquées.",
+              "explication": "Faux : elle fait partie de la conduite à tenir avant tout traitement."
+            },
+            {
+              "id": "m",
+              "reponse": "Les mesures hygiéno-diététiques ne sont mises en place qu'après échec du traitement.",
+              "explication": "Faux : elles sont mises en place avant de débuter le traitement."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

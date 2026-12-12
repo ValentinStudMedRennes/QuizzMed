@@ -1,0 +1,2409 @@
+{
+  "meta": {
+    "theme": "Néphrologie",
+    "section": "Physiologie",
+    "titre": "Physiologie rénale (TD)",
+    "description": "Filtration glomérulaire et sa régulation, transport du sodium et du potassium le long du néphron, concentration des urines et action de l'aldostérone et de l'ADH.",
+    "version": "7.1",
+    "cours": {
+      "fichier": "nephro-physio-td.pdf"
+    }
+  },
+  "chapitres": [
+    {
+      "meta": {
+        "titre": "Le néphron et ses grandes fonctions"
+      },
+      "questions": [
+        {
+          "id": "q-mxbmxmj1",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quelles sont, dans l'ordre, les quatre grandes étapes du travail du néphron ?",
+          "cours": {
+            "surligner": "assurent la filtration du plasma"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "1. Le glomérule filtre le plasma (urine primitive).",
+              "explication": "Glomérule et capsule de Bowman assurent la filtration."
+            },
+            {
+              "id": "b",
+              "reponse": "2. Le tube proximal réabsorbe en masse.",
+              "explication": "C'est le grand segment de réabsorption (≈ 65 % de l'eau et du Na⁺)."
+            },
+            {
+              "id": "c",
+              "reponse": "3. L'anse de Henlé crée un interstitium médullaire hypertonique.",
+              "explication": "Elle sert à la concentration des urines (sel sans eau dans la branche large)."
+            },
+            {
+              "id": "d",
+              "reponse": "4. Le tube contourné distal et le tube collecteur ajustent finement la composition avant excrétion.",
+              "explication": "Réglage fin du Na⁺, du K⁺, du H⁺ et de l'eau."
+            }
+          ]
+        },
+        {
+          "id": "q-9nxcnjia",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant les volumes d'urine formés chaque jour, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "représente environ 180 litres par jour"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'urine primitive représente environ 180 L par jour.",
+              "explication": "C'est le volume filtré par les glomérules."
+            },
+            {
+              "id": "b",
+              "reponse": "L'urine définitive représente environ 1,5 L par jour.",
+              "explication": "C'est ce qui reste après l'ajustement final."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "c",
+              "reponse": "L'urine primitive représente environ 1,5 L par jour.",
+              "explication": "Faux : 1,5 L/j est le volume de l'urine définitive."
+            },
+            {
+              "id": "d",
+              "reponse": "L'urine définitive représente environ 180 L par jour.",
+              "explication": "Faux : 180 L/j est le volume de l'urine primitive."
+            },
+            {
+              "id": "e",
+              "reponse": "L'urine primitive représente environ 120 L par jour.",
+              "explication": "Faux : 120 est le DFG en mL/min, pas un volume quotidien ; l'urine primitive ≈ 180 L/j."
+            },
+            {
+              "id": "f",
+              "reponse": "L'urine définitive représente environ 18 L par jour.",
+              "explication": "Faux : elle représente ≈ 1,5 L/j."
+            },
+            {
+              "id": "g",
+              "reponse": "Moins de la moitié du filtrat est réabsorbée.",
+              "explication": "Faux : sur 180 L filtrés, seuls ≈ 1,5 L sont excrétés ; presque tout est réabsorbé."
+            },
+            {
+              "id": "h",
+              "reponse": "L'urine définitive a le même volume que l'urine primitive.",
+              "explication": "Faux : 1,5 L/j contre 180 L/j."
+            }
+          ]
+        },
+        {
+          "id": "q-5nw8unm3",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles substances filtrées le tube proximal réabsorbe-t-il en totalité ?",
+          "cours": {
+            "surligner": "est le grand segment de réabsorption"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Glucose",
+              "explication": "Réabsorbé à 100 % au tube proximal."
+            },
+            {
+              "id": "b",
+              "reponse": "Acides aminés",
+              "synonymes": [
+                "AA"
+              ],
+              "explication": "Réabsorbés à 100 % au tube proximal."
+            }
+          ]
+        },
+        {
+          "id": "q-y5xqo1kg",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles sont les deux hormones qui contrôlent l'ajustement final dans le tube contourné distal et le tube collecteur ?",
+          "cours": {
+            "surligner": "sous le contrôle de l'aldostérone"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Aldostérone",
+              "explication": "Elle règle surtout le Na⁺ et le K⁺."
+            },
+            {
+              "id": "b",
+              "reponse": "ADH",
+              "synonymes": [
+                "Hormone antidiurétique",
+                "Vasopressine"
+              ],
+              "explication": "Elle règle la réabsorption de l'eau."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Régulation du débit de filtration glomérulaire"
+      },
+      "questions": [
+        {
+          "id": "q-2adi96fq",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment la constriction de chacune des deux artérioles modifie-t-elle la pression capillaire glomérulaire et le DFG ?",
+          "cours": {
+            "surligner": "il arrive moins de sang, sous une pression plus faible"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La constriction afférente fait baisser la Pcg.",
+              "explication": "On pince le tuyau avant le glomérule : moins de sang, moins de pression."
+            },
+            {
+              "id": "b",
+              "reponse": "La constriction afférente fait fortement baisser le DFG.",
+              "explication": "DFG ↓↓."
+            },
+            {
+              "id": "c",
+              "reponse": "La constriction efférente fait monter la Pcg.",
+              "explication": "On pince après le glomérule : le sang s'accumule en amont."
+            },
+            {
+              "id": "d",
+              "reponse": "La constriction efférente maintient ou augmente le DFG.",
+              "explication": "DFG = ou ↑ (tant que le pincement n'est pas très fort)."
+            }
+          ]
+        },
+        {
+          "id": "q-larlixh0",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "En situation normale, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "En situation normale, les deux artérioles"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La Pcg est d'environ 50 mmHg.",
+              "explication": "Valeur de référence."
+            },
+            {
+              "id": "b",
+              "reponse": "Le DFG est d'environ 120 mL/min.",
+              "explication": "Valeur de référence."
+            },
+            {
+              "id": "c",
+              "reponse": "La fraction filtrée est d'environ 20 %.",
+              "explication": "Un cinquième du plasma est filtré."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "d",
+              "reponse": "La Pcg est d'environ 120 mmHg.",
+              "explication": "Faux : 120 est le DFG en mL/min ; Pcg ≈ 50 mmHg."
+            },
+            {
+              "id": "e",
+              "reponse": "Le DFG est d'environ 50 mL/min.",
+              "explication": "Faux : 50 est la Pcg en mmHg ; DFG ≈ 120 mL/min."
+            },
+            {
+              "id": "f",
+              "reponse": "La fraction filtrée est d'environ 65 %.",
+              "explication": "Faux : 65 % est la part du Na⁺ réabsorbée au tube proximal ; FF ≈ 20 %."
+            },
+            {
+              "id": "g",
+              "reponse": "La fraction filtrée est d'environ 1 %.",
+              "explication": "Faux : ≈ 1 % est la fraction d'excrétion du Na⁺."
+            },
+            {
+              "id": "h",
+              "reponse": "Le DFG est d'environ 180 mL/min.",
+              "explication": "Faux : 180 correspond aux litres d'urine primitive par jour ; DFG ≈ 120 mL/min."
+            },
+            {
+              "id": "i",
+              "reponse": "La Pcg est d'environ 10 mmHg.",
+              "explication": "Faux : la Pcg est d'environ 50 mmHg."
+            }
+          ]
+        },
+        {
+          "id": "q-9in4vxzn",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quels sont les deux mécanismes intrinsèques d'autorégulation du DFG ?",
+          "cours": {
+            "surligner": "Le second mécanisme d'autorégulation est le"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Mécanisme myogène",
+              "synonymes": [
+                "Réponse myogène"
+              ],
+              "explication": "Contraction du muscle lisse de l'artériole afférente étirée."
+            },
+            {
+              "id": "b",
+              "reponse": "Rétrocontrôle tubuloglomérulaire",
+              "explication": "Macula densa → adénosine → vasoconstriction afférente."
+            }
+          ]
+        },
+        {
+          "id": "q-mmb93em2",
+          "type": "qroc",
+          "niveau": "facile",
+          "question": "Quelle artériole l'angiotensine II contracte-t-elle principalement à faibles doses ?",
+          "cours": {
+            "surligner": "son effet principal est une vasoconstriction efférente"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Efférente",
+              "synonymes": [
+                "Artériole efférente"
+              ],
+              "explication": "À faibles doses, effet principal : vasoconstriction efférente, qui maintient le DFG."
+            }
+          ]
+        },
+        {
+          "id": "q-ilt9n3ge",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets de la vasoconstriction des artérioles glomérulaires, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "et la fraction filtrée augmente"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une constriction efférente augmente la fraction filtrée.",
+              "explication": "FF ↑ : le DFG est maintenu alors que le débit baisse."
+            },
+            {
+              "id": "b",
+              "reponse": "Une constriction afférente laisse la fraction filtrée à peu près inchangée.",
+              "explication": "FF ≈ = : DFG et débit baissent ensemble."
+            },
+            {
+              "id": "c",
+              "reponse": "Une constriction efférente diminue le débit sanguin glomérulaire.",
+              "explication": "Débit ↓ dans les deux cas de constriction."
+            },
+            {
+              "id": "d",
+              "reponse": "Un pincement efférent très fort finit par faire baisser le DFG.",
+              "explication": "Le débit devient trop faible."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "Une constriction afférente augmente la fraction filtrée.",
+              "explication": "Faux : FF ≈ = ; c'est la constriction efférente qui l'augmente."
+            },
+            {
+              "id": "f",
+              "reponse": "Une constriction efférente diminue la Pcg.",
+              "explication": "Faux : elle l'augmente ; c'est la constriction afférente qui la diminue."
+            },
+            {
+              "id": "g",
+              "reponse": "Une constriction afférente augmente la Pcg.",
+              "explication": "Faux : elle la diminue ; c'est l'efférente qui l'augmente."
+            },
+            {
+              "id": "h",
+              "reponse": "Une constriction efférente laisse le débit sanguin inchangé.",
+              "explication": "Faux : le débit baisse."
+            },
+            {
+              "id": "i",
+              "reponse": "Une constriction afférente maintient le DFG.",
+              "explication": "Faux : le DFG baisse fortement ; c'est l'efférente qui le maintient."
+            },
+            {
+              "id": "j",
+              "reponse": "Un pincement efférent très fort augmente toujours le DFG.",
+              "explication": "Faux : au-delà d'un certain degré, le DFG baisse."
+            }
+          ]
+        },
+        {
+          "id": "q-jmcsscs4",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant l'autorégulation du DFG, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "la paroi étirée réagit en se contractant"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le mécanisme myogène répond à l'étirement de la paroi de l'artériole afférente.",
+              "explication": "La hausse de PA étire la paroi."
+            },
+            {
+              "id": "b",
+              "reponse": "Dans le mécanisme myogène, la contraction du muscle lisse augmente la résistance afférente.",
+              "explication": "La Pcg et le DFG restent stables."
+            },
+            {
+              "id": "c",
+              "reponse": "Dans le rétrocontrôle tubuloglomérulaire, une hausse du NaCl à la macula densa déclenche la réponse.",
+              "explication": "↑ DFG → ↑ NaCl à la macula densa."
+            },
+            {
+              "id": "d",
+              "reponse": "Le médiateur du rétrocontrôle tubuloglomérulaire est l'adénosine.",
+              "explication": "La macula densa libère de l'adénosine."
+            },
+            {
+              "id": "e",
+              "reponse": "Le rétrocontrôle tubuloglomérulaire aboutit à une vasoconstriction de l'artériole afférente.",
+              "explication": "Le DFG est ramené à la normale."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Le mécanisme myogène fait intervenir l'adénosine.",
+              "explication": "Faux : l'adénosine est le médiateur du rétrocontrôle tubuloglomérulaire."
+            },
+            {
+              "id": "g",
+              "reponse": "Dans le rétrocontrôle tubuloglomérulaire, l'adénosine dilate l'artériole afférente.",
+              "explication": "Faux : elle la contracte."
+            },
+            {
+              "id": "h",
+              "reponse": "Le rétrocontrôle tubuloglomérulaire est déclenché par une baisse du NaCl à la macula densa.",
+              "explication": "Faux : c'est une hausse ; la baisse du NaCl stimule la sécrétion de rénine."
+            },
+            {
+              "id": "i",
+              "reponse": "Le mécanisme myogène contracte l'artériole efférente.",
+              "explication": "Faux : il agit sur l'artériole afférente."
+            },
+            {
+              "id": "j",
+              "reponse": "Sans autorégulation, une hausse de la PA ferait baisser le DFG.",
+              "explication": "Faux : la Pcg et le DFG augmenteraient fortement."
+            },
+            {
+              "id": "k",
+              "reponse": "Le médiateur du rétrocontrôle tubuloglomérulaire est l'angiotensine II.",
+              "explication": "Faux : c'est l'adénosine ; l'angiotensine II relève de la régulation extrinsèque."
+            }
+          ]
+        },
+        {
+          "id": "q-lzxbd4jj",
+          "type": "qrp",
+          "nb_bonnes": 2,
+          "niveau": "modere",
+          "question": "Quels facteurs stimulent la sécrétion de rénine ? (2 réponses attendues)",
+          "cours": {
+            "surligner": "Trois stimuli déclenchent la sécrétion de"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une baisse de la pression de perfusion de l'artériole afférente stimule la sécrétion de rénine.",
+              "explication": "Barorécepteur intrarénal."
+            },
+            {
+              "id": "b",
+              "reponse": "Une baisse du NaCl à la macula densa stimule la sécrétion de rénine.",
+              "explication": "Fin de la branche large, début du TCD."
+            },
+            {
+              "id": "c",
+              "reponse": "Une hausse de l'activité orthosympathique stimule la sécrétion de rénine.",
+              "explication": "Récepteurs β1 des cellules juxtaglomérulaires."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "d",
+              "reponse": "Une hausse du NaCl à la macula densa stimule la sécrétion de rénine.",
+              "explication": "Faux : c'est la baisse du NaCl ; la hausse déclenche le rétrocontrôle tubuloglomérulaire."
+            },
+            {
+              "id": "e",
+              "reponse": "Une hausse de la pression de perfusion de l'artériole afférente stimule la sécrétion de rénine.",
+              "explication": "Faux : c'est la baisse de pression."
+            },
+            {
+              "id": "f",
+              "reponse": "Une hausse de l'angiotensine II stimule la sécrétion de rénine.",
+              "explication": "Faux : ses effets exercent un rétrocontrôle négatif sur la rénine."
+            },
+            {
+              "id": "g",
+              "reponse": "Une baisse de l'activité orthosympathique stimule la sécrétion de rénine.",
+              "explication": "Faux : c'est une hausse (β1)."
+            },
+            {
+              "id": "h",
+              "reponse": "Une hausse de la volémie stimule la sécrétion de rénine.",
+              "explication": "Faux : la hausse de volémie et de PA freine la rénine (rétrocontrôle négatif)."
+            }
+          ]
+        },
+        {
+          "id": "q-eh7v1dhy",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la cascade du système rénine-angiotensine, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Les angiotensinases dégradent l'angiotensine II en fragments inactifs"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'angiotensinogène est produit par le foie.",
+              "explication": "Substrat de la rénine."
+            },
+            {
+              "id": "b",
+              "reponse": "La rénine est produite par les cellules juxtaglomérulaires de l'artériole afférente.",
+              "explication": "Elle clive l'angiotensinogène."
+            },
+            {
+              "id": "c",
+              "reponse": "L'enzyme de conversion transforme l'angiotensine I en angiotensine II.",
+              "explication": "ECA du poumon et de l'endothélium."
+            },
+            {
+              "id": "d",
+              "reponse": "L'angiotensine I est peu active.",
+              "explication": "La forme active est l'angiotensine II."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "L'angiotensinogène est produit par les cellules juxtaglomérulaires.",
+              "explication": "Faux : il vient du foie ; les cellules juxtaglomérulaires produisent la rénine."
+            },
+            {
+              "id": "f",
+              "reponse": "La rénine transforme l'angiotensine I en angiotensine II.",
+              "explication": "Faux : c'est le rôle de l'enzyme de conversion ; la rénine forme l'angiotensine I."
+            },
+            {
+              "id": "g",
+              "reponse": "L'angiotensine I est la forme active du système.",
+              "explication": "Faux : c'est l'angiotensine II."
+            },
+            {
+              "id": "h",
+              "reponse": "Les angiotensinases activent l'angiotensine II.",
+              "explication": "Faux : elles la dégradent en fragments inactifs."
+            },
+            {
+              "id": "i",
+              "reponse": "L'enzyme de conversion est produite par le foie.",
+              "explication": "Faux : le foie produit l'angiotensinogène ; l'ECA est dans le poumon et l'endothélium."
+            },
+            {
+              "id": "j",
+              "reponse": "La rénine est produite par la macula densa.",
+              "explication": "Faux : la macula densa détecte le NaCl ; la rénine vient des cellules juxtaglomérulaires."
+            }
+          ]
+        },
+        {
+          "id": "q-7aqa6l25",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets rénaux de l'angiotensine II, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "ce qui réduit la surface de filtration"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "À faibles doses, l'angiotensine II augmente la fraction filtrée.",
+              "explication": "Vasoconstriction efférente : ↑ Pcg, DFG maintenu, ↓ DSR."
+            },
+            {
+              "id": "b",
+              "reponse": "À faibles doses, l'angiotensine II diminue le débit sanguin rénal.",
+              "explication": "↓ DSR."
+            },
+            {
+              "id": "c",
+              "reponse": "À fortes doses, l'angiotensine II diminue le DFG.",
+              "explication": "La vasoconstriction afférente s'ajoute."
+            },
+            {
+              "id": "d",
+              "reponse": "L'angiotensine II diminue le Kf en contractant les cellules mésangiales.",
+              "explication": "↓ surface de filtration."
+            },
+            {
+              "id": "e",
+              "reponse": "L'angiotensine II active l'échangeur NHE3 du tubule proximal.",
+              "explication": "↑ réabsorption de Na⁺ et d'eau."
+            },
+            {
+              "id": "f",
+              "reponse": "L'angiotensine II augmente la sécrétion d'ADH et la soif.",
+              "explication": "↑ eau de l'organisme."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "À faibles doses, l'angiotensine II fait baisser le DFG.",
+              "explication": "Faux : le DFG est maintenu ; il baisse seulement à fortes doses."
+            },
+            {
+              "id": "h",
+              "reponse": "L'angiotensine II inhibe l'échangeur NHE3.",
+              "explication": "Faux : elle l'active."
+            },
+            {
+              "id": "i",
+              "reponse": "L'angiotensine II augmente le Kf.",
+              "explication": "Faux : la contraction mésangiale diminue la surface de filtration et le Kf."
+            },
+            {
+              "id": "j",
+              "reponse": "À faibles doses, l'angiotensine II diminue la fraction filtrée.",
+              "explication": "Faux : elle l'augmente (vasoconstriction efférente)."
+            },
+            {
+              "id": "k",
+              "reponse": "L'angiotensine II diminue la sécrétion d'aldostérone.",
+              "explication": "Faux : elle l'augmente."
+            },
+            {
+              "id": "l",
+              "reponse": "L'angiotensine II stimule la sécrétion de rénine.",
+              "explication": "Faux : le résultat du système exerce un rétrocontrôle négatif sur la rénine."
+            }
+          ]
+        },
+        {
+          "id": "q-mydiysbw",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Une hémorragie fait baisser la pression artérielle. Concernant la réponse rénale, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "exerce un rétrocontrôle négatif sur la sécrétion de rénine"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La baisse de pression de perfusion de l'artériole afférente stimule la sécrétion de rénine.",
+              "explication": "Barorécepteur intrarénal (chapitre 2)."
+            },
+            {
+              "id": "b",
+              "reponse": "L'angiotensine II à faibles doses préserve le DFG par vasoconstriction efférente.",
+              "explication": "↑ Pcg (chapitre 2)."
+            },
+            {
+              "id": "c",
+              "reponse": "L'aldostérone augmente le nombre de canaux ENaC de la cellule principale.",
+              "explication": "↑ réabsorption de Na⁺ au tube collecteur (chapitre 5)."
+            },
+            {
+              "id": "d",
+              "reponse": "L'effet de l'aldostérone sur le tube collecteur apparaît avec un délai.",
+              "explication": "Action génomique : 30 minutes à quelques heures (chapitre 5)."
+            },
+            {
+              "id": "e",
+              "reponse": "L'aldostérone sécrétée augmente la sécrétion de K⁺.",
+              "explication": "Lumière plus négative et ↑ ROMK (chapitre 5)."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'aldostérone agit sur la cellule principale en quelques secondes.",
+              "explication": "Faux : action génomique, donc retardée (30 min à quelques heures)."
+            },
+            {
+              "id": "g",
+              "reponse": "L'aldostérone diminue le nombre de canaux ENaC.",
+              "explication": "Faux : elle les augmente."
+            },
+            {
+              "id": "h",
+              "reponse": "La baisse de pression freine la sécrétion de rénine.",
+              "explication": "Faux : elle la stimule."
+            },
+            {
+              "id": "i",
+              "reponse": "L'angiotensine II à faibles doses fait chuter le DFG par vasoconstriction afférente.",
+              "explication": "Faux : à faibles doses, elle contracte l'efférente et maintient le DFG."
+            },
+            {
+              "id": "j",
+              "reponse": "L'angiotensine II diminue la soif.",
+              "explication": "Faux : elle augmente la soif et l'ADH."
+            },
+            {
+              "id": "k",
+              "reponse": "L'aldostérone fait perdre du sodium.",
+              "explication": "Faux : elle retient le Na⁺ et fait perdre K⁺ et H⁺."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Excrétion rénale du sodium"
+      },
+      "questions": [
+        {
+          "id": "q-f4vhb751",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant la réabsorption du sodium filtré le long du néphron, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "fraction d'excrétion du sodium se situe autour"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le tube proximal réabsorbe environ 65 % du sodium filtré.",
+              "explication": "Le plus gros palier."
+            },
+            {
+              "id": "b",
+              "reponse": "La branche ascendante large réabsorbe environ 25 % du sodium filtré.",
+              "explication": "Par NKCC2."
+            },
+            {
+              "id": "c",
+              "reponse": "Le tube contourné distal réabsorbe environ 6 à 8 % du sodium filtré.",
+              "explication": "Par NCC."
+            },
+            {
+              "id": "d",
+              "reponse": "Le tube collecteur cortical réabsorbe environ 1 à 3 % du sodium filtré.",
+              "explication": "Par ENaC."
+            },
+            {
+              "id": "e",
+              "reponse": "La fraction d'excrétion du sodium est d'environ 1 %.",
+              "explication": "Presque tout le Na⁺ filtré est récupéré."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Le tube proximal réabsorbe environ 25 % du sodium filtré.",
+              "explication": "Faux : ≈ 65 % ; 25 % est la part de la branche large."
+            },
+            {
+              "id": "g",
+              "reponse": "La branche ascendante large réabsorbe environ 65 % du sodium filtré.",
+              "explication": "Faux : ≈ 25 % ; 65 % est la part du tube proximal."
+            },
+            {
+              "id": "h",
+              "reponse": "Le tube collecteur cortical réabsorbe environ 25 % du sodium filtré.",
+              "explication": "Faux : ≈ 1 à 3 %."
+            },
+            {
+              "id": "i",
+              "reponse": "La fraction d'excrétion du sodium est d'environ 10 %.",
+              "explication": "Faux : ≈ 1 %."
+            },
+            {
+              "id": "j",
+              "reponse": "Le tube contourné distal réabsorbe environ 65 % du sodium filtré.",
+              "explication": "Faux : ≈ 6 à 8 %."
+            },
+            {
+              "id": "k",
+              "reponse": "La fraction d'excrétion du sodium est d'environ 20 %.",
+              "explication": "Faux : 20 % est la fraction filtrée ; la FE Na⁺ ≈ 1 %."
+            }
+          ]
+        },
+        {
+          "id": "q-53mhk5va",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant les transporteurs apicaux du sodium et les diurétiques, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "et le diurétique qui l'inhibe"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le furosémide inhibe le cotransporteur NKCC2 de la branche ascendante large.",
+              "explication": "Diurétique de l'anse."
+            },
+            {
+              "id": "b",
+              "reponse": "Les thiazidiques inhibent le cotransporteur NCC du tube contourné distal.",
+              "explication": "NCC = Na⁺-Cl⁻."
+            },
+            {
+              "id": "c",
+              "reponse": "L'amiloride bloque le canal ENaC du tube collecteur.",
+              "explication": "ENaC = canal sodique épithélial."
+            },
+            {
+              "id": "d",
+              "reponse": "L'échangeur NHE3 est le transporteur principal du tube proximal.",
+              "explication": "Avec les cotransports Na⁺-glucose, Na⁺-AA, Na⁺-phosphate."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "Le furosémide inhibe le cotransporteur NCC.",
+              "explication": "Faux : NCC est la cible des thiazidiques ; le furosémide inhibe NKCC2."
+            },
+            {
+              "id": "f",
+              "reponse": "Les thiazidiques inhibent NKCC2.",
+              "explication": "Faux : NKCC2 est la cible du furosémide ; les thiazidiques inhibent NCC."
+            },
+            {
+              "id": "g",
+              "reponse": "L'amiloride inhibe NKCC2.",
+              "explication": "Faux : l'amiloride bloque ENaC."
+            },
+            {
+              "id": "h",
+              "reponse": "ENaC est le transporteur principal du tube proximal.",
+              "explication": "Faux : ENaC est au tube collecteur ; au proximal, c'est NHE3."
+            },
+            {
+              "id": "i",
+              "reponse": "NCC est situé dans la branche ascendante large.",
+              "explication": "Faux : NCC est au tube contourné distal ; la branche large porte NKCC2."
+            },
+            {
+              "id": "j",
+              "reponse": "Les thiazidiques bloquent ENaC.",
+              "explication": "Faux : ENaC est bloqué par l'amiloride ; les thiazidiques inhibent NCC."
+            }
+          ]
+        },
+        {
+          "id": "q-8er5efqf",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment le sodium et l'eau sont-ils réabsorbés au tube proximal ?",
+          "cours": {
+            "surligner": "et la réabsorption est iso-osmotique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La Na⁺/K⁺-ATPase basolatérale fournit l'énergie de tous les transports.",
+              "explication": "Elle maintient une [Na⁺] intracellulaire basse : c'est le moteur."
+            },
+            {
+              "id": "b",
+              "reponse": "Le sodium entre au pôle apical en suivant son gradient.",
+              "explication": "Couplé au glucose, aux acides aminés, au phosphate, ou échangé contre H⁺ (NHE3)."
+            },
+            {
+              "id": "c",
+              "reponse": "L'eau suit le sodium.",
+              "explication": "Par les aquaporines 1."
+            },
+            {
+              "id": "d",
+              "reponse": "La réabsorption est iso-osmotique.",
+              "explication": "L'osmolarité reste ≈ 300 mOsm/L."
+            }
+          ]
+        },
+        {
+          "id": "q-ymgg69bw",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant le tube proximal, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Une partie du transport emprunte la voie paracellulaire"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La concentration intracellulaire de sodium y est d'environ 15 mmol/L.",
+              "explication": "Maintenue basse par la pompe."
+            },
+            {
+              "id": "b",
+              "reponse": "La voie paracellulaire représente environ un tiers du sodium réabsorbé.",
+              "explication": "À travers une jonction serrée « lâche »."
+            },
+            {
+              "id": "c",
+              "reponse": "Le glucose entre au pôle apical avec le sodium par le cotransporteur SGLT.",
+              "explication": "Il ressort par GLUT2."
+            },
+            {
+              "id": "d",
+              "reponse": "Le bicarbonate sort au pôle basolatéral avec le sodium par le cotransporteur NBC.",
+              "explication": "1 Na⁺ pour 3 HCO₃⁻."
+            },
+            {
+              "id": "e",
+              "reponse": "Le bicarbonate filtré est récupéré grâce à l'anhydrase carbonique.",
+              "explication": "Il passe sous forme de CO₂."
+            },
+            {
+              "id": "f",
+              "reponse": "Le sang des capillaires péritubulaires a une pression oncotique élevée.",
+              "explication": "Sang post-glomérulaire : favorise la réabsorption."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La jonction serrée du tube proximal est étanche.",
+              "explication": "Faux : elle est « lâche » et laisse passer ≈ 1/3 du Na⁺."
+            },
+            {
+              "id": "h",
+              "reponse": "Le bicarbonate filtré traverse tel quel la membrane apicale.",
+              "explication": "Faux : il est transformé en CO₂, qui diffuse dans la cellule."
+            },
+            {
+              "id": "i",
+              "reponse": "Le potentiel intracellulaire y est d'environ +10 mV.",
+              "explication": "Faux : ≈ −70 mV ; +10 mV est la lumière de la branche large."
+            },
+            {
+              "id": "j",
+              "reponse": "Le sang des capillaires péritubulaires a une pression hydrostatique élevée.",
+              "explication": "Faux : elle est basse."
+            },
+            {
+              "id": "k",
+              "reponse": "L'eau y entre par les aquaporines 2 sous l'effet de l'ADH.",
+              "explication": "Faux : au proximal, ce sont les AQP1 ; AQP2/ADH concerne le tube collecteur."
+            },
+            {
+              "id": "l",
+              "reponse": "La Na⁺/K⁺-ATPase y est située au pôle apical.",
+              "explication": "Faux : elle est basolatérale."
+            }
+          ]
+        },
+        {
+          "id": "q-g3d7aqe5",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Sous l'effet de l'angiotensine II, au tube proximal, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Sur le tubule proximal, l'angiotensine II active"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'angiotensine II active l'échangeur NHE3.",
+              "explication": "Effet tubulaire direct (chapitre 2)."
+            },
+            {
+              "id": "b",
+              "reponse": "L'activation de NHE3 augmente la réabsorption de sodium.",
+              "explication": "NHE3 est un transporteur apical majeur du proximal (chapitre 3)."
+            },
+            {
+              "id": "c",
+              "reponse": "L'activation de NHE3 augmente la sécrétion de protons dans la lumière.",
+              "explication": "Échange Na⁺ contre H⁺ (chapitre 3)."
+            },
+            {
+              "id": "d",
+              "reponse": "Les protons sécrétés par NHE3 servent à récupérer le bicarbonate filtré.",
+              "explication": "H⁺ + HCO₃⁻ → CO₂ (chapitre 3)."
+            },
+            {
+              "id": "e",
+              "reponse": "L'eau réabsorbée suit le sodium de façon iso-osmotique.",
+              "explication": "Par AQP1 (chapitre 3)."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'angiotensine II inhibe NHE3.",
+              "explication": "Faux : elle l'active."
+            },
+            {
+              "id": "g",
+              "reponse": "L'angiotensine II fait entrer le sodium par ENaC au tube proximal.",
+              "explication": "Faux : ENaC est au tube collecteur."
+            },
+            {
+              "id": "h",
+              "reponse": "NHE3 sécrète du bicarbonate dans la lumière.",
+              "explication": "Faux : il sécrète des protons ; c'est l'intercalaire de type B qui sécrète du bicarbonate."
+            },
+            {
+              "id": "i",
+              "reponse": "La réabsorption d'eau devient hypo-osmotique.",
+              "explication": "Faux : elle reste iso-osmotique."
+            },
+            {
+              "id": "j",
+              "reponse": "L'angiotensine II diminue la réabsorption proximale de sodium.",
+              "explication": "Faux : elle l'augmente."
+            },
+            {
+              "id": "k",
+              "reponse": "L'angiotensine II agit au proximal en bloquant NKCC2.",
+              "explication": "Faux : NKCC2 est dans la branche large, et c'est le furosémide qui le bloque."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "L'anse de Henlé"
+      },
+      "questions": [
+        {
+          "id": "q-0orw03tu",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment évoluent la perméabilité à l'eau et le liquide tubulaire le long de l'anse de Henlé ?",
+          "cours": {
+            "surligner": "Les trois branches de l'anse diffèrent par leur perméabilité"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La branche descendante est perméable à l'eau.",
+              "explication": "L'eau sort vers l'interstitium hypertonique."
+            },
+            {
+              "id": "b",
+              "reponse": "La branche ascendante est imperméable à l'eau.",
+              "explication": "Elle réabsorbe du NaCl sans eau."
+            },
+            {
+              "id": "c",
+              "reponse": "Le liquide se concentre en descendant jusqu'à la pointe.",
+              "explication": "Jusqu'à 1 200 mOsm/L."
+            },
+            {
+              "id": "d",
+              "reponse": "Le liquide se dilue en remontant.",
+              "explication": "Le sel sort sans eau."
+            },
+            {
+              "id": "e",
+              "reponse": "Le liquide arrive hypotonique au tube contourné distal.",
+              "explication": "≈ 50 à 100 mOsm/L."
+            }
+          ]
+        },
+        {
+          "id": "q-20xpq4el",
+          "type": "qroc",
+          "niveau": "facile",
+          "question": "Par quel canal le K⁺ ressort-il dans la lumière de la branche ascendante large ?",
+          "cours": {
+            "surligner": "il ressort dans la lumière par le canal"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "ROMK",
+              "explication": "Ce recyclage rend la lumière positive et alimente NKCC2."
+            }
+          ]
+        },
+        {
+          "id": "q-lsebd540",
+          "type": "qroc",
+          "niveau": "facile",
+          "definition": true,
+          "question": "Comment appelle-t-on la branche ascendante large de Henlé, imperméable à l'eau, qui rend le liquide tubulaire hypotonique ?",
+          "cours": {
+            "surligner": "ou segment de dilution, est imperméable"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Segment de dilution",
+              "explication": "Elle réabsorbe activement du NaCl sans eau."
+            }
+          ]
+        },
+        {
+          "id": "q-zl0e71pk",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les branches de l'anse de Henlé, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "réabsorbe le chlorure de sodium de façon passive"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La branche ascendante fine réabsorbe le NaCl de façon passive.",
+              "explication": "Le liquide commence à se diluer."
+            },
+            {
+              "id": "b",
+              "reponse": "La branche ascendante large réabsorbe le NaCl de façon active.",
+              "explication": "Par NKCC2."
+            },
+            {
+              "id": "c",
+              "reponse": "La branche descendante fine est peu perméable au sodium.",
+              "explication": "Elle laisse sortir l'eau, pas le sel."
+            },
+            {
+              "id": "d",
+              "reponse": "Le liquide atteint jusqu'à 1 200 mOsm/L à la pointe de l'anse.",
+              "explication": "Maximum de concentration."
+            },
+            {
+              "id": "e",
+              "reponse": "Le liquide est à environ 50 à 100 mOsm/L à l'entrée du tube contourné distal.",
+              "explication": "Il est hypotonique."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "La branche ascendante fine réabsorbe le NaCl de façon active.",
+              "explication": "Faux : passive ; le transport actif est dans la branche large."
+            },
+            {
+              "id": "g",
+              "reponse": "La branche ascendante large est perméable à l'eau.",
+              "explication": "Faux : elle n'a pas d'aquaporines."
+            },
+            {
+              "id": "h",
+              "reponse": "La branche descendante fine réabsorbe activement le NaCl.",
+              "explication": "Faux : elle est peu perméable au Na⁺ et laisse sortir l'eau."
+            },
+            {
+              "id": "i",
+              "reponse": "Le liquide arrive au tube contourné distal à environ 1 200 mOsm/L.",
+              "explication": "Faux : 1 200 mOsm/L est la valeur à la pointe ; au TCD, ≈ 50 à 100."
+            },
+            {
+              "id": "j",
+              "reponse": "La branche descendante fine est imperméable à l'eau.",
+              "explication": "Faux : elle est très perméable (AQP1) ; ce sont les branches ascendantes qui sont imperméables."
+            },
+            {
+              "id": "k",
+              "reponse": "Le liquide arrive au tube contourné distal isotonique, à environ 300 mOsm/L.",
+              "explication": "Faux : il est hypotonique (≈ 50 à 100 mOsm/L)."
+            }
+          ]
+        },
+        {
+          "id": "q-7dzf8lxr",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la cellule de la branche ascendante large, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Cette charge positive chasse des cations"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "NKCC2 fait entrer 1 Na⁺, 1 K⁺ et 2 Cl⁻.",
+              "explication": "Cotransport électroneutre."
+            },
+            {
+              "id": "b",
+              "reponse": "La lumière y est positive, d'environ +10 mV.",
+              "explication": "Due à la sortie de K⁺ par ROMK."
+            },
+            {
+              "id": "c",
+              "reponse": "Le calcium et le magnésium y sont réabsorbés par la voie paracellulaire.",
+              "explication": "Chassés par la lumière positive."
+            },
+            {
+              "id": "d",
+              "reponse": "Le chlore sort au pôle basolatéral par les canaux ClC-Kb.",
+              "explication": "Et par le cotransport K⁺-Cl⁻ (KCC)."
+            },
+            {
+              "id": "e",
+              "reponse": "La Na⁺/K⁺-ATPase basolatérale est le moteur du transport.",
+              "explication": "Elle maintient une [Na⁺] intracellulaire basse."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "La lumière de la branche large est négative.",
+              "explication": "Faux : elle est positive ; la lumière est négative dans le tube collecteur."
+            },
+            {
+              "id": "g",
+              "reponse": "NKCC2 fait entrer 2 Na⁺, 1 K⁺ et 1 Cl⁻.",
+              "explication": "Faux : 1 Na⁺, 1 K⁺, 2 Cl⁻."
+            },
+            {
+              "id": "h",
+              "reponse": "Le calcium y est réabsorbé par le canal ENaC.",
+              "explication": "Faux : ENaC est un canal sodique du collecteur ; Ca²⁺ et Mg²⁺ passent par voie paracellulaire."
+            },
+            {
+              "id": "i",
+              "reponse": "Le chlore sort de la cellule par ROMK.",
+              "explication": "Faux : ROMK est un canal potassique."
+            },
+            {
+              "id": "j",
+              "reponse": "La branche large insère des aquaporines 2 sous l'effet de l'ADH.",
+              "explication": "Faux : c'est la cellule principale du tube collecteur ; la branche large n'a pas d'aquaporines."
+            },
+            {
+              "id": "k",
+              "reponse": "ROMK fait entrer le K⁺ de la lumière dans la cellule.",
+              "explication": "Faux : il fait sortir le K⁺ vers la lumière (recyclage)."
+            }
+          ]
+        },
+        {
+          "id": "q-jptpoh72",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un patient reçoit du furosémide. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Le furosémide, diurétique de l'anse, le bloque"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le furosémide bloque NKCC2 de la branche ascendante large.",
+              "explication": "Chapitre 4."
+            },
+            {
+              "id": "b",
+              "reponse": "Le furosémide agit sur un segment qui réabsorbe environ 25 % du sodium filtré.",
+              "explication": "Chapitre 3."
+            },
+            {
+              "id": "c",
+              "reponse": "Le furosémide augmente le sodium et le débit délivrés au tube collecteur.",
+              "explication": "Moins de NaCl réabsorbé en amont (chapitre 7)."
+            },
+            {
+              "id": "d",
+              "reponse": "Le furosémide expose à une hypokaliémie.",
+              "explication": "↑ Na⁺ distal et ↑ aldostérone → ↑ sécrétion de K⁺ (chapitre 7)."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "Le furosémide expose à une hyperkaliémie.",
+              "explication": "Faux : il est hypokaliémiant ; l'amiloride et la spironolactone sont hyperkaliémiants."
+            },
+            {
+              "id": "f",
+              "reponse": "Le furosémide agit sur le tube contourné distal.",
+              "explication": "Faux : c'est le site des thiazidiques."
+            },
+            {
+              "id": "g",
+              "reponse": "Le furosémide bloque ENaC.",
+              "explication": "Faux : c'est l'amiloride."
+            },
+            {
+              "id": "h",
+              "reponse": "Le furosémide diminue la sécrétion d'aldostérone.",
+              "explication": "Faux : il l'augmente ; ce sont les IEC et ARA2 qui la diminuent."
+            },
+            {
+              "id": "i",
+              "reponse": "Le furosémide agit sur le segment qui réabsorbe 65 % du sodium filtré.",
+              "explication": "Faux : 65 % = tube proximal ; la branche large réabsorbe ≈ 25 %."
+            },
+            {
+              "id": "j",
+              "reponse": "Le furosémide bloque le canal ROMK.",
+              "explication": "Faux : il bloque NKCC2."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Tube collecteur et aldostérone"
+      },
+      "questions": [
+        {
+          "id": "q-x9erexl6",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quels sont les rôles respectifs des cellules principales et des cellules intercalaires du tube collecteur ?",
+          "cours": {
+            "surligner": "Dans la cellule principale, le sodium entre"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les cellules principales réabsorbent le sodium.",
+              "explication": "Par le canal ENaC."
+            },
+            {
+              "id": "b",
+              "reponse": "Les cellules principales sécrètent le potassium.",
+              "explication": "Par ROMK."
+            },
+            {
+              "id": "c",
+              "reponse": "Les cellules principales réabsorbent l'eau en présence d'ADH.",
+              "explication": "Grâce aux AQP2 insérées sous ADH."
+            },
+            {
+              "id": "d",
+              "reponse": "Les cellules intercalaires règlent l'équilibre acide-base.",
+              "explication": "Type A : sécrétion de H⁺ ; type B : sécrétion de HCO₃⁻."
+            }
+          ]
+        },
+        {
+          "id": "q-vnvj8jka",
+          "type": "qroc",
+          "niveau": "facile",
+          "question": "Quelle aquaporine l'ADH fait-elle insérer dans la membrane apicale de la cellule principale ?",
+          "cours": {
+            "surligner": "fait insérer des vésicules d'aquaporines"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "AQP2",
+              "synonymes": [
+                "Aquaporine 2"
+              ],
+              "explication": "Via le récepteur V2 et l'AMPc ; sans ADH, l'eau n'entre pas."
+            }
+          ]
+        },
+        {
+          "id": "q-gulce54v",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment agit l'aldostérone sur le tube collecteur, et quel en est le bilan ?",
+          "cours": {
+            "surligner": "Il s'agit d'une action génomique, donc"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Elle agit sur les gènes (action génomique).",
+              "explication": "Récepteur minéralocorticoïde → noyau → protéines induites."
+            },
+            {
+              "id": "b",
+              "reponse": "Son effet est retardé.",
+              "explication": "30 minutes à quelques heures."
+            },
+            {
+              "id": "c",
+              "reponse": "Elle retient le sodium.",
+              "explication": "↑ ENaC et pompes."
+            },
+            {
+              "id": "d",
+              "reponse": "Elle fait perdre du potassium.",
+              "explication": "↑ ROMK, lumière plus négative."
+            },
+            {
+              "id": "e",
+              "reponse": "Elle fait perdre des protons.",
+              "explication": "Par les cellules intercalaires voisines."
+            }
+          ]
+        },
+        {
+          "id": "q-bo4gidbb",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant les anomalies de sécrétion de l'aldostérone, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Les deux situations pathologiques se déduisent"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'hypoaldostéronisme entraîne une hyperkaliémie.",
+              "explication": "Moins de sécrétion de K⁺."
+            },
+            {
+              "id": "b",
+              "reponse": "L'hypoaldostéronisme entraîne une acidose métabolique.",
+              "explication": "Moins de sécrétion de H⁺."
+            },
+            {
+              "id": "c",
+              "reponse": "L'hyperaldostéronisme entraîne une hypertension artérielle.",
+              "explication": "Rétention de Na⁺."
+            },
+            {
+              "id": "d",
+              "reponse": "L'hyperaldostéronisme entraîne une hypokaliémie.",
+              "explication": "↑ sécrétion de K⁺."
+            },
+            {
+              "id": "e",
+              "reponse": "L'hyperaldostéronisme entraîne une alcalose métabolique.",
+              "explication": "↑ sécrétion de H⁺."
+            },
+            {
+              "id": "f",
+              "reponse": "Dans l'hyperaldostéronisme, la natrémie est souvent normale.",
+              "explication": "Le Na⁺ est retenu avec de l'eau."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "L'hypoaldostéronisme entraîne une hypokaliémie.",
+              "explication": "Faux : hyperkaliémie ; l'hypokaliémie est celle de l'hyperaldostéronisme."
+            },
+            {
+              "id": "h",
+              "reponse": "L'hypoaldostéronisme entraîne une alcalose métabolique.",
+              "explication": "Faux : acidose ; l'alcalose est celle de l'hyperaldostéronisme."
+            },
+            {
+              "id": "i",
+              "reponse": "L'hyperaldostéronisme entraîne une hyperkaliémie.",
+              "explication": "Faux : hypokaliémie."
+            },
+            {
+              "id": "j",
+              "reponse": "L'hyperaldostéronisme entraîne une acidose métabolique.",
+              "explication": "Faux : alcalose."
+            },
+            {
+              "id": "k",
+              "reponse": "L'hypoaldostéronisme entraîne une hypertension artérielle.",
+              "explication": "Faux : il entraîne une perte de Na⁺ et une hypovolémie."
+            },
+            {
+              "id": "l",
+              "reponse": "L'hyperaldostéronisme entraîne une hypovolémie.",
+              "explication": "Faux : la rétention de Na⁺ augmente la volémie (HTA)."
+            }
+          ]
+        },
+        {
+          "id": "q-hnq0nvm9",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la cellule principale du tube collecteur, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "L'entrée de Na⁺ sans anion rend la"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le sodium y entre seul, sans anion, par ENaC.",
+              "explication": "D'où une lumière négative."
+            },
+            {
+              "id": "b",
+              "reponse": "La lumière y est négative, entre −30 et −50 mV.",
+              "explication": "Due à l'entrée de Na⁺ sans anion."
+            },
+            {
+              "id": "c",
+              "reponse": "Le chlore y est réabsorbé par la voie paracellulaire.",
+              "explication": "Anion repoussé par la lumière négative."
+            },
+            {
+              "id": "d",
+              "reponse": "L'eau en ressort au pôle basolatéral par les AQP3/4.",
+              "explication": "Après être entrée par AQP2."
+            },
+            {
+              "id": "e",
+              "reponse": "L'ADH y agit par le récepteur V2 et l'AMPc.",
+              "explication": "Insertion des vésicules d'AQP2."
+            },
+            {
+              "id": "f",
+              "reponse": "Le triamtérène y bloque ENaC.",
+              "explication": "Comme l'amiloride."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La lumière y est positive, d'environ +10 mV.",
+              "explication": "Faux : c'est la branche ascendante large ; dans le collecteur, la lumière est négative."
+            },
+            {
+              "id": "h",
+              "reponse": "Le sodium y entre avec le chlore par NCC.",
+              "explication": "Faux : NCC est au tube contourné distal ; ici, Na⁺ entre seul par ENaC."
+            },
+            {
+              "id": "i",
+              "reponse": "Le potassium y est réabsorbé par ROMK.",
+              "explication": "Faux : ROMK le sécrète dans la lumière."
+            },
+            {
+              "id": "j",
+              "reponse": "Les AQP2 y sont situées au pôle basolatéral.",
+              "explication": "Faux : elles sont insérées dans la membrane apicale ; AQP3/4 sont basolatérales."
+            },
+            {
+              "id": "k",
+              "reponse": "L'ADH y agit sur le récepteur minéralocorticoïde.",
+              "explication": "Faux : c'est l'aldostérone ; l'ADH agit sur V2."
+            },
+            {
+              "id": "l",
+              "reponse": "Le furosémide y bloque ENaC.",
+              "explication": "Faux : le furosémide bloque NKCC2 ; ENaC est bloqué par l'amiloride et le triamtérène."
+            }
+          ]
+        },
+        {
+          "id": "q-lrdxnmxn",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les cellules intercalaires du tube collecteur, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "mobilisée en cas d'alcalose"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La cellule intercalaire de type A sécrète des protons par une H⁺-ATPase apicale.",
+              "explication": "L'urine est acidifiée."
+            },
+            {
+              "id": "b",
+              "reponse": "La cellule intercalaire de type A renvoie du bicarbonate vers le sang.",
+              "explication": "Par un échangeur HCO₃⁻/Cl⁻ basolatéral."
+            },
+            {
+              "id": "c",
+              "reponse": "La cellule intercalaire de type B sécrète du bicarbonate dans la lumière.",
+              "explication": "Polarité inversée."
+            },
+            {
+              "id": "d",
+              "reponse": "La cellule intercalaire de type B est mobilisée en cas d'alcalose.",
+              "explication": "Elle élimine du bicarbonate."
+            },
+            {
+              "id": "e",
+              "reponse": "La lumière négative du tube collecteur favorise la sécrétion de protons.",
+              "explication": "Elle attire les cations."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "La cellule intercalaire de type B est mobilisée en cas d'acidose.",
+              "explication": "Faux : en cas d'alcalose."
+            },
+            {
+              "id": "g",
+              "reponse": "La cellule intercalaire de type A sécrète du bicarbonate dans la lumière.",
+              "explication": "Faux : c'est le type B ; le type A sécrète H⁺."
+            },
+            {
+              "id": "h",
+              "reponse": "La cellule intercalaire de type A sécrète les protons par NHE3.",
+              "explication": "Faux : NHE3 est au tube proximal ; le type A utilise une H⁺-ATPase."
+            },
+            {
+              "id": "i",
+              "reponse": "Les cellules intercalaires réabsorbent le sodium par ENaC.",
+              "explication": "Faux : ENaC est dans la cellule principale."
+            },
+            {
+              "id": "j",
+              "reponse": "La cellule intercalaire de type A alcalinise l'urine.",
+              "explication": "Faux : elle l'acidifie."
+            },
+            {
+              "id": "k",
+              "reponse": "La cellule intercalaire de type B a la même polarité que le type A.",
+              "explication": "Faux : sa polarité est inversée."
+            }
+          ]
+        },
+        {
+          "id": "q-gv9rd1ol",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant le mode d'action de l'aldostérone, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Son action sur la cellule principale suit"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'aldostérone est sécrétée par la zone glomérulée de la corticosurrénale.",
+              "explication": "Stéroïde liposoluble."
+            },
+            {
+              "id": "b",
+              "reponse": "L'aldostérone se fixe sur un récepteur minéralocorticoïde intracellulaire.",
+              "explication": "Le complexe migre dans le noyau."
+            },
+            {
+              "id": "c",
+              "reponse": "L'aldostérone augmente le nombre de canaux ENaC, de canaux ROMK et de pompes Na⁺/K⁺.",
+              "explication": "Protéines induites."
+            },
+            {
+              "id": "d",
+              "reponse": "La spironolactone bloque le récepteur minéralocorticoïde.",
+              "explication": "Antagoniste de l'aldostérone."
+            },
+            {
+              "id": "e",
+              "reponse": "L'aldostérone agit aussi sur le côlon et les glandes sudoripares et salivaires.",
+              "explication": "Autres cibles."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'aldostérone se fixe sur le récepteur V2.",
+              "explication": "Faux : V2 est le récepteur de l'ADH."
+            },
+            {
+              "id": "g",
+              "reponse": "La spironolactone bloque ENaC.",
+              "explication": "Faux : elle bloque le récepteur ; c'est l'amiloride qui bloque ENaC."
+            },
+            {
+              "id": "h",
+              "reponse": "L'aldostérone diminue le nombre de canaux ROMK.",
+              "explication": "Faux : elle les augmente."
+            },
+            {
+              "id": "i",
+              "reponse": "L'aldostérone agit par l'AMPc.",
+              "explication": "Faux : c'est le mode d'action de l'ADH ; l'aldostérone agit sur la transcription."
+            },
+            {
+              "id": "j",
+              "reponse": "L'amiloride bloque le récepteur minéralocorticoïde.",
+              "explication": "Faux : il bloque ENaC."
+            },
+            {
+              "id": "k",
+              "reponse": "L'aldostérone traverse difficilement la membrane car elle est hydrosoluble.",
+              "explication": "Faux : c'est un stéroïde liposoluble."
+            }
+          ]
+        },
+        {
+          "id": "q-3s0am4sj",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la 11β-HSD2, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Une enzyme, la 11β-HSD2, le transforme"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La 11β-HSD2 transforme le cortisol en cortisone.",
+              "explication": "Dans la cellule principale."
+            },
+            {
+              "id": "b",
+              "reponse": "La cortisone est inactive sur le récepteur minéralocorticoïde.",
+              "explication": "D'où la protection du récepteur."
+            },
+            {
+              "id": "c",
+              "reponse": "La 11β-HSD2 protège le récepteur minéralocorticoïde du cortisol.",
+              "explication": "Sans elle, le cortisol l'activerait."
+            },
+            {
+              "id": "d",
+              "reponse": "La 11β-HSD2 est inhibée par la réglisse.",
+              "explication": "Le cortisol peut alors activer le récepteur."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "La 11β-HSD2 transforme la cortisone en cortisol.",
+              "explication": "Faux : c'est l'inverse."
+            },
+            {
+              "id": "f",
+              "reponse": "La 11β-HSD2 active le récepteur minéralocorticoïde.",
+              "explication": "Faux : elle le protège du cortisol."
+            },
+            {
+              "id": "g",
+              "reponse": "La 11β-HSD2 est stimulée par la réglisse.",
+              "explication": "Faux : la réglisse l'inhibe."
+            },
+            {
+              "id": "h",
+              "reponse": "La 11β-HSD2 bloque le canal ENaC.",
+              "explication": "Faux : c'est l'amiloride."
+            },
+            {
+              "id": "i",
+              "reponse": "La 11β-HSD2 synthétise l'aldostérone dans la corticosurrénale.",
+              "explication": "Faux : elle inactive le cortisol dans la cellule cible."
+            },
+            {
+              "id": "j",
+              "reponse": "La cortisone active fortement le récepteur minéralocorticoïde.",
+              "explication": "Faux : elle est inactive sur ce récepteur."
+            }
+          ]
+        },
+        {
+          "id": "q-y9kiop0o",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un sujet ne sécrète plus d'ADH, alors que son anse de Henlé fonctionne normalement. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "L'eau entre alors par AQP2"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les AQP2 ne sont plus insérées dans la membrane apicale des cellules principales.",
+              "explication": "Elles le sont seulement en présence d'ADH (chapitre 5)."
+            },
+            {
+              "id": "b",
+              "reponse": "L'interstitium médullaire reste hypertonique.",
+              "explication": "Le gradient est créé par l'anse et préservé par les vasa recta (chapitres 4 et 6)."
+            },
+            {
+              "id": "c",
+              "reponse": "L'eau ne sort plus du tube collecteur malgré l'interstitium hypertonique.",
+              "explication": "Sans AQP2, la cellule est imperméable (chapitre 5)."
+            },
+            {
+              "id": "d",
+              "reponse": "L'urine reste diluée.",
+              "explication": "Le liquide arrive hypotonique du TCD et n'est plus concentré (chapitres 4 et 5)."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "L'urine est concentrée jusqu'à 1 200 mOsm/L.",
+              "explication": "Faux : sans ADH, l'eau ne sort pas du collecteur."
+            },
+            {
+              "id": "f",
+              "reponse": "Le gradient médullaire disparaît car l'ADH le crée.",
+              "explication": "Faux : c'est l'anse de Henlé qui le crée."
+            },
+            {
+              "id": "g",
+              "reponse": "Le tube collecteur réabsorbe l'eau par les AQP1.",
+              "explication": "Faux : AQP1 est au tube proximal et dans la branche descendante fine."
+            },
+            {
+              "id": "h",
+              "reponse": "La branche ascendante large devient perméable à l'eau.",
+              "explication": "Faux : elle n'a jamais d'aquaporines."
+            },
+            {
+              "id": "i",
+              "reponse": "L'aldostérone suffit à faire réabsorber l'eau au tube collecteur.",
+              "explication": "Faux : l'eau suit le Na⁺ seulement si l'ADH est présente."
+            },
+            {
+              "id": "j",
+              "reponse": "Les vasa recta prennent le relais pour concentrer l'urine.",
+              "explication": "Faux : ils préservent le gradient, ils ne concentrent pas l'urine."
+            }
+          ]
+        },
+        {
+          "id": "q-o094w8du",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Une consommation excessive de réglisse inhibe la 11β-HSD2. Concernant les conséquences prévisibles, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Le cortisol pourrait lui aussi activer"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le cortisol n'est plus transformé en cortisone dans la cellule principale.",
+              "explication": "L'enzyme est inhibée (chapitre 5)."
+            },
+            {
+              "id": "b",
+              "reponse": "Le cortisol active le récepteur minéralocorticoïde.",
+              "explication": "Il n'en est plus protégé (chapitre 5)."
+            },
+            {
+              "id": "c",
+              "reponse": "La réabsorption de sodium augmente.",
+              "explication": "Effet de type aldostérone : ↑ ENaC (chapitre 5)."
+            },
+            {
+              "id": "d",
+              "reponse": "La sécrétion de potassium augmente.",
+              "explication": "↑ ROMK, lumière plus négative (chapitres 5 et 7)."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "Une hyperkaliémie apparaît.",
+              "explication": "Faux : l'activation du récepteur augmente la sécrétion de K⁺."
+            },
+            {
+              "id": "f",
+              "reponse": "Une acidose métabolique apparaît.",
+              "explication": "Faux : l'activation du récepteur augmente la sécrétion de H⁺."
+            },
+            {
+              "id": "g",
+              "reponse": "L'effet ressemble à celui de l'amiloride.",
+              "explication": "Faux : l'amiloride bloque ENaC ; ici, ENaC est stimulé."
+            },
+            {
+              "id": "h",
+              "reponse": "La cortisone formée en excès active le récepteur minéralocorticoïde.",
+              "explication": "Faux : la cortisone n'est plus formée, et elle est inactive sur ce récepteur."
+            },
+            {
+              "id": "i",
+              "reponse": "La réabsorption de sodium diminue.",
+              "explication": "Faux : elle augmente."
+            },
+            {
+              "id": "j",
+              "reponse": "La spironolactone aggraverait l'effet sur le potassium.",
+              "explication": "Faux : elle bloque le récepteur et s'oppose à l'effet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Concentration des urines : le contre-courant"
+      },
+      "questions": [
+        {
+          "id": "q-syi8l3mj",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quels rôles respectifs jouent l'anse de Henlé et les vasa recta dans la concentration des urines ?",
+          "cours": {
+            "surligner": "Ils forment un échangeur à contre-courant"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'anse de Henlé est un multiplicateur à contre-courant.",
+              "explication": "Ses deux branches ont des perméabilités opposées."
+            },
+            {
+              "id": "b",
+              "reponse": "L'anse de Henlé crée le gradient osmotique médullaire.",
+              "explication": "De 300 à 1 200 mOsm/L."
+            },
+            {
+              "id": "c",
+              "reponse": "Les vasa recta sont un échangeur à contre-courant.",
+              "explication": "Trajet en épingle à cheveux."
+            },
+            {
+              "id": "d",
+              "reponse": "Les vasa recta préservent le gradient.",
+              "explication": "Ils irriguent la médullaire sans le lessiver."
+            }
+          ]
+        },
+        {
+          "id": "q-7oep97ni",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant les vasa recta, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Le débit des vasa recta est faible"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le débit des vasa recta représente environ 10 % du débit sanguin rénal.",
+              "explication": "Débit faible."
+            },
+            {
+              "id": "b",
+              "reponse": "La médullaire est fragile à l'hypoxie.",
+              "explication": "Conséquence du faible débit."
+            },
+            {
+              "id": "c",
+              "reponse": "Le sang ressort des vasa recta à environ 325 mOsm/L.",
+              "explication": "Presque comme il est entré."
+            },
+            {
+              "id": "d",
+              "reponse": "Le sang des vasa recta emporte l'eau réabsorbée dans la médullaire.",
+              "explication": "Grâce à sa pression oncotique élevée."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "Le débit des vasa recta représente environ 50 % du débit sanguin rénal.",
+              "explication": "Faux : ≈ 10 %."
+            },
+            {
+              "id": "f",
+              "reponse": "Le sang ressort des vasa recta à environ 1 200 mOsm/L.",
+              "explication": "Faux : 1 200 est la valeur au fond ; il ressort à ≈ 325."
+            },
+            {
+              "id": "g",
+              "reponse": "La médullaire est protégée de l'hypoxie par un débit élevé.",
+              "explication": "Faux : le débit est faible et la médullaire fragile."
+            },
+            {
+              "id": "h",
+              "reponse": "Les vasa recta lessivent le gradient médullaire.",
+              "explication": "Faux : ils le préservent."
+            },
+            {
+              "id": "i",
+              "reponse": "Le sang ressort des vasa recta à environ 50 mOsm/L.",
+              "explication": "Faux : 50 à 100 mOsm/L est l'osmolarité du liquide tubulaire au TCD."
+            },
+            {
+              "id": "j",
+              "reponse": "Les vasa recta créent le gradient médullaire.",
+              "explication": "Faux : c'est l'anse de Henlé qui le crée."
+            }
+          ]
+        },
+        {
+          "id": "q-vgqsd4km",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les échanges dans les vasa recta, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "le sang traverse des zones de plus en plus concentrées"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "À la descente, le sang des vasa recta perd de l'eau.",
+              "explication": "Il traverse des zones de plus en plus concentrées."
+            },
+            {
+              "id": "b",
+              "reponse": "À la descente, le sang des vasa recta gagne du NaCl et de l'urée.",
+              "explication": "Il se concentre au rythme de l'interstitium."
+            },
+            {
+              "id": "c",
+              "reponse": "À la remontée, le sang des vasa recta rend le NaCl et l'urée.",
+              "explication": "Ils passent dans la branche descendante."
+            },
+            {
+              "id": "d",
+              "reponse": "À la remontée, le sang des vasa recta récupère de l'eau.",
+              "explication": "Zones de moins en moins concentrées."
+            },
+            {
+              "id": "e",
+              "reponse": "Le NaCl et l'urée tournent en boucle dans la médullaire.",
+              "explication": "Au lieu d'être emportés."
+            },
+            {
+              "id": "f",
+              "reponse": "Les vasa recta naissent des artérioles efférentes des néphrons juxtamédullaires.",
+              "explication": "Capillaires post-glomérulaires."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "À la descente, le sang des vasa recta gagne de l'eau.",
+              "explication": "Faux : il perd de l'eau à la descente et en récupère à la remontée."
+            },
+            {
+              "id": "h",
+              "reponse": "À la remontée, le sang des vasa recta gagne du NaCl.",
+              "explication": "Faux : il rend le NaCl à la remontée."
+            },
+            {
+              "id": "i",
+              "reponse": "Les vasa recta naissent des artérioles afférentes.",
+              "explication": "Faux : ils naissent des artérioles efférentes."
+            },
+            {
+              "id": "j",
+              "reponse": "L'osmolarité de l'interstitium diminue du cortex vers la profondeur.",
+              "explication": "Faux : elle augmente, de 300 à 1 200 mOsm/L."
+            },
+            {
+              "id": "k",
+              "reponse": "Le NaCl et l'urée sont emportés hors de la médullaire à chaque passage.",
+              "explication": "Faux : ils tournent en boucle."
+            },
+            {
+              "id": "l",
+              "reponse": "Le sang des vasa recta garde la même osmolarité tout au long de la descente.",
+              "explication": "Faux : il se concentre de 300 à 1 200 mOsm/L."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Le potassium"
+      },
+      "questions": [
+        {
+          "id": "q-8quhc8j2",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "D'où vient le potassium éliminé dans l'urine ?",
+          "cours": {
+            "surligner": "Le K⁺ de l'urine vient donc surtout"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le K⁺ est filtré librement au glomérule.",
+              "explication": "≈ 800 mmol/j."
+            },
+            {
+              "id": "b",
+              "reponse": "Le K⁺ filtré est presque entièrement réabsorbé avant le néphron distal.",
+              "explication": "Il en reste ≈ 5 % au tube distal."
+            },
+            {
+              "id": "c",
+              "reponse": "Le K⁺ urinaire vient surtout de la sécrétion par le tube collecteur.",
+              "explication": "Par les cellules principales."
+            }
+          ]
+        },
+        {
+          "id": "q-fwtbfd00",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quels facteurs augmentent la sécrétion de K⁺ par le tube collecteur ?",
+          "cours": {
+            "surligner": "La sécrétion de K⁺ augmente en cas"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'hyperkaliémie.",
+              "explication": "Plus de K⁺ capté par la pompe."
+            },
+            {
+              "id": "b",
+              "reponse": "L'aldostérone.",
+              "explication": "↑ ROMK et lumière plus négative."
+            },
+            {
+              "id": "c",
+              "reponse": "La hausse du débit et du sodium délivrés au néphron distal.",
+              "explication": "Par exemple sous diurétique de l'anse ou thiazidique."
+            },
+            {
+              "id": "d",
+              "reponse": "L'alcalose.",
+              "explication": "À l'inverse, l'acidose la diminue."
+            }
+          ]
+        },
+        {
+          "id": "q-63gcwhvt",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant l'effet des médicaments sur la kaliémie, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "résume l'effet des principaux médicaments sur la kaliémie"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le furosémide est hypokaliémiant.",
+              "explication": "Diurétique de l'anse."
+            },
+            {
+              "id": "b",
+              "reponse": "Les thiazidiques sont hypokaliémiants.",
+              "explication": "Agissent sur le TCD, en amont du collecteur."
+            },
+            {
+              "id": "c",
+              "reponse": "L'amiloride est hyperkaliémiant.",
+              "explication": "Bloque ENaC."
+            },
+            {
+              "id": "d",
+              "reponse": "La spironolactone est hyperkaliémiante.",
+              "explication": "Bloque le récepteur de l'aldostérone."
+            },
+            {
+              "id": "e",
+              "reponse": "Les IEC sont hyperkaliémiants.",
+              "explication": "↓ angiotensine II → ↓ aldostérone."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Le furosémide est hyperkaliémiant.",
+              "explication": "Faux : il est hypokaliémiant."
+            },
+            {
+              "id": "g",
+              "reponse": "Les thiazidiques sont hyperkaliémiants.",
+              "explication": "Faux : ils sont hypokaliémiants."
+            },
+            {
+              "id": "h",
+              "reponse": "L'amiloride est hypokaliémiant.",
+              "explication": "Faux : il est hyperkaliémiant (épargne le K⁺)."
+            },
+            {
+              "id": "i",
+              "reponse": "La spironolactone est hypokaliémiante.",
+              "explication": "Faux : elle est hyperkaliémiante."
+            },
+            {
+              "id": "j",
+              "reponse": "Les ARA2 sont hypokaliémiants.",
+              "explication": "Faux : comme les IEC, ils sont hyperkaliémiants."
+            },
+            {
+              "id": "k",
+              "reponse": "L'éplérénone est hypokaliémiante.",
+              "explication": "Faux : comme la spironolactone, elle est hyperkaliémiante."
+            }
+          ]
+        },
+        {
+          "id": "q-i411ecxv",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant le trajet du potassium le long du néphron, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "il reste environ 5 % du potassium filtré"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Environ 800 mmol de K⁺ sont filtrées par jour.",
+              "explication": "Filtration libre."
+            },
+            {
+              "id": "b",
+              "reponse": "Le tube proximal réabsorbe 65 à 70 % du K⁺ filtré.",
+              "explication": "De façon passive, par voie paracellulaire."
+            },
+            {
+              "id": "c",
+              "reponse": "La branche large réabsorbe 20 à 25 % du K⁺ filtré.",
+              "explication": "Par NKCC2 et voie paracellulaire."
+            },
+            {
+              "id": "d",
+              "reponse": "Il reste environ 5 % du K⁺ filtré à l'arrivée au tube distal.",
+              "explication": "L'essentiel est déjà réabsorbé."
+            },
+            {
+              "id": "e",
+              "reponse": "En cas de déplétion, les cellules intercalaires réabsorbent du K⁺ par une H⁺/K⁺-ATPase.",
+              "explication": "Le K⁺ peut être réabsorbé au collecteur."
+            },
+            {
+              "id": "f",
+              "reponse": "Les cellules principales sécrètent le K⁺ par les canaux ROMK et BK.",
+              "explication": "Après captage par la pompe."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Le tube proximal réabsorbe le K⁺ activement par NKCC2.",
+              "explication": "Faux : au proximal, c'est passif et paracellulaire ; NKCC2 est dans la branche large."
+            },
+            {
+              "id": "h",
+              "reponse": "Il reste environ 50 % du K⁺ filtré à l'arrivée au tube distal.",
+              "explication": "Faux : il en reste ≈ 5 %."
+            },
+            {
+              "id": "i",
+              "reponse": "Les cellules intercalaires sécrètent le K⁺ par ROMK.",
+              "explication": "Faux : ce sont les cellules principales qui sécrètent ; les intercalaires réabsorbent en cas de déplétion."
+            },
+            {
+              "id": "j",
+              "reponse": "Le tube proximal réabsorbe 20 à 25 % du K⁺ filtré.",
+              "explication": "Faux : 65 à 70 % ; 20 à 25 % est la part de la branche large."
+            },
+            {
+              "id": "k",
+              "reponse": "Seule la moitié du K⁺ plasmatique est filtrée.",
+              "explication": "Faux : la filtration est libre (100 %)."
+            },
+            {
+              "id": "l",
+              "reponse": "Les cellules principales sécrètent le K⁺ par ENaC.",
+              "explication": "Faux : ENaC fait entrer le Na⁺ ; le K⁺ sort par ROMK et BK."
+            }
+          ]
+        },
+        {
+          "id": "q-re6m2we8",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la régulation de l'excrétion du potassium, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "L'amplitude de l'excrétion est très grande"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'excrétion du K⁺ peut descendre sous 1 % du filtré en cas de déplétion.",
+              "explication": "Grande amplitude."
+            },
+            {
+              "id": "b",
+              "reponse": "L'excrétion du K⁺ peut dépasser 100 % du filtré.",
+              "explication": "Grâce à la sécrétion."
+            },
+            {
+              "id": "c",
+              "reponse": "L'acidose diminue la sécrétion de K⁺.",
+              "explication": "L'alcalose l'augmente."
+            },
+            {
+              "id": "d",
+              "reponse": "L'amiloride diminue la sécrétion de K⁺.",
+              "explication": "Il bloque ENaC."
+            },
+            {
+              "id": "e",
+              "reponse": "À l'équilibre, l'excrétion de K⁺ est égale aux apports.",
+              "explication": "40 à 100 mmol par jour."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'acidose augmente la sécrétion de K⁺.",
+              "explication": "Faux : c'est l'alcalose qui l'augmente."
+            },
+            {
+              "id": "g",
+              "reponse": "L'excrétion du K⁺ ne peut pas dépasser la quantité filtrée.",
+              "explication": "Faux : elle peut dépasser 100 % grâce à la sécrétion."
+            },
+            {
+              "id": "h",
+              "reponse": "L'hypokaliémie augmente la sécrétion de K⁺.",
+              "explication": "Faux : elle la diminue ; c'est l'hyperkaliémie qui l'augmente."
+            },
+            {
+              "id": "i",
+              "reponse": "L'amiloride augmente la sécrétion de K⁺.",
+              "explication": "Faux : il la diminue (hyperkaliémiant)."
+            },
+            {
+              "id": "j",
+              "reponse": "L'aldostérone diminue la sécrétion de K⁺.",
+              "explication": "Faux : elle l'augmente."
+            },
+            {
+              "id": "k",
+              "reponse": "Une baisse du débit délivré au tube distal augmente la sécrétion de K⁺.",
+              "explication": "Faux : c'est la hausse du débit et du Na⁺ distal qui l'augmente."
+            }
+          ]
+        },
+        {
+          "id": "q-61dpofgh",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les mécanismes d'action des médicaments sur la kaliémie, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "font entrer le potassium dans les cellules"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'acétazolamide apporte au tube collecteur du bicarbonate, anion non réabsorbable.",
+              "explication": "Il est hypokaliémiant."
+            },
+            {
+              "id": "b",
+              "reponse": "Les AINS diminuent la rénine et le DFG.",
+              "explication": "Ils sont hyperkaliémiants."
+            },
+            {
+              "id": "c",
+              "reponse": "L'insuline fait entrer le potassium dans les cellules.",
+              "explication": "Traitement d'urgence de l'hyperkaliémie."
+            },
+            {
+              "id": "d",
+              "reponse": "Les β2-mimétiques abaissent la kaliémie par transfert intracellulaire.",
+              "explication": "Traitement d'urgence."
+            },
+            {
+              "id": "e",
+              "reponse": "Le furosémide augmente la sécrétion d'aldostérone.",
+              "explication": "Ce qui contribue à l'hypokaliémie."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "L'insuline augmente la kaliémie.",
+              "explication": "Faux : elle l'abaisse (transfert intracellulaire)."
+            },
+            {
+              "id": "g",
+              "reponse": "Les AINS sont hypokaliémiants.",
+              "explication": "Faux : ils sont hyperkaliémiants (↓ rénine, ↓ DFG)."
+            },
+            {
+              "id": "h",
+              "reponse": "L'acétazolamide est hyperkaliémiant.",
+              "explication": "Faux : il est hypokaliémiant."
+            },
+            {
+              "id": "i",
+              "reponse": "Les β2-mimétiques bloquent ENaC.",
+              "explication": "Faux : c'est l'amiloride ; les β2-mimétiques font entrer le K⁺ dans les cellules."
+            },
+            {
+              "id": "j",
+              "reponse": "Les AINS augmentent la sécrétion de rénine.",
+              "explication": "Faux : ils la diminuent."
+            },
+            {
+              "id": "k",
+              "reponse": "Le furosémide diminue le sodium délivré au tube collecteur.",
+              "explication": "Faux : il l'augmente."
+            }
+          ]
+        },
+        {
+          "id": "q-gvbiul9n",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un patient hypertendu est traité par un IEC. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "baisse de l'angiotensine II, donc de l'aldostérone"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'IEC diminue la production d'angiotensine II.",
+              "explication": "Il bloque l'enzyme de conversion (chapitre 2)."
+            },
+            {
+              "id": "b",
+              "reponse": "La baisse de l'angiotensine II diminue la sécrétion d'aldostérone.",
+              "explication": "Chapitres 2 et 7."
+            },
+            {
+              "id": "c",
+              "reponse": "Le traitement expose à une hyperkaliémie.",
+              "explication": "Moins d'aldostérone, moins de sécrétion de K⁺ (chapitres 5 et 7)."
+            },
+            {
+              "id": "d",
+              "reponse": "La perte de la vasoconstriction efférente tend à diminuer la fraction filtrée.",
+              "explication": "L'angiotensine II augmentait la FF (chapitre 2)."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "Le traitement expose à une hypokaliémie.",
+              "explication": "Faux : les IEC sont hyperkaliémiants."
+            },
+            {
+              "id": "f",
+              "reponse": "L'IEC bloque le récepteur de l'aldostérone.",
+              "explication": "Faux : c'est la spironolactone ; l'IEC diminue la production d'angiotensine II."
+            },
+            {
+              "id": "g",
+              "reponse": "L'IEC bloque directement ENaC.",
+              "explication": "Faux : c'est l'amiloride."
+            },
+            {
+              "id": "h",
+              "reponse": "L'IEC augmente l'activation de NHE3 au tube proximal.",
+              "explication": "Faux : l'angiotensine II active NHE3 ; moins d'angiotensine II, moins d'activation."
+            },
+            {
+              "id": "i",
+              "reponse": "L'IEC augmente la sécrétion d'aldostérone.",
+              "explication": "Faux : il la diminue."
+            },
+            {
+              "id": "j",
+              "reponse": "L'IEC augmente la Pcg en contractant l'artériole efférente.",
+              "explication": "Faux : c'est l'effet de l'angiotensine II, que l'IEC réduit."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

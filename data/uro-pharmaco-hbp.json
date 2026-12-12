@@ -1,0 +1,1533 @@
+{
+  "meta": {
+    "theme": "Reins et voies urinaires",
+    "section": "Pharmacologie",
+    "titre": "Pharmacologie de l’hypertrophie bénigne de la prostate",
+    "description": "Physiopathologie de l’obstacle prostatique, classes médicamenteuses de l’HBP (alpha-bloquants, 5-ARI, phytothérapie, traitements de 2e intention), leurs effets indésirables et leurs associations.",
+    "version": "6.3",
+    "cours": {
+      "fichier": "uro-pharmaco-hbp.pdf"
+    }
+  },
+  "chapitres": [
+    {
+      "meta": {
+        "titre": "L’hyperplasie bénigne de la prostate"
+      },
+      "questions": [
+        {
+          "id": "q-inz236gt",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Qu’est-ce que l’hypertrophie bénigne de la prostate (HBP) et quelles en sont les conséquences ?",
+          "cours": {
+            "surligner": "Cette hyperplasie crée un obstacle chronique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "C’est une hyperplasie de la glande et du tissu fibro-musculaire de la prostate.",
+              "explication": "Le cours retient le terme d’hyperplasie (augmentation du nombre de cellules), et non d’hypertrophie de la seule glande."
+            },
+            {
+              "id": "b",
+              "reponse": "C’est une maladie bénigne fréquente de l’homme vieillissant.",
+              "explication": "Elle touche une grande majorité des hommes après 60 ans."
+            },
+            {
+              "id": "c",
+              "reponse": "Elle crée un obstacle chronique à la vidange vésicale.",
+              "explication": "C’est le message clé du cours : tout découle de cet obstacle."
+            },
+            {
+              "id": "d",
+              "reponse": "Elle entraîne des symptômes du bas appareil urinaire (SBAU).",
+              "explication": "Pollakiurie, urgenturie, nycturie, incontinence : le patient a souvent envie d’uriner mais n’évacue que peu d’urine."
+            },
+            {
+              "id": "e",
+              "reponse": "Elle peut se compliquer de façon aiguë et/ou chronique.",
+              "explication": "Aiguës : infection, rétention, hématurie, IRA ; chroniques : vessie de lutte, dysurie, IRC obstructive, lithiase."
+            },
+            {
+              "id": "f",
+              "reponse": "Ce n’est pas un état précancéreux.",
+              "explication": "Le professeur insiste : HBP et cancer de la prostate sont deux maladies indépendantes."
+            }
+          ]
+        },
+        {
+          "id": "q-kuh31lng",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quelles sont les deux composantes de l’obstacle prostatique, cibles de la pharmacologie, et sur quoi reposent-elles ?",
+          "cours": {
+            "surligner": "Une composante dynamique, sous contrôle sympathique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une composante dynamique, sous contrôle sympathique.",
+              "explication": "Elle correspond à la contraction des muscles lisses de la prostate et de l’urètre."
+            },
+            {
+              "id": "b",
+              "reponse": "La noradrénaline active les récepteurs α1-adrénergiques du col vésical et du muscle lisse périprostatique.",
+              "explication": "Ce sont les cibles des alpha-bloquants."
+            },
+            {
+              "id": "c",
+              "reponse": "Une composante statique, sous contrôle hormonal (androgènes).",
+              "explication": "La croissance et le fonctionnement de la prostate dépendent strictement des androgènes."
+            },
+            {
+              "id": "d",
+              "reponse": "La 5-α-réductase convertit la testostérone en DHT dans la prostate.",
+              "explication": "C’est l’enzyme clé, cible des 5-ARI."
+            },
+            {
+              "id": "e",
+              "reponse": "La DHT se fixe sur les récepteurs aux androgènes de la prostate et assure sa croissance.",
+              "explication": "Il s’agit bien des récepteurs prostatiques (et non « rénaux » comme l’écrivait la prise de notes)."
+            }
+          ]
+        },
+        {
+          "id": "q-gbw257as",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les complications de l’HBP, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "des complications aiguës : infection urinaire, rétention urinaire"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La rétention aiguë d’urine impose un sondage urinaire en urgence.",
+              "explication": "Vrai : c’est la complication aiguë citée à l’oral comme imposant un sondage en urgence."
+            },
+            {
+              "id": "b",
+              "reponse": "L’insuffisance rénale chronique obstructive est une complication chronique de l’HBP.",
+              "explication": "Vrai : elle est due au mauvais écoulement des urines."
+            },
+            {
+              "id": "c",
+              "reponse": "L’hématurie macroscopique fait partie des complications aiguës de l’HBP.",
+              "explication": "Vrai : avec l’infection urinaire, la rétention urinaire et l’IRA."
+            },
+            {
+              "id": "d",
+              "reponse": "La stase des urines favorise les infections urinaires à répétition.",
+              "explication": "Vrai : sans traitement, l’HBP peut se compliquer d’infections à répétition par stase."
+            },
+            {
+              "id": "e",
+              "reponse": "La vessie de lutte est une complication chronique de l’HBP.",
+              "explication": "Vrai : le muscle vésical s’épaissit à force de se contracter contre l’obstacle."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "La rétention aiguë d’urine est une complication chronique de l’HBP.",
+              "explication": "Faux : la rétention urinaire figure parmi les complications aiguës."
+            },
+            {
+              "id": "g",
+              "reponse": "La vessie de lutte est une complication aiguë de l’HBP.",
+              "explication": "Faux : c’est une complication chronique."
+            },
+            {
+              "id": "h",
+              "reponse": "L’insuffisance rénale aiguë fait partie des complications chroniques de l’HBP.",
+              "explication": "Faux : l’IRA est une complication aiguë ; c’est l’IRC obstructive qui est chronique."
+            },
+            {
+              "id": "i",
+              "reponse": "La lithiase est une complication aiguë de l’HBP.",
+              "explication": "Faux : la lithiase est classée parmi les complications chroniques."
+            },
+            {
+              "id": "j",
+              "reponse": "La dysurie fait partie des complications aiguës de l’HBP.",
+              "explication": "Faux : la dysurie est rangée parmi les complications chroniques."
+            },
+            {
+              "id": "k",
+              "reponse": "Les complications de l’HBP s’expliquent par une hypersécrétion de PSA.",
+              "explication": "Faux : elles découlent de l’obstacle chronique à la vidange vésicale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Les classes pharmacologiques de l’HBP"
+      },
+      "questions": [
+        {
+          "id": "q-xssouuno",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la place du traitement médicamenteux dans l’HBP et le score IPSS, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Les médicaments ne sont pas mis en place d’emblée"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le traitement médicamenteux s’adresse aux HBP non compliquées avec des SBAU modérés à sévères et gênants.",
+              "explication": "Vrai : c’est l’indication du traitement médical."
+            },
+            {
+              "id": "b",
+              "reponse": "Un traitement médicamenteux est envisagé à partir d’un score IPSS de 8.",
+              "explication": "Vrai : le seuil retenu est IPSS ≥ 8."
+            },
+            {
+              "id": "c",
+              "reponse": "La chirurgie est réservée à l’HBP compliquée ou à l’échec du traitement médical.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "En dessous d’un score IPSS de 8, on ne traite pas.",
+              "explication": "Vrai : la prostate peut grossir sans gêne ; on n’intervient pas tant que le patient n’est pas gêné."
+            },
+            {
+              "id": "e",
+              "reponse": "Le score IPSS comporte 7 questions portant sur le dernier mois.",
+              "explication": "Vrai : chacune est cotée de 0 à 5, pour un total de 0 à 35."
+            },
+            {
+              "id": "f",
+              "reponse": "Un score IPSS de 20 à 35 correspond à des symptômes sévères.",
+              "explication": "Vrai : 0 à 7 = léger ; 8 à 19 = modéré ; 20 à 35 = sévère."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Les médicaments sont mis en place dès le diagnostic d’HBP, quel que soit le score IPSS.",
+              "explication": "Faux : ils ne sont pas mis en place d’emblée, seulement si IPSS ≥ 8."
+            },
+            {
+              "id": "h",
+              "reponse": "Un score IPSS de 8 à 19 correspond à des symptômes légers.",
+              "explication": "Faux : 8 à 19 = modéré ; léger = 0 à 7."
+            },
+            {
+              "id": "i",
+              "reponse": "La chirurgie est le traitement de 1re intention de l’HBP non compliquée.",
+              "explication": "Faux : la chirurgie est réservée à l’HBP compliquée ou à l’échec du traitement médical."
+            },
+            {
+              "id": "j",
+              "reponse": "Le score IPSS est coté sur 100.",
+              "explication": "Faux : le total va de 0 à 35."
+            },
+            {
+              "id": "k",
+              "reponse": "Le score IPSS mesure le volume de la prostate.",
+              "explication": "Faux : il mesure la gêne due aux symptômes."
+            },
+            {
+              "id": "l",
+              "reponse": "Le score IPSS porte sur les symptômes des 7 derniers jours.",
+              "explication": "Faux : il porte sur le dernier mois."
+            }
+          ]
+        },
+        {
+          "id": "q-54k5goxf",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment agissent les alpha-bloquants dans l’HBP et quelle est leur place ?",
+          "cours": {
+            "surligner": "ils entraînent une relaxation du col vésical"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ce sont des antagonistes des récepteurs α1-adrénergiques.",
+              "explication": "Ils empêchent la noradrénaline d’agir sur ces récepteurs."
+            },
+            {
+              "id": "b",
+              "reponse": "Ils relâchent le col vésical et la musculature lisse prostatique.",
+              "explication": "Ils agissent comme une « manche à air » : ils ouvrent mécaniquement le conduit."
+            },
+            {
+              "id": "c",
+              "reponse": "Leur action est rapide (quelques heures à quelques jours).",
+              "explication": "Effet maximal en quelques semaines ; il faut prévenir le patient que l’effet n’est pas instantané."
+            },
+            {
+              "id": "d",
+              "reponse": "Ils sont le traitement de 1re intention, quel que soit le volume prostatique.",
+              "explication": "C’est un point clé du cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Ils ne réduisent pas le volume de la prostate.",
+              "explication": "Ce sont de très bons traitements symptomatiques, sans effet sur la taille de la glande."
+            },
+            {
+              "id": "f",
+              "reponse": "Ils ne préviennent ni la rétention aiguë d’urine ni la chirurgie.",
+              "explication": "Contrairement aux 5-ARI."
+            }
+          ]
+        },
+        {
+          "id": "q-d4amnnnb",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Citez les cinq alpha-bloquants utilisés dans l’HBP.",
+          "cours": {
+            "surligner": "Le tableau suivant reprend les caractéristiques des molécules"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Alfuzosine",
+              "explication": "Alpha-bloquant urosélectif."
+            },
+            {
+              "id": "b",
+              "reponse": "Silodosine",
+              "explication": "Alpha-bloquant urosélectif."
+            },
+            {
+              "id": "c",
+              "reponse": "Tamsulosine",
+              "explication": "Alpha-bloquant urosélectif, le plus associé au syndrome de l’iris flasque."
+            },
+            {
+              "id": "d",
+              "reponse": "Doxazosine",
+              "explication": "Alpha-bloquant non urosélectif."
+            },
+            {
+              "id": "e",
+              "reponse": "Térazosine",
+              "explication": "Alpha-bloquant non urosélectif."
+            }
+          ]
+        },
+        {
+          "id": "q-0dpekqg0",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la classification des alpha-bloquants, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "compétitif non sélectif des récepteurs"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La tamsulosine est un alpha-bloquant urosélectif.",
+              "explication": "Vrai : urosélectifs = alfuzosine, silodosine, tamsulosine."
+            },
+            {
+              "id": "b",
+              "reponse": "L’alfuzosine est un alpha-bloquant urosélectif.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "La silodosine est un alpha-bloquant urosélectif.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "La doxazosine est un alpha-bloquant non urosélectif.",
+              "explication": "Vrai : non urosélectifs = doxazosine, térazosine."
+            },
+            {
+              "id": "e",
+              "reponse": "La térazosine est un alpha-bloquant non urosélectif.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "Tous les alpha-bloquants sont des antagonistes compétitifs des récepteurs α1-adrénergiques.",
+              "explication": "Vrai : sélectifs pour les urosélectifs, non sélectifs pour les autres."
+            },
+            {
+              "id": "g",
+              "reponse": "L’hypotension artérielle est surtout marquée avec les molécules non strictement urosélectives.",
+              "explication": "Vrai : le blocage α1 périphérique y est plus important."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "La doxazosine est un alpha-bloquant urosélectif.",
+              "explication": "Faux : la doxazosine est non urosélective."
+            },
+            {
+              "id": "i",
+              "reponse": "La térazosine est un alpha-bloquant urosélectif.",
+              "explication": "Faux : la térazosine est non urosélective."
+            },
+            {
+              "id": "j",
+              "reponse": "La tamsulosine est un alpha-bloquant non urosélectif.",
+              "explication": "Faux : la tamsulosine est urosélective."
+            },
+            {
+              "id": "k",
+              "reponse": "Les alpha-bloquants urosélectifs sont des agonistes des récepteurs α1.",
+              "explication": "Faux : ce sont des antagonistes."
+            },
+            {
+              "id": "l",
+              "reponse": "Seuls les alpha-bloquants non urosélectifs exposent à l’hypotension orthostatique.",
+              "explication": "Faux : l’hypotension orthostatique est un effet indésirable fréquent commun aux deux groupes."
+            },
+            {
+              "id": "m",
+              "reponse": "Les alpha-bloquants non urosélectifs agissent en inhibant la 5α-réductase.",
+              "explication": "Faux : c’est le mécanisme des 5-ARI."
+            },
+            {
+              "id": "n",
+              "reponse": "Les alpha-bloquants urosélectifs bloquent les récepteurs muscariniques M3 du détrusor.",
+              "explication": "Faux : c’est le mécanisme des anticholinergiques."
+            }
+          ]
+        },
+        {
+          "id": "q-xwceh6zl",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets indésirables des alpha-bloquants, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "effet très spécifique et redouté en chirurgie de la cataracte"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les alpha-bloquants exposent à une hypotension orthostatique.",
+              "explication": "Vrai : effet indésirable fréquent lié au blocage α1 périphérique."
+            },
+            {
+              "id": "b",
+              "reponse": "Les alpha-bloquants peuvent provoquer vertiges et asthénie.",
+              "explication": "Vrai : les patients trop hypotendus se sentent « mous » et fatigués."
+            },
+            {
+              "id": "c",
+              "reponse": "Les alpha-bloquants peuvent provoquer des troubles de l’accommodation.",
+              "explication": "Vrai : cités parmi les effets fréquents et dans les points clés."
+            },
+            {
+              "id": "d",
+              "reponse": "Le syndrome de l’iris flasque peropératoire est maximal avec la tamsulosine.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Avant une chirurgie de la cataracte, il faut rechercher la prise d’un alpha-bloquant et prévenir l’ophtalmologue.",
+              "explication": "Vrai : l’iris flasque rend le geste plus difficile (insistance du professeur)."
+            },
+            {
+              "id": "f",
+              "reponse": "La silodosine et la tamsulosine exposent à une dyséjaculation.",
+              "explication": "Vrai : dyséjaculation ou éjaculation rétrograde."
+            },
+            {
+              "id": "g",
+              "reponse": "Les alpha-bloquants peuvent provoquer une congestion nasale.",
+              "explication": "Vrai : effet indésirable fréquent cité dans le tableau."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Les alpha-bloquants provoquent fréquemment une gynécomastie.",
+              "explication": "Faux : la gynécomastie est un effet des 5-ARI (aromatisation accrue en œstrogènes)."
+            },
+            {
+              "id": "i",
+              "reponse": "Les alpha-bloquants diminuent de 50 % le taux de PSA.",
+              "explication": "Faux : c’est le piège biologique des 5-ARI."
+            },
+            {
+              "id": "j",
+              "reponse": "Les alpha-bloquants provoquent surtout sécheresse buccale et constipation.",
+              "explication": "Faux : ce sont les effets des anticholinergiques."
+            },
+            {
+              "id": "k",
+              "reponse": "Les alpha-bloquants exposent à des idées suicidaires, qui imposent l’arrêt du traitement.",
+              "explication": "Faux : c’est un effet du finastéride (réévaluation PRAC 2025)."
+            },
+            {
+              "id": "l",
+              "reponse": "Le syndrome de l’iris flasque est surtout associé à la doxazosine.",
+              "explication": "Faux : il est maximal avec la tamsulosine."
+            },
+            {
+              "id": "m",
+              "reponse": "Les alpha-bloquants exposent à une hypertension artérielle.",
+              "explication": "Faux : ils exposent à une hypotension ; l’augmentation de la PA est un effet du mirabégron."
+            }
+          ]
+        },
+        {
+          "id": "q-lxt2arkp",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les interactions médicamenteuses des alpha-bloquants, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "un inhibiteur enzymatique augmente ses concentrations sanguines"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les alpha-bloquants sont métabolisés par le CYP3A4.",
+              "explication": "Vrai : d’où un risque d’interactions médicamenteuses +++."
+            },
+            {
+              "id": "b",
+              "reponse": "Un inhibiteur du CYP3A4 augmente les concentrations de l’alpha-bloquant et expose à une hypotension majeure.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Les antifongiques azolés, les macrolides et le vérapamil sont des inhibiteurs du CYP3A4 qui majorent l’hypotension sous alpha-bloquant.",
+              "explication": "Vrai : ce sont les exemples du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "L’alfuzosine est contre-indiquée avec un inhibiteur puissant du CYP3A4.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Un inducteur enzymatique accélère l’élimination de l’alpha-bloquant.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "Chez l’hypertendu traité, les effets tensionnels de l’alpha-bloquant et de l’antihypertenseur s’additionnent.",
+              "explication": "Vrai : risque accru de malaise et de chutes chez le sujet âgé."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Les alpha-bloquants sont principalement métabolisés par le CYP2D6.",
+              "explication": "Faux : ils sont métabolisés par le CYP3A4 ; le CYP2D6 est cité pour le mirabégron, qui l’inhibe."
+            },
+            {
+              "id": "h",
+              "reponse": "Un inhibiteur du CYP3A4 diminue les concentrations sanguines de l’alpha-bloquant.",
+              "explication": "Faux : il les augmente."
+            },
+            {
+              "id": "i",
+              "reponse": "Un inducteur du CYP3A4 expose à une hypotension majeure sous alpha-bloquant.",
+              "explication": "Faux : c’est l’inhibiteur qui expose à l’hypotension ; l’inducteur accélère l’élimination."
+            },
+            {
+              "id": "j",
+              "reponse": "Les macrolides sont des inducteurs du CYP3A4.",
+              "explication": "Faux : ce sont des inhibiteurs du CYP3A4."
+            },
+            {
+              "id": "k",
+              "reponse": "L’association à un antihypertenseur réduit le risque de chute chez le sujet âgé.",
+              "explication": "Faux : la sommation des effets tensionnels augmente le risque de malaise et de chute."
+            },
+            {
+              "id": "l",
+              "reponse": "Les alpha-bloquants sont contre-indiqués avec les dérivés nitrés.",
+              "explication": "Faux : c’est la contre-indication du tadalafil (IPDE-5)."
+            }
+          ]
+        },
+        {
+          "id": "q-nu3kn3zq",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment agissent les inhibiteurs de la 5-α-réductase (5-ARI) dans l’HBP et quelle est leur place ?",
+          "cours": {
+            "surligner": "ce qui prive la prostate de son stimulus de croissance"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ils inhibent la 5α-réductase.",
+              "explication": "Ce sont des inhibiteurs enzymatiques."
+            },
+            {
+              "id": "b",
+              "reponse": "Ils empêchent la conversion de la testostérone en DHT.",
+              "explication": "Ils coupent le « carburant » androgénique de la prostate."
+            },
+            {
+              "id": "c",
+              "reponse": "Ils diminuent le volume de la prostate.",
+              "explication": "Privée de son stimulus de croissance, la glande régresse."
+            },
+            {
+              "id": "d",
+              "reponse": "Leur délai d’action est lent : au moins 6 mois.",
+              "explication": "Contrairement aux alpha-bloquants, l’effet met plusieurs mois à s’installer."
+            },
+            {
+              "id": "e",
+              "reponse": "Ils diminuent le risque de rétention aiguë d’urine et de chirurgie.",
+              "explication": "C’est ce qui les distingue des alpha-bloquants."
+            },
+            {
+              "id": "f",
+              "reponse": "Ils sont indiqués si la prostate dépasse 40 mL.",
+              "explication": "Avec des SBAU modérés à sévères (IPSS ≥ 8) : « grosse » prostate."
+            },
+            {
+              "id": "g",
+              "reponse": "Ils s’utilisent en 2e intention ou en association avec un alpha-bloquant.",
+              "explication": "Recommandations AFU 2025."
+            }
+          ]
+        },
+        {
+          "id": "q-jrovyift",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Citez les deux inhibiteurs de la 5-α-réductase utilisés dans l’HBP.",
+          "cours": {
+            "surligner": "Les 5-ARI sont des inhibiteurs enzymatiques"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Finastéride",
+              "explication": "Dosé à 5 mg dans l’HBP ; il inhibe le type 2."
+            },
+            {
+              "id": "b",
+              "reponse": "Dutastéride",
+              "explication": "Il inhibe les types 1 et 2."
+            }
+          ]
+        },
+        {
+          "id": "q-9ximeq6i",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant le finastéride et le dutastéride, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "c’est bien le finastéride 5 mg qui est utilisé"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le finastéride inhibe le type 2 de la 5α-réductase.",
+              "explication": "Vrai (correction de la prise de notes, qui indiquait le type 1)."
+            },
+            {
+              "id": "b",
+              "reponse": "Le dutastéride inhibe les types 1 et 2 de la 5α-réductase.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Le finastéride utilisé dans l’HBP est dosé à 5 mg.",
+              "explication": "Vrai : piège du dosage sur lequel le professeur insiste."
+            },
+            {
+              "id": "d",
+              "reponse": "Le finastéride 1 mg a pour seule indication l’alopécie androgénétique.",
+              "explication": "Vrai : prévention de la calvitie."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "Le finastéride inhibe principalement le type 1 de la 5α-réductase.",
+              "explication": "Faux : c’est l’erreur de la prise de notes ; le finastéride inhibe le type 2."
+            },
+            {
+              "id": "f",
+              "reponse": "Le dutastéride n’inhibe que le type 2 de la 5α-réductase.",
+              "explication": "Faux : le dutastéride inhibe les types 1 et 2."
+            },
+            {
+              "id": "g",
+              "reponse": "Le finastéride 1 mg est indiqué dans l’HBP.",
+              "explication": "Faux : le finastéride 1 mg est indiqué dans l’alopécie androgénétique ; l’HBP relève du 5 mg."
+            },
+            {
+              "id": "h",
+              "reponse": "Le finastéride 5 mg est indiqué dans l’alopécie androgénétique.",
+              "explication": "Faux : c’est le dosage de l’HBP ; l’alopécie relève du 1 mg."
+            },
+            {
+              "id": "i",
+              "reponse": "Le dutastéride est un antagoniste des récepteurs α1-adrénergiques.",
+              "explication": "Faux : c’est le mécanisme des alpha-bloquants ; le dutastéride inhibe la 5α-réductase."
+            },
+            {
+              "id": "j",
+              "reponse": "Le finastéride bloque directement les récepteurs aux androgènes de la prostate.",
+              "explication": "Faux : il inhibe l’enzyme qui produit la DHT, sans bloquer le récepteur."
+            }
+          ]
+        },
+        {
+          "id": "q-po7q5zg5",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets indésirables des 5-ARI, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Effets indésirables : conséquences de la baisse de la DHT"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les 5-ARI peuvent provoquer une dysérection.",
+              "explication": "Vrai : « il n’y a plus d’essence dans le moteur »."
+            },
+            {
+              "id": "b",
+              "reponse": "Les 5-ARI peuvent provoquer une dyséjaculation.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Les 5-ARI peuvent provoquer une baisse de la libido.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Les 5-ARI peuvent provoquer une gynécomastie et des mastodynies.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "La gynécomastie sous 5-ARI s’explique par une aromatisation accrue de la testostérone en œstrogènes.",
+              "explication": "Vrai : la testostérone non convertie en DHT est davantage prise en charge par l’aromatase."
+            },
+            {
+              "id": "f",
+              "reponse": "Le finastéride expose à une humeur dépressive et à des idées suicidaires.",
+              "explication": "Vrai : réévaluation PRAC 2025."
+            },
+            {
+              "id": "g",
+              "reponse": "Des troubles de l’humeur sous finastéride imposent l’arrêt du traitement et un avis médical.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Les 5-ARI exposent fréquemment à une hypotension orthostatique.",
+              "explication": "Faux : c’est un effet des alpha-bloquants."
+            },
+            {
+              "id": "i",
+              "reponse": "Les 5-ARI sont responsables du syndrome de l’iris flasque peropératoire.",
+              "explication": "Faux : c’est un effet des alpha-bloquants, maximal avec la tamsulosine."
+            },
+            {
+              "id": "j",
+              "reponse": "La gynécomastie sous 5-ARI s’explique par une augmentation de la DHT.",
+              "explication": "Faux : les 5-ARI font chuter la DHT ; la gynécomastie vient de l’excès d’œstrogènes."
+            },
+            {
+              "id": "k",
+              "reponse": "La gynécomastie sous 5-ARI s’explique par une baisse des œstrogènes.",
+              "explication": "Faux : les œstrogènes augmentent, par aromatisation accrue."
+            },
+            {
+              "id": "l",
+              "reponse": "Les 5-ARI provoquent surtout sécheresse buccale et constipation.",
+              "explication": "Faux : ce sont les effets des anticholinergiques."
+            },
+            {
+              "id": "m",
+              "reponse": "Les effets sexuels des 5-ARI s’expliquent par une hausse de la DHT.",
+              "explication": "Faux : ils s’expliquent par la baisse de la DHT."
+            }
+          ]
+        },
+        {
+          "id": "q-zt8afofw",
+          "type": "qcu",
+          "niveau": "modere",
+          "question": "Un patient traité par dutastéride depuis un an a un PSA sérique mesuré à 2 ng/mL. Quelle valeur faut-il retenir pour interpréter ce PSA ? (une seule réponse attendue)",
+          "cours": {
+            "surligner": "Piège biologique du dosage du PSA"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "4 ng/mL",
+              "explication": "Vrai : les 5-ARI diminuent artificiellement de 50 % le PSA ; il faut le multiplier par 2 (insistance du professeur)."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "b",
+              "reponse": "2 ng/mL",
+              "explication": "Faux : la valeur brute sous-estime le PSA, divisé par 2 sous 5-ARI."
+            },
+            {
+              "id": "c",
+              "reponse": "1 ng/mL",
+              "explication": "Faux : il faut multiplier le PSA par 2, pas le diviser."
+            },
+            {
+              "id": "d",
+              "reponse": "3 ng/mL",
+              "explication": "Faux : la baisse est de 50 %, donc on multiplie par 2."
+            },
+            {
+              "id": "e",
+              "reponse": "6 ng/mL",
+              "explication": "Faux : on multiplie par 2, pas par 3."
+            },
+            {
+              "id": "f",
+              "reponse": "8 ng/mL",
+              "explication": "Faux : on multiplie par 2, pas par 4."
+            },
+            {
+              "id": "g",
+              "reponse": "0,5 ng/mL",
+              "explication": "Faux : le PSA est abaissé sous 5-ARI ; il faut le corriger à la hausse."
+            }
+          ]
+        },
+        {
+          "id": "q-6y9aczrz",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la phytothérapie dans l’HBP, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "La phytothérapie est une option demandée par certains patients"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le mécanisme d’action de la phytothérapie dans l’HBP est mal connu.",
+              "explication": "Vrai : un effet anti-5α-réductase est seulement évoqué."
+            },
+            {
+              "id": "b",
+              "reponse": "Le niveau de recommandation de la phytothérapie est inférieur à celui des alpha-bloquants et des 5-ARI.",
+              "explication": "Vrai : « ça marche bof »."
+            },
+            {
+              "id": "c",
+              "reponse": "Serenoa repens est indiqué dans les SBAU légers à modérés.",
+              "explication": "Vrai (AFU 2025)."
+            },
+            {
+              "id": "d",
+              "reponse": "Serenoa repens a une bonne tolérance sexuelle.",
+              "explication": "Vrai (AFU 2025)."
+            },
+            {
+              "id": "e",
+              "reponse": "Serenoa repens est un extrait de palmier de Floride.",
+              "explication": "Vrai : extrait hexanique."
+            },
+            {
+              "id": "f",
+              "reponse": "Serenoa repens peut provoquer nausées, diarrhées ou constipation.",
+              "explication": "Vrai : effets indésirables digestifs."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Serenoa repens est indiqué dans les SBAU sévères.",
+              "explication": "Faux : il est indiqué dans les SBAU légers à modérés."
+            },
+            {
+              "id": "h",
+              "reponse": "La phytothérapie a un niveau de recommandation supérieur à celui des 5-ARI.",
+              "explication": "Faux : il est inférieur à celui des alpha-bloquants et des 5-ARI."
+            },
+            {
+              "id": "i",
+              "reponse": "Serenoa repens agit en bloquant les récepteurs α1-adrénergiques.",
+              "explication": "Faux : c’est le mécanisme des alpha-bloquants ; celui de Serenoa repens est mal connu."
+            },
+            {
+              "id": "j",
+              "reponse": "Serenoa repens expose au syndrome de l’iris flasque peropératoire.",
+              "explication": "Faux : c’est un effet des alpha-bloquants."
+            },
+            {
+              "id": "k",
+              "reponse": "Serenoa repens est un extrait de prunier d’Afrique.",
+              "explication": "Faux : Serenoa repens est le palmier de Floride ; le prunier d’Afrique est Pygeum africanum."
+            },
+            {
+              "id": "l",
+              "reponse": "Serenoa repens est le traitement de choix des prostates volumineuses très symptomatiques.",
+              "explication": "Faux : c’est l’association alpha-bloquant + 5-ARI ; la phytothérapie vise plutôt les patients peu symptomatiques."
+            }
+          ]
+        },
+        {
+          "id": "q-gqq5l42o",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quels traitements de 2e intention propose-t-on dans l’HBP, et dans quelles situations ?",
+          "cours": {
+            "surligner": "Ces traitements sont utilisés lorsque la monothérapie"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ils sont utilisés quand la monothérapie par alpha-bloquant ou par 5-ARI est insuffisante.",
+              "explication": "Ce sont des traitements de 2e intention."
+            },
+            {
+              "id": "b",
+              "reponse": "Si les symptômes de remplissage prédominent : un anticholinergique ou un β3-mimétique.",
+              "explication": "Ils agissent sur le détrusor pendant la phase de remplissage."
+            },
+            {
+              "id": "c",
+              "reponse": "Si les SBAU s’associent à une dysfonction érectile : le tadalafil.",
+              "explication": "Double action, sur le bas appareil urinaire et sur la fonction érectile."
+            },
+            {
+              "id": "d",
+              "reponse": "Un avis urologique est conseillé avant un anticholinergique.",
+              "explication": "Insistance du professeur : risque de rétention en cas d’obstruction."
+            }
+          ]
+        },
+        {
+          "id": "q-95qemq3j",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les anticholinergiques dans l’HBP, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Ils sont utilisés quand les symptômes d’hyperactivité vésicale"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les anticholinergiques sont des antagonistes compétitifs des récepteurs muscariniques M3 du détrusor.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "Les anticholinergiques sont utilisés quand les symptômes d’hyperactivité vésicale prédominent.",
+              "explication": "Vrai : pollakiurie, urgenturie (impériosité)."
+            },
+            {
+              "id": "c",
+              "reponse": "Un résidu post-mictionnel important contre-indique les anticholinergiques.",
+              "explication": "Vrai : ils exposent à une rétention urinaire."
+            },
+            {
+              "id": "d",
+              "reponse": "Le glaucome à angle fermé contre-indique les anticholinergiques.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Avant de prescrire un anticholinergique, il faut évaluer la charge anticholinergique du patient.",
+              "explication": "Vrai : précaution d’emploi du tableau."
+            },
+            {
+              "id": "f",
+              "reponse": "L’oxybutynine est mal tolérée chez le sujet âgé.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "g",
+              "reponse": "La solifénacine, le trospium et la fésotérodine sont des anticholinergiques.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Les anticholinergiques sont des agonistes des récepteurs β3-adrénergiques.",
+              "explication": "Faux : c’est le mécanisme des β3-mimétiques (vibégron, mirabégron)."
+            },
+            {
+              "id": "i",
+              "reponse": "Les anticholinergiques bloquent les récepteurs α1 du col vésical.",
+              "explication": "Faux : c’est le mécanisme des alpha-bloquants."
+            },
+            {
+              "id": "j",
+              "reponse": "Les anticholinergiques sont indiqués en priorité en cas de dysurie avec résidu post-mictionnel important.",
+              "explication": "Faux : un résidu important les contre-indique."
+            },
+            {
+              "id": "k",
+              "reponse": "L’oxybutynine est l’anticholinergique le mieux toléré chez le sujet âgé.",
+              "explication": "Faux : l’oxybutynine est mal tolérée chez le sujet âgé."
+            },
+            {
+              "id": "l",
+              "reponse": "Les anticholinergiques sont dépourvus d’effet atropinique.",
+              "explication": "Faux : c’est la caractéristique des β3-mimétiques."
+            },
+            {
+              "id": "m",
+              "reponse": "La solifénacine est un inhibiteur de la 5α-réductase.",
+              "explication": "Faux : c’est un anticholinergique ; les 5-ARI sont le finastéride et le dutastéride."
+            }
+          ]
+        },
+        {
+          "id": "q-4ehdqhx2",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les β3-mimétiques dans l’HBP, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Ils relâchent le détrusor pendant la phase de remplissage"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les β3-mimétiques relâchent le détrusor pendant la phase de remplissage.",
+              "explication": "Vrai : par agonisme β3-adrénergique."
+            },
+            {
+              "id": "b",
+              "reponse": "Les β3-mimétiques n’ont pas d’effet atropinique.",
+              "explication": "Vrai : c’est leur intérêt face aux anticholinergiques."
+            },
+            {
+              "id": "c",
+              "reponse": "Le mirabégron peut augmenter la pression artérielle, qu’il faut surveiller.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Le mirabégron est un inhibiteur du CYP2D6.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Le vibégron est remboursé dans l’hyperactivité vésicale.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "f",
+              "reponse": "Les β3-mimétiques s’utilisent avec prudence en cas d’obstruction.",
+              "explication": "Vrai : risque de rétention."
+            },
+            {
+              "id": "g",
+              "reponse": "Les β3-mimétiques peuvent provoquer céphalées et infections urinaires.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Les β3-mimétiques sont des antagonistes des récepteurs β3-adrénergiques.",
+              "explication": "Faux : ce sont des agonistes."
+            },
+            {
+              "id": "i",
+              "reponse": "Les β3-mimétiques augmentent la contraction du détrusor.",
+              "explication": "Faux : ils relâchent le détrusor."
+            },
+            {
+              "id": "j",
+              "reponse": "Le mirabégron fait baisser la pression artérielle.",
+              "explication": "Faux : il peut l’augmenter ; l’hypotension est un effet des alpha-bloquants."
+            },
+            {
+              "id": "k",
+              "reponse": "Le mirabégron est un inhibiteur du CYP3A4.",
+              "explication": "Faux : il inhibe le CYP2D6 ; le CYP3A4 est cité pour le métabolisme des alpha-bloquants."
+            },
+            {
+              "id": "l",
+              "reponse": "Les β3-mimétiques provoquent une sécheresse buccale par effet atropinique.",
+              "explication": "Faux : ils n’ont pas d’effet atropinique, contrairement aux anticholinergiques."
+            },
+            {
+              "id": "m",
+              "reponse": "Le mirabégron est remboursé dans l’HBP en France.",
+              "explication": "Faux : il n’est pas remboursé ; c’est le vibégron qui est remboursé (dans l’HAV)."
+            }
+          ]
+        },
+        {
+          "id": "q-v2wgfte7",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant le tadalafil dans l’HBP, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "est utilisé pour sa double action bénéfique"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le tadalafil inhibe la phosphodiestérase de type 5.",
+              "explication": "Vrai : c’est un IPDE-5."
+            },
+            {
+              "id": "b",
+              "reponse": "Le tadalafil augmente le GMPc et relâche les muscles lisses de la prostate, de la vessie et du col.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Le tadalafil est utilisé à la dose de 5 mg par jour dans l’HBP.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "Le tadalafil est indiqué en cas de SBAU associés à une dysfonction érectile.",
+              "explication": "Vrai : double action bénéfique."
+            },
+            {
+              "id": "e",
+              "reponse": "Le tadalafil est contre-indiqué avec les dérivés nitrés.",
+              "explication": "Vrai : risque d’hypotension sévère."
+            },
+            {
+              "id": "f",
+              "reponse": "Le tadalafil est contre-indiqué avec le riociguat.",
+              "explication": "Vrai : le riociguat augmente aussi le GMPc."
+            },
+            {
+              "id": "g",
+              "reponse": "Le tadalafil a une AMM dans l’HBP mais n’y est pas remboursé.",
+              "explication": "Vrai."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Le tadalafil diminue le GMPc.",
+              "explication": "Faux : il augmente le GMPc en bloquant sa dégradation."
+            },
+            {
+              "id": "i",
+              "reponse": "Le tadalafil est remboursé dans l’HBP.",
+              "explication": "Faux : il a une AMM dans l’HBP mais n’est pas remboursé."
+            },
+            {
+              "id": "j",
+              "reponse": "Le tadalafil peut être associé sans risque aux dérivés nitrés.",
+              "explication": "Faux : c’est une contre-indication."
+            },
+            {
+              "id": "k",
+              "reponse": "Le tadalafil est indiqué en priorité en cas de symptômes de remplissage prédominants.",
+              "explication": "Faux : ce sont les indications des anticholinergiques et des β3-mimétiques."
+            },
+            {
+              "id": "l",
+              "reponse": "Le tadalafil réduit le volume de la prostate.",
+              "explication": "Faux : seuls les 5-ARI réduisent le volume prostatique."
+            },
+            {
+              "id": "m",
+              "reponse": "Le tadalafil expose surtout à une gynécomastie.",
+              "explication": "Faux : c’est un effet des 5-ARI ; le tadalafil donne céphalées, bouffées vasomotrices, dyspepsie, lombalgies."
+            }
+          ]
+        },
+        {
+          "id": "q-i60z9452",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les associations médicamenteuses dans l’HBP, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Une bithérapie est proposée en cas de réponse insuffisante"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une bithérapie est proposée en cas de réponse insuffisante à une monothérapie.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "b",
+              "reponse": "L’association alpha-bloquant + 5-ARI est indiquée en cas de SBAU modérés à sévères avec une prostate de plus de 40 mL.",
+              "explication": "Vrai : AFU grade A, EAU recommandation forte."
+            },
+            {
+              "id": "c",
+              "reponse": "L’association alpha-bloquant + 5-ARI est plus efficace que chaque monothérapie.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "d",
+              "reponse": "L’association alpha-bloquant + 5-ARI diminue le risque de RAU et de chirurgie si elle dure plus d’un an.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Les effets indésirables des deux traitements d’une bithérapie se cumulent.",
+              "explication": "Vrai : par exemple hypotension et troubles sexuels pour alpha-bloquant + 5-ARI."
+            },
+            {
+              "id": "f",
+              "reponse": "L’association alpha-bloquant + anticholinergique traite les symptômes de remplissage persistants sous alpha-bloquant.",
+              "explication": "Vrai : elle diminue urgenturie et pollakiurie."
+            },
+            {
+              "id": "g",
+              "reponse": "L’association alpha-bloquant + tadalafil expose à une hypotension.",
+              "explication": "Vrai : association de vasodilatateurs."
+            },
+            {
+              "id": "h",
+              "reponse": "Des formes combinées réunissent tamsulosine et dutastéride dans une seule gélule.",
+              "explication": "Vrai : elles favorisent l’observance."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "i",
+              "reponse": "L’association alpha-bloquant + 5-ARI est indiquée quel que soit le volume prostatique.",
+              "explication": "Faux : elle est indiquée si la prostate dépasse 40 mL ; « quel que soit le volume » s’applique aux alpha-bloquants seuls."
+            },
+            {
+              "id": "j",
+              "reponse": "Les effets indésirables de l’alpha-bloquant et du 5-ARI s’annulent en association.",
+              "explication": "Faux : ils se cumulent."
+            },
+            {
+              "id": "k",
+              "reponse": "Dans l’association alpha-bloquant + 5-ARI, c’est le 5-ARI qui soulage rapidement les symptômes.",
+              "explication": "Faux : la relaxation rapide vient de l’alpha-bloquant ; le 5-ARI réduit progressivement le volume."
+            },
+            {
+              "id": "l",
+              "reponse": "L’association alpha-bloquant + tadalafil apporte un bénéfice majeur sur les SBAU.",
+              "explication": "Faux : le bénéfice sur les SBAU est modeste."
+            },
+            {
+              "id": "m",
+              "reponse": "Une bithérapie est proposée d’emblée à tout patient dont le score IPSS atteint 8.",
+              "explication": "Faux : elle est réservée à la réponse insuffisante à une monothérapie."
+            },
+            {
+              "id": "n",
+              "reponse": "L’association alpha-bloquant + β3-mimétique expose à un effet atropinique marqué.",
+              "explication": "Faux : c’est justement une alternative sans effet atropinique."
+            }
+          ]
+        },
+        {
+          "id": "q-2ehcuain",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un homme de 70 ans consulte pour des SBAU très gênants (score IPSS à 22). Sa prostate mesure 65 mL, l’HBP n’est pas compliquée. Une chirurgie de la cataracte est prévue dans quelques mois. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "est l’association de choix d’une prostate volumineuse"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Une association alpha-bloquant + 5-ARI est adaptée à sa situation.",
+              "explication": "Vrai : SBAU modérés à sévères et prostate de plus de 40 mL."
+            },
+            {
+              "id": "b",
+              "reponse": "Sous tamsulosine, il faudra prévenir l’ophtalmologue avant la chirurgie de la cataracte.",
+              "explication": "Vrai : risque de syndrome de l’iris flasque, maximal avec la tamsulosine."
+            },
+            {
+              "id": "c",
+              "reponse": "Le soulagement rapide de ses symptômes viendra de l’alpha-bloquant, et non du 5-ARI.",
+              "explication": "Vrai : action en heures à jours pour l’alpha-bloquant, au moins 6 mois pour le 5-ARI."
+            },
+            {
+              "id": "d",
+              "reponse": "Le 5-ARI diminuera son risque de RAU et de chirurgie si le traitement dure plus d’un an.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Sous 5-ARI, son PSA devra être multiplié par 2 pour être interprété.",
+              "explication": "Vrai : les 5-ARI abaissent le PSA de 50 %."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Son score IPSS correspond à des symptômes modérés.",
+              "explication": "Faux : 22 se situe entre 20 et 35, donc sévère."
+            },
+            {
+              "id": "g",
+              "reponse": "Une chirurgie d’emblée s’impose car son score IPSS dépasse 8.",
+              "explication": "Faux : la chirurgie est réservée à l’HBP compliquée ou à l’échec du traitement médical."
+            },
+            {
+              "id": "h",
+              "reponse": "Le 5-ARI adapté est le finastéride 1 mg.",
+              "explication": "Faux : le finastéride 1 mg est réservé à l’alopécie androgénétique ; l’HBP relève du 5 mg."
+            },
+            {
+              "id": "i",
+              "reponse": "L’alpha-bloquant réduira progressivement le volume de sa prostate.",
+              "explication": "Faux : seul le 5-ARI réduit le volume prostatique."
+            },
+            {
+              "id": "j",
+              "reponse": "Serenoa repens est le traitement le plus adapté à sa situation.",
+              "explication": "Faux : la phytothérapie vise les SBAU légers à modérés et a un niveau de recommandation inférieur."
+            },
+            {
+              "id": "k",
+              "reponse": "Le volume de sa prostate contre-indique les alpha-bloquants.",
+              "explication": "Faux : les alpha-bloquants s’utilisent quel que soit le volume prostatique."
+            }
+          ]
+        },
+        {
+          "id": "q-mgb4m7dy",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un homme de 78 ans, hypertendu traité, prend de la tamsulosine pour une HBP. On lui prescrit un macrolide pour une infection. Il garde par ailleurs une urgenturie et une pollakiurie gênantes, avec un résidu post-mictionnel faible. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Co-prescription d’antihypertenseurs : risque de sommation"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le macrolide expose à une majoration de l’hypotension sous tamsulosine.",
+              "explication": "Vrai : inhibiteur du CYP3A4, il augmente les concentrations de l’alpha-bloquant."
+            },
+            {
+              "id": "b",
+              "reponse": "Son traitement antihypertenseur augmente son risque de malaise et de chute sous tamsulosine.",
+              "explication": "Vrai : sommation des effets tensionnels chez le sujet âgé."
+            },
+            {
+              "id": "c",
+              "reponse": "Un β3-mimétique est une alternative sans effet atropinique pour ses symptômes de remplissage.",
+              "explication": "Vrai : association alpha-bloquant + β3-mimétique."
+            },
+            {
+              "id": "d",
+              "reponse": "Un avis urologique est conseillé avant de lui ajouter un anticholinergique.",
+              "explication": "Vrai : insistance du professeur."
+            },
+            {
+              "id": "e",
+              "reponse": "Sous mirabégron, sa pression artérielle devra être surveillée.",
+              "explication": "Vrai : le mirabégron peut augmenter la PA, chez un patient déjà hypertendu."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Le macrolide accélère l’élimination de la tamsulosine par induction du CYP3A4.",
+              "explication": "Faux : les macrolides sont des inhibiteurs du CYP3A4 ; ils augmentent les concentrations."
+            },
+            {
+              "id": "g",
+              "reponse": "L’oxybutynine est l’anticholinergique de choix à son âge.",
+              "explication": "Faux : l’oxybutynine est mal tolérée chez le sujet âgé."
+            },
+            {
+              "id": "h",
+              "reponse": "Ses symptômes de remplissage relèvent en priorité d’un 5-ARI.",
+              "explication": "Faux : les symptômes de remplissage prédominants relèvent d’un anticholinergique ou d’un β3-mimétique."
+            },
+            {
+              "id": "i",
+              "reponse": "Le vibégron l’exposerait à une sécheresse buccale par effet atropinique.",
+              "explication": "Faux : les β3-mimétiques n’ont pas d’effet atropinique."
+            },
+            {
+              "id": "j",
+              "reponse": "Remplacer la tamsulosine par la doxazosine réduirait son risque d’hypotension.",
+              "explication": "Faux : la doxazosine est non urosélective ; l’hypotension est surtout marquée avec ces molécules."
+            },
+            {
+              "id": "k",
+              "reponse": "Les anticholinergiques sont à privilégier chez lui car ils n’altèrent pas les fonctions cognitives.",
+              "explication": "Faux : ils exposent à des troubles cognitifs et sont inappropriés chez le sujet âgé."
+            }
+          ]
+        },
+        {
+          "id": "q-m667kttv",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un homme de 65 ans présente des SBAU gênants (score IPSS à 12), une prostate de 30 mL et une dysfonction érectile. Il prend un dérivé nitré pour un angor. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "L’association avec les dérivés nitrés"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le tadalafil est contre-indiqué chez lui en raison du dérivé nitré.",
+              "explication": "Vrai : risque d’hypotension sévère."
+            },
+            {
+              "id": "b",
+              "reponse": "Un alpha-bloquant est le traitement de 1re intention de ses SBAU.",
+              "explication": "Vrai : 1re intention quel que soit le volume prostatique."
+            },
+            {
+              "id": "c",
+              "reponse": "Un 5-ARI n’est pas indiqué chez lui, sa prostate mesurant moins de 40 mL.",
+              "explication": "Vrai : les 5-ARI sont indiqués si la prostate dépasse 40 mL."
+            },
+            {
+              "id": "d",
+              "reponse": "Un 5-ARI risquerait d’aggraver sa dysfonction érectile.",
+              "explication": "Vrai : dysérection, dyséjaculation et baisse de libido sont des effets des 5-ARI."
+            },
+            {
+              "id": "e",
+              "reponse": "Son score IPSS justifie un traitement médicamenteux.",
+              "explication": "Vrai : 12 est supérieur ou égal à 8 (symptômes modérés)."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Le tadalafil 5 mg/j est le traitement idéal puisqu’il traite à la fois les SBAU et la dysfonction érectile.",
+              "explication": "Faux : il est contre-indiqué avec les dérivés nitrés."
+            },
+            {
+              "id": "g",
+              "reponse": "Le finastéride est indiqué en 1re intention chez lui.",
+              "explication": "Faux : les 5-ARI sont de 2e intention et réservés aux prostates de plus de 40 mL."
+            },
+            {
+              "id": "h",
+              "reponse": "Le riociguat pourrait remplacer le dérivé nitré pour autoriser le tadalafil.",
+              "explication": "Faux : le riociguat est lui aussi contre-indiqué avec le tadalafil."
+            },
+            {
+              "id": "i",
+              "reponse": "Son score IPSS correspond à des symptômes légers.",
+              "explication": "Faux : 8 à 19 = modéré."
+            },
+            {
+              "id": "j",
+              "reponse": "Le tadalafil agit en diminuant le GMPc.",
+              "explication": "Faux : il augmente le GMPc en inhibant la PDE-5."
+            },
+            {
+              "id": "k",
+              "reponse": "Un anticholinergique est le traitement de 1re intention de ses SBAU.",
+              "explication": "Faux : c’est un traitement de 2e intention, quand les symptômes de remplissage prédominent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Médicaments aux propriétés anticholinergiques"
+      },
+      "questions": [
+        {
+          "id": "q-q5d7kx8i",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les médicaments aux propriétés anticholinergiques, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Les médicaments aux propriétés anticholinergiques exposent à une iatrogénie"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Les médicaments anticholinergiques peuvent provoquer une sécheresse buccale.",
+              "explication": "Vrai : « ils font à peu près tout sécher et tout ralentir »."
+            },
+            {
+              "id": "b",
+              "reponse": "Les médicaments anticholinergiques peuvent provoquer une constipation.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "c",
+              "reponse": "Les médicaments anticholinergiques peuvent provoquer une rétention urinaire.",
+              "explication": "Vrai : incapacité à vider la vessie."
+            },
+            {
+              "id": "d",
+              "reponse": "Les médicaments anticholinergiques peuvent provoquer une vision brouillée et une sécheresse oculaire.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "e",
+              "reponse": "Les médicaments anticholinergiques peuvent provoquer confusion et hallucinations.",
+              "explication": "Vrai : effets cérébraux, avec somnolence et étourdissements."
+            },
+            {
+              "id": "f",
+              "reponse": "Les médicaments anticholinergiques peuvent accélérer le rythme cardiaque.",
+              "explication": "Vrai."
+            },
+            {
+              "id": "g",
+              "reponse": "Les médicaments anticholinergiques empêchent de suer.",
+              "explication": "Vrai : peau rouge et chaude."
+            },
+            {
+              "id": "h",
+              "reponse": "Les médicaments anticholinergiques font partie des médicaments inappropriés chez le sujet âgé.",
+              "explication": "Vrai : iatrogénie +++ (« la pêche au canard iatrogène »)."
+            },
+            {
+              "id": "i",
+              "reponse": "Les effets anticholinergiques viennent surtout du blocage des récepteurs muscariniques.",
+              "explication": "Vrai : muscariniques +++, nicotiniques +/−."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "j",
+              "reponse": "Les médicaments anticholinergiques provoquent une bradycardie.",
+              "explication": "Faux : ils accélèrent le rythme cardiaque."
+            },
+            {
+              "id": "k",
+              "reponse": "Les médicaments anticholinergiques provoquent une diarrhée.",
+              "explication": "Faux : ils provoquent une constipation (ils ralentissent tout)."
+            },
+            {
+              "id": "l",
+              "reponse": "Les médicaments anticholinergiques provoquent une hypersudation.",
+              "explication": "Faux : ils empêchent de suer."
+            },
+            {
+              "id": "m",
+              "reponse": "Les médicaments anticholinergiques provoquent une hypersalivation.",
+              "explication": "Faux : ils provoquent une sécheresse buccale."
+            },
+            {
+              "id": "n",
+              "reponse": "Les effets anticholinergiques viennent surtout du blocage des récepteurs nicotiniques.",
+              "explication": "Faux : ils viennent surtout des récepteurs muscariniques ; les nicotiniques sont accessoires."
+            },
+            {
+              "id": "o",
+              "reponse": "Les médicaments anticholinergiques sont particulièrement recommandés chez le sujet âgé.",
+              "explication": "Faux : ils sont inappropriés chez le sujet âgé."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

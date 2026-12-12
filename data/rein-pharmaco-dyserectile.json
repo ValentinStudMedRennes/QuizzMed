@@ -1,0 +1,1345 @@
+{
+  "meta": {
+    "theme": "Reins et voies urinaires",
+    "section": "Pharmacologie",
+    "titre": "Pharmacologie des dysfonctions érectiles",
+    "description": "Étiologies (dont médicamenteuses) de la dysfonction érectile, stratégie AFU/SFMS 2025, cibles pharmacologiques de l'érection, inhibiteurs de la PDE5 et alprostadil.",
+    "version": "6.3",
+    "cours": {
+      "fichier": "rein-pharmaco-dyserectile.pdf"
+    }
+  },
+  "chapitres": [
+    {
+      "meta": {
+        "titre": "Trouble érectile et étiologies"
+      },
+      "questions": [
+        {
+          "id": "q-yl3hbgjq",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant la définition et les étiologies de la dysfonction érectile, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Plusieurs étiologies sont possibles"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La dysfonction érectile est l'incapacité, depuis au moins 3 mois, à obtenir ou maintenir une érection suffisante pour une activité sexuelle satisfaisante.",
+              "explication": "C'est la définition du cours (item 126)."
+            },
+            {
+              "id": "b",
+              "reponse": "Dans une dysfonction érectile psychogène, les érections nocturnes sont conservées.",
+              "explication": "La « machinerie » de l'érection fonctionne : c'est le contexte (stress, anxiété de performance) qui la bloque."
+            },
+            {
+              "id": "c",
+              "reponse": "Dans une dysfonction érectile organique, les érections nocturnes sont altérées.",
+              "explication": "Cause neurologique, vasculaire, hormonale ou médicamenteuse : l'atteinte touche aussi les érections nocturnes."
+            },
+            {
+              "id": "d",
+              "reponse": "Une baisse de libido associée oriente vers une cause hormonale et fait réaliser un bilan hormonal.",
+              "explication": "Point dit à l'oral : penser au bilan hormonal devant une baisse de libido."
+            },
+            {
+              "id": "e",
+              "reponse": "Les formes mixtes, associant cause psychogène et cause organique, sont fréquentes.",
+              "explication": "Par exemple une anxiété associée à une vraie cause vasculaire ou neurologique."
+            },
+            {
+              "id": "f",
+              "reponse": "Une origine médicamenteuse fait partie des causes organiques.",
+              "explication": "Le cours range l'origine médicamenteuse parmi les causes organiques, avec les causes neurologiques, vasculaires et hormonales."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La dysfonction érectile se définit par une incapacité durant depuis au moins 3 semaines.",
+              "explication": "Faux : la durée minimale est de 3 mois."
+            },
+            {
+              "id": "h",
+              "reponse": "Dans une dysfonction érectile psychogène, les érections nocturnes sont altérées.",
+              "explication": "Faux : elles sont altérées dans les causes organiques ; elles sont conservées dans les causes psychogènes."
+            },
+            {
+              "id": "i",
+              "reponse": "Dans une dysfonction érectile organique, les érections nocturnes sont conservées.",
+              "explication": "Faux : leur conservation oriente vers une cause psychogène."
+            },
+            {
+              "id": "j",
+              "reponse": "Une cause hormonale s'accompagne d'une augmentation de la libido.",
+              "explication": "Faux : une cause hormonale s'accompagne d'une baisse de libido."
+            },
+            {
+              "id": "k",
+              "reponse": "Le stress et l'anxiété de performance sont des causes organiques.",
+              "explication": "Faux : ce sont des causes psychogènes (situationnelles)."
+            },
+            {
+              "id": "l",
+              "reponse": "Une cause psychogène et une cause organique ne s'associent jamais chez un même patient.",
+              "explication": "Faux : les formes mixtes sont fréquentes."
+            }
+          ]
+        },
+        {
+          "id": "q-8yrk6rsn",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Devant un patient qui consulte pour une dysfonction érectile, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Une dysfonction érectile récente associée à des facteurs"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La première étape de la prise en charge est d'en parler avec le patient.",
+              "explication": "Dit à l'oral : faire parler le patient sur tous les sujets (social, affectif, cognitif, hygiène de vie)."
+            },
+            {
+              "id": "b",
+              "reponse": "Il faut rechercher la cause avant de prescrire un médicament.",
+              "explication": "On ne prescrit pas directement un médicament sans rechercher la cause : parfois le meilleur traitement est de traiter la cause."
+            },
+            {
+              "id": "c",
+              "reponse": "Si la dysfonction est d'origine médicamenteuse, il faut d'abord penser à diminuer la posologie ou à changer de traitement.",
+              "explication": "La cause peut être le traitement lui-même : l'enlever peut régler le problème."
+            },
+            {
+              "id": "d",
+              "reponse": "La dysfonction érectile est un symptôme sentinelle d'une maladie cardiovasculaire.",
+              "explication": "Grand message du cours : elle prédit le risque d'événements cardiovasculaires."
+            },
+            {
+              "id": "e",
+              "reponse": "Une dysfonction érectile récente associée à des facteurs de risque cardiovasculaire impose un avis cardiologique.",
+              "explication": "C'est la conduite à tenir retenue par les diapositives (« récente », et non « fréquente »)."
+            },
+            {
+              "id": "f",
+              "reponse": "L'atteinte de l'endothélium touche d'abord les artères péniennes, plus petites que les coronaires.",
+              "explication": "C'est pourquoi la dysfonction érectile précède souvent de 2 à 5 ans un événement coronarien."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Un médicament de la dysfonction érectile doit être prescrit d'emblée, la recherche de la cause étant secondaire.",
+              "explication": "Faux : il faut se méfier des médicaments qui traitent le symptôme en oubliant la cause."
+            },
+            {
+              "id": "h",
+              "reponse": "La dysfonction érectile est sans lien avec le risque cardiovasculaire.",
+              "explication": "Faux : c'est un symptôme sentinelle d'une maladie cardiovasculaire."
+            },
+            {
+              "id": "i",
+              "reponse": "Une dysfonction érectile récente avec facteurs de risque cardiovasculaire ne justifie un avis cardiologique qu'après l'échec d'un traitement.",
+              "explication": "Faux : l'avis cardiologique s'impose d'emblée."
+            },
+            {
+              "id": "j",
+              "reponse": "La dysfonction érectile survient en général après l'événement coronarien.",
+              "explication": "Faux : elle le précède, souvent de 2 à 5 ans."
+            },
+            {
+              "id": "k",
+              "reponse": "Une dysfonction érectile est toujours d'origine psychologique.",
+              "explication": "Faux : les causes peuvent être psychogènes, organiques, hormonales ou mixtes."
+            },
+            {
+              "id": "l",
+              "reponse": "L'atteinte endothéliale touche d'abord les artères coronaires, puis les artères péniennes.",
+              "explication": "Faux : les artères péniennes, plus petites, sont touchées en premier."
+            }
+          ]
+        },
+        {
+          "id": "q-qm0sltpy",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles classes de médicaments faut-il rechercher à l'interrogatoire devant une dysfonction érectile ?",
+          "cours": {
+            "surligner": "Il faut identifier par l'interrogatoire la prise"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Bêtabloquants",
+              "synonymes": [
+                "Bêtabloquant"
+              ],
+              "explication": "Le nébivolol est le bêtabloquant le moins pourvoyeur de dysfonction érectile."
+            },
+            {
+              "id": "b",
+              "reponse": "Antihypertenseurs",
+              "synonymes": [
+                "Antihypertenseur"
+              ],
+              "explication": "Les ARA2 sont les antihypertenseurs les moins pourvoyeurs de dysfonction érectile."
+            },
+            {
+              "id": "c",
+              "reponse": "Antidépresseurs",
+              "synonymes": [
+                "Antidépresseur"
+              ],
+              "explication": "Cités dans la liste des médicaments à rechercher."
+            },
+            {
+              "id": "d",
+              "reponse": "Neuroleptiques",
+              "synonymes": [
+                "Neuroleptique",
+                "Antipsychotiques"
+              ],
+              "explication": "Cités avec les antidépresseurs."
+            },
+            {
+              "id": "e",
+              "reponse": "Inhibiteurs de la 5-alpha-réductase",
+              "synonymes": [
+                "5-ARI",
+                "Inhibiteur de la 5-alpha-réductase"
+              ],
+              "explication": "Abrégés 5-ARI dans le cours."
+            },
+            {
+              "id": "f",
+              "reponse": "Hormonothérapies du cancer de la prostate",
+              "synonymes": [
+                "Hormonothérapies",
+                "Hormonothérapie",
+                "Hormonothérapie du cancer de la prostate"
+              ],
+              "explication": "Elles diminuent le taux de testostérone."
+            }
+          ]
+        },
+        {
+          "id": "q-7nfcejvf",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant l'origine médicamenteuse d'une dysfonction érectile, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "sont les moins pourvoyeurs de dysfonction érectile"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le nébivolol est parmi les médicaments les moins pourvoyeurs de dysfonction érectile.",
+              "explication": "Le cours cite le nébivolol (bêtabloquant) et les ARA2 comme les moins pourvoyeurs."
+            },
+            {
+              "id": "b",
+              "reponse": "Les antagonistes des récepteurs de l'angiotensine II sont parmi les antihypertenseurs les moins pourvoyeurs de dysfonction érectile.",
+              "explication": "Les ARA2, avec le nébivolol, sont les moins pourvoyeurs."
+            },
+            {
+              "id": "c",
+              "reponse": "Les hormonothérapies du cancer de la prostate diminuent le taux de testostérone.",
+              "explication": "C'est par ce mécanisme qu'elles provoquent une dysfonction érectile."
+            },
+            {
+              "id": "d",
+              "reponse": "Les agonistes comme les antagonistes de la GnRH peuvent provoquer une dysfonction érectile.",
+              "explication": "Les deux font partie des hormonothérapies du cancer de la prostate citées, avec les anti-androgènes de 1re et de 2e génération."
+            },
+            {
+              "id": "e",
+              "reponse": "La testostérone stimule les cellules cancéreuses prostatiques.",
+              "explication": "Dit à l'oral : c'est pourquoi on abaisse la testostérone dans le cancer de la prostate."
+            },
+            {
+              "id": "f",
+              "reponse": "Si une origine médicamenteuse est suspectée, un changement de principe actif est à discuter avec le prescripteur.",
+              "explication": "C'est la conduite indiquée par le cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Le nébivolol est le bêtabloquant le plus pourvoyeur de dysfonction érectile.",
+              "explication": "Faux : c'est au contraire l'un des moins pourvoyeurs."
+            },
+            {
+              "id": "h",
+              "reponse": "Les antagonistes des récepteurs de l'angiotensine II sont les antihypertenseurs les plus pourvoyeurs de dysfonction érectile.",
+              "explication": "Faux : ils sont parmi les moins pourvoyeurs."
+            },
+            {
+              "id": "i",
+              "reponse": "Les hormonothérapies du cancer de la prostate augmentent le taux de testostérone.",
+              "explication": "Faux : elles le diminuent."
+            },
+            {
+              "id": "j",
+              "reponse": "La testostérone freine la croissance des cellules cancéreuses prostatiques.",
+              "explication": "Faux : elle les stimule."
+            },
+            {
+              "id": "k",
+              "reponse": "Seuls les anti-androgènes de 1re génération sont en cause.",
+              "explication": "Faux : ceux de 1re et de 2e génération sont cités."
+            },
+            {
+              "id": "l",
+              "reponse": "En cas d'origine médicamenteuse, l'ajout d'un inhibiteur de la PDE5 passe avant tout changement de traitement.",
+              "explication": "Faux : on pense d'abord à diminuer la posologie ou à changer de traitement."
+            }
+          ]
+        },
+        {
+          "id": "q-vdv2m9j4",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un homme de 60 ans, hypertendu traité par un bêtabloquant, fumeur et diabétique, consulte pour une dysfonction érectile apparue il y a quelques mois. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "prescripteur d'un changement de principe actif"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Cette dysfonction érectile impose un avis cardiologique.",
+              "explication": "Dysfonction récente + facteurs de risque cardiovasculaire (ici plus de 2 : hypertension, tabac, diabète)."
+            },
+            {
+              "id": "b",
+              "reponse": "Le bêtabloquant peut être en cause.",
+              "explication": "Les bêtabloquants font partie des médicaments à rechercher à l'interrogatoire."
+            },
+            {
+              "id": "c",
+              "reponse": "Un passage au nébivolol ou à un ARA2 peut être discuté avec le prescripteur.",
+              "explication": "Ce sont les traitements les moins pourvoyeurs de dysfonction érectile."
+            },
+            {
+              "id": "d",
+              "reponse": "Le risque cardiovasculaire doit être évalué avant toute prescription d'un inhibiteur de la PDE5.",
+              "explication": "Les inhibiteurs de la PDE5 sont la 1re intention après évaluation du risque cardiovasculaire."
+            },
+            {
+              "id": "e",
+              "reponse": "La diminution du tabac fait partie des mesures systématiques.",
+              "explication": "Modification de l'hygiène de vie : diminution du tabac, de l'alcool et des drogues, augmentation de l'activité physique."
+            },
+            {
+              "id": "f",
+              "reponse": "La prise en charge de son diabète fait partie des mesures systématiques.",
+              "explication": "Prise en charge des comorbidités et point sur les traitements."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "La dysfonction érectile précède en général l'événement coronarien de 2 à 5 mois.",
+              "explication": "Faux : de 2 à 5 ans."
+            },
+            {
+              "id": "h",
+              "reponse": "Remplacer le bêtabloquant par un alpha-bloquant permettrait d'associer sans précaution un inhibiteur de la PDE5.",
+              "explication": "Faux : l'association alpha-bloquant + inhibiteur de la PDE5 est à éviter (hypotension)."
+            },
+            {
+              "id": "i",
+              "reponse": "Le patient doit interrompre lui-même son bêtabloquant.",
+              "explication": "Faux : le changement de principe actif se discute avec le prescripteur."
+            },
+            {
+              "id": "j",
+              "reponse": "Un avis cardiologique n'est nécessaire qu'à partir de 5 facteurs de risque cardiovasculaire.",
+              "explication": "Faux : il est demandé dès plus de 2 facteurs de risque (et devant toute dysfonction récente avec facteurs de risque)."
+            },
+            {
+              "id": "k",
+              "reponse": "Remplacer le bêtabloquant par un ARA2 aggraverait la dysfonction érectile.",
+              "explication": "Faux : les ARA2 sont parmi les moins pourvoyeurs de dysfonction érectile."
+            },
+            {
+              "id": "l",
+              "reponse": "Ses facteurs de risque ne modifient pas la conduite à tenir avant un inhibiteur de la PDE5.",
+              "explication": "Faux : ils imposent d'évaluer le risque cardiovasculaire et un avis cardiologique."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Stratégie de prise en charge"
+      },
+      "questions": [
+        {
+          "id": "q-fr97klxa",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Quelles sont, dans l'ordre, les 4 étapes de la stratégie thérapeutique de la dysfonction érectile (AFU/SFMS 2025) ?",
+          "cours": {
+            "surligner": "la stratégie comporte quatre étapes successives"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "1. En 1re intention : un inhibiteur de la PDE5 par voie orale.",
+              "explication": "Après évaluation du risque cardiovasculaire."
+            },
+            {
+              "id": "b",
+              "reponse": "2. En alternative ou en 2e ligne : l'alprostadil intracaverneux ou intra-urétral.",
+              "explication": "Prostaglandine E1, avec éducation du patient et titration."
+            },
+            {
+              "id": "c",
+              "reponse": "3. En cas de réponse insuffisante : les associations de traitements.",
+              "explication": "Inhibiteur de la PDE5 + alprostadil, ou 2 inhibiteurs de la PDE5 si la dysfonction est sévère ; le vacuum est possible pour tous."
+            },
+            {
+              "id": "d",
+              "reponse": "4. En cas de forme réfractaire ou d'intolérance : l'implant pénien.",
+              "explication": "Solution définitive, ou d'emblée si le patient le souhaite."
+            }
+          ]
+        },
+        {
+          "id": "q-agaaov7o",
+          "type": "qrp",
+          "nb_bonnes": 2,
+          "niveau": "modere",
+          "question": "Quelles mesures sont systématiques chez tous les patients ayant une dysfonction érectile, selon les recommandations AFU/SFMS 2025 ? (2 réponses attendues)",
+          "cours": {
+            "surligner": "Chez tous les patients, quatre mesures sont systématiques"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'information et l'éducation du patient.",
+              "explication": "L'érection est un réflexe ; les inhibiteurs de la PDE5 nécessitent une stimulation sexuelle."
+            },
+            {
+              "id": "b",
+              "reponse": "La modification de l'hygiène de vie.",
+              "explication": "Diminution du tabac, de l'alcool et des drogues, augmentation de l'activité physique."
+            },
+            {
+              "id": "c",
+              "reponse": "La prise en charge des comorbidités et le point sur les traitements.",
+              "explication": "Diabète, dépression, iatrogénie médicamenteuse…"
+            },
+            {
+              "id": "d",
+              "reponse": "La vérification du taux de testostérone.",
+              "explication": "Recherche d'un hypogonadisme."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "e",
+              "reponse": "La prescription d'un inhibiteur de la PDE5.",
+              "explication": "Faux : c'est la 1re intention d'un traitement médicamenteux, pas une mesure systématique."
+            },
+            {
+              "id": "f",
+              "reponse": "Un avis cardiologique.",
+              "explication": "Faux : il est demandé selon les facteurs de risque cardiovasculaire, pas chez tous."
+            },
+            {
+              "id": "g",
+              "reponse": "L'essai d'un vacuum.",
+              "explication": "Faux : il est proposé en cas de réponse insuffisante."
+            },
+            {
+              "id": "h",
+              "reponse": "La titration de l'alprostadil.",
+              "explication": "Faux : l'alprostadil est l'alternative ou la 2e ligne."
+            },
+            {
+              "id": "i",
+              "reponse": "La pose d'un implant pénien.",
+              "explication": "Faux : c'est la dernière étape (forme réfractaire ou intolérance)."
+            },
+            {
+              "id": "j",
+              "reponse": "L'association de deux inhibiteurs de la PDE5.",
+              "explication": "Faux : réservée à une réponse insuffisante avec dysfonction sévère."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Physiologie de l'érection"
+      },
+      "questions": [
+        {
+          "id": "q-vnvf7dkb",
+          "type": "ouverte",
+          "niveau": "facile",
+          "question": "Comment se déroule la cascade du monoxyde d'azote qui aboutit à l'érection, puis à son arrêt ?",
+          "cours": {
+            "surligner": "met fin à l'érection en transformant le GMPc"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "1. La stimulation sexuelle entraîne une libération locale de NO.",
+              "explication": "Le NO vient des fibres nitrergiques et de l'endothélium."
+            },
+            {
+              "id": "b",
+              "reponse": "2. Le NO active la guanylate cyclase, qui transforme le GTP en GMPc.",
+              "explication": "Le GMPc est le second messager de la voie pro-érectile."
+            },
+            {
+              "id": "c",
+              "reponse": "3. Le GMPc diminue le calcium intracellulaire.",
+              "explication": "Moins de calcium dans la cellule musculaire lisse, donc moins de contraction."
+            },
+            {
+              "id": "d",
+              "reponse": "4. Les fibres musculaires lisses des artères et des corps caverneux se relâchent.",
+              "explication": "C'est la cible commune des traitements pharmacologiques."
+            },
+            {
+              "id": "e",
+              "reponse": "5. La vasodilatation de l'artère caverneuse remplit les corps caverneux : c'est l'érection.",
+              "explication": "Les espaces sinusoïdes se gorgent de sang et la veine est comprimée."
+            },
+            {
+              "id": "f",
+              "reponse": "6. La PDE5 dégrade le GMPc en GMP inactif, ce qui ramène à l'état flaccide.",
+              "explication": "Bloquer la PDE5 permet donc de maintenir l'érection."
+            }
+          ]
+        },
+        {
+          "id": "q-7rhyrwyb",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant le contrôle nerveux et vasculaire de l'érection et de la flaccidité, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Le système nerveux parasympathique permet l'érection par vasodilatation"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Le système parasympathique est la voie pro-érectile.",
+              "explication": "Il permet l'érection par vasodilatation."
+            },
+            {
+              "id": "b",
+              "reponse": "Le système sympathique agit par la noradrénaline sur les récepteurs alpha-1 du muscle lisse.",
+              "explication": "C'est la voie de la flaccidité et de la détumescence."
+            },
+            {
+              "id": "c",
+              "reponse": "La stimulation des récepteurs alpha-1 augmente le calcium intracellulaire et contracte les fibres musculaires lisses.",
+              "explication": "D'où la vasoconstriction artérielle."
+            },
+            {
+              "id": "d",
+              "reponse": "L'endothéline et l'angiotensine II ont un effet vasoconstricteur qui contribue à la flaccidité.",
+              "explication": "Elles s'ajoutent à la noradrénaline."
+            },
+            {
+              "id": "e",
+              "reponse": "Le cerveau exerce en permanence un effet vasoconstricteur sur la verge.",
+              "explication": "Dit à l'oral : le frein est actif en permanence, sinon l'érection serait permanente."
+            },
+            {
+              "id": "f",
+              "reponse": "La flaccidité repose sur une contraction permanente et involontaire des fibres musculaires lisses.",
+              "explication": "Associée à une vasoconstriction artérielle sous l'effet principal du sympathique."
+            },
+            {
+              "id": "g",
+              "reponse": "Pendant l'érection, la veine est comprimée, ce qui empêche le sang de repartir.",
+              "explication": "Les espaces sinusoïdes gorgés de sang écrasent la veine."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Le système parasympathique permet le retour à la flaccidité par vasoconstriction.",
+              "explication": "Faux : c'est le rôle du système sympathique."
+            },
+            {
+              "id": "i",
+              "reponse": "La noradrénaline diminue le calcium intracellulaire du muscle lisse.",
+              "explication": "Faux : elle l'augmente ; c'est le GMPc (ou l'AMPc) qui le diminue."
+            },
+            {
+              "id": "j",
+              "reponse": "L'endothéline est un vasodilatateur pro-érectile.",
+              "explication": "Faux : elle est vasoconstrictrice."
+            },
+            {
+              "id": "k",
+              "reponse": "Pendant la flaccidité, l'artère est dilatée et la veine comprimée.",
+              "explication": "Faux : c'est l'état d'érection ; en flaccidité, l'artère est contractée et la veine gonflée."
+            },
+            {
+              "id": "l",
+              "reponse": "La flaccidité est un état passif, sans contraction des fibres musculaires lisses.",
+              "explication": "Faux : elle repose sur une contraction permanente et involontaire."
+            },
+            {
+              "id": "m",
+              "reponse": "Au repos, le cerveau n'exerce aucun effet sur la vascularisation de la verge.",
+              "explication": "Faux : il exerce un frein vasoconstricteur permanent."
+            },
+            {
+              "id": "n",
+              "reponse": "Le système sympathique de l'érection naît de la moelle sacrée.",
+              "explication": "Faux : la moelle sacrée est l'origine du parasympathique ; le sympathique vient de la moelle thoraco-lombaire."
+            }
+          ]
+        },
+        {
+          "id": "q-pl632ds3",
+          "type": "qroc",
+          "niveau": "facile",
+          "definition": true,
+          "question": "Comment appelle-t-on une érection maintenue plus de 4 heures, qui constitue une urgence ?",
+          "cours": {
+            "surligner": "Maintenir une érection plus de 4 heures est dangereux"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Priapisme",
+              "explication": "Urgence urologique : sans traitement, l'ischémie des corps caverneux évolue vers une fibrose et une dysfonction érectile définitive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Inhibiteurs de la PDE5"
+      },
+      "questions": [
+        {
+          "id": "q-4yqe2t6v",
+          "type": "liste",
+          "niveau": "facile",
+          "question": "Quelles sont les molécules inhibitrices de la phosphodiestérase de type 5 citées dans le cours ?",
+          "cours": {
+            "surligner": "sildénafil, tadalafil, vardénafil, avanafil"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Sildénafil",
+              "synonymes": [
+                "Viagra"
+              ],
+              "explication": "Nom commercial Viagra®."
+            },
+            {
+              "id": "b",
+              "reponse": "Tadalafil",
+              "synonymes": [
+                "Cialis"
+              ],
+              "explication": "Nom commercial Cialis®."
+            },
+            {
+              "id": "c",
+              "reponse": "Vardénafil",
+              "synonymes": [
+                "Levitra"
+              ],
+              "explication": "Nom commercial Levitra®."
+            },
+            {
+              "id": "d",
+              "reponse": "Avanafil",
+              "synonymes": [
+                "Spedra"
+              ],
+              "explication": "Nom commercial Spedra®."
+            }
+          ]
+        },
+        {
+          "id": "q-lbz94wzl",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant le mécanisme d'action des inhibiteurs de la PDE5, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "empêchent la conversion du GMPc en"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ils empêchent la conversion du GMPc en GMP inactif.",
+              "explication": "Le GMPc n'est plus dégradé : l'érection est maintenue."
+            },
+            {
+              "id": "b",
+              "reponse": "Ils nécessitent une stimulation sexuelle pour être efficaces.",
+              "explication": "Sans libération de NO, il n'y a pas de GMPc à protéger."
+            },
+            {
+              "id": "c",
+              "reponse": "Ils s'opposent à la vasoconstriction artérielle du corps caverneux.",
+              "explication": "Le GMPc maintenu garde les fibres musculaires lisses relâchées."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "d",
+              "reponse": "Ils activent l'adénylate cyclase.",
+              "explication": "Faux : c'est le mécanisme de l'alprostadil (prostaglandine E1)."
+            },
+            {
+              "id": "e",
+              "reponse": "Ils provoquent une érection même en l'absence de stimulation sexuelle.",
+              "explication": "Faux : sans stimulation sexuelle, il n'y a pas de NO ni de GMPc à protéger."
+            },
+            {
+              "id": "f",
+              "reponse": "Ils augmentent la libération de NO par les nerfs.",
+              "explication": "Faux : ils agissent en aval, en empêchant la dégradation du GMPc."
+            },
+            {
+              "id": "g",
+              "reponse": "Ils bloquent les récepteurs alpha-1 du muscle lisse.",
+              "explication": "Faux : c'est l'action des alpha-bloquants."
+            },
+            {
+              "id": "h",
+              "reponse": "Ils accélèrent la dégradation du GMPc.",
+              "explication": "Faux : ils bloquent la PDE5, qui dégrade le GMPc."
+            },
+            {
+              "id": "i",
+              "reponse": "Ils augmentent le calcium intracellulaire du muscle lisse.",
+              "explication": "Faux : le GMPc protégé diminue le calcium intracellulaire ; c'est la noradrénaline qui l'augmente."
+            }
+          ]
+        },
+        {
+          "id": "q-552ogwna",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la pharmacocinétique et l'utilisation des inhibiteurs de la PDE5, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "attention aux interactions médicamenteuses, en particulier avec les"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Leur action débute 15 à 60 minutes après une prise orale.",
+              "explication": "Pour une durée de quelques heures."
+            },
+            {
+              "id": "b",
+              "reponse": "La demi-vie du sildénafil, du vardénafil et de l'avanafil est de 3 à 5 heures.",
+              "explication": "Le tadalafil fait exception (demi-vie plus longue)."
+            },
+            {
+              "id": "c",
+              "reponse": "Ils sont métabolisés par le CYP3A4.",
+              "explication": "D'où un risque important d'interactions médicamenteuses."
+            },
+            {
+              "id": "d",
+              "reponse": "Les inhibiteurs du CYP3A4 augmentent leurs effets.",
+              "explication": "Ils ralentissent leur élimination."
+            },
+            {
+              "id": "e",
+              "reponse": "Le sildénafil est aussi métabolisé par le CYP2C9.",
+              "explication": "Comme le vardénafil."
+            },
+            {
+              "id": "f",
+              "reponse": "Leur posologie est à adapter chez le sujet âgé et en cas d'insuffisance rénale ou hépatique sévère.",
+              "explication": "Ainsi qu'en cas d'association à un inhibiteur du CYP3A4."
+            },
+            {
+              "id": "g",
+              "reponse": "La dose est augmentée progressivement jusqu'à la dose minimale efficace.",
+              "explication": "C'est la règle de titration du cours."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Les inhibiteurs du CYP3A4 diminuent leurs effets.",
+              "explication": "Faux : ils les augmentent."
+            },
+            {
+              "id": "i",
+              "reponse": "Leur action débute 5 à 10 minutes après la prise.",
+              "explication": "Faux : c'est le délai de l'alprostadil intracaverneux ; les inhibiteurs de la PDE5 agissent en 15 à 60 minutes."
+            },
+            {
+              "id": "j",
+              "reponse": "Ils s'administrent par voie intracaverneuse.",
+              "explication": "Faux : ils se prennent par voie orale ; la voie intracaverneuse est celle de l'alprostadil."
+            },
+            {
+              "id": "k",
+              "reponse": "Le sildénafil est métabolisé uniquement par le CYP3A4.",
+              "explication": "Faux : le CYP2C9 intervient aussi pour le sildénafil et le vardénafil."
+            },
+            {
+              "id": "l",
+              "reponse": "On débute à la dose maximale puis on diminue.",
+              "explication": "Faux : on augmente progressivement jusqu'à la dose minimale efficace."
+            },
+            {
+              "id": "m",
+              "reponse": "L'association à un inhibiteur du CYP3A4 ne nécessite aucune adaptation de posologie.",
+              "explication": "Faux : la posologie doit être adaptée."
+            }
+          ]
+        },
+        {
+          "id": "q-gjwg4pbs",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les contre-indications et précautions des inhibiteurs de la PDE5, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Contre-indiqués en cas d'angor instable"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ils sont contre-indiqués en cas d'angor instable.",
+              "explication": "Comme en cas de cardiopathie décompensée ou de trouble du rythme symptomatique non traité."
+            },
+            {
+              "id": "b",
+              "reponse": "Ils sont contre-indiqués en cas de cardiopathie décompensée.",
+              "explication": "Contre-indication cardiovasculaire du cours."
+            },
+            {
+              "id": "c",
+              "reponse": "Ils sont contre-indiqués en cas de trouble du rythme symptomatique non traité.",
+              "explication": "Contre-indication cardiovasculaire du cours."
+            },
+            {
+              "id": "d",
+              "reponse": "Après un infarctus du myocarde ou un AVC, il faut attendre une stabilisation de plus de 6 semaines.",
+              "explication": "Délai indiqué par le cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Ils sont contre-indiqués avec les dérivés nitrés et les donneurs de NO, poppers compris.",
+              "explication": "Risque d'hypotension majeure et de collapsus mortel."
+            },
+            {
+              "id": "f",
+              "reponse": "L'association aux alpha-bloquants est à éviter ; si elle est nécessaire, le patient doit être stabilisé et la dose minimale.",
+              "explication": "Risque d'hypotension."
+            },
+            {
+              "id": "g",
+              "reponse": "Un avis cardiologique est demandé avant la prescription s'il y a plus de 2 facteurs de risque cardiovasculaire.",
+              "explication": "Le risque cardiovasculaire est évalué avant toute prescription."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Après un infarctus du myocarde, une stabilisation de 6 jours suffit.",
+              "explication": "Faux : il faut attendre une stabilisation de plus de 6 semaines."
+            },
+            {
+              "id": "i",
+              "reponse": "L'association aux alpha-bloquants est une contre-indication absolue.",
+              "explication": "Faux : elle est à éviter, mais possible chez un patient stabilisé à dose minimale."
+            },
+            {
+              "id": "j",
+              "reponse": "Les poppers peuvent être associés sans risque car ce ne sont pas des médicaments.",
+              "explication": "Faux : ce sont des donneurs de NO, contre-indiqués comme les dérivés nitrés."
+            },
+            {
+              "id": "k",
+              "reponse": "La contre-indication avec les dérivés nitrés ne concerne pas la trinitrine.",
+              "explication": "Faux : la trinitrine est précisément un dérivé nitré cité."
+            },
+            {
+              "id": "l",
+              "reponse": "Un AVC récent ne modifie pas la prescription.",
+              "explication": "Faux : il faut attendre une stabilisation de plus de 6 semaines."
+            },
+            {
+              "id": "m",
+              "reponse": "Un patient sous trinitrine peut prendre un inhibiteur de la PDE5 à demi-dose.",
+              "explication": "Faux : l'association est contre-indiquée, quelle que soit la dose."
+            }
+          ]
+        },
+        {
+          "id": "q-rzhcnqwm",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant les effets indésirables des inhibiteurs de la PDE5, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "allongement du temps de saignement"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Ils peuvent provoquer des céphalées transitoires.",
+              "explication": "Effet de la vasodilatation."
+            },
+            {
+              "id": "b",
+              "reponse": "Ils peuvent provoquer un flush facial.",
+              "explication": "Rougeur du visage par vasodilatation."
+            },
+            {
+              "id": "c",
+              "reponse": "Ils peuvent provoquer une sensation vertigineuse par hypotension.",
+              "explication": "Effet de la vasodilatation."
+            },
+            {
+              "id": "d",
+              "reponse": "La dyschromatopsie s'explique par l'inhibition de la PDE6 de la rétine.",
+              "explication": "La PDE6 est présente dans les cônes et les bâtonnets."
+            },
+            {
+              "id": "e",
+              "reponse": "L'allongement du temps de saignement s'explique par l'inhibition de la PDE5 plaquettaire.",
+              "explication": "La PDE5 est aussi présente dans les plaquettes."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "La dyschromatopsie s'explique par l'inhibition de la PDE5 de la rétine.",
+              "explication": "Faux : c'est la PDE6 des cônes et des bâtonnets."
+            },
+            {
+              "id": "g",
+              "reponse": "L'allongement du temps de saignement s'explique par l'inhibition de la PDE6 plaquettaire.",
+              "explication": "Faux : c'est la PDE5 plaquettaire."
+            },
+            {
+              "id": "h",
+              "reponse": "Ils raccourcissent le temps de saignement.",
+              "explication": "Faux : ils l'allongent."
+            },
+            {
+              "id": "i",
+              "reponse": "La douleur pénienne est leur effet indésirable le plus fréquent.",
+              "explication": "Faux : c'est l'effet le plus fréquent de l'alprostadil."
+            },
+            {
+              "id": "j",
+              "reponse": "Ils provoquent des hématomes au point d'injection.",
+              "explication": "Faux : c'est un effet de l'alprostadil injecté ; les inhibiteurs de la PDE5 se prennent par voie orale."
+            },
+            {
+              "id": "k",
+              "reponse": "Leur usage prolongé entraîne une fibrose des corps caverneux.",
+              "explication": "Faux : c'est un effet de l'usage prolongé de l'alprostadil."
+            }
+          ]
+        },
+        {
+          "id": "q-mobho0aq",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un patient angineux traité par trinitrine prend du sildénafil à l'insu de son médecin. Concernant les conséquences de cette association, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "vasodilatation systémique majeure puis une hypotension artérielle majeure"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La trinitrine apporte du NO exogène, qui stimule la production de GMPc.",
+              "explication": "Le NO active la guanylate cyclase (GTP → GMPc), comme le NO libéré par la stimulation sexuelle."
+            },
+            {
+              "id": "b",
+              "reponse": "Le GMPc s'accumule fortement car la PDE5 est bloquée.",
+              "explication": "Il n'est plus dégradé en GMP."
+            },
+            {
+              "id": "c",
+              "reponse": "Le relâchement des muscles lisses touche aussi la circulation générale, artères et veines.",
+              "explication": "Le NO de la trinitrine n'est pas sélectif du pénis."
+            },
+            {
+              "id": "d",
+              "reponse": "Il en résulte une hypotension artérielle majeure.",
+              "explication": "Par vasodilatation systémique majeure."
+            },
+            {
+              "id": "e",
+              "reponse": "La baisse de perfusion coronaire et cérébrale expose à un collapsus mortel.",
+              "explication": "Malaise, syncope, ischémie myocardique : risque vital."
+            },
+            {
+              "id": "f",
+              "reponse": "Le baroréflexe déclenche une décharge sympathique qui contracte aussi les vaisseaux péniens.",
+              "explication": "Noradrénaline → récepteurs alpha-1 → vasoconstriction."
+            },
+            {
+              "id": "g",
+              "reponse": "L'érection n'est pas rigide, car la pression de perfusion est trop basse.",
+              "explication": "Le relâchement ne suffit pas : il faut de la pression."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "La trinitrine inhibe elle aussi la PDE5.",
+              "explication": "Faux : elle apporte du NO ; seul le sildénafil inhibe la PDE5."
+            },
+            {
+              "id": "i",
+              "reponse": "L'effet de la trinitrine sur le GMPc reste limité au pénis.",
+              "explication": "Faux : il est non sélectif et touche toute la circulation."
+            },
+            {
+              "id": "j",
+              "reponse": "L'association expose à une hypertension artérielle majeure.",
+              "explication": "Faux : elle expose à une hypotension majeure."
+            },
+            {
+              "id": "k",
+              "reponse": "Le baroréflexe provoque une décharge parasympathique pro-érectile.",
+              "explication": "Faux : c'est une décharge sympathique, vasoconstrictrice."
+            },
+            {
+              "id": "l",
+              "reponse": "L'association provoque une érection prolongée de type priapisme.",
+              "explication": "Faux : la pression de perfusion baisse, d'où l'absence d'érection rigide."
+            },
+            {
+              "id": "m",
+              "reponse": "Le mécanisme passe par l'activation de l'adénylate cyclase et l'AMPc.",
+              "explication": "Faux : c'est le mécanisme de l'alprostadil ; ici, c'est la voie NO → GMPc."
+            },
+            {
+              "id": "n",
+              "reponse": "La noradrénaline libérée relâche le muscle lisse vasculaire via les récepteurs alpha-1.",
+              "explication": "Faux : via les récepteurs alpha-1, elle le contracte."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "meta": {
+        "titre": "Alprostadil et échec du traitement"
+      },
+      "questions": [
+        {
+          "id": "q-bnj51fqv",
+          "type": "qcm",
+          "niveau": "facile",
+          "question": "Concernant le mécanisme d'action et l'administration de l'alprostadil, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "L'alprostadil active l'adénylate cyclase"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'alprostadil est une prostaglandine E1.",
+              "explication": "PGE1."
+            },
+            {
+              "id": "b",
+              "reponse": "Il active l'adénylate cyclase, qui transforme l'ATP en AMPc.",
+              "explication": "L'entrée dans la cascade se fait par une autre voie que celle des inhibiteurs de la PDE5."
+            },
+            {
+              "id": "c",
+              "reponse": "L'AMPc relâche les fibres musculaires lisses des artères du corps caverneux.",
+              "explication": "D'où la vasodilatation et l'érection."
+            },
+            {
+              "id": "d",
+              "reponse": "Il s'administre par voie intracaverneuse, la voie intra-urétrale étant moins efficace.",
+              "explication": "Ce sont les deux voies du cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Son action débute en 5 à 10 minutes.",
+              "explication": "Plus rapide que les inhibiteurs de la PDE5 (15 à 60 minutes)."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "f",
+              "reponse": "Il agit en activant le GMPc.",
+              "explication": "Faux : il agit par l'AMPc (erreur de la prise de notes, corrigée dans le cours)."
+            },
+            {
+              "id": "g",
+              "reponse": "Il inhibe la PDE5.",
+              "explication": "Faux : c'est le mécanisme des inhibiteurs de la PDE5."
+            },
+            {
+              "id": "h",
+              "reponse": "Il active la guanylate cyclase.",
+              "explication": "Faux : c'est le NO qui active la guanylate cyclase ; l'alprostadil active l'adénylate cyclase."
+            },
+            {
+              "id": "i",
+              "reponse": "Il s'administre par voie orale.",
+              "explication": "Faux : c'est la voie des inhibiteurs de la PDE5."
+            },
+            {
+              "id": "j",
+              "reponse": "Il peut s'administrer par voie intramusculaire ou intraveineuse.",
+              "explication": "Faux : il ne faut pas l'administrer par ces voies."
+            },
+            {
+              "id": "k",
+              "reponse": "La voie intra-urétrale est plus efficace que la voie intracaverneuse.",
+              "explication": "Faux : elle est moins efficace."
+            },
+            {
+              "id": "l",
+              "reponse": "Son action débute en 15 à 60 minutes.",
+              "explication": "Faux : c'est le délai des inhibiteurs de la PDE5."
+            }
+          ]
+        },
+        {
+          "id": "q-bsy7tega",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant l'utilisation et les effets indésirables de l'alprostadil, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "fibrose des corps caverneux en cas d'usage prolongé"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "La douleur pénienne est son effet indésirable le plus fréquent.",
+              "explication": "Premier effet indésirable cité."
+            },
+            {
+              "id": "b",
+              "reponse": "Un hématome peut survenir au point d'injection.",
+              "explication": "Effet lié à l'injection."
+            },
+            {
+              "id": "c",
+              "reponse": "Il peut provoquer un malaise vagal.",
+              "explication": "Avec céphalée et hypotension."
+            },
+            {
+              "id": "d",
+              "reponse": "Son usage prolongé expose à une fibrose des corps caverneux.",
+              "explication": "Effet indésirable au long cours."
+            },
+            {
+              "id": "e",
+              "reponse": "Il expose à un priapisme, dont le patient doit être informé car c'est une urgence.",
+              "explication": "Érection de plus de 4 heures."
+            },
+            {
+              "id": "f",
+              "reponse": "Son utilisation repose sur une éducation thérapeutique et une titration jusqu'à la dose minimale efficace.",
+              "explication": "Éducation thérapeutique + titration."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "Le priapisme est une urgence vitale.",
+              "explication": "Faux : c'est une urgence urologique (fonctionnelle), avec un risque de fibrose et de dysfonction érectile définitive (erreur de la prise de notes)."
+            },
+            {
+              "id": "h",
+              "reponse": "Le priapisme régresse toujours sans séquelle.",
+              "explication": "Faux : sans traitement, il évolue vers une fibrose et une dysfonction érectile définitive."
+            },
+            {
+              "id": "i",
+              "reponse": "La dyschromatopsie est son principal effet indésirable.",
+              "explication": "Faux : c'est un effet des inhibiteurs de la PDE5 (PDE6 rétinienne)."
+            },
+            {
+              "id": "j",
+              "reponse": "Il allonge le temps de saignement par inhibition de la PDE5 plaquettaire.",
+              "explication": "Faux : c'est un effet des inhibiteurs de la PDE5."
+            },
+            {
+              "id": "k",
+              "reponse": "On débute à forte dose puis on diminue.",
+              "explication": "Faux : la titration part d'une dose faible jusqu'à la dose minimale efficace."
+            },
+            {
+              "id": "l",
+              "reponse": "Le flush facial est son effet indésirable le plus fréquent.",
+              "explication": "Faux : le flush est un effet des inhibiteurs de la PDE5 ; pour l'alprostadil, c'est la douleur pénienne."
+            }
+          ]
+        },
+        {
+          "id": "q-ge53hrxq",
+          "type": "qcm",
+          "niveau": "modere",
+          "question": "Concernant la conduite à tenir en cas de réponse insuffisante ou d'échec des traitements, quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "La solution est définitive car la pose détruit"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "Un inhibiteur de la PDE5 peut être associé à l'alprostadil.",
+              "explication": "Première association proposée en cas de réponse insuffisante."
+            },
+            {
+              "id": "b",
+              "reponse": "Deux inhibiteurs de la PDE5 peuvent être associés si la dysfonction est sévère.",
+              "explication": "Association réservée aux formes sévères."
+            },
+            {
+              "id": "c",
+              "reponse": "Le vacuum peut être proposé à tous les patients.",
+              "explication": "Il est possible pour tous."
+            },
+            {
+              "id": "d",
+              "reponse": "Le vacuum est un dispositif médical non invasif qui provoque une érection mécanique.",
+              "explication": "Il ne fait pas appel à la pharmacologie."
+            },
+            {
+              "id": "e",
+              "reponse": "L'implant pénien est une solution définitive car sa pose détruit le tissu érectile.",
+              "explication": "Le tissu érectile des corps caverneux est détruit."
+            },
+            {
+              "id": "f",
+              "reponse": "Après retrait d'un implant, les traitements pharmacologiques ne fonctionnent plus.",
+              "explication": "Les érections naturelles non plus."
+            },
+            {
+              "id": "g",
+              "reponse": "Le patient peut choisir l'implant d'emblée, de façon éclairée.",
+              "explication": "Sinon, l'implant vient en dernière ligne."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "h",
+              "reponse": "Deux inhibiteurs de la PDE5 peuvent être associés quelle que soit la sévérité de la dysfonction.",
+              "explication": "Faux : seulement si la dysfonction est sévère."
+            },
+            {
+              "id": "i",
+              "reponse": "Le vacuum est réservé aux patients qui ont une contre-indication aux inhibiteurs de la PDE5.",
+              "explication": "Faux : il est possible pour tous."
+            },
+            {
+              "id": "j",
+              "reponse": "Le vacuum est un dispositif implanté chirurgicalement.",
+              "explication": "Faux : c'est un dispositif non invasif ; c'est l'implant pénien qui est posé chirurgicalement."
+            },
+            {
+              "id": "k",
+              "reponse": "Après retrait d'un implant, les érections naturelles reviennent.",
+              "explication": "Faux : le tissu érectile a été détruit."
+            },
+            {
+              "id": "l",
+              "reponse": "L'implant pénien est proposé en 1re intention à tous les patients.",
+              "explication": "Faux : il vient en dernière ligne, sauf choix éclairé du patient."
+            },
+            {
+              "id": "m",
+              "reponse": "L'association d'un inhibiteur de la PDE5 et de l'alprostadil est contre-indiquée.",
+              "explication": "Faux : c'est l'association proposée en cas de réponse insuffisante."
+            }
+          ]
+        },
+        {
+          "id": "q-tmhalqjx",
+          "type": "qcm",
+          "niveau": "difficile",
+          "question": "Un homme de 55 ans, diabétique, n'obtient pas d'érection suffisante malgré un inhibiteur de la PDE5 pris correctement, avec une stimulation sexuelle. Quelles propositions sont exactes ?",
+          "cours": {
+            "surligner": "Si la réponse est insuffisante, on a recours aux associations"
+          },
+          "bonnes": [
+            {
+              "id": "a",
+              "reponse": "L'alprostadil reste une option, car il agit par une autre voie : l'activation de l'adénylate cyclase.",
+              "explication": "Il produit de l'AMPc sans passer par l'inhibition de la PDE5."
+            },
+            {
+              "id": "b",
+              "reponse": "Une association d'un inhibiteur de la PDE5 et d'alprostadil peut être proposée.",
+              "explication": "C'est la conduite en cas de réponse insuffisante."
+            },
+            {
+              "id": "c",
+              "reponse": "Un vacuum peut lui être proposé.",
+              "explication": "Le vacuum est possible pour tous."
+            },
+            {
+              "id": "d",
+              "reponse": "S'il reçoit de l'alprostadil, il doit être informé du risque de priapisme, qui est une urgence.",
+              "explication": "Érection de plus de 4 heures."
+            },
+            {
+              "id": "e",
+              "reponse": "La prise en charge de son diabète fait partie des mesures systématiques.",
+              "explication": "Prise en charge des comorbidités."
+            },
+            {
+              "id": "f",
+              "reponse": "Son taux de testostérone doit avoir été vérifié.",
+              "explication": "Recherche d'un hypogonadisme : mesure systématique."
+            }
+          ],
+          "mauvaises": [
+            {
+              "id": "g",
+              "reponse": "L'alprostadil sera inefficace, car il inhibe lui aussi la PDE5.",
+              "explication": "Faux : il active l'adénylate cyclase."
+            },
+            {
+              "id": "h",
+              "reponse": "L'alprostadil nécessite, comme les inhibiteurs de la PDE5, la cascade NO → GMPc pour agir.",
+              "explication": "Faux : il agit par l'AMPc, par une autre voie."
+            },
+            {
+              "id": "i",
+              "reponse": "Un implant pénien doit être posé d'emblée après l'échec d'un inhibiteur de la PDE5.",
+              "explication": "Faux : l'implant est réservé aux formes réfractaires ou à l'intolérance, ou au choix éclairé du patient."
+            },
+            {
+              "id": "j",
+              "reponse": "L'alprostadil peut lui être injecté par voie intraveineuse pour plus d'efficacité.",
+              "explication": "Faux : il ne doit pas être administré en intraveineux ni en intramusculaire."
+            },
+            {
+              "id": "k",
+              "reponse": "Deux inhibiteurs de la PDE5 peuvent être associés même si la dysfonction est légère.",
+              "explication": "Faux : seulement si la dysfonction est sévère."
+            },
+            {
+              "id": "l",
+              "reponse": "La prise en charge du diabète devient inutile dès qu'un traitement pharmacologique est débuté.",
+              "explication": "Faux : la prise en charge des comorbidités reste systématique."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
